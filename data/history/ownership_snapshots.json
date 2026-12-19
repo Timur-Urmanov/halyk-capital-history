@@ -1,0 +1,927 @@
+[
+ {
+  "id": "S01",
+  "asset": "zhez",
+  "date": "1996-05",
+  "holders": [
+   {
+    "holder": "Samsung",
+    "share": 40,
+    "kind": "иностранный"
+   },
+   {
+    "holder": "покупатели аукциона 01.1996",
+    "share": 5,
+    "kind": "не установлен"
+   }
+  ],
+  "total_known": 45,
+  "source": "KZM11",
+  "note": "доли остальных в выписке нет"
+ },
+ {
+  "id": "S02",
+  "asset": "zhez",
+  "date": "2002",
+  "holders": [
+   {
+    "holder": "Samsung Deutschland",
+    "share": 90,
+    "kind": "иностранный"
+   },
+   {
+    "holder": "работники",
+    "share": 10,
+    "kind": "не установлен"
+   }
+  ],
+  "total_known": 100,
+  "source": "WB02",
+  "note": "дата данных не указана"
+ },
+ {
+  "id": "S03",
+  "asset": "kazchrome",
+  "date": "1996",
+  "holders": [
+   {
+    "holder": "Japan Chrome",
+    "share": 57.5,
+    "kind": "совместный"
+   }
+  ],
+  "total_known": 57.5,
+  "source": "LUND",
+  "note": null
+ },
+ {
+  "id": "S04",
+  "asset": "kazchrome",
+  "date": "2002",
+  "holders": [
+   {
+    "holder": "Евразийский банк",
+    "share": 57.14,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "государство",
+    "share": 31.37,
+    "kind": "государство"
+   },
+   {
+    "holder": "работники",
+    "share": 9.56,
+    "kind": "не установлен"
+   },
+   {
+    "holder": "фонды",
+    "share": 1.93,
+    "kind": "не установлен"
+   }
+  ],
+  "total_known": 100.0,
+  "source": "WB02",
+  "note": "дата данных не указана"
+ },
+ {
+  "id": "S05",
+  "asset": "ssgpo",
+  "date": "2002",
+  "holders": [
+   {
+    "holder": "Евразийский банк",
+    "share": 50.5,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "государство",
+    "share": 39.5,
+    "kind": "государство"
+   },
+   {
+    "holder": "работники",
+    "share": 10,
+    "kind": "не установлен"
+   }
+  ],
+  "total_known": 100.0,
+  "source": "WB02",
+  "note": "дата данных не указана"
+ },
+ {
+  "id": "S06",
+  "asset": "paz",
+  "date": "1996",
+  "holders": [
+   {
+    "holder": "Whiteswan",
+    "share": 52.75,
+    "kind": "совместный"
+   }
+  ],
+  "total_known": 52.75,
+  "source": "LUND",
+  "note": "год приблизителен"
+ },
+ {
+  "id": "S07",
+  "asset": "paz",
+  "date": "1998-07",
+  "holders": [
+   {
+    "holder": "EBG и Trans World, общая",
+    "share": 56.5,
+    "kind": "совместный"
+   }
+  ],
+  "total_known": 56.5,
+  "source": "PECK04",
+  "note": "по решению суда"
+ },
+ {
+  "id": "S08",
+  "asset": "paz",
+  "date": "2002",
+  "holders": [
+   {
+    "holder": "Евразийский банк",
+    "share": 56.48,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "государство",
+    "share": 31.68,
+    "kind": "государство"
+   },
+   {
+    "holder": "работники",
+    "share": 9.28,
+    "kind": "не установлен"
+   },
+   {
+    "holder": "фонды",
+    "share": 2.56,
+    "kind": "не установлен"
+   }
+  ],
+  "total_known": 100.0,
+  "source": "WB02",
+  "note": "дата данных не указана"
+ },
+ {
+  "id": "S09",
+  "asset": "kazzinc",
+  "date": "1997-01",
+  "holders": [
+   {
+    "holder": "Glencore и Asturiana",
+    "share": 62.4,
+    "kind": "иностранный"
+   }
+  ],
+  "total_known": 62.4,
+  "source": "USGS97",
+  "note": null
+ },
+ {
+  "id": "S10",
+  "asset": "kazzinc",
+  "date": "1999",
+  "holders": [
+   {
+    "holder": "Glencore и Asturiana",
+    "share": 72.32,
+    "kind": "иностранный"
+   }
+  ],
+  "total_known": 72.32,
+  "source": "LUND",
+  "note": null
+ },
+ {
+  "id": "S11",
+  "asset": "kazzinc",
+  "date": "2002",
+  "holders": [
+   {
+    "holder": "Glencore и Asturiana",
+    "share": 62,
+    "kind": "иностранный"
+   },
+   {
+    "holder": "государство",
+    "share": 28,
+    "kind": "государство"
+   },
+   {
+    "holder": "кредиторы",
+    "share": 10,
+    "kind": "не установлен"
+   }
+  ],
+  "total_known": 100,
+  "source": "WB02",
+  "note": "дата данных не указана; расходится с 72,32%"
+ },
+ {
+  "id": "S12",
+  "asset": "uktmp",
+  "date": "1998",
+  "holders": [
+   {
+    "holder": "Specialty Metals",
+    "share": 65,
+    "kind": "иностранный"
+   },
+   {
+    "holder": "государство",
+    "share": 15.5,
+    "kind": "государство"
+   },
+   {
+    "holder": "руководство и работники",
+    "share": 14.5,
+    "kind": "не установлен"
+   },
+   {
+    "holder": "местные фонды",
+    "share": 0.5,
+    "kind": "не установлен"
+   }
+  ],
+  "total_known": 95.5,
+  "source": "USGS97",
+  "note": null
+ },
+ {
+  "id": "S13",
+  "asset": "uktmp",
+  "date": "2002",
+  "holders": [
+   {
+    "holder": "Specialty Metals",
+    "share": 64,
+    "kind": "иностранный"
+   },
+   {
+    "holder": "государство",
+    "share": 15.5,
+    "kind": "государство"
+   },
+   {
+    "holder": "работники",
+    "share": 15.5,
+    "kind": "не установлен"
+   },
+   {
+    "holder": "частные инвесторы",
+    "share": 5,
+    "kind": "не установлен"
+   }
+  ],
+  "total_known": 100.0,
+  "source": "WB02",
+  "note": null
+ },
+ {
+  "id": "S14",
+  "asset": "karmet",
+  "date": "2002",
+  "holders": [
+   {
+    "holder": "Ispat",
+    "share": 100,
+    "kind": "иностранный"
+   }
+  ],
+  "total_known": 100,
+  "source": "WB02",
+  "note": null
+ },
+ {
+  "id": "S15",
+  "asset": "lisak",
+  "date": "2002",
+  "holders": [
+   {
+    "holder": "Ispat",
+    "share": 100,
+    "kind": "иностранный"
+   }
+  ],
+  "total_known": 100,
+  "source": "WB02",
+  "note": null
+ },
+ {
+  "id": "S16",
+  "asset": "gold",
+  "date": "2002",
+  "holders": [
+   {
+    "holder": "государство, в доверительном управлении израильской компании",
+    "share": 90,
+    "kind": "государство"
+   },
+   {
+    "holder": "работники",
+    "share": 10,
+    "kind": "не установлен"
+   }
+  ],
+  "total_known": 100,
+  "source": "WB02",
+  "note": null
+ },
+ {
+  "id": "S17",
+  "asset": "ung",
+  "date": "1996-12",
+  "holders": [
+   {
+    "holder": "Hurricane",
+    "share": 100,
+    "kind": "иностранный"
+   }
+  ],
+  "total_known": 100,
+  "source": "PKZ04",
+  "note": "все простые акции"
+ },
+ {
+  "id": "S18",
+  "asset": "ung",
+  "date": "2003-12",
+  "holders": [
+   {
+    "holder": "PetroKazakhstan",
+    "share": 93.9,
+    "kind": "иностранный"
+   }
+  ],
+  "total_known": 93.9,
+  "source": "PKZ04",
+  "note": "голосующие акции"
+ },
+ {
+  "id": "S19",
+  "asset": "shnos",
+  "date": "1996-07",
+  "holders": [
+   {
+    "holder": "Kazvit, связана с Казкоммерцбанком",
+    "share": 100,
+    "kind": "казахстанский"
+   }
+  ],
+  "total_known": 100,
+  "source": "SHN01",
+  "note": "все простые акции; капитал отнесён к казахстанскому по связи с банком, не по регистрации"
+ },
+ {
+  "id": "S20",
+  "asset": "shnos",
+  "date": "1998-01",
+  "holders": [
+   {
+    "holder": "Central Asian Industrial Holdings",
+    "share": 100,
+    "kind": "не установлен"
+   }
+  ],
+  "total_known": 100,
+  "source": "PKZ04",
+  "note": "все простые акции"
+ },
+ {
+  "id": "S21",
+  "asset": "shnos",
+  "date": "2001-02",
+  "holders": [
+   {
+    "holder": "Hurricane",
+    "share": 91.44,
+    "kind": "иностранный"
+   },
+   {
+    "holder": "физические лица",
+    "share": 8.56,
+    "kind": "не установлен"
+   }
+  ],
+  "total_known": 100.0,
+  "source": "SHN01",
+  "note": null
+ },
+ {
+  "id": "S22",
+  "asset": "mmg",
+  "date": "1997-04",
+  "holders": [
+   {
+    "holder": "Central Asia Petroleum",
+    "share": 70,
+    "kind": "иностранный"
+   }
+  ],
+  "total_known": 70,
+  "source": "USGS97",
+  "note": "МВФ: 60%"
+ },
+ {
+  "id": "S23",
+  "asset": "aktobe",
+  "date": "1997",
+  "holders": [
+   {
+    "holder": "CNPC",
+    "share": 65,
+    "kind": "иностранный"
+   }
+  ],
+  "total_known": 65,
+  "source": "CCG99",
+  "note": null
+ },
+ {
+  "id": "S24",
+  "asset": "step",
+  "date": "1996",
+  "holders": [
+   {
+    "holder": "Access Industries",
+    "share": 70,
+    "kind": "иностранный"
+   },
+   {
+    "holder": "Japan Chrome",
+    "share": 30,
+    "kind": "совместный"
+   }
+  ],
+  "total_known": 100,
+  "source": "USGS97",
+  "note": "посольство: у Access 66%"
+ },
+ {
+  "id": "S25",
+  "asset": "maik",
+  "date": "1996",
+  "holders": [
+   {
+    "holder": "HTD",
+    "share": 50,
+    "kind": "иностранный"
+   }
+  ],
+  "total_known": 50,
+  "source": "USGS97",
+  "note": null
+ },
+ {
+  "id": "S26",
+  "asset": "tco",
+  "date": "1997",
+  "holders": [
+   {
+    "holder": "Chevron",
+    "share": 45,
+    "kind": "иностранный"
+   },
+   {
+    "holder": "Казахойл",
+    "share": 25,
+    "kind": "государство"
+   },
+   {
+    "holder": "Mobil",
+    "share": 25,
+    "kind": "иностранный"
+   },
+   {
+    "holder": "ЛУКОЙЛ и ARCO",
+    "share": 5,
+    "kind": "иностранный"
+   }
+  ],
+  "total_known": 100,
+  "source": "USGS97",
+  "note": null
+ },
+ {
+  "id": "S27",
+  "asset": "ktk",
+  "date": "1997-05",
+  "holders": [
+   {
+    "holder": "Daewoo",
+    "share": 40,
+    "kind": "иностранный"
+   }
+  ],
+  "total_known": 40,
+  "source": "CCG99",
+  "note": null
+ },
+ {
+  "id": "S28",
+  "asset": "ktk",
+  "date": "1998-02",
+  "holders": [
+   {
+    "holder": "Казкоммерцбанк",
+    "share": 30,
+    "kind": "казахстанский"
+   }
+  ],
+  "total_known": 30,
+  "source": "CCG99",
+  "note": "три четверти пакета Daewoo; PLD Telekom: весь пакет"
+ },
+ {
+  "id": "S29",
+  "asset": "ktk",
+  "date": "1998-10",
+  "holders": [
+   {
+    "holder": "государство",
+    "share": 50,
+    "kind": "государство"
+   }
+  ],
+  "total_known": 50,
+  "source": "JAM98T",
+  "note": "доля банка в выдержке обрезана"
+ },
+ {
+  "id": "S30",
+  "asset": "atyrau",
+  "date": "2001-03",
+  "holders": [
+   {
+    "holder": "Казахойл",
+    "share": 86,
+    "kind": "государство"
+   }
+  ],
+  "total_known": 86,
+  "source": "SHN01",
+  "note": null
+ },
+ {
+  "id": "S31",
+  "asset": "pnhz",
+  "date": "2000-11",
+  "holders": [
+   {
+    "holder": "Мангистаумунайгаз",
+    "share": 51,
+    "kind": "не установлен"
+   }
+  ],
+  "total_known": 51,
+  "source": "SHN01",
+  "note": null
+ },
+ {
+  "id": "S32",
+  "asset": "halyk",
+  "date": "1993",
+  "holders": [
+   {
+    "holder": "государство",
+    "share": 100,
+    "kind": "государство"
+   }
+  ],
+  "total_known": 100,
+  "source": "HAL06",
+  "note": null
+ },
+ {
+  "id": "S33",
+  "asset": "halyk",
+  "date": "1999-11",
+  "holders": [
+   {
+    "holder": "государство",
+    "share": 66.7,
+    "kind": "государство"
+   }
+  ],
+  "total_known": 66.7,
+  "source": "HAL06",
+  "note": null
+ },
+ {
+  "id": "S34",
+  "asset": "halyk",
+  "date": "1999-12",
+  "holders": [
+   {
+    "holder": "государство",
+    "share": 50,
+    "kind": "государство"
+   },
+   {
+    "holder": "Asia Invest, Комирбанк, АТФ",
+    "share": 16.7,
+    "kind": "казахстанский"
+   }
+  ],
+  "total_known": 66.7,
+  "source": "HAL06",
+  "note": null
+ },
+ {
+  "id": "S35",
+  "asset": "halyk",
+  "date": "2000-11",
+  "holders": [
+   {
+    "holder": "государство",
+    "share": 33.3,
+    "kind": "государство"
+   }
+  ],
+  "total_known": 33.3,
+  "source": "HAL06",
+  "note": null
+ },
+ {
+  "id": "S36",
+  "asset": "halyk",
+  "date": "2001-11",
+  "holders": [
+   {
+    "holder": "консорциум с Мангистаумунайгазом",
+    "share": 33.33,
+    "kind": "казахстанский"
+   }
+  ],
+  "total_known": 33.33,
+  "source": "HAL06",
+  "note": "государство вышло"
+ },
+ {
+  "id": "S37",
+  "asset": "halyk",
+  "date": "2002",
+  "holders": [
+   {
+    "holder": "«Алмекс»",
+    "share": 41.7,
+    "kind": "казахстанский"
+   }
+  ],
+  "total_known": 41.7,
+  "source": "HAL06",
+  "note": null
+ },
+ {
+  "id": "S38",
+  "asset": "halyk",
+  "date": "2006-03",
+  "holders": [
+   {
+    "holder": "«Алмекс»",
+    "share": 82.13,
+    "kind": "казахстанский"
+   }
+  ],
+  "total_known": 82.13,
+  "source": "HAL06",
+  "note": null
+ },
+ {
+  "id": "S39",
+  "asset": "turan",
+  "date": "1997-01",
+  "holders": [
+   {
+    "holder": "государство",
+    "share": 100,
+    "kind": "государство"
+   }
+  ],
+  "total_known": 100,
+  "source": "BTAK",
+  "note": null
+ },
+ {
+  "id": "S40",
+  "asset": "turan",
+  "date": "1998-03",
+  "holders": [
+   {
+    "holder": "«Консорциум казахстанских инвесторов»",
+    "share": 100,
+    "kind": "казахстанский"
+   }
+  ],
+  "total_known": 100,
+  "source": "BTAK",
+  "note": null
+ },
+ {
+  "id": "S41",
+  "asset": "turan",
+  "date": "2001-01",
+  "holders": [
+   {
+    "holder": "Семипалатинский мелькомбинат",
+    "share": 12,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "Ясы",
+    "share": 11.2,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "Мактаарал",
+    "share": 9,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "Мелькомбинат",
+    "share": 8.8,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "Аралтуз",
+    "share": 6,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "Кустанайасбест",
+    "share": 6,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "Шымкентская макаронная фабрика",
+    "share": 6,
+    "kind": "казахстанский"
+   }
+  ],
+  "total_known": 59.0,
+  "source": "BTAK",
+  "note": "держатели более 5%"
+ },
+ {
+  "id": "S42",
+  "asset": "kkb",
+  "date": "2000-10",
+  "holders": [
+   {
+    "holder": "Central Asian Investment Company",
+    "share": 45.74,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "Bank of New York, номинально",
+    "share": 32.09,
+    "kind": "номинальный держатель"
+   },
+   {
+    "holder": "Н. Субханбердин",
+    "share": 17.75,
+    "kind": "казахстанский"
+   }
+  ],
+  "total_known": 95.58,
+  "source": "KKB01",
+  "note": null
+ },
+ {
+  "id": "S43",
+  "asset": "bcc",
+  "date": "2000-10",
+  "holders": [
+   {
+    "holder": "государство",
+    "share": 16.54,
+    "kind": "государство"
+   },
+   {
+    "holder": "ОАПФ «Сенім»",
+    "share": 10.2,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "Утта",
+    "share": 9.52,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "Алтын Тан",
+    "share": 8.8,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "Дельта Трейд",
+    "share": 8.7,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "ФПГ «Атамекен»",
+    "share": 8.2,
+    "kind": "казахстанский"
+   }
+  ],
+  "total_known": 61.96,
+  "source": "BCC00",
+  "note": null
+ },
+ {
+  "id": "S44",
+  "asset": "halyk",
+  "date": "2001-04",
+  "holders": [
+   {
+    "holder": "государство",
+    "share": 33.3,
+    "kind": "государство"
+   },
+   {
+    "holder": "заёмщики Казкоммерцбанка, акции в залоге у банка",
+    "share": 32,
+    "kind": "казахстанский"
+   }
+  ],
+  "total_known": 65.3,
+  "source": "MAR01",
+  "note": "32% по словам главы Нацбанка; держатели не названы"
+ },
+ {
+  "id": "S45",
+  "asset": "halyk",
+  "date": "2001-12",
+  "holders": [
+   {
+    "holder": "Аргыс Лтд",
+    "share": 9.5,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "Дакот",
+    "share": 6.9,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "Карат 24",
+    "share": 6.9,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "«Алмекс»",
+    "share": 9.96,
+    "kind": "казахстанский"
+   }
+  ],
+  "total_known": 33.26,
+  "source": "HAL06",
+  "note": "доли трёх ТОО — по сообщению ИРБИС; одновременность с долей «Алмекса» не проверена"
+ },
+ {
+  "id": "S46",
+  "asset": "halyk",
+  "date": "2004-09",
+  "holders": [
+   {
+    "holder": "«Алмекс»",
+    "share": 80.9,
+    "kind": "казахстанский"
+   }
+  ],
+  "total_known": 80.9,
+  "source": "HAL06",
+  "note": null
+ },
+ {
+  "id": "S47",
+  "asset": "tem",
+  "date": "2005-03",
+  "holders": [
+   {
+    "holder": "Центральный депозитарий, номинально",
+    "share": 80.3,
+    "kind": "не установлен"
+   },
+   {
+    "holder": "О. Кононенко",
+    "share": 8.62,
+    "kind": "казахстанский"
+   },
+   {
+    "holder": "VISOR Новые Границы",
+    "share": 7.15,
+    "kind": "казахстанский"
+   }
+  ],
+  "total_known": 96.07,
+  "source": "TEB05",
+  "note": null
+ }
+]

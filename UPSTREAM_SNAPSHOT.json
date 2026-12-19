@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/Timur-Urmanov/kazakhstan-elite-network",
+  "branch": "research/privatization-archives",
+  "commit": "261a0ea604d60b9429827506ffe7d6ef89b41736",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "a9871d4b0ec8882703d1797fd7c2462781b5ca57",
+      "size": 182
+    },
+    {
+      "path": "LICENSE",
+      "sha": "3892e6a9ae92ff886740ecf48ee50a43f668fd14",
+      "size": 1070
+    },
+    {
+      "path": "LICENSE-DATA.md",
+      "sha": "fbae0177b0b0ea55aa8f260b06adbb45d7d7565a",
+      "size": 1501
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "sha": "551b8fe55cd1c8c73c3dd08d202b8c812ec7c1a7",
+      "size": 2869
+    },
+    {
+      "path": "code/history/banks3.py",
+      "sha": "5670d7bfd4ce2d61d9a39c1e7029fe3daf5e3d09",
+      "size": 169736
+    },
+    {
+      "path": "code/history/build.py",
+      "sha": "82d9c0854fb40d02cd11245e93119dd210bd8eb5",
+      "size": 16068
+    },
+    {
+      "path": "code/history/coupon.py",
+      "sha": "d7e44973e5172010f2c76bf03a1d608a78a4bb7c",
+      "size": 19154
+    },
+    {
+      "path": "code/history/data.py",
+      "sha": "35bfcd2411c6cab14a661f26249b1aad60fc5e8b",
+      "size": 39938
+    },
+    {
+      "path": "code/history/finance.py",
+      "sha": "7da29a4cfa3fd24925589943647c929c171269ba",
+      "size": 66523
+    },
+    {
+      "path": "code/history/foreign_sources.py",
+      "sha": "79ba0aa6f08f93dec282a068ddd03d47283d4d9a",
+      "size": 316457
+    },
+    {
+      "path": "code/history/halyk_graph.py",
+      "sha": "d7a56846a4aba460b9f173a90ba4b5e757861070",
+      "size": 19807
+    },
+    {
+      "path": "code/history/halyk_state.py",
+      "sha": "b9bb8ac2c21593c5d9d296e6e63c953e2c174a82",
+      "size": 129083
+    },
+    {
+      "path": "code/history/origins.py",
+      "sha": "f78fb550e4a329301f4aa00b7dcc47a226c3100e",
+      "size": 8943
+    },
+    {
+      "path": "code/history/page.html",
+      "sha": "38b47314521e8c21d5bd01a1f6dbd469d12aa22d",
+      "size": 39250
+    },
+    {
+      "path": "code/history/report.py",
+      "sha": "9b677f1b365f0e567cf20a86a763fb790a12d11d",
+      "size": 38074
+    },
+    {
+      "path": "code/history/report3.py",
+      "sha": "336a3660c73e3f831d20980c6e9082e667d70a8c",
+      "size": 59519
+    },
+    {
+      "path": "code/history/report4.py",
+      "sha": "8b55ebd29c6494f4a4f833fb05e154ff73ac92e1",
+      "size": 44053
+    },
+    {
+      "path": "code/history/report5.py",
+      "sha": "600364c19f6fe0d442e3db250e58d8e53241198e",
+      "size": 21356
+    },
+    {
+      "path": "code/history/tests/test_history.py",
+      "sha": "c613a25523a0025f1566871b98b1eb03da8cc3d6",
+      "size": 24041
+    },
+    {
+      "path": "data/elite/nodes.csv",
+      "sha": "0d52be9ba5de21f2d181bd8881138ddae0d6c31a",
+      "size": 46326
+    },
+    {
+      "path": "data/elite/privatisation_events.json",
+      "sha": "460110057ecc31e32d9b06f7dbfd0516fef433f6",
+      "size": 22097
+    },
+    {
+      "path": "data/elite/third_party_fields.csv",
+      "sha": "5eba38174dffd06b36fcebfff53107e86e953cd2",
+      "size": 4511
+    },
+    {
+      "path": "data/history/accumulation_hypotheses.json",
+      "sha": "bd3acb237ddef0c687c9ae32bf6d084eccee6326",
+      "size": 5406
+    },
+    {
+      "path": "data/history/almex_origin_map.json",
+      "sha": "51120cb3e0e25839443ebf944fafd14cd4356d74",
+      "size": 9354
+    },
+    {
+      "path": "data/history/archive_gaps.json",
+      "sha": "afa275244e0f2e2fc274f9e57fa5b8ea969df89a",
+      "size": 18039
+    },
+    {
+      "path": "data/history/bank_industry_network.json",
+      "sha": "a3d53ed316b4822ab876f1939f6f4ed3294e670d",
+      "size": 70532
+    },
+    {
+      "path": "data/history/bank_mechanism_matrix.json",
+      "sha": "baa36963e6b54c74faec0d81d01e175dbdf28d48",
+      "size": 9980
+    },
+    {
+      "path": "data/history/capital_flow_graph.json",
+      "sha": "73971c76a0a3d55a5b5059d849b00a179e6b294b",
+      "size": 12830
+    },
+    {
+      "path": "data/history/capital_origins_historical.json",
+      "sha": "b7e4919e5885e7ed9efc349d6a6321029f85e864",
+      "size": 2356
+    },
+    {
+      "path": "data/history/careers_historical.json",
+      "sha": "d107775dc7c336688adc8990d5a0290f7a0cc3f2",
+      "size": 10852
+    },
+    {
+      "path": "data/history/collateral_registry.json",
+      "sha": "5a311280a23e1b8c0ff23131b5ab2902f3ed5173",
+      "size": 19961
+    },
+    {
+      "path": "data/history/counterfactuals.json",
+      "sha": "4866bba6bfecc00b8d4a86c98a20c343bc78fe28",
+      "size": 3751
+    },
+    {
+      "path": "data/history/coupon_privatization.json",
+      "sha": "0c1fd936ae6283975d310511a0f6c39d70088063",
+      "size": 22636
+    },
+    {
+      "path": "data/history/eurasian_bank_track.json",
+      "sha": "a7fe5cfc5df3e88efc6c967b7e9b64bf2ed2777d",
+      "size": 4194
+    },
+    {
+      "path": "data/history/evidence_grades.json",
+      "sha": "219e5104a445d58a046c1e629ec9499660df6f16",
+      "size": 7030
+    },
+    {
+      "path": "data/history/financial_flows.json",
+      "sha": "1b2a1f67dffa8c0b150f1ac6db252dbf210e1a2a",
+      "size": 18073
+    },
+    {
+      "path": "data/history/financing_claims.json",
+      "sha": "7ea943fe103064a26bd5fcae2f47c4ea6ecc9b09",
+      "size": 28267
+    },
+    {
+      "path": "data/history/foreign_source_families.json",
+      "sha": "dce19008d377af7b9e4472e5c6e240744c71d1cb",
+      "size": 19551
+    },
+    {
+      "path": "data/history/halyk_ownership_graph.json",
+      "sha": "2f7a206e31e1dd8a7e12d88e5c560b48bfa601c4",
+      "size": 25159
+    },
+    {
+      "path": "data/history/halyk_state_relations.json",
+      "sha": "d5364c7907b52d6022e591b62c99d70113cbe4ff",
+      "size": 74141
+    },
+    {
+      "path": "data/history/historical_asset_registry.json",
+      "sha": "1e1e750a080ac5032f037acf0bd15ecbd50bb104",
+      "size": 49163
+    },
+    {
+      "path": "data/history/historical_bank_registry.json",
+      "sha": "0cbdcae997f9e9784b507b4f0ad55072aaf46d91",
+      "size": 17455
+    },
+    {
+      "path": "data/history/historical_bank_shareholders.json",
+      "sha": "f82298119467342d85836aa9f183b82a7adf7141",
+      "size": 58299
+    },
+    {
+      "path": "data/history/historical_claims.json",
+      "sha": "b2dfc1c22246380e79a443b9b572d32c4bcd4502",
+      "size": 624371
+    },
+    {
+      "path": "data/history/historical_credit_flows.json",
+      "sha": "e30af11b67bef04d3a44ce71e5c870658a20483d",
+      "size": 61619
+    },
+    {
+      "path": "data/history/information_asymmetry.json",
+      "sha": "672c6f3ec873570fa8e51370ac41ca42de4b11b1",
+      "size": 3855
+    },
+    {
+      "path": "data/history/legal_entities.json",
+      "sha": "7a1a75f7b8f70d2ac2095b1460c70bd052c46b41",
+      "size": 3424
+    },
+    {
+      "path": "data/history/ownership_snapshots.json",
+      "sha": "8d80af0fff7caffae70603d5bd5d3f9f28d2c8b3",
+      "size": 17649
+    },
+    {
+      "path": "data/history/source_conflicts.json",
+      "sha": "ef984db3a31bef06b6649cc376fd8a5264137939",
+      "size": 50817
+    },
+    {
+      "path": "data/history/source_dependency.json",
+      "sha": "699c148d7e086c601fd43f6576ab98d2d0d9f682",
+      "size": 202049
+    },
+    {
+      "path": "data/history/summary.json",
+      "sha": "7210ae818c98cd639ab3a4a36a72a85f9109c932",
+      "size": 4161
+    },
+    {
+      "path": "data/history/trans_world_dossier.json",
+      "sha": "1ed2555e57b24df3ff4213a39521ef9eda554490",
+      "size": 4556
+    },
+    {
+      "path": "docs/history/index.html",
+      "sha": "3b6cd3c9f1ba4f808cef0eef871b7d018e1afc86",
+      "size": 738314
+    },
+    {
+      "path": "reports/history/ACCUMULATION_MODELS.md",
+      "sha": "d57ebe081f50e559f7861d2d6a280eaea667da70",
+      "size": 10903
+    },
+    {
+      "path": "reports/history/ALMEX_2004_RECONSTRUCTION.md",
+      "sha": "eaa9348467d014e68347c7584c7dff6f6c700c61",
+      "size": 18057
+    },
+    {
+      "path": "reports/history/ALMEX_2004_RECONSTRUCTION_EN.md",
+      "sha": "7038a7939b96338e1e83c4bb62258d557ae573ef",
+      "size": 5759
+    },
+    {
+      "path": "reports/history/ALMEX_CASH_2004.md",
+      "sha": "5ad60c13e365a195c84c65361814ec9fef209d1a",
+      "size": 29120
+    },
+    {
+      "path": "reports/history/ALMEX_EARLY.md",
+      "sha": "646d9dd4afe2ae0652329dafcf96ebb6140a76e3",
+      "size": 6848
+    },
+    {
+      "path": "reports/history/ALMEX_ORIGINS.md",
+      "sha": "aec714085f852272fa2cd3ba2459454cc2717f1a",
+      "size": 27077
+    },
+    {
+      "path": "reports/history/ALMEX_ORIGINS_EN.md",
+      "sha": "65c95c0859fb07de3682db440a5508b7be188b38",
+      "size": 1691
+    },
+    {
+      "path": "reports/history/ALMEX_ORIGIN_MAP.md",
+      "sha": "c463acdc2eb3f6d49b9eefdea8e491547476dbf8",
+      "size": 7327
+    },
+    {
+      "path": "reports/history/ARCHIVE_GAPS.md",
+      "sha": "dc9e19c1fd71b12264a6caa45edfcfcdeca95c8e",
+      "size": 16462
+    },
+    {
+      "path": "reports/history/BANKING_HISTORY_1991_2012.md",
+      "sha": "d9d8bfd0d72db68ec269df7a624249790cdc40d6",
+      "size": 20467
+    },
+    {
+      "path": "reports/history/BANKS_AND_INDUSTRIAL_ASSETS.md",
+      "sha": "5cd83922506a60c13f9a4ec86233ea287cc14278",
+      "size": 15541
+    },
+    {
+      "path": "reports/history/BANK_PRIVATIZATION.md",
+      "sha": "ce284084cad03a2dccfb10ee85545b402b045c61",
+      "size": 57163
+    },
+    {
+      "path": "reports/history/BTA_RECAPITALIZATION_AUDIT.md",
+      "sha": "ce32590533a0ad13ab47f9889506f35afb38e272",
+      "size": 26320
+    },
+    {
+      "path": "reports/history/CAPITAL_FINANCING.md",
+      "sha": "06e505a8a1a4e9000b15ff58c53482cd46e89ff9",
+      "size": 28014
+    },
+    {
+      "path": "reports/history/CAPITAL_ORIGINS_HISTORICAL.md",
+      "sha": "df2250ed5ca55143e924cc20d6945dab0c47d0a4",
+      "size": 3463
+    },
+    {
+      "path": "reports/history/CAPITAL_REINVESTMENT.md",
+      "sha": "78db65b34016c85fc205bda46d02a747a0e20081",
+      "size": 18454
+    },
+    {
+      "path": "reports/history/COLLATERAL_AND_CONTROL.md",
+      "sha": "32183aa169cc6e3bb6d05b539866c654a70cf3b3",
+      "size": 23212
+    },
+    {
+      "path": "reports/history/COMPARISON_WITH_V8.md",
+      "sha": "72aa7ee593bda5d0c65bf5e2314ab63c618d76ee",
+      "size": 5286
+    },
+    {
+      "path": "reports/history/COUPON_PRIVATIZATION.md",
+      "sha": "936af2beff0bcefa8e1323560f1565bd4c5f718d",
+      "size": 13022
+    },
+    {
+      "path": "reports/history/COUPON_PRIVATIZATION_EN.md",
+      "sha": "45da7cd1b5789b5acadb90cf1083088cfff6f275",
+      "size": 1464
+    },
+    {
+      "path": "reports/history/FOREIGN_CAPITAL_FLOWS.md",
+      "sha": "51a61d8e693ca268a74df0d13b5fad81b1d11765",
+      "size": 7012
+    },
+    {
+      "path": "reports/history/FOREIGN_SOURCE_FAMILIES.md",
+      "sha": "22e01966452c52e7529f34ab0277d5937b6158c0",
+      "size": 39427
+    },
+    {
+      "path": "reports/history/FOREIGN_SOURCE_FAMILIES_EN.md",
+      "sha": "dff8a83b44ab88deb55244c4c49497d13ea615a8",
+      "size": 7131
+    },
+    {
+      "path": "reports/history/HALYK_CAPITAL_HISTORY.md",
+      "sha": "57d3e33c6ea7591b10e672e06e502e00cac4e636",
+      "size": 104714
+    },
+    {
+      "path": "reports/history/HALYK_CAPITAL_HISTORY_EN.md",
+      "sha": "276dc0777c6df3cce24c7eec33927d85d4e384fc",
+      "size": 26161
+    },
+    {
+      "path": "reports/history/HALYK_GRAPH_GAPS.md",
+      "sha": "8be8489d77b00d835ce2e928cb66a44cc37b0f51",
+      "size": 11052
+    },
+    {
+      "path": "reports/history/HALYK_PRIVATIZATION.md",
+      "sha": "05faedd635807b7e4e13182e9552e7b1c7939d8e",
+      "size": 184811
+    },
+    {
+      "path": "reports/history/HISTORICAL_ARCHIVES.md",
+      "sha": "021730acc7add850c6418788e8edb29be25a495c",
+      "size": 123360
+    },
+    {
+      "path": "reports/history/INFORMATION_ASYMMETRY.md",
+      "sha": "3fb62ccdef42ad019585d6ee426b98c162f1f009",
+      "size": 17703
+    },
+    {
+      "path": "reports/history/KAZKOMMERTSBANK_HISTORICAL.md",
+      "sha": "bfa97506be846668364cffabbdcbc38921278bd4",
+      "size": 21748
+    },
+    {
+      "path": "reports/history/PRIVATIZATION_1991_2012.md",
+      "sha": "aa60df4cc042a05694589e4cc1653ee8bbea4c40",
+      "size": 451296
+    },
+    {
+      "path": "reports/history/README.md",
+      "sha": "0c42b3d6866e2e18ae8fd06270f2a905730c2446",
+      "size": 364
+    },
+    {
+      "path": "reports/history/SEARCH_INDEX_SOURCES.md",
+      "sha": "64fdb597222d7fce6401307023de7d12de6edd0d",
+      "size": 3273
+    },
+    {
+      "path": "reports/history/STATE_SUPPORT_HISTORICAL.md",
+      "sha": "e62f750bb2dbbff02b157f9d3ea31f31f8297cee",
+      "size": 3871
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "b9623225cb3fa864d43083d4dd0ee91200e8364e",
+      "size": 55
+    }
+  ]
+}

@@ -1,0 +1,865 @@
+{
+ "note": "Отдельная модель: только задокументированные операции с деньгами и обязательствами. Связи владения и знакомства сюда не входят.",
+ "nodes": [
+  {
+   "id": "N01",
+   "label": "AES",
+   "state": false
+  },
+  {
+   "id": "N02",
+   "label": "Central Asian Industrial Holdings",
+   "state": false
+  },
+  {
+   "id": "N03",
+   "label": "Daewoo",
+   "state": false
+  },
+  {
+   "id": "N04",
+   "label": "Glencore и Asturiana de Zinc",
+   "state": false
+  },
+  {
+   "id": "N05",
+   "label": "Hurricane Hydrocarbons",
+   "state": false
+  },
+  {
+   "id": "N06",
+   "label": "Hurricane Kumkol Ltd., Кипр",
+   "state": false
+  },
+  {
+   "id": "N07",
+   "label": "IFC",
+   "state": false
+  },
+  {
+   "id": "N08",
+   "label": "Japan Chrome",
+   "state": false
+  },
+  {
+   "id": "N09",
+   "label": "Japan Chrome, Ivedon, Whiteswan Worldwide",
+   "state": false
+  },
+  {
+   "id": "N10",
+   "label": "Kazvit Holdings",
+   "state": false
+  },
+  {
+   "id": "N11",
+   "label": "Samsung",
+   "state": false
+  },
+  {
+   "id": "N12",
+   "label": "Trans World Group",
+   "state": false
+  },
+  {
+   "id": "N13",
+   "label": "Trans World Group; какая её компания — спорно",
+   "state": false
+  },
+  {
+   "id": "N14",
+   "label": "Whiteswan",
+   "state": false
+  },
+  {
+   "id": "N15",
+   "label": "World Wide Minerals",
+   "state": false
+  },
+  {
+   "id": "N16",
+   "label": "«Казхром»",
+   "state": false
+  },
+  {
+   "id": "N17",
+   "label": "«Казцинк»",
+   "state": false
+  },
+  {
+   "id": "N18",
+   "label": "«Консорциум казахстанских инвесторов»",
+   "state": false
+  },
+  {
+   "id": "N19",
+   "label": "Банк ТуранАлем",
+   "state": false
+  },
+  {
+   "id": "N20",
+   "label": "Банк ЦентрКредит, по госпрограмме",
+   "state": false
+  },
+  {
+   "id": "N21",
+   "label": "Всемирный банк",
+   "state": false
+  },
+  {
+   "id": "N22",
+   "label": "Государство",
+   "state": true
+  },
+  {
+   "id": "N23",
+   "label": "ЕБРР",
+   "state": false
+  },
+  {
+   "id": "N24",
+   "label": "ЕБРР и IFC",
+   "state": false
+  },
+  {
+   "id": "N25",
+   "label": "Жезказганцветмет",
+   "state": false
+  },
+  {
+   "id": "N26",
+   "label": "Испат-Кармет",
+   "state": false
+  },
+  {
+   "id": "N27",
+   "label": "Казахтелеком",
+   "state": false
+  },
+  {
+   "id": "N28",
+   "label": "Казкоммерцбанк",
+   "state": false
+  },
+  {
+   "id": "N29",
+   "label": "Мангистаумунайгаз, Mercury, Raimbek Bottlers, Рахимжан, Алтын Тараз",
+   "state": false
+  },
+  {
+   "id": "N30",
+   "label": "Нацбанк через Банк ЦентрКредит",
+   "state": true
+  },
+  {
+   "id": "N31",
+   "label": "Целинный комбинат",
+   "state": false
+  },
+  {
+   "id": "N32",
+   "label": "Центральный банк, по Всемирному банку",
+   "state": true
+  },
+  {
+   "id": "N33",
+   "label": "Шымкентский НПЗ",
+   "state": false
+  },
+  {
+   "id": "N34",
+   "label": "Шымкентский НПЗ, собственная прибыль",
+   "state": false
+  },
+  {
+   "id": "N35",
+   "label": "Экибастузская ГРЭС-1",
+   "state": false
+  },
+  {
+   "id": "N36",
+   "label": "Эксимбанк Кореи",
+   "state": false
+  },
+  {
+   "id": "N37",
+   "label": "Южнефтегаз",
+   "state": false
+  },
+  {
+   "id": "N38",
+   "label": "банковский синдикат",
+   "state": false
+  },
+  {
+   "id": "N39",
+   "label": "бюджет",
+   "state": true
+  },
+  {
+   "id": "N40",
+   "label": "государственный реабилитационный банк",
+   "state": true
+  },
+  {
+   "id": "N41",
+   "label": "держатели еврооблигаций",
+   "state": false
+  },
+  {
+   "id": "N42",
+   "label": "заёмщики",
+   "state": false
+  },
+  {
+   "id": "N43",
+   "label": "золотодобывающий проект",
+   "state": false
+  },
+  {
+   "id": "N44",
+   "label": "иностранные инвесторы",
+   "state": false
+  },
+  {
+   "id": "N45",
+   "label": "кредиторы «Казцинка»",
+   "state": false
+  },
+  {
+   "id": "N46",
+   "label": "кредиторы и бюджет",
+   "state": false
+  },
+  {
+   "id": "N47",
+   "label": "правительство Казахстана",
+   "state": false
+  },
+  {
+   "id": "N48",
+   "label": "предприятия Trans World",
+   "state": false
+  }
+ ],
+ "edges": [
+  {
+   "id": "F01",
+   "source": "N13",
+   "target": "N09",
+   "kind": "заём",
+   "amount": null,
+   "currency": "USD",
+   "event_date": "1994–1997",
+   "mechanism": "иностранный кредитор → приобретатель",
+   "assets": [
+    "kazchrome",
+    "ssgpo",
+    "paz"
+   ],
+   "doc": "BVI99"
+  },
+  {
+   "id": "F02",
+   "source": "N08",
+   "target": "N22",
+   "kind": "платёж",
+   "amount": 582.6,
+   "currency": "USD",
+   "event_date": "1996",
+   "mechanism": "государство → частный собственник",
+   "assets": [
+    "kazchrome"
+   ],
+   "doc": "LUND"
+  },
+  {
+   "id": "F03",
+   "source": "N08",
+   "target": "N39",
+   "kind": "платёж",
+   "amount": 66.8,
+   "currency": "USD",
+   "event_date": "1996",
+   "mechanism": "государство → частный собственник",
+   "assets": [
+    "kazchrome"
+   ],
+   "doc": "LUND"
+  },
+  {
+   "id": "F04",
+   "source": "N08",
+   "target": "N16",
+   "kind": "обязательство вложить",
+   "amount": 398,
+   "currency": "USD",
+   "event_date": "1996",
+   "mechanism": "прочее",
+   "assets": [
+    "kazchrome"
+   ],
+   "doc": "LUND"
+  },
+  {
+   "id": "F05",
+   "source": "N14",
+   "target": "N22",
+   "kind": "платёж",
+   "amount": 22.1,
+   "currency": "USD",
+   "event_date": null,
+   "mechanism": "государство → частный собственник",
+   "assets": [
+    "paz"
+   ],
+   "doc": "LUND"
+  },
+  {
+   "id": "F06",
+   "source": "N14",
+   "target": "N46",
+   "kind": "принятый долг",
+   "amount": 674.9,
+   "currency": "KZT",
+   "event_date": null,
+   "mechanism": "прочее",
+   "assets": [
+    "paz"
+   ],
+   "doc": "LUND"
+  },
+  {
+   "id": "F07",
+   "source": "N12",
+   "target": "N48",
+   "kind": "списание по суду",
+   "amount": 200,
+   "currency": "USD",
+   "event_date": "1999-01",
+   "mechanism": "иностранный кредитор → приобретатель",
+   "assets": [
+    "kazchrome",
+    "ssgpo",
+    "paz"
+   ],
+   "doc": "USGS98"
+  },
+  {
+   "id": "F08",
+   "source": "N11",
+   "target": "N22",
+   "kind": "платёж",
+   "amount": 49,
+   "currency": "USD",
+   "event_date": "1996-05",
+   "mechanism": "государство → частный собственник",
+   "assets": [
+    "zhez"
+   ],
+   "doc": "CCG99"
+  },
+  {
+   "id": "F09",
+   "source": "N11",
+   "target": "N25",
+   "kind": "обязательство вложить",
+   "amount": 300,
+   "currency": "USD",
+   "event_date": "1996-05",
+   "mechanism": "прочее",
+   "assets": [
+    "zhez"
+   ],
+   "doc": "CCG99"
+  },
+  {
+   "id": "F10",
+   "source": "N24",
+   "target": "N26",
+   "kind": "заём",
+   "amount": 473,
+   "currency": "USD",
+   "event_date": "1998",
+   "mechanism": "иностранный кредитор → приобретатель",
+   "assets": [
+    "karmet"
+   ],
+   "doc": "USGS98"
+  },
+  {
+   "id": "F11",
+   "source": "N06",
+   "target": "N22",
+   "kind": "платёж",
+   "amount": 120,
+   "currency": "USD",
+   "event_date": "1996-08-26",
+   "mechanism": "государство → частный собственник",
+   "assets": [
+    "ung"
+   ],
+   "doc": "PKZ04"
+  },
+  {
+   "id": "F12",
+   "source": "N05",
+   "target": "N37",
+   "kind": "обязательство вложить",
+   "amount": 280,
+   "currency": "USD",
+   "event_date": "1996-08-26",
+   "mechanism": "покупка за счёт денег самого предприятия",
+   "assets": [
+    "ung"
+   ],
+   "doc": "SHN01"
+  },
+  {
+   "id": "F13",
+   "source": "N10",
+   "target": "N22",
+   "kind": "платёж",
+   "amount": null,
+   "currency": "USD",
+   "event_date": "1996-07",
+   "mechanism": "банк → связанная компания → покупатель",
+   "assets": [
+    "shnos"
+   ],
+   "doc": "SHN01"
+  },
+  {
+   "id": "F14",
+   "source": "N10",
+   "target": "N33",
+   "kind": "обязательство вложить",
+   "amount": 150,
+   "currency": "USD",
+   "event_date": "1996-07",
+   "mechanism": "покупка за счёт денег самого предприятия",
+   "assets": [
+    "shnos"
+   ],
+   "doc": "SHN01"
+  },
+  {
+   "id": "F15",
+   "source": "N34",
+   "target": "N33",
+   "kind": "фактические вложения",
+   "amount": 1800,
+   "currency": "KZT",
+   "event_date": "1998",
+   "mechanism": "покупка за счёт денег самого предприятия",
+   "assets": [
+    "shnos"
+   ],
+   "doc": "SHN01"
+  },
+  {
+   "id": "F16",
+   "source": "N02",
+   "target": "N10",
+   "kind": "платёж",
+   "amount": null,
+   "currency": "USD",
+   "event_date": "1998-01",
+   "mechanism": "прочее",
+   "assets": [
+    "shnos"
+   ],
+   "doc": "PKZ04"
+  },
+  {
+   "id": "F17",
+   "source": "N05",
+   "target": "N02",
+   "kind": "платёж",
+   "amount": 118,
+   "currency": "USD",
+   "event_date": "2000-03-31",
+   "mechanism": "продажа актива и вложение выручки",
+   "assets": [
+    "shnos"
+   ],
+   "doc": "PKZ04"
+  },
+  {
+   "id": "F18",
+   "source": "N03",
+   "target": "N22",
+   "kind": "платёж",
+   "amount": null,
+   "currency": "USD",
+   "event_date": "1997-05",
+   "mechanism": "государство → частный собственник",
+   "assets": [
+    "ktk"
+   ],
+   "doc": "CCG99"
+  },
+  {
+   "id": "F19",
+   "source": "N28",
+   "target": "N03",
+   "kind": "платёж",
+   "amount": null,
+   "currency": "USD",
+   "event_date": "1998-02",
+   "mechanism": "прочее",
+   "assets": [
+    "ktk"
+   ],
+   "doc": "CCG99"
+  },
+  {
+   "id": "F20",
+   "source": "N28",
+   "target": "N27",
+   "kind": "обязательство вложить",
+   "amount": 1000,
+   "currency": "USD",
+   "event_date": "1998",
+   "mechanism": "прочее",
+   "assets": [
+    "ktk"
+   ],
+   "doc": "JAM98T"
+  },
+  {
+   "id": "F21",
+   "source": "N41",
+   "target": "N28",
+   "kind": "заём",
+   "amount": 100,
+   "currency": "USD",
+   "event_date": "1998",
+   "mechanism": "иностранный инвестор → казахстанская группа",
+   "assets": [
+    "kkb"
+   ],
+   "doc": "CCG99"
+  },
+  {
+   "id": "F22",
+   "source": "N38",
+   "target": "N28",
+   "kind": "заём",
+   "amount": 35,
+   "currency": "USD",
+   "event_date": "1998-04",
+   "mechanism": "иностранный инвестор → казахстанская группа",
+   "assets": [
+    "kkb"
+   ],
+   "doc": "CCG99"
+  },
+  {
+   "id": "F23",
+   "source": "N07",
+   "target": "N28",
+   "kind": "заём",
+   "amount": 10,
+   "currency": "USD",
+   "event_date": "1997-06",
+   "mechanism": "иностранный инвестор → казахстанская группа",
+   "assets": [
+    "kkb"
+   ],
+   "doc": "KKB01"
+  },
+  {
+   "id": "F24",
+   "source": "N23",
+   "target": "N28",
+   "kind": "заём",
+   "amount": 20,
+   "currency": "USD",
+   "event_date": "1998",
+   "mechanism": "иностранный инвестор → казахстанская группа",
+   "assets": [
+    "kkb"
+   ],
+   "doc": "KKB01"
+  },
+  {
+   "id": "F25",
+   "source": "N44",
+   "target": "N28",
+   "kind": "размещение акций",
+   "amount": null,
+   "currency": "USD",
+   "event_date": "1997-07-21",
+   "mechanism": "иностранный инвестор → казахстанская группа",
+   "assets": [
+    "kkb"
+   ],
+   "doc": "KKB01"
+  },
+  {
+   "id": "F26",
+   "source": "N22",
+   "target": "N19",
+   "kind": "взнос в капитал",
+   "amount": 90,
+   "currency": "USD",
+   "event_date": "1997",
+   "mechanism": "государственная рекапитализация → приватизация",
+   "assets": [
+    "turan"
+   ],
+   "doc": "BTAK"
+  },
+  {
+   "id": "F27",
+   "source": "N32",
+   "target": "N19",
+   "kind": "заём",
+   "amount": 60,
+   "currency": "USD",
+   "event_date": "1997",
+   "mechanism": "государственная рекапитализация → приватизация",
+   "assets": [
+    "turan"
+   ],
+   "doc": "ICRR98"
+  },
+  {
+   "id": "F28",
+   "source": "N40",
+   "target": "N19",
+   "kind": "выкуп обязательств",
+   "amount": 62,
+   "currency": "USD",
+   "event_date": "1997",
+   "mechanism": "государственная рекапитализация → приватизация",
+   "assets": [
+    "turan"
+   ],
+   "doc": "BTAK"
+  },
+  {
+   "id": "F29",
+   "source": "N18",
+   "target": "N22",
+   "kind": "платёж",
+   "amount": 72,
+   "currency": "USD",
+   "event_date": "1998-03",
+   "mechanism": "государственная рекапитализация → приватизация",
+   "assets": [
+    "turan"
+   ],
+   "doc": "BTAK"
+  },
+  {
+   "id": "F30",
+   "source": "N29",
+   "target": "N22",
+   "kind": "платёж",
+   "amount": 41,
+   "currency": "USD",
+   "event_date": "2001-11",
+   "mechanism": "прочее",
+   "assets": [
+    "halyk"
+   ],
+   "doc": "HAL06"
+  },
+  {
+   "id": "F31",
+   "source": "N04",
+   "target": "N45",
+   "kind": "принятый долг",
+   "amount": 133,
+   "currency": "USD",
+   "event_date": "1997",
+   "mechanism": "прочее",
+   "assets": [
+    "kazzinc"
+   ],
+   "doc": "LUND"
+  },
+  {
+   "id": "F32",
+   "source": "N04",
+   "target": "N17",
+   "kind": "обязательство вложить",
+   "amount": 400,
+   "currency": "USD",
+   "event_date": "1997",
+   "mechanism": "прочее",
+   "assets": [
+    "kazzinc"
+   ],
+   "doc": "LUND"
+  },
+  {
+   "id": "F33",
+   "source": "N15",
+   "target": "N31",
+   "kind": "заём",
+   "amount": 12.7,
+   "currency": "USD",
+   "event_date": "1996",
+   "mechanism": "иностранный кредитор → приобретатель",
+   "assets": [
+    "tgk"
+   ],
+   "doc": "EWHC25"
+  },
+  {
+   "id": "F34",
+   "source": "N20",
+   "target": "N42",
+   "kind": "заём",
+   "amount": 3.2,
+   "currency": "USD",
+   "event_date": "2000",
+   "mechanism": "прочее",
+   "assets": [
+    "bcc"
+   ],
+   "doc": "BCC00"
+  },
+  {
+   "id": "F35",
+   "source": "N30",
+   "target": "N43",
+   "kind": "заём",
+   "amount": 1.5,
+   "currency": "USD",
+   "event_date": "2000",
+   "mechanism": "прочее",
+   "assets": [
+    "bcc"
+   ],
+   "doc": "BCC00"
+  },
+  {
+   "id": "F36",
+   "source": "N36",
+   "target": "N19",
+   "kind": "заём",
+   "amount": 8,
+   "currency": "USD",
+   "event_date": "1997-08",
+   "mechanism": "иностранный инвестор → казахстанская группа",
+   "assets": [
+    "turan"
+   ],
+   "doc": "BTAK"
+  },
+  {
+   "id": "F37",
+   "source": "N38",
+   "target": "N19",
+   "kind": "заём",
+   "amount": 13.5,
+   "currency": "USD",
+   "event_date": "1999-08",
+   "mechanism": "иностранный инвестор → казахстанская группа",
+   "assets": [
+    "turan"
+   ],
+   "doc": "BTAK"
+  },
+  {
+   "id": "F38",
+   "source": "N07",
+   "target": "N19",
+   "kind": "заём",
+   "amount": 15,
+   "currency": "USD",
+   "event_date": "1999-09-17",
+   "mechanism": "иностранный инвестор → казахстанская группа",
+   "assets": [
+    "turan"
+   ],
+   "doc": "BTAK"
+  },
+  {
+   "id": "F39",
+   "source": "N01",
+   "target": "N35",
+   "kind": "обязательство вложить",
+   "amount": 500,
+   "currency": "USD",
+   "event_date": "1996-08",
+   "mechanism": "прочее",
+   "assets": [
+    "gres1"
+   ],
+   "doc": "CCG99"
+  },
+  {
+   "id": "F40",
+   "source": "N21",
+   "target": "N47",
+   "kind": "заём",
+   "amount": 180,
+   "currency": "USD",
+   "event_date": "1996",
+   "mechanism": "прочее",
+   "assets": [
+    "turan"
+   ],
+   "doc": "ICRR98"
+  }
+ ],
+ "mechanisms": [
+  "государство → частный собственник",
+  "государство → банк → покупатель промышленного актива",
+  "иностранный кредитор → приобретатель",
+  "иностранный инвестор → казахстанская группа",
+  "банк → связанная компания → покупатель",
+  "государственная рекапитализация → приватизация",
+  "покупка за счёт денег самого предприятия",
+  "продажа актива и вложение выручки"
+ ],
+ "mechanism_found": {
+  "государство → частный собственник": [
+   "F02",
+   "F03",
+   "F05",
+   "F08",
+   "F11",
+   "F18"
+  ],
+  "государство → банк → покупатель промышленного актива": [],
+  "иностранный кредитор → приобретатель": [
+   "F01",
+   "F07",
+   "F10",
+   "F33"
+  ],
+  "иностранный инвестор → казахстанская группа": [
+   "F21",
+   "F22",
+   "F23",
+   "F24",
+   "F25",
+   "F36",
+   "F37",
+   "F38"
+  ],
+  "банк → связанная компания → покупатель": [
+   "F13"
+  ],
+  "государственная рекапитализация → приватизация": [
+   "F26",
+   "F27",
+   "F28",
+   "F29"
+  ],
+  "покупка за счёт денег самого предприятия": [
+   "F12",
+   "F14",
+   "F15"
+  ],
+  "продажа актива и вложение выручки": [
+   "F17"
+  ]
+ }
+}

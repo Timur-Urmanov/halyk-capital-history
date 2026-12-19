@@ -1,0 +1,4529 @@
+{
+ "sources": [
+  {
+   "id": "PKZ04",
+   "title": "Annual Information Form за 2003 год",
+   "publisher": "PetroKazakhstan Inc. / SEC EDGAR",
+   "published": "2004-05-19",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://www.sec.gov/Archives/edgar/data/1013746/000104746904020261/a2138461zex-1_2.htm",
+   "locator": "Definitions; Formative Transactions",
+   "depends_on": [
+    "SHNISS"
+   ]
+  },
+  {
+   "id": "BVI99",
+   "title": "Tykaz Chrome Corporation v Kazakhstan Mineral Resources Corporation, VG 1999 HC 5",
+   "publisher": "Высокий суд Британских Виргинских Островов",
+   "published": "1999-05-11",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://vg.vlex.com/vid/tykaz-chrome-corporation-ltd-793214925",
+   "locator": "пункты 5–13; дальше текст платный",
+   "depends_on": []
+  },
+  {
+   "id": "SHN01",
+   "title": "SHNOS OJSC: brief characteristics",
+   "publisher": "KASE / ИРБИС",
+   "published": "2001-03-06",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/129047/",
+   "locator": "по материалам листинговой комиссии и эмитента",
+   "depends_on": [
+    "SHNISS"
+   ]
+  },
+  {
+   "id": "KZM11",
+   "title": "Документ о листинге в Гонконге, история группы",
+   "publisher": "Kazakhmys PLC / HKEX",
+   "published": "2011-06-21",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2011/0621/00847_1099895/e115.pdf",
+   "locator": "с. 172–175",
+   "depends_on": []
+  },
+  {
+   "id": "KZMH",
+   "title": "Group history",
+   "publisher": "KAZ Minerals",
+   "published": "дата не указана",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.kazminerals.com/about-us/who-we-are/group-history/",
+   "locator": "история группы",
+   "depends_on": []
+  },
+  {
+   "id": "CHAP98",
+   "title": "Форма 10-K за 1997 год",
+   "publisher": "Chaparral Resources / SEC EDGAR",
+   "published": "1998",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000019252/000100009698000244/0001000096-98-000244.txt",
+   "locator": "Changes in Shareholders",
+   "depends_on": []
+  },
+  {
+   "id": "CHAP97",
+   "title": "Форма 10-K за 1996 год, приложение",
+   "publisher": "Chaparral Resources / SEC EDGAR",
+   "published": "1997",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000019252/000102189097000116/0001021890-97-000116.txt",
+   "locator": "приложение 9, учредители",
+   "depends_on": []
+  },
+  {
+   "id": "ENRC07",
+   "title": "Annual Report 2007",
+   "publisher": "ENRC PLC",
+   "published": "2008",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://wpstorage7ceb827ed5.blob.core.windows.net/wpblob7ceb827ed5/formidable/17/AnnualReport2007.pdf",
+   "locator": "история группы",
+   "depends_on": []
+  },
+  {
+   "id": "TAF05",
+   "title": "Offering Circular",
+   "publisher": "TuranAlem Finance B.V.",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "http://data.cbonds.info/emissions/2961/TuranalemFinanc15_Prospectus.pdf",
+   "locator": "History",
+   "depends_on": []
+  },
+  {
+   "id": "BTAK",
+   "title": "Bank TuranAlem OJSC: brief description",
+   "publisher": "KASE / ИРБИС, по материалам банка",
+   "published": "2001-02-20",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/128769/",
+   "locator": "History; Capital; Credit lines",
+   "depends_on": [
+    "BTAISS"
+   ]
+  },
+  {
+   "id": "ICSBTA",
+   "title": "Документ по делу МЦУИС, CL-0173",
+   "publisher": "МЦУИС (ICSID)",
+   "published": "дата не прочитана",
+   "doc_class": "свидетельство участника",
+   "read_as": "выдержка в поиске",
+   "url": "https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Claimants'%20documents/CL%20-%20Exhibits/CL-0173.pdf",
+   "locator": "§ 9, пересказ показаний М. Аблязова",
+   "depends_on": [
+    "ABL"
+   ]
+  },
+  {
+   "id": "WB98",
+   "title": "Отчёт № 18013",
+   "publisher": "Всемирный банк",
+   "published": "1998",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://documents1.worldbank.org/curated/en/891381468272046760/pdf/multi-page.pdf",
+   "locator": "раздел о банках",
+   "depends_on": [
+    "MFDB"
+   ]
+  },
+  {
+   "id": "WB02",
+   "title": "Strategic Review of the Mining and Metallurgy Sector, № 24708-KA",
+   "publisher": "Всемирный банк",
+   "published": "2002-09",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://documents1.worldbank.org/curated/en/402311468775805892/pdf/multi0page.pdf",
+   "locator": "с. 24–25; приложение B, с. 99–104",
+   "depends_on": []
+  },
+  {
+   "id": "CCG99",
+   "title": "Country Commercial Guide: Kazakhstan, FY 2000",
+   "publisher": "Посольство США / Госдепартамент",
+   "published": "1999-07",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://1997-2001.state.gov/about_state/business/com_guides/2000/europe/kazakh_CCG2000.pdf",
+   "locator": "главы об экономике и инвестициях",
+   "depends_on": []
+  },
+  {
+   "id": "USGS97",
+   "title": "The Mineral Industry of Kazakhstan — 1997",
+   "publisher": "Геологическая служба США",
+   "published": "1999",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1997/9422097.pdf",
+   "locator": "весь раздел",
+   "depends_on": [
+    "DOE99",
+    "PECK98",
+    "USAID97"
+   ]
+  },
+  {
+   "id": "IMF98",
+   "title": "Recent Economic Developments, 98/84",
+   "publisher": "МВФ",
+   "published": "1998-09-23",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.elibrary.imf.org/view/journals/002/1998/084/article-A001-en.xml",
+   "locator": "раздел о приватизации",
+   "depends_on": [
+    "MFDB"
+   ]
+  },
+  {
+   "id": "IMF96",
+   "title": "Recent Economic Developments, 96/22",
+   "publisher": "МВФ",
+   "published": "1996",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.elibrary.imf.org/view/journals/002/1996/022/article-A001-en.xml",
+   "locator": "раздел о приватизации",
+   "depends_on": []
+  },
+  {
+   "id": "OECD98",
+   "title": "Caspian Oil and Gas",
+   "publisher": "МЭА / ОЭСР",
+   "published": "1998",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/1998/05/caspian-oil-and-gas_g1gh19d6/9789264180970-en.pdf",
+   "locator": "глава о Казахстане",
+   "depends_on": []
+  },
+  {
+   "id": "EURM98",
+   "title": "Kazakhstan builds its local markets",
+   "publisher": "Euromoney",
+   "published": "1998-04-01",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.euromoney.com/article/27bjsstsqxhkmh1335gm4/kazakhstan-builds-its-local-markets/",
+   "locator": "вводная часть",
+   "depends_on": []
+  },
+  {
+   "id": "JAM98",
+   "title": "Kazakhstan takes first steps toward blue chips sale",
+   "publisher": "Jamestown Foundation",
+   "published": "1998-04-28",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://jamestown.org/program/kazakhstan-takes-first-steps-toward-blue-chips-sale/",
+   "locator": "пересказ «Деловой недели» и «Панорамы»",
+   "depends_on": [
+    "DNED"
+   ]
+  },
+  {
+   "id": "LUND",
+   "title": "Internationalization of production in Kazakhstan, диссертация",
+   "publisher": "Лундский университет",
+   "published": "после 2010",
+   "doc_class": "аналитический пересказ",
+   "read_as": "автоматическая выписка",
+   "url": "https://scispace.com/pdf/internationalization-of-production-in-kazakhstan-and-its-199ve93fi0.pdf",
+   "locator": "глава 4",
+   "depends_on": [
+    "DOE99",
+    "KALY98",
+    "MFDB",
+    "PECK04",
+    "PECK98",
+    "USAID97",
+    "USGS97"
+   ]
+  },
+  {
+   "id": "PECK04",
+   "title": "Economic Development in Kazakhstan",
+   "publisher": "A. E. Peck, Routledge",
+   "published": "2004",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://epdf.pub/economic-development-in-kazakhstan-the-role-of-large-enterprises-and-foreign-inv.html",
+   "locator": "только выдержка; книгу читать в библиотеке",
+   "depends_on": [
+    "PECK98"
+   ]
+  },
+  {
+   "id": "ICRR98",
+   "title": "ICR Review ICRR10161: Financial Sector Adjustment Loan",
+   "publisher": "Всемирный банк, отдел оценки",
+   "published": "1998-07-20",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://documents1.worldbank.org/curated/en/731451474629538123/pdf/000020051-20140519073506.pdf",
+   "locator": "разделы о ТуранАлеме и банках",
+   "depends_on": [
+    "MFDB",
+    "WB98"
+   ]
+  },
+  {
+   "id": "KKB01",
+   "title": "KAZKOMMERTSBANK OJSC: brief description",
+   "publisher": "KASE / ИРБИС, по материалам банка",
+   "published": "2001-01-09",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/127911/",
+   "locator": "History; Capital; Credit lines",
+   "depends_on": [
+    "KKBISS"
+   ]
+  },
+  {
+   "id": "BCC00",
+   "title": "Bank CentreCredit OJSC: brief description",
+   "publisher": "KASE / ИРБИС, по материалам банка",
+   "published": "2000-12-18",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/127586/",
+   "locator": "History; Capital; Credit lines",
+   "depends_on": [
+    "BCCISS"
+   ]
+  },
+  {
+   "id": "HAL06",
+   "title": "Проспект Halyk Bank, 2006 (облигации $300 млн, 7,75%)",
+   "publisher": "Halyk Savings Bank / KASE",
+   "published": "2006",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf",
+   "locator": "с. 6–17, 43–45, 116–117; F-29–F-36",
+   "depends_on": [
+    "HALISS"
+   ]
+  },
+  {
+   "id": "USGS98",
+   "title": "USGS. The Mineral Industry of Kazakhstan in 1998",
+   "publisher": "U.S. Geological Survey",
+   "published": "1999",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1998/9422098.pdf",
+   "locator": "раздел о контрактах на управление",
+   "depends_on": [
+    "PECK98",
+    "TWGPR"
+   ]
+  },
+  {
+   "id": "KOM99",
+   "title": "TWG попросили из Казахстана",
+   "publisher": "Коммерсантъ",
+   "published": "1999",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.kommersant.ru/doc/213598",
+   "locator": "вводная часть",
+   "depends_on": []
+  },
+  {
+   "id": "NUK",
+   "title": "Transnational corporations in private international law",
+   "publisher": "Nukusheva и др., Entrepreneurship and Sustainability Issues",
+   "published": "дата не прочитана",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.jssidoi.org/jesi/uploads/articles/29/Nukusheva_Transnational_corporations_in_private_international_law_do_Kazakhstan_and_Russia_have_the_potential_to_take_the_lead.pdf",
+   "locator": "пересказ дела № 809-37-7 со ссылкой на Didenko 1999",
+   "depends_on": [
+    "DID99"
+   ]
+  },
+  {
+   "id": "PLD99",
+   "title": "Форма 10-K за 1998 год",
+   "publisher": "PLD Telekom / SEC EDGAR",
+   "published": "1999-04-01",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "http://sec.edgar-online.com/pld-telekom-inc/10-k-annual-report/1999/04/01/section3.aspx",
+   "locator": "Item 1, Казахстан",
+   "depends_on": [
+    "PRESSREP"
+   ]
+  },
+  {
+   "id": "TCP98",
+   "title": "Kazaktelecom 30% stake to be sold by bank",
+   "publisher": "Telecompaper",
+   "published": "1998-06-21",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.telecompaper.com/news/kazaktelecom-30-stake-to-be-sold-by-bank--141513",
+   "locator": "заметка целиком",
+   "depends_on": []
+  },
+  {
+   "id": "JAM98T",
+   "title": "Kazakhtelecom in favorable telecommunications deal",
+   "publisher": "Jamestown Foundation",
+   "published": "1998-10-09",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://jamestown.org/kazakhtelecom-in-favorable-telecommunications-deal/",
+   "locator": "со ссылкой на EIU",
+   "depends_on": [
+    "EIU"
+   ]
+  },
+  {
+   "id": "CCG99W",
+   "title": "Country Commercial Guide FY2000, глава VIII",
+   "publisher": "Посольство США / Госдепартамент",
+   "published": "1999-07",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://1997-2001.state.gov/www/about_state/business/com_guides/2000/europe/kazak00_08.html",
+   "locator": "Brief Description of Banking System",
+   "depends_on": [
+    "CCG99"
+   ]
+  },
+  {
+   "id": "IMF97",
+   "title": "Staff Country Report 97/67",
+   "publisher": "МВФ",
+   "published": "1997",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.elibrary.imf.org/view/journals/002/1997/067/article-A001-en.xml",
+   "locator": "раздел о банках",
+   "depends_on": []
+  },
+  {
+   "id": "WB20522",
+   "title": "Отчёт № 20522",
+   "publisher": "Всемирный банк",
+   "published": "дата не прочитана",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://documents1.worldbank.org/curated/en/928811511188993330/pdf/multi-page.pdf",
+   "locator": "лицензии банков по годам",
+   "depends_on": []
+  },
+  {
+   "id": "P6554",
+   "title": "President's Report P-6554-KZ",
+   "publisher": "Всемирный банк",
+   "published": "1995",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://documents1.worldbank.org/curated/en/586171468089688380/pdf/multi0page.pdf",
+   "locator": "п. 26",
+   "depends_on": []
+  },
+  {
+   "id": "WB728",
+   "title": "Обзор банковских кризисов переходных стран",
+   "publisher": "Всемирный банк",
+   "published": "дата не прочитана",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://documents1.worldbank.org/curated/en/728671468772190114/pdf/multi-page.pdf",
+   "locator": "число банков",
+   "depends_on": []
+  },
+  {
+   "id": "FKZ12",
+   "title": "Казахстанские банки: кто есть кто",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2012",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://forbes.kz/articles/kazahstanskie_banki_kto_est_kto",
+   "locator": "АТФБанк; Нурбанк",
+   "depends_on": []
+  },
+  {
+   "id": "WATF",
+   "title": "АТФБанк",
+   "publisher": "Википедия, копия WIKI 2",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://wiki2.org/ru/АТФБанк",
+   "locator": "История",
+   "depends_on": [
+    "WIKI"
+   ]
+  },
+  {
+   "id": "WEUB",
+   "title": "Евразийский банк",
+   "publisher": "Википедия",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://ru.wikipedia.org/wiki/%D0%95%D0%B2%D1%80%D0%B0%D0%B7%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%B1%D0%B0%D0%BD%D0%BA",
+   "locator": "История; Собственники",
+   "depends_on": [
+    "WIKI"
+   ]
+  },
+  {
+   "id": "KAPM",
+   "title": "Машкевич Александр Антонович",
+   "publisher": "Kapital.kz, досье",
+   "published": "дата не указана",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kapital.kz/dossier/mashkevich-aleksandr",
+   "locator": "биография",
+   "depends_on": []
+  },
+  {
+   "id": "WSEM",
+   "title": "Daulet Sembaev",
+   "publisher": "Википедия и её копия Cavacopedia",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://en.wikipedia.org/wiki/Daulet_Sembaev",
+   "locator": "карьера",
+   "depends_on": [
+    "WIKI"
+   ]
+  },
+  {
+   "id": "KASE00H",
+   "title": "Anvar Saidenov was assigned as a chairman of Halyk Bank",
+   "publisher": "KASE / ИРБИС по данным агентства «Хабар»",
+   "published": "2000-08-15",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/125320/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "MSAKH",
+   "title": "Serik Akhanov",
+   "publisher": "MarketScreener, справка",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://uk.marketscreener.com/insider/SERIK-AKHMETZHANOVICH-AKHANOV-A1CDQX/",
+   "locator": "прежние должности",
+   "depends_on": []
+  },
+  {
+   "id": "WDAM",
+   "title": "Kadyrzhan Damitov",
+   "publisher": "Википедия",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://en.wikipedia.org/wiki/Kadyrzhan_Damitov",
+   "locator": "карьера",
+   "depends_on": [
+    "WIKI"
+   ]
+  },
+  {
+   "id": "GALE",
+   "title": "Kazakhstan's presidential transition and the evolution of elite networks",
+   "publisher": "научная статья, Gale OneFile",
+   "published": "дата не прочитана",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://go.gale.com/ps/i.do?asid=a6e7b054&id=GALE%7CA600697356&it=r&p=AONE&sid=googleScholar&u=googlescholar&v=2.1",
+   "locator": "о Казкоммерцбанке",
+   "depends_on": []
+  },
+  {
+   "id": "USC",
+   "title": "City of Almaty v. Ablyazov",
+   "publisher": "федеральный суд США, Нью-Йорк",
+   "published": "дата не прочитана",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://case-law.vlex.com/vid/city-of-almaty-v-940205708",
+   "locator": "п. 8",
+   "depends_on": []
+  },
+  {
+   "id": "EWHC25",
+   "title": "[2025] EWHC 452 (Comm), World Wide Minerals v Kazakhstan",
+   "publisher": "Высокий суд Англии",
+   "published": "2025",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.italaw.com/sites/default/files/case-documents/italaw1826639.pdf",
+   "locator": "изложение обстоятельств",
+   "depends_on": []
+  },
+  {
+   "id": "LITER",
+   "title": "Елбасы и бизнес-элита",
+   "publisher": "Liter.kz",
+   "published": "2021",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://liter.kz/elbasy-i-biznes-elita-torzhestvo-liberalnogo-diskursa/",
+   "locator": "о банках 1988–1995",
+   "depends_on": []
+  },
+  {
+   "id": "MAR01",
+   "title": "Kazkommertsbank controls 32% of Halyk Bank already",
+   "publisher": "KASE / ИРБИС по Reuters, со слов председателя Нацбанка Г. Марченко",
+   "published": "2001-04-19",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/129842/",
+   "locator": "заметка целиком",
+   "depends_on": [
+    "NBKCH"
+   ]
+  },
+  {
+   "id": "KAB01",
+   "title": "Kazkommertsbank still wishes to merge with Halyk Bank",
+   "publisher": "KASE / ИРБИС по Reuters",
+   "published": "2001-11-16",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/information/news/show/133746/",
+   "locator": "заметка",
+   "depends_on": [
+    "NBKCH"
+   ]
+  },
+  {
+   "id": "MOF01",
+   "title": "Consortium with the participation of Mangistaumunaigas bought 33.33% of state shares of Halyk Bank",
+   "publisher": "Reuters по пресс-релизу Минфина, на сайте KASE",
+   "published": "2001-11-20",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/133807/",
+   "locator": "заметка целиком",
+   "depends_on": [
+    "MOFPR"
+   ]
+  },
+  {
+   "id": "IRB01",
+   "title": "Three new large shareholders of Halyk Bank have appeared",
+   "publisher": "KASE / ИРБИС по официальным документам, полученным биржей 25.12.2001",
+   "published": "2001-12-28",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/134480/",
+   "locator": "заметка целиком",
+   "depends_on": [
+    "HALDOC"
+   ]
+  },
+  {
+   "id": "REU02",
+   "title": "Halyk bank will issue privileged shares for 25% of capital",
+   "publisher": "KASE по Reuters",
+   "published": "2002-01-29",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/134988/",
+   "locator": "заметка целиком",
+   "depends_on": []
+  },
+  {
+   "id": "ENRCP",
+   "title": "Проспект Eurasian Natural Resources Corporation PLC, 2007",
+   "publisher": "ENRC / копия на KASE",
+   "published": "2007-12",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/GB_ENRC/gbenrcf9_2008e.pdf",
+   "locator": "с. 1, 6, 12, 49–50, 84, 91, 93, 109, 111–114, 126",
+   "depends_on": [
+    "ENRCISS"
+   ]
+  },
+  {
+   "id": "KKB14",
+   "title": "Консолидированная отчётность Казкоммерцбанка за 2014 год",
+   "publisher": "Казкоммерцбанк / KASE",
+   "published": "2015",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/KKGB/kkgbf6_2014_cons_eng.pdf",
+   "locator": "сведения о крупных акционерах",
+   "depends_on": []
+  },
+  {
+   "id": "TEB05",
+   "title": "Проспект облигационной программы Темирбанка",
+   "publisher": "Темирбанк / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/TEBN/tebnf4_2005_01.pdf",
+   "locator": "история; разделы 15 и 19",
+   "depends_on": []
+  },
+  {
+   "id": "ASB16",
+   "title": "Проспект Альянс Банка",
+   "publisher": "Альянс Банк / KASE",
+   "published": "2016",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ASBN/asbnf7b29_2016.pdf",
+   "locator": "раздел 2.3",
+   "depends_on": []
+  },
+  {
+   "id": "BNE06",
+   "title": "Kazakhstan joins IPO wave sweeping Eastern Europe",
+   "publisher": "bne IntelliNews",
+   "published": "2006",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.intellinews.com/kazakhstan-joins-ipo-wave-sweeping-eastern-europe-500013415/?archive=bne",
+   "locator": "о размещении Halyk",
+   "depends_on": []
+  },
+  {
+   "id": "KUR23",
+   "title": "Каких банковских брендов лишился Казахстан",
+   "publisher": "Курсив",
+   "published": "2023",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kz.kursiv.media/2023-06-30/krkz-banking-2/",
+   "locator": "Эксимбанк; Наурыз Банк",
+   "depends_on": []
+  },
+  {
+   "id": "ERG16",
+   "title": "Introduction to ERG 2016",
+   "publisher": "Eurasian Resources Group",
+   "published": "2016",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://abmec.org.uk/wp-content/uploads/2019/10/Company-ERG.pdf",
+   "locator": "History of the Group",
+   "depends_on": [
+    "ENRCISS"
+   ]
+  },
+  {
+   "id": "WALL",
+   "title": "Альянс Банк",
+   "publisher": "Википедия, копия",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "http://wp.wiki-wiki.ru/wp/index.php/%D0%90%D0%BB%D1%8C%D1%8F%D0%BD%D1%81_%D0%91%D0%B0%D0%BD%D0%BA",
+   "locator": "Собственники",
+   "depends_on": [
+    "WIKI"
+   ]
+  },
+  {
+   "id": "WTEM",
+   "title": "Темирбанк",
+   "publisher": "Википедия",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BC%D0%B8%D1%80%D0%B1%D0%B0%D0%BD%D0%BA",
+   "locator": "История",
+   "depends_on": [
+    "WIKI"
+   ]
+  },
+  {
+   "id": "HAL02",
+   "title": "Аудированная отчётность Народного банка за 2002 и 2001 годы",
+   "publisher": "Народный банк / Ernst & Young / KASE",
+   "published": "2003-03-25",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2002e.pdf",
+   "locator": "примечания 9 и 16; итоги баланса",
+   "depends_on": []
+  },
+  {
+   "id": "KKB02",
+   "title": "Пояснительная записка к годовому отчёту Казкоммерцбанка за 2002 год",
+   "publisher": "Казкоммерцбанк / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KKGB/kkgbf5_2002.pdf",
+   "locator": "разделы 3 и 5; номинальные держатели",
+   "depends_on": []
+  },
+  {
+   "id": "QAZP",
+   "title": "Ablyazov Mukhtar: History of BTA Bank",
+   "publisher": "qazpolit.net",
+   "published": "дата не указана",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://qazpolit.net/en/ablyazov-mukhtar",
+   "locator": "раздел об истории банка; сайт занимает сторону в споре с М. Аблязовым",
+   "depends_on": [
+    "QAZPUP"
+   ]
+  },
+  {
+   "id": "HAL02P",
+   "title": "Проспект шестой эмиссии акций Народного банка (привилегированные, 18 млн штук)",
+   "publisher": "Народный банк / KASE",
+   "published": "2002",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf",
+   "locator": "с. 1–8 прочитаны по страницам; разделы I.17, II.1–9, III.1–18 — по извлечению",
+   "depends_on": []
+  },
+  {
+   "id": "HAL04B",
+   "title": "Проспект облигационной программы Народного банка на 35 млрд ₸",
+   "publisher": "Народный банк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf4_2004_01.pdf",
+   "locator": "акционеры на 01.03.2004; совет директоров",
+   "depends_on": []
+  },
+  {
+   "id": "HAL04M",
+   "title": "Инвестиционный меморандум Народного банка",
+   "publisher": "Народный банк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf7b4_2004.pdf",
+   "locator": "сделки со связанными сторонами; акционеры на 01.04.2004; история",
+   "depends_on": []
+  },
+  {
+   "id": "HAL05P",
+   "title": "Проспект выпуска акций Народного банка",
+   "publisher": "Народный банк / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbnf7p9_2005.pdf",
+   "locator": "список акционеров от 5%",
+   "depends_on": []
+  },
+  {
+   "id": "KZIS04",
+   "title": "Проспект эмиссии акций «Казахинстраха»",
+   "publisher": "Казахинстрах / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/KZIS/kzisf9_2004.pdf",
+   "locator": "аффилированные лица",
+   "depends_on": []
+  },
+  {
+   "id": "ATF03",
+   "title": "Пояснительная записка к консолидированной отчётности АТФ Банка за 2003 год",
+   "publisher": "АТФ Банк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/ATFB/atfbf5_2003.pdf",
+   "locator": "инвестиции; кредиты связанным сторонам",
+   "depends_on": []
+  },
+  {
+   "id": "ATF07",
+   "title": "Инвестиционный меморандум АТФ Банка",
+   "publisher": "АТФ Банк / KASE",
+   "published": "2007",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/ATFB/atfbf7b6_2007.pdf",
+   "locator": "история; акционеры на 01.01.2007",
+   "depends_on": []
+  },
+  {
+   "id": "KAZB",
+   "title": "История АО «АТФБанк»",
+   "publisher": "kaz-bank.kz",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://kaz-bank.kz/iatf.php",
+   "locator": "хронология",
+   "depends_on": [
+    "WIKI"
+   ]
+  },
+  {
+   "id": "WHAL",
+   "title": "Народный банк Казахстана",
+   "publisher": "Академик, копия Википедии",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://dic.academic.ru/dic.nsf/ruwiki/193470",
+   "locator": "Собственники",
+   "depends_on": [
+    "WIKI"
+   ]
+  },
+  {
+   "id": "CONT",
+   "title": "Развитие финансово-промышленной ассоциации (со ссылкой на Д. Ашимбаева, «Континент»)",
+   "publisher": "bizzteams.ru",
+   "published": "дата не указана",
+   "doc_class": "энциклопедия или справочник",
+   "read_as": "выдержка в поиске",
+   "url": "https://bizzteams.ru/25702-razvitie-finansovo-promyshlennoj-associacii.html",
+   "locator": "о Народном банке",
+   "depends_on": [
+    "CONTUP"
+   ]
+  },
+  {
+   "id": "HAL03",
+   "title": "Консолидированная отчётность Народного банка за 2003 и 2002 годы",
+   "publisher": "Народный банк / Ernst & Young / KASE",
+   "published": "2004-02-09",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2003e.pdf",
+   "locator": "примечания 17 и 25",
+   "depends_on": []
+  },
+  {
+   "id": "HAL04E",
+   "title": "Проспект еврооблигаций Народного банка на $200 млн, 2009",
+   "publisher": "Народный банк / KASE",
+   "published": "2004-10",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf9e1_eng_2004.pdf",
+   "locator": "с. 9, 20–21, 53, 58–59, 93–95",
+   "depends_on": []
+  },
+  {
+   "id": "HAL04F",
+   "title": "Консолидированная отчётность Народного банка за 2004, 2003 и 2002 годы",
+   "publisher": "Народный банк / Ernst & Young / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2004.pdf",
+   "locator": "примечания 1 и 26; часть цифр за 2002 год обрезана в извлечении",
+   "depends_on": []
+  },
+  {
+   "id": "HALAR03",
+   "title": "Ежегодный отчёт Народного банка за 2003 год",
+   "publisher": "Народный банк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkp_2003.pdf",
+   "locator": "раздел 2: акционеры на 01.01.2003 и 01.01.2004; размещение акций",
+   "depends_on": []
+  },
+  {
+   "id": "KKB04E",
+   "title": "Проспект нот Kazkommerts International B.V. на $350 млн, 2009",
+   "publisher": "Казкоммерцбанк / KASE",
+   "published": "2004-11-01",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/NL_KKGB/kkgbe5_1e.pdf",
+   "locator": "с. 52, 57, раздел об акционерах и связанных сторонах",
+   "depends_on": []
+  },
+  {
+   "id": "ASB05E",
+   "title": "Проспект нот Альянс Банка на $150 млн, 2008",
+   "publisher": "Альянс Банк / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/ASBN/asbne1_2005e.pdf",
+   "locator": "с. 45, 80–81, 83",
+   "depends_on": []
+  },
+  {
+   "id": "HALAR02",
+   "title": "Отчёт Народного банка за 2002 год для KASE",
+   "publisher": "Народный банк / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkp_2002.pdf",
+   "locator": "акционеры на 01.01.2002 и 01.01.2003; размещение акций в 2002 году; органы управления",
+   "depends_on": []
+  },
+  {
+   "id": "ASB02M",
+   "title": "Инвестиционный меморандум Альянс Банка",
+   "publisher": "Альянс Банк / KASE",
+   "published": "2002",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/ASBN/asbnf7_2002.pdf",
+   "locator": "акционеры на 01.10.2002; органы управления; табл. 35",
+   "depends_on": []
+  },
+  {
+   "id": "TEB02L",
+   "title": "Заключение листинговой комиссии KASE по облигациям Темирбанка",
+   "publisher": "KASE",
+   "published": "2002",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/TEBN/tebnb3_list.pdf",
+   "locator": "история; акционеры на 01.10.2002",
+   "depends_on": []
+  },
+  {
+   "id": "KASE107638",
+   "title": "ОАО «Альянс Банк» предоставило на KASE выписку из реестра акционеров на 17 февраля 2003 года",
+   "publisher": "KASE",
+   "published": "2003-02-24",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/107638",
+   "locator": "заметка целиком",
+   "depends_on": []
+  },
+  {
+   "id": "TEB02",
+   "title": "Пояснительная записка Темирбанка к годовому отчёту за 2002 год",
+   "publisher": "Темирбанк / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/TEBN/tebnf5_2002.pdf",
+   "locator": "разделы 3.15 и 4.13; баланс",
+   "depends_on": []
+  },
+  {
+   "id": "BTA02L",
+   "title": "Заключение листинговой комиссии KASE по облигациям ТуранАлема (второй выпуск)",
+   "publisher": "KASE",
+   "published": "2002",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/BTAS/btasb2_list.pdf",
+   "locator": "табл. 1, 2, 8; история; дочерние",
+   "depends_on": []
+  },
+  {
+   "id": "BTA02F",
+   "title": "Консолидированная отчётность ТуранАлема за 2002 и 2001 годы",
+   "publisher": "Банк ТуранАлем / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/BTAS/btasf6_2002.pdf",
+   "locator": "прим. 9, 12–15, 17, 21",
+   "depends_on": []
+  },
+  {
+   "id": "TEBP02",
+   "title": "Годовой отчёт Темирбанка за 2002 год",
+   "publisher": "Темирбанк / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/TEBN/tebnp_2002.pdf",
+   "locator": "органы управления; крупные сделки; пресс-конференция 10.06.2002",
+   "depends_on": []
+  },
+  {
+   "id": "BTAP03",
+   "title": "Годовой отчёт ТуранАлема за 2003 год",
+   "publisher": "Банк ТуранАлем / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/BTAS/btasp_2003.pdf",
+   "locator": "акционеры; события 2003; участия; органы управления",
+   "depends_on": []
+  },
+  {
+   "id": "EWHC13",
+   "title": "[2013] EWHC 510 (Comm), JSC BTA Bank v Ablyazov and others",
+   "publisher": "Высокий суд Англии, коммерческий суд, судья Тир",
+   "published": "2013-03-19",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2013/510",
+   "locator": "пп. 9, 10, 15, 42, 49–50, 72, 135, 186, 190, 202, 245–265, 350",
+   "depends_on": []
+  },
+  {
+   "id": "EWHC10",
+   "title": "[2010] EWHC 1779 (Comm), JSC BTA Bank v Ablyazov (назначение управляющих)",
+   "publisher": "Высокий суд Англии, судья Тир",
+   "published": "2010-07-16",
+   "doc_class": "свидетельство участника",
+   "read_as": "выдержка в поиске",
+   "url": "https://vlex.co.uk/vid/jsc-bta-bank-v-793486369",
+   "locator": "пп. 1–10 (промежуточное решение; позиции сторон, а не выводы по существу)",
+   "depends_on": []
+  },
+  {
+   "id": "EWCA12",
+   "title": "[2012] EWCA Civ 1411, JSC BTA Bank v Ablyazov",
+   "publisher": "Апелляционный суд Англии",
+   "published": "2012-11-06",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2012/1411",
+   "locator": "пп. 2, 75, 194, 200, 203",
+   "depends_on": []
+  },
+  {
+   "id": "IFC99",
+   "title": "Summary of Project Information: Kazakhstan — Turanalem Bank (№ 8074)",
+   "publisher": "IFC",
+   "published": "1999-04-02",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://disclosures.ifc.org/project-detail/SPI/8074/turanalem-bank",
+   "locator": "Technical Partner and/or Major Shareholders",
+   "depends_on": []
+  },
+  {
+   "id": "IFC99P",
+   "title": "IFC: займы ТуранАлему и Казкоммерцбанку",
+   "publisher": "IFC, пресс-релиз",
+   "published": "1999-10-12",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://pressroom.ifc.org/all/pages/PressDetail.aspx?ID=19059",
+   "locator": "текст релиза",
+   "depends_on": []
+  },
+  {
+   "id": "IFC01P",
+   "title": "IFC helped Bank TuranAlem raise US$29 million by a structured equity issue",
+   "publisher": "IFC, пресс-релиз",
+   "published": "2001-11-06",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://pressroom.ifc.org/all/pages/PressDetail.aspx?ID=20553",
+   "locator": "текст релиза",
+   "depends_on": []
+  },
+  {
+   "id": "IFC04",
+   "title": "Summary of Proposed Investment: BTA Leasing (№ 11507)",
+   "publisher": "IFC",
+   "published": "2004-10-18",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://disclosures.ifc.org/project-detail/SPI/11507/bta-leasing",
+   "locator": "описание",
+   "depends_on": []
+  },
+  {
+   "id": "IFC96",
+   "title": "Summary of Project Information: Kazkommertsbank (№ 7287)",
+   "publisher": "IFC",
+   "published": "1996-08-28",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://disclosures.ifc.org/project-detail/SPI/7287/kazkommertsbank",
+   "locator": "акционеры; условия займа",
+   "depends_on": []
+  },
+  {
+   "id": "EBRD03",
+   "title": "EBRD buys 15% of common shares of Kazkommertsbank for $30.6 m",
+   "publisher": "KASE по Reuters",
+   "published": "2003-06-06",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/144979/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "EBRD03B",
+   "title": "Kazkommertsbank will sell up to 15% of shares to EBRD in two weeks",
+   "publisher": "KASE по Reuters",
+   "published": "2003-05-15",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/144439/",
+   "locator": "цена размещения",
+   "depends_on": []
+  },
+  {
+   "id": "EBRD14",
+   "title": "EBRD exits equity stake in leading Kazakh lender, Kazkommertsbank",
+   "publisher": "ЕБРР",
+   "published": "2014-05-21",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.ebrd.com/home/news-and-events/news/2014/ebrd-exits-equity-stake-in-leading-kazakh-lender-kazkommertsbank.html",
+   "locator": "текст",
+   "depends_on": []
+  },
+  {
+   "id": "HAL09N",
+   "title": "Halyk Savings Bank informed on completion of the government entry to its capital",
+   "publisher": "Народный банк / KASE",
+   "published": "2009-06-05",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1075774",
+   "locator": "пресс-релиз банка",
+   "depends_on": []
+  },
+  {
+   "id": "HAL09F",
+   "title": "Промежуточная отчётность Народного банка на 30.09.2009",
+   "publisher": "Народный банк / KASE",
+   "published": "2009",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6m9_2009_cons_e.pdf",
+   "locator": "примечание об акционерах",
+   "depends_on": []
+  },
+  {
+   "id": "HAL09A",
+   "title": "Консолидированная отчётность Народного банка за 2009 год",
+   "publisher": "Народный банк / KASE",
+   "published": "2010",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2009_cons_e.pdf",
+   "locator": "примечание об акционерах",
+   "depends_on": []
+  },
+  {
+   "id": "SK09",
+   "title": "Сообщение «Самрук-Казыны» о средствах банкам",
+   "publisher": "KASE",
+   "published": "2009",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1068001",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "SK09A",
+   "title": "Сообщение о банках БТА и Альянс (Интерфакс-Казахстан)",
+   "publisher": "KASE",
+   "published": "2009-02",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1065760/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "SK09B",
+   "title": "Итоги мер «Самрук-Казыны» по банкам",
+   "publisher": "KASE",
+   "published": "2009",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1079191",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "SK09M",
+   "title": "Samruk-Kazyna ready to provide $1 bn for four banks",
+   "publisher": "KASE / Интерфакс-Казахстан",
+   "published": "2009-01-14",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1064493",
+   "locator": "меморандум ноября 2008 года",
+   "depends_on": []
+  },
+  {
+   "id": "HAL11F",
+   "title": "Консолидированная отчётность Народного банка за 2011, 2010 и 2009 годы",
+   "publisher": "Народный банк / KASE",
+   "published": "2012",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2011_cons2_e.pdf",
+   "locator": "примечания 1, 23",
+   "depends_on": []
+  },
+  {
+   "id": "HAL11N",
+   "title": "Halyk Bank: exercise of the Option, buy-out of 213,000,000 common shares",
+   "publisher": "Народный банк / KASE",
+   "published": "2011-04-08",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1133062/",
+   "locator": "сообщение банка",
+   "depends_on": []
+  },
+  {
+   "id": "HAL12N",
+   "title": "Halyk Bank intends to buy back its preferred shares from Samruk-Kazyna",
+   "publisher": "Народный банк / KASE",
+   "published": "2012-05-22",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/news/show/1167425/",
+   "locator": "сообщение банка",
+   "depends_on": []
+  },
+  {
+   "id": "HAL12B",
+   "title": "Halyk Bank announces early buy-back of 40,000,000 preferred shares from Samruk-Kazyna",
+   "publisher": "Народный банк / KASE",
+   "published": "2012-07-05",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/news/show/1169871/",
+   "locator": "сообщение банка",
+   "depends_on": []
+  },
+  {
+   "id": "II11",
+   "title": "Halyk to buy back $226m state stake",
+   "publisher": "Institutional Investor по Reuters",
+   "published": "2011-03",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.institutionalinvestor.com/article/2bsz1tmje9tfrj5ec4t1c/innovation/halyk-to-buy-back-226m-state-stake",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "EWHC11",
+   "title": "[2011] EWHC 2506 (Comm), JSC BTA Bank v Ablyazov and others",
+   "publisher": "Высокий суд Англии, судья Кристофер Кларк",
+   "published": "2011-10-04",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2011/2506",
+   "locator": "пп. 3–10: позиция банка, а не выводы суда",
+   "depends_on": []
+  },
+  {
+   "id": "ASB09P",
+   "title": "Годовой отчёт Альянс Банка за 2009 год",
+   "publisher": "Альянс Банк / KASE",
+   "published": "2010",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/ASBN/asbnp_2009_1.pdf",
+   "locator": "таблицы 3, 10, 21; реструктуризация",
+   "depends_on": []
+  },
+  {
+   "id": "ASB09N",
+   "title": "Alliance Bank to reduce its debt by USD3 bn after restructuring",
+   "publisher": "KASE",
+   "published": "2009-07-09",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1078232/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "ASB09R",
+   "title": "Alliance Bank: extract from shareholders register as of September 30, 2009",
+   "publisher": "KASE",
+   "published": "2009",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1086685/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "KKB09A",
+   "title": "Kazkommertsbank signed the documents package on implementation of the Memorandum with Samruk-Kazyna",
+   "publisher": "Казкоммерцбанк / KASE",
+   "published": "2009-01",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1064543",
+   "locator": "сообщение банка",
+   "depends_on": []
+  },
+  {
+   "id": "KKB09B",
+   "title": "Kazkommertsbank announces results of offering of common shares and entry of Samruk-Kazyna",
+   "publisher": "Казкоммерцбанк / KASE",
+   "published": "2009-05-15",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1073914",
+   "locator": "сообщение банка",
+   "depends_on": []
+  },
+  {
+   "id": "KKB10",
+   "title": "Kazkommertsbank: Alnair Capital Holding acquired additional common shares to 28.57%",
+   "publisher": "Казкоммерцбанк / KASE",
+   "published": "2010-01-14",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1093305",
+   "locator": "сообщение банка",
+   "depends_on": []
+  },
+  {
+   "id": "KKB09R",
+   "title": "Kazkommertsbank: extract from share register as on September 1, 2009",
+   "publisher": "KASE",
+   "published": "2009-10-01",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1084682/",
+   "locator": "выписка",
+   "depends_on": []
+  },
+  {
+   "id": "TREND14",
+   "title": "Samruk-Kazyna decreases its share in Kazkommertsbank",
+   "publisher": "Trend",
+   "published": "2014-08-12",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.trend.az/business/economy/2302283.html",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "HAL06P",
+   "title": "Halyk Savings Bank announced the price of global offering of its shares in form of GDR — $16.00 per GDR",
+   "publisher": "Народный банк / KASE",
+   "published": "2006-12-14",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1013590",
+   "locator": "сообщение банка",
+   "depends_on": []
+  },
+  {
+   "id": "KASEW06",
+   "title": "Еженедельный обзор KASE 28.12.2006–10.01.2007",
+   "publisher": "KASE",
+   "published": "2007-01",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://KASE.KZ/files/weekly_reports/en/2006/nbfr12280110.pdf",
+   "locator": "о размещении Казкоммерцбанка",
+   "depends_on": []
+  },
+  {
+   "id": "KZMH2",
+   "title": "Group history (повторное чтение)",
+   "publisher": "KAZ Minerals",
+   "published": "дата не указана",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kazminerals.com/about-us/who-we-are/group-history",
+   "locator": "запись о выкупе менеджерами",
+   "depends_on": []
+  },
+  {
+   "id": "KASE133873",
+   "title": "Corporation Kazakhmys bought 10% block of its own shares",
+   "publisher": "KASE / ИРБИС по «Панораме»",
+   "published": "2001-11-23",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/133873",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "MIN10",
+   "title": "Kazakhmys chairman offloads $1.3bn stake",
+   "publisher": "Mining.com по Financial Times",
+   "published": "2010-10",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.mining.com/?p=7647",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "GW10",
+   "title": "Questions still remain over who controls Kazakhmys plc",
+   "publisher": "Global Witness",
+   "published": "2010",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://globalwitness.org/en/press-releases/questions-still-remain-over-who-controls-kazakhmys-plc",
+   "locator": "пресс-релиз",
+   "depends_on": []
+  },
+  {
+   "id": "EWHC13B",
+   "title": "[2013] EWHC 3691 (Ch), JSC BTA Bank v Ablyazov and others (дело о ценных бумагах AAA)",
+   "publisher": "Высокий суд Англии, судья Хендерсон",
+   "published": "2013",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2013/3691",
+   "locator": "пп. 1, 13–15, 23, 35–42, 56–58, 68–69",
+   "depends_on": []
+  },
+  {
+   "id": "ATF09M",
+   "title": "Samruk-Kazyna provided ATFBank with KZT1.3 bn in the second tranche to refinance mortgage loans",
+   "publisher": "KASE",
+   "published": "2009",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1080211",
+   "locator": "заметка; первый транш — 3 млрд ₸ (KASE 1073741)",
+   "depends_on": []
+  },
+  {
+   "id": "UC07",
+   "title": "UniCredit: Bank Austria signs agreement to acquire majority shareholding in ATF Bank",
+   "publisher": "UniCredit",
+   "published": "2007-06-21",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2007/PressRelease0229.html",
+   "locator": "сообщение",
+   "depends_on": []
+  },
+  {
+   "id": "SP07",
+   "title": "S&P: UniCredito and Bank Austria affirmed on agreed ATF Bank purchase",
+   "publisher": "UniCredit / S&P",
+   "published": "2007-06-22",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.unicreditgroup.eu/en/press-media/press-releases-price-sensitive/2007/PressRelease0225.html",
+   "locator": "приложение",
+   "depends_on": []
+  },
+  {
+   "id": "BMK09",
+   "title": "Baker & McKenzie Legal Alert: Kazakhstan Government acquires control of BTA Bank",
+   "publisher": "Baker & McKenzie",
+   "published": "2009-02",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.bakermckenzie.co.jp/e/material/dl/supportingyourbusiness/newsletter/emi/Feb4.pdf",
+   "locator": "цена и порядок выпуска",
+   "depends_on": []
+  },
+  {
+   "id": "SP09",
+   "title": "S&P placed four Kazakh banks on CreditWatch developing on government acquisition",
+   "publisher": "KASE / S&P",
+   "published": "2009-02",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1065946/",
+   "locator": "сообщение агентства",
+   "depends_on": []
+  },
+  {
+   "id": "TEB08",
+   "title": "Temirbank (subsidiary of BTA Bank) provided to KASE the information on its shareholders as of October 1, 2008",
+   "publisher": "KASE",
+   "published": "2008-10-14",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1058222",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "TENG14",
+   "title": "Bulat Utemuratov finalizes Temirbank and Alliance Bank purchase",
+   "publisher": "Tengrinews по пресс-службе «Самрук-Казыны»",
+   "published": "2014",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://en.tengrinews.kz/companies/bulat-utemuratov-finalizes-temirbank-and-alliance-bank-253544/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "KASE1065865",
+   "title": "A shareholder of Alliance Bank, which sold a block of shares to the state, does not have the option for buyback",
+   "publisher": "KASE",
+   "published": "2009-02",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1065865",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "EUB01",
+   "title": "Пояснительная записка к годовому отчёту ЗАО «Евразийский банк» за 2001 год",
+   "publisher": "Евразийский банк / KASE",
+   "published": "2002",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/EUBN/eubnf5_2001.pdf",
+   "locator": "общие сведения; филиалы",
+   "depends_on": []
+  },
+  {
+   "id": "EUB04",
+   "title": "Проспект облигаций Евразийского банка",
+   "publisher": "Евразийский банк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/EUBN/eubnf9b2_2004.pdf",
+   "locator": "пп. 2, 14–23; займы и кредиторы",
+   "depends_on": []
+  },
+  {
+   "id": "KASE104577",
+   "title": "Правительство намерено продать госпакеты на бирже (Reuters)",
+   "publisher": "KASE",
+   "published": "2002",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/ru/news/show/104577/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "HALAR12",
+   "title": "Годовой отчёт Народного банка за 2012 год (консолидированная отчётность, примечание 1)",
+   "publisher": "Народный банк",
+   "published": "2013",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://halykbank.kz/storage/app/media/Investers%20ang/anual%20reports/2012.pdf",
+   "locator": "с. 94–95 (прим. 1), 133 (прим. 22), 165–167 (прим. 35)",
+   "depends_on": []
+  },
+  {
+   "id": "KASE125168",
+   "title": "TEMIRBANK OJSC: brief outline",
+   "publisher": "KASE / ИРБИС по заключению листинговой комиссии",
+   "published": "2000-08-07",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/125168",
+   "locator": "заметка целиком",
+   "depends_on": []
+  },
+  {
+   "id": "KZCR04",
+   "title": "Проспект облигаций ТНК «Казхром» (данные на 01.10.2004)",
+   "publisher": "Казхром / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZCR/kzcrf9b1_2006.pdf",
+   "locator": "история; акционеры; аффилированные лица; кредиторы",
+   "depends_on": []
+  },
+  {
+   "id": "SSGP04",
+   "title": "Отчёт о результатах деятельности АО «ССГПО» за 2004 год",
+   "publisher": "ССГПО / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/SSGP/ssgpp_2004.pdf",
+   "locator": "акционеры на 01.01.2005; аффилированные лица; кредиты; инвестиции",
+   "depends_on": []
+  },
+  {
+   "id": "KASE165772",
+   "title": "АО «Альянс Банк» разъясняет причины участия государства в его уставном капитале",
+   "publisher": "KASE / ИРБИС по пресс-релизу банка",
+   "published": "2004-12-08",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/165772",
+   "locator": "заметка целиком",
+   "depends_on": []
+  },
+  {
+   "id": "P644",
+   "title": "Постановление Правительства РК от 06.07.1998 № 644 «Об Основных направлениях поэтапной приватизации Акционерного Народного Сберегательного Банка Казахстана на 1998–2001 годы»",
+   "publisher": "Правительство РК / «Континент»",
+   "published": "1998-07-06",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://continent-online.com/Document/?doc_id=1009957",
+   "locator": "пп. 1–5 постановления; разделы I–II приложения, пп. 1–6 (с изменениями 1998 и 2001 годов)",
+   "depends_on": []
+  },
+  {
+   "id": "P1051",
+   "title": "Постановление Правительства РК от 03.07.1997 № 1051 о Программе поэтапной приватизации Народного банка",
+   "publisher": "Правительство РК / zakon.uchet.kz",
+   "published": "1997-07-03",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://zakon.uchet.kz/rus/docs/P970001051_",
+   "locator": "заголовок и п. 6; утратило силу с 06.07.1998",
+   "depends_on": []
+  },
+  {
+   "id": "P402",
+   "title": "Постановление Правительства РК от 06.05.1998 № 402 «Некоторые вопросы Акционерного Народного Сберегательного Банка Казахстана»",
+   "publisher": "Правительство РК / «Континент»",
+   "published": "1998-05-06",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://continent-online.com/Document/?doc_id=1012773",
+   "locator": "фрагмент: сроки тендера и заголовок приложения «Состав комиссии по проведению закрытого тендера»; сам состав не прочитан",
+   "depends_on": []
+  },
+  {
+   "id": "P559",
+   "title": "Постановление Правительства РК 1998 года № 559 «Вопросы Акционерного Народного Сберегательного Банка Казахстана»",
+   "publisher": "Правительство РК / zakon.uchet.kz",
+   "published": "1998",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://zakon.uchet.kz/rus/docs/P980000559_",
+   "locator": "фрагмент: функции комиссии (тендер среди отечественных инвесторов, определение победителя); отменяет № 402 и № 487",
+   "depends_on": []
+  },
+  {
+   "id": "HAL09Y",
+   "title": "Консолидированная отчётность Народного банка за 2009, 2008 и 2007 годы — примечания 20, 34, 35 и связанные стороны",
+   "publisher": "Народный банк / KASE",
+   "published": "2010",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2009_cons_e.pdf",
+   "locator": "прим. 1, 9, 12, 20, 34, 35; таблица связанных сторон (колонки по годам выровнены плохо — сверить)",
+   "depends_on": []
+  },
+  {
+   "id": "HALP09",
+   "title": "Year 2009 Financial Results Presentation, 1 April 2010",
+   "publisher": "Народный банк",
+   "published": "2010-04-01",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://halykbank.kz/storage/app/media/Investers%20ang/investor%20presentations/2009%20-%204.pdf",
+   "locator": "слайды 4, 6, 7, 11, 12, 18",
+   "depends_on": []
+  },
+  {
+   "id": "RNS100622",
+   "title": "On early return of the deposit to Samruk-Kazyna",
+   "publisher": "Народный банк / Лондонская биржа (RNS)",
+   "published": "2010-06-22",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.lse.co.uk/rns/early-return-of-the-deposit-to-samruk-kazyna-xedc95f1uhg2x2u.html",
+   "locator": "сообщение целиком",
+   "depends_on": []
+  },
+  {
+   "id": "RNS090605",
+   "title": "Successful finalisation of transaction on the Government's participation in Halyk Bank's capital",
+   "publisher": "Народный банк / Лондонская биржа (RNS)",
+   "published": "2009-06-05",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.lse.co.uk/rns/governments-participation-in-halyk-banks-capital-dxcie8h0u6zo6ua.html",
+   "locator": "фрагмент",
+   "depends_on": []
+  },
+  {
+   "id": "RNS110407",
+   "title": "Completion of exercise of the call option on common shares of JSC Halyk Bank",
+   "publisher": "Народный банк / Лондонская биржа (RNS)",
+   "published": "2011-04-07",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.lse.co.uk/rns/HSBK/completion-of-exercise-of-the-call-option-cy9md8jvn3xnq02.html",
+   "locator": "фрагмент: цена 126,8 ₸, структура на 01.04.2011",
+   "depends_on": []
+  },
+  {
+   "id": "RNS120705",
+   "title": "Press-release in relation to buy-back of preferred shares from Samruk-Kazyna",
+   "publisher": "Народный банк / Лондонская биржа (RNS)",
+   "published": "2012-07-05",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.lse.co.uk/rns/HSBK/buy-back-of-preferred-shares-from-samruk-kazyna-utkeb9x78od3abn.html",
+   "locator": "фрагмент: правило цены выкупа — доходность 9,5% годовых за период владения с учётом дивидендов",
+   "depends_on": []
+  },
+  {
+   "id": "KASE1133062",
+   "title": "Halyk Bank informs its shareholders on exercise of the Option (March 30, 2011)",
+   "publisher": "Народный банк / KASE",
+   "published": "2011-04",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1133062/",
+   "locator": "фрагмент: опционное соглашение от 15.01.2009 между «Алмэксом» и фондом",
+   "depends_on": []
+  },
+  {
+   "id": "KASE1072812",
+   "title": "Halyk Savings Bank of Kazakhstan informs on implementation of three government programs",
+   "publisher": "KASE",
+   "published": "2009-04-30",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1072812/",
+   "locator": "заметка: МСБ с «Даму», реальный сектор и рефинансирование ипотеки за счёт фонда",
+   "depends_on": []
+  },
+  {
+   "id": "KASE1122336",
+   "title": "Halyk Savings Bank of Kazakhstan announced performance results for nine months of 2010",
+   "publisher": "KASE",
+   "published": "2010-11-23",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1122336/",
+   "locator": "заметка: возврат депозита фонду и 11,7 млрд ₸ «Даму»",
+   "depends_on": []
+  },
+  {
+   "id": "INF09",
+   "title": "Народный банк получил два срочных депозита от ФНБ «Самрук-Казына» на общую сумму 120 млрд тенге",
+   "publisher": "Казинформ",
+   "published": "2009-02-03",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.inform.kz/ru/narodnyy-bank-poluchil-dva-srochnyh-depozita-ot-fnb-samruk-kazyna-na-obschuyu-summu-120-mlrd-tenge-press-konferenciya-v-almaty_a227395",
+   "locator": "заметка целиком: депозиты от 30.01.2009",
+   "depends_on": []
+  },
+  {
+   "id": "TRD11",
+   "title": "Kazakh bank Halyk to repurchase state-held shares (по Reuters)",
+   "publisher": "Trend",
+   "published": "2011-03-10",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.trend.az/business/economy/1843050.html",
+   "locator": "заметка; оценка Troika Dialog",
+   "depends_on": []
+  },
+  {
+   "id": "EUM11",
+   "title": "Kazakhstan: Halyk Bank makes a clean break with the past",
+   "publisher": "Euromoney",
+   "published": "2011",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.euromoney.com/article/b12kj4vcmsjx4z/kazakhstan-halyk-bank-makes-a-clean-break-with-the-past",
+   "locator": "фрагмент: стоимость сделки и доходность фонда",
+   "depends_on": []
+  },
+  {
+   "id": "HAL12H",
+   "title": "Промежуточная отчётность Народного банка за шесть месяцев 2012 года",
+   "publisher": "Народный банк / KASE",
+   "published": "2012",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6m6_2012_e.pdf",
+   "locator": "фрагмент примечания 1: учётная стоимость выкупленных в июне акций",
+   "depends_on": []
+  },
+  {
+   "id": "HAL12Q3",
+   "title": "Промежуточная отчётность Народного банка за девять месяцев 2012 года",
+   "publisher": "Народный банк / KASE",
+   "published": "2012",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6m9_2012_cons_eng.pdf",
+   "locator": "фрагмент отчёта об изменениях капитала",
+   "depends_on": []
+  },
+  {
+   "id": "HAL12FS",
+   "title": "Консолидированная отчётность Народного банка за 2012, 2011 и 2010 годы (KASE)",
+   "publisher": "Народный банк / KASE",
+   "published": "2013",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://KASE.KZ/files/emitters/HSBK/hsbkf6_2012_cons_eng.pdf",
+   "locator": "прим. 1, 13, 22 (капитал), 35 (связанные стороны), 36; отчёт об изменениях капитала",
+   "depends_on": []
+  },
+  {
+   "id": "KASE124385",
+   "title": "Eurasian bank (Kazakhstan) is ready to buy state blocks of big companies (по Reuters)",
+   "publisher": "KASE / ИРБИС",
+   "published": "2000-06-23",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/news/show/124385",
+   "locator": "заметка целиком",
+   "depends_on": []
+  },
+  {
+   "id": "KASE139585",
+   "title": "Kazakhstan exhibits for sale state blocks of shares of three largest metal producers (Reuters)",
+   "publisher": "KASE",
+   "published": "2002-10-04",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/139585/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "EUB06",
+   "title": "Eurasian bank JSC informed KASE about its big shareholders as of January 1, 2006",
+   "publisher": "KASE",
+   "published": "2006-02-22",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/news/show/188433",
+   "locator": "заметка целиком",
+   "depends_on": []
+  },
+  {
+   "id": "HAL08",
+   "title": "Консолидированная финансовая отчётность Народного банка за 2008 год",
+   "publisher": "Народный банк / KASE",
+   "published": "2009",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2008_cons.pdf",
+   "locator": "прим. 4, 5, 34, 37, 38; подтверждение руководства",
+   "depends_on": []
+  },
+  {
+   "id": "RNS110310",
+   "title": "Intention to exercise option for common shares of JSC Halyk Bank",
+   "publisher": "Народный банк / Лондонская биржа (RNS)",
+   "published": "2011-03-10",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.lse.co.uk/rns/intention-to-exercise-option-for-common-shares-9sddulrdalqx5ix.html",
+   "locator": "сообщение; копия на KASE: hsbk_reliz_100311_eng.pdf",
+   "depends_on": []
+  },
+  {
+   "id": "TNG11",
+   "title": "Timur Kulibayev to head Samruk Kazyna",
+   "publisher": "Tengrinews",
+   "published": "2011-04-12",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://en.tengrinews.kz/news/825/",
+   "locator": "заметка: назначение 12.04.2011; с октября 2008 — заместитель председателя правления фонда",
+   "depends_on": []
+  },
+  {
+   "id": "KASE1158326",
+   "title": "Umirzak Shukeev appointed as Chairman of the Board of Samruk-Kazyna",
+   "publisher": "KASE / ИРБИС",
+   "published": "2011-12-26",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/1158326",
+   "locator": "заметка целиком: освобождение Т. Кулибаева 26.12.2011",
+   "depends_on": []
+  },
+  {
+   "id": "HAL14H",
+   "title": "Промежуточная отчётность Народного банка за шесть месяцев 2014 года",
+   "publisher": "Народный банк / KASE",
+   "published": "2014",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://KASE.KZ/files/emitters/HSBK/hsbkf6m6_2014_cons_eng.pdf",
+   "locator": "прим. 1 и 19; таблица акционеров на 30.06.2014",
+   "depends_on": []
+  },
+  {
+   "id": "HALAGM12",
+   "title": "Выписка из протокола № 30 годового общего собрания акционеров Народного банка, 19.04.2012",
+   "publisher": "Народный банк / KASE",
+   "published": "2012-04-19",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbk_resh_190412_.pdf",
+   "locator": "вопросы 1–12, итоги голосования",
+   "depends_on": []
+  },
+  {
+   "id": "KASE1152983",
+   "title": "Halyk Savings Bank of Kazakhstan set to buy back from own shareholders part of preferred shares",
+   "publisher": "Народный банк / KASE",
+   "published": "2011-11-22",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/news/show/1152983",
+   "locator": "сообщение целиком",
+   "depends_on": []
+  },
+  {
+   "id": "RNS150609",
+   "title": "Buy-back of preferred shares by JSC Halyk Bank",
+   "publisher": "Народный банк / Лондонская биржа",
+   "published": "2015-06-09",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.lse.co.uk/rns/HSBK/dgap-regulatory-jsc-halyk-bank-buy-back-of-preferred-shares-by-jsc-halyk-bank-a2tq0k6d4lwyx75.html",
+   "locator": "фрагмент: 193 852 253 акции по 140 ₸",
+   "depends_on": []
+  },
+  {
+   "id": "KKB09D",
+   "title": "Kazkommertsbank receives KZT120 bn from Samruk-Kazyna (недельный обзор KASE)",
+   "publisher": "KASE",
+   "published": "2009-02",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://KASE.KZ/files/weekly_reports/en/2009/nbfr01290204.pdf",
+   "locator": "фрагмент: 36 млрд на 6 месяцев и 84 млрд на 36 месяцев",
+   "depends_on": []
+  },
+  {
+   "id": "SKMORT09",
+   "title": "Samruk-Kazyna: extension of the mortgage refinancing programme to 1 October 2009 (таблица по банкам)",
+   "publisher": "KASE / ИРБИС",
+   "published": "2009-06-26",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1077218",
+   "locator": "фрагмент таблицы; подписи столбцов не прочитаны",
+   "depends_on": []
+  },
+  {
+   "id": "SK0907",
+   "title": "Kelimbetov: use of KZT 766.8bn of National Fund money (21.07.2009)",
+   "publisher": "KASE / ИРБИС",
+   "published": "2009-07-21",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1079191",
+   "locator": "фрагмент: 476 млрд — финансовый сектор, 120 — ипотека, 120 — МСБ",
+   "depends_on": []
+  },
+  {
+   "id": "IFC09B",
+   "title": "IFC to invest in JSC Bank CenterCredit",
+   "publisher": "IFC",
+   "published": "2009-09-28",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://pressroom.ifc.org/all/pages/PressDetail.aspx?ID=25540",
+   "locator": "пресс-релиз",
+   "depends_on": []
+  },
+  {
+   "id": "REU09B",
+   "title": "S.Korea's Kookmin cuts planned Kazakh bank stake (Reuters)",
+   "publisher": "Investing.com по Reuters",
+   "published": "2009-08-07",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://investing.com/news/equities-news/interview-s.korea's-kookmin-cuts-planned-kazakh-bank-stake-77402",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "MIGA09",
+   "title": "ATF Bank JSC — гарантия MIGA $190 млн по займу UniCredit Bank Austria $200 млн",
+   "publisher": "MIGA (группа Всемирного банка)",
+   "published": "2009",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.miga.org/project/atf-bank-jsc",
+   "locator": "карточка проекта",
+   "depends_on": []
+  },
+  {
+   "id": "MDY10",
+   "title": "Moody's downgrades ATF Bank's ratings (гарантия UniCredit по более чем 40% портфеля)",
+   "publisher": "KASE / Moody's",
+   "published": "2010",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/information/news/show/1112518",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "P916",
+   "title": "Постановление Кабинета Министров РК от 04.07.1995 № 916 «Об Акционерном Народном Сберегательном Банке Казахстана»",
+   "publisher": "Правительство РК / zakon.uchet.kz",
+   "published": "1995-07-04",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://zakon.uchet.kz/rus/docs/P950000916_",
+   "locator": "преамбула, пп. 1–11 (ред. 12.12.1997)",
+   "depends_on": []
+  },
+  {
+   "id": "KAK23",
+   "title": "История создания Halyk Bank. Часть 1 — воспоминания З. Какимжанова (председатель правления в 1994–1997 годах)",
+   "publisher": "Kapital.kz",
+   "published": "2023",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kapital.kz/finance/119273/istoriya-sozdaniya-halyk-bank-chast-1-karty-den-gi-revol-ver.html",
+   "locator": "интервью; поздние воспоминания",
+   "depends_on": []
+  },
+  {
+   "id": "SAI23",
+   "title": "История создания Halyk Bank. Часть 2: Операция «приватизация» — воспоминания А. Сайденова (председатель правления в 2000–2002 годах)",
+   "publisher": "Kapital.kz",
+   "published": "2023",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kapital.kz/finance/119610/istoriya-sozdaniya-halyk-bank-chast-2-operatsiya-privatizatsiya.html",
+   "locator": "интервью; поздние воспоминания",
+   "depends_on": []
+  },
+  {
+   "id": "KASE121137",
+   "title": "Kazakhstan sold 16.7% in Halyk Bank (Reuters)",
+   "publisher": "KASE / ИРБИС",
+   "published": "1999-12-14",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/121137",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "KASE121263",
+   "title": "16.7% shares of Halyk Savings Bank of Kazakhstan was sold at the closed tender (пресс-релиз Комитета по приватизации)",
+   "publisher": "KASE",
+   "published": "1999-12-22",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/121263",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "CAR01A",
+   "title": "Тендер по продаже госпакета акций Народного банка будет перенесён (стартовая цена 2,12 млрд ₸)",
+   "publisher": "Караван / Kz-today",
+   "published": "2001-06-27",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.caravan.kz/?p=167014",
+   "locator": "фрагмент в поисковой выдаче; страница сайта недоступна из рабочей среды",
+   "depends_on": []
+  },
+  {
+   "id": "CAR01B",
+   "title": "Стартовая цена госпакета акций Народного банка большой роли не играет — вице-премьер",
+   "publisher": "Караван / Kz-today",
+   "published": "2001",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.caravan.kz/?p=168496",
+   "locator": "фрагмент в поисковой выдаче",
+   "depends_on": []
+  },
+  {
+   "id": "KASE133856",
+   "title": "ANALYSIS: Halyk Bank shareholders may use high selling price of SBS to receive profit",
+   "publisher": "KASE / ИРБИС",
+   "published": "2001-11-22",
+   "doc_class": "аналитический пересказ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/news/show/133856",
+   "locator": "аналитическая заметка",
+   "depends_on": []
+  },
+  {
+   "id": "KASE134653",
+   "title": "Mangistaumunaigas consortium sold block of Halyk Bank shares in the amount of 33.33% to new group of shareholders",
+   "publisher": "KASE / Kazakhstan today",
+   "published": "2002-01-10",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/134653/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "KASE99545",
+   "title": "В Народном банке Казахстана сменилось руководство (Reuters)",
+   "publisher": "KASE",
+   "published": "2002-01-08",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/ru/information/news/show/99545",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "HALAR11R",
+   "title": "Годовой отчёт Народного банка за 2011 год",
+   "publisher": "Народный банк / KASE",
+   "published": "2012",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://KASE.KZ/files/emitters/HSBK/hsbkp_2011_rus.pdf",
+   "locator": "с. 6, 12–15, 21, 28, 40, 45–51, 72",
+   "depends_on": []
+  },
+  {
+   "id": "HALAR12R",
+   "title": "Годовой отчёт Народного банка за 2012 год (на русском)",
+   "publisher": "Народный банк / KASE",
+   "published": "2013",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://KASE.KZ/files/emitters/HSBK/hsbkp_2012_rus.pdf",
+   "locator": "с. 6–7, 16–17, 22–23, 34–35",
+   "depends_on": []
+  },
+  {
+   "id": "HALPR120629",
+   "title": "Пресс-релиз об обратном выкупе привилегированных акций у Фонда «Самрук-Қазына», 29.06.2012",
+   "publisher": "Народный банк / KASE",
+   "published": "2012-06-29",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbk_reliz_290612.pdf",
+   "locator": "фрагмент",
+   "depends_on": []
+  },
+  {
+   "id": "HAL13FS",
+   "title": "Консолидированная отчётность Народного банка за 2013, 2012 и 2011 годы",
+   "publisher": "Народный банк / KASE",
+   "published": "2014",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2013_cons_eng.pdf",
+   "locator": "прим. 22",
+   "depends_on": []
+  },
+  {
+   "id": "HAL02P6",
+   "title": "Проспект шестого выпуска акций (привилегированных) Народного банка, 2002",
+   "publisher": "Народный банк / KASE",
+   "published": "2002",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://KASE.KZ/files/emitters/HSBK/hsbkf9p6_2002.pdf",
+   "locator": "акционеры на 01.01.2002; дочерние организации; условия выпуска; органы управления",
+   "depends_on": []
+  },
+  {
+   "id": "KWR011129",
+   "title": "Неделя биржевого фондового рынка Казахстана, 29.11–05.12.2001",
+   "publisher": "KASE / ИРБИС",
+   "published": "2001-12",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://KASE.KZ/files/weekly_reports/en/2001/nbfr11291205.pdf",
+   "locator": "раздел о валютном рынке и репо",
+   "depends_on": []
+  },
+  {
+   "id": "KWR020425",
+   "title": "Неделя биржевого фондового рынка Казахстана, 25.04–01.05.2002",
+   "publisher": "KASE / ИРБИС",
+   "published": "2002-05",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://KASE.KZ/files/weekly_reports/en/2002/nbfr04250501.pdf",
+   "locator": "первичный рынок: размещение HSBKp 26.04.2002",
+   "depends_on": []
+  },
+  {
+   "id": "HAL03FS",
+   "title": "Consolidated financial statements of Halyk Bank, 2003 and 2002",
+   "publisher": "Народный банк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2003e.pdf",
+   "locator": "прим. 1 и 25",
+   "depends_on": []
+  },
+  {
+   "id": "ICIJ1",
+   "title": "Offshore Leaks Database: DAUPHIN ASSOCIATES LIMITED (Bahamas Leaks)",
+   "publisher": "ICIJ",
+   "published": "2016",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://offshoreleaks.icij.org/nodes/20090547",
+   "locator": "карточка юрлица",
+   "depends_on": []
+  },
+  {
+   "id": "ICIJ2",
+   "title": "Offshore Leaks Database: HILLFORD INVESTMENT CORP. (Bahamas Leaks) и HILLFORD INVESTMENTS CORP. (Panama Papers)",
+   "publisher": "ICIJ",
+   "published": "2016",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://offshoreleaks.icij.org/nodes/20090559",
+   "locator": "карточки юрлиц 20090559 и 10212449",
+   "depends_on": []
+  },
+  {
+   "id": "ICIJ3",
+   "title": "Offshore Leaks Database: поиск «Perfetto»",
+   "publisher": "ICIJ",
+   "published": "2026-12-18",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://offshoreleaks.icij.org/search?q=Perfetto",
+   "locator": "результатов нет",
+   "depends_on": []
+  },
+  {
+   "id": "DOJG03",
+   "title": "United States v. James H. Giffen, Indictment 03 Cr. 404 (S.D.N.Y.)",
+   "publisher": "Министерство юстиции США",
+   "published": "2003-04-02",
+   "doc_class": "свидетельство участника",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.justice.gov/sites/default/files/criminal-fraud/legacy/2011/02/16/04-02-03giffen-indict.pdf",
+   "locator": "пп. 1–13; позиция обвинения",
+   "depends_on": []
+  },
+  {
+   "id": "DOJG04",
+   "title": "United States v. James H. Giffen, Second Superseding Indictment",
+   "publisher": "Министерство юстиции США",
+   "published": "2004-08",
+   "doc_class": "свидетельство участника",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.justice.gov/sites/default/files/criminal-fraud/legacy/2011/02/16/08-04-04giffen-second-superseding-indict.pdf",
+   "locator": "позиция обвинения",
+   "depends_on": []
+  },
+  {
+   "id": "DOJW03",
+   "title": "United States v. J. Bryan Williams — обвинение в уклонении от налогов",
+   "publisher": "Министерство юстиции США",
+   "published": "2003",
+   "doc_class": "свидетельство участника",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.justice.gov/file/511821/dl",
+   "locator": "пп. 2–10",
+   "depends_on": []
+  },
+  {
+   "id": "DOJGP10",
+   "title": "United States v. Giffen, Plea Agreement, 6 August 2010",
+   "publisher": "Министерство юстиции США",
+   "published": "2010-08-06",
+   "doc_class": "свидетельство участника",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.justice.gov/criminal/fraud/fcpa/cases/giffen/08-06-10giffen-plea-agree.pdf",
+   "locator": "п. 1 о счетах",
+   "depends_on": []
+  },
+  {
+   "id": "DOJPR10",
+   "title": "Press release 10-crm-909: Mercator Corporation and Giffen plead guilty",
+   "publisher": "Министерство юстиции США",
+   "published": "2010-08-06",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.justice.gov/opa/pr/2010/August/10-crm-909.html",
+   "locator": "сообщение",
+   "depends_on": []
+  },
+  {
+   "id": "DOJF15",
+   "title": "United States v. Approximately $84 Million on Deposit in Account No. T-94025 (S.D.N.Y. 07 Civ. 3559) — ходатайство о прекращении",
+   "publisher": "Министерство юстиции США",
+   "published": "2015",
+   "doc_class": "свидетельство участника",
+   "read_as": "выдержка в поиске",
+   "url": "https://justice.gov/opa/file/798321/dl",
+   "locator": "фрагменты",
+   "depends_on": []
+  },
+  {
+   "id": "CHBOTA",
+   "title": "Restitution of stolen assets to Kazakhstan successfully completed",
+   "publisher": "Федеральный совет Швейцарии",
+   "published": "2015",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://admin.ch/gov/en/start/documentation/media-releases.msg-id-59867.html",
+   "locator": "сообщение",
+   "depends_on": []
+  },
+  {
+   "id": "BUSH41",
+   "title": "FOIA 2004-0824-F: Records on Jim Giffen and Kazakhstan — опись",
+   "publisher": "Президентская библиотека Дж. Буша-старшего",
+   "published": "2004",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.bush41library.gov/digital-research-room/finding-aid/foia/records-jim-giffen-and-kazakhstan",
+   "locator": "опись фонда",
+   "depends_on": []
+  },
+  {
+   "id": "WBCAE01",
+   "title": "Kazakhstan Country Assistance Evaluation, Report No. 21862",
+   "publisher": "Всемирный банк, OED/OEG/MIGA",
+   "published": "2001-02-20",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://ieg.worldbankgroup.org/node/2952",
+   "locator": "пп. 2.22, 3.7–3.20, обзор",
+   "depends_on": []
+  },
+  {
+   "id": "WBFSAL",
+   "title": "Kazakhstan — Financial Sector Adjustment Loan (FSAL), IBRD 4051",
+   "publisher": "Всемирный банк",
+   "published": "1996-06-25",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P035762",
+   "locator": "карточка проекта",
+   "depends_on": []
+  },
+  {
+   "id": "IMF98PN",
+   "title": "IMF Public Information Notice 98/47: Kazakhstan",
+   "publisher": "МВФ",
+   "published": "1998",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.imf.org/external/np/sec/pn/1998/pn9847.htm",
+   "locator": "фрагмент о приватизации",
+   "depends_on": []
+  },
+  {
+   "id": "CHKZM",
+   "title": "Companies House: KAZ MINERALS LIMITED (05180783), прежние названия",
+   "publisher": "Companies House (Англия и Уэльс)",
+   "published": "2026",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/05180783",
+   "locator": "прежние названия",
+   "depends_on": []
+  },
+  {
+   "id": "CHENRC",
+   "title": "Companies House: EURASIAN NATURAL RESOURCES CORPORATION LIMITED (06023510), история подач",
+   "publisher": "Companies House (Англия и Уэльс)",
+   "published": "2026",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/06023510/filing-history",
+   "locator": "записи о лицах со значительным контролем",
+   "depends_on": []
+  },
+  {
+   "id": "KZM06",
+   "title": "Kazakhmys PLC — Share transfers amongst major shareholders",
+   "publisher": "Kazakhmys PLC / KASE",
+   "published": "2006-12-21",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1013907/",
+   "locator": "сообщение компании",
+   "depends_on": []
+  },
+  {
+   "id": "GW14",
+   "title": "Questions still remain over who controls Kazakhmys plc",
+   "publisher": "Global Witness",
+   "published": "2014",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.globalwitness.org/library/questions-still-remain-over-who-controls-kazakhmys-plc",
+   "locator": "со ссылкой на сообщения компании",
+   "depends_on": []
+  },
+  {
+   "id": "SWI10",
+   "title": "Money probe into Kazakh leader's son-in-law",
+   "publisher": "swissinfo.ch",
+   "published": "2010-11-26",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.swissinfo.ch/eng/money-probe-into-kazakh-leader-s-son-in-law/28890258",
+   "locator": "заметка; источник — адвокат заявителей",
+   "depends_on": []
+  },
+  {
+   "id": "LT13",
+   "title": "Berne classe la plainte pénale visant le gendre du chef d'État kazakh (пересказ zakon.kz и Tengrinews)",
+   "publisher": "Le Temps",
+   "published": "2013-06",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.letemps.ch/economie/berne-classe-plainte-penale-visant-gendre-chef-detat-kazakh",
+   "locator": "фрагменты; пересказ на zakon.kz",
+   "depends_on": []
+  },
+  {
+   "id": "KASE128059",
+   "title": "Results of 1999 annual meeting of Mangistaumunaigas OJSC shareholders",
+   "publisher": "KASE / ИРБИС",
+   "published": "2001-01-16",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/128059/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "KASE1064278",
+   "title": "KazMunaiGaz and Central Asia Petroleum signed an agreement on acquisition of 50% + 2 voting shares of Mangistaumunaigaz",
+   "publisher": "KASE / Интерфакс-Казахстан",
+   "published": "2009-01-13",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/1064278/",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "EIA02",
+   "title": "Kazakhstan: Energy Market Privatization",
+   "publisher": "Управление энергетической информации США (EIA)",
+   "published": "2002-01",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://corpora.tika.apache.org/base/docs/govdocs1/473/473612.html",
+   "locator": "копия страницы EIA в корпусе govdocs1",
+   "depends_on": []
+  },
+  {
+   "id": "WL06",
+   "title": "Cable 06ALMATY282: 2006 Investment Climate Statement — Kazakhstan (несекретная депеша, опубликованная WikiLeaks)",
+   "publisher": "WikiLeaks, копия",
+   "published": "2006-01-25",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://wikileaks.jcvignoli.com/cable_06ALMATY282",
+   "locator": "фрагмент; утечка, не FOIA",
+   "depends_on": []
+  },
+  {
+   "id": "IFC99K",
+   "title": "Summary of Proposed Investment: Kazakhstan — SEF Kazkommertsbank SME Loan (№ 8868)",
+   "publisher": "IFC",
+   "published": "1999-03-11",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://disclosures.ifc.org/project-detail/SPI/8868/sef-kazkommertsbank-sme-credit-line",
+   "locator": "Technical Partner and/or Major Shareholders",
+   "depends_on": []
+  },
+  {
+   "id": "IFCKRC",
+   "title": "Summary of Project Information: Kazakhstan — Kazak Registry Company (№ 7288)",
+   "publisher": "IFC",
+   "published": "1996-11-18",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://disclosures.ifc.org/project-detail/SPI/7288/sef-abn-amro-registrars",
+   "locator": "акционеры и вложение IFC",
+   "depends_on": []
+  },
+  {
+   "id": "IFCKAR",
+   "title": "Summary of Project Information: Kazakhstan — Ispat Karmet (№ 7837)",
+   "publisher": "IFC",
+   "published": "1997-09-03",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://disclosures.ifc.org/project-detail/SPI/7837/ispatkarmet-ltd",
+   "locator": "стоимость проекта и вложение IFC",
+   "depends_on": []
+  },
+  {
+   "id": "IFCKGM",
+   "title": "Summary of Project Information: Akshabulak Oil Field Development — Kazgermunai (№ 7416)",
+   "publisher": "IFC",
+   "published": "1996-02-28",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://disclosures.ifc.org/project-detail/SPI/7416/eeg-akshabulak-oil-field-development",
+   "locator": "стоимость проекта и вложение IFC",
+   "depends_on": []
+  },
+  {
+   "id": "SFO23",
+   "title": "ENRC Ltd — case page",
+   "publisher": "Serious Fraud Office (Великобритания)",
+   "published": "2023-08-24",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.sfo.gov.uk/?p=2058",
+   "locator": "страница дела",
+   "depends_on": []
+  },
+  {
+   "id": "GOVUK25",
+   "title": "ENRC litigation concluded",
+   "publisher": "Правительство Великобритании (SFO)",
+   "published": "2025",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.gov.uk/government/news/enrc-litigation-concluded",
+   "locator": "сообщение",
+   "depends_on": []
+  },
+  {
+   "id": "EWHC23E",
+   "title": "[2023] EWHC 3280 (Comm), Eurasian Natural Resources Corporation Ltd v Dechert LLP and the Director of the SFO",
+   "publisher": "Высокий суд Англии, судья Ваксман",
+   "published": "2023-12-21",
+   "doc_class": "свидетельство участника",
+   "read_as": "выдержка в поиске",
+   "url": "https://caselaw.nationalarchives.gov.uk/ewhc/comm/2023/3280",
+   "locator": "заголовок и краткое изложение",
+   "depends_on": []
+  },
+  {
+   "id": "EWHC22A",
+   "title": "[2022] EWHC 1138 (Comm), ENRC v Dechert — Appendix 2, Dramatis Personae",
+   "publisher": "Высокий суд Англии",
+   "published": "2022-05-16",
+   "doc_class": "свидетельство участника",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.judiciary.uk/wp-content/uploads/2022/05/ENRC-v-Dechert-Appendix-2-160521.pdf",
+   "locator": "записи о компаниях",
+   "depends_on": []
+  },
+  {
+   "id": "KASE131506",
+   "title": "Shareholders of Bank TuranAlem OJSC: information published regarding TuranAlem Finance B.V.",
+   "publisher": "KASE / ИРБИС",
+   "published": "2001-07-18",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/news/show/131506/",
+   "locator": "заметка целиком",
+   "depends_on": []
+  },
+  {
+   "id": "IMF95PR",
+   "title": "IMF Press Release 95/34: Kazakhstan stand-by arrangement (1995 program)",
+   "publisher": "МВФ",
+   "published": "1995",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.imf.org/external/np/sec/pr/1995/pr9534.htm",
+   "locator": "раздел Structural Reform Policies",
+   "depends_on": []
+  },
+  {
+   "id": "WB3649",
+   "title": "Loan Agreement (Rehabilitation Loan), Loan 3649 KZ",
+   "publisher": "Всемирный банк",
+   "published": "1993-10-15",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://documents1.worldbank.org/curated/en/784331468273290139/pdf/CD5E671B1C57D03085256F030009B885.pdf",
+   "locator": "разделы 2.01–3.03, приложения 1–4",
+   "depends_on": []
+  },
+  {
+   "id": "KASE149286",
+   "title": "EBRD gave credit of $25m to Kazkommertsbank and opened lines to TuranAlem and CenterCredit (Reuters)",
+   "publisher": "KASE",
+   "published": "2003-12-08",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/149286",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "YPFS21",
+   "title": "Nunn S. Kazakhstan's Rehabilitation Bank // Journal of Financial Crises, 2021, vol. 3, no. 2, pp. 290–300",
+   "publisher": "Йельская программа по финансовой стабильности",
+   "published": "2021",
+   "doc_class": "аналитический пересказ",
+   "read_as": "автоматическая выписка",
+   "url": "https://elischolar.library.yale.edu/cgi/viewcontent.cgi?article=1188&context=journal-of-financial-crises",
+   "locator": "с. 290–298; опирается на отчёт Всемирного банка 13553-KZ (1995)",
+   "depends_on": []
+  },
+  {
+   "id": "ICIJ4",
+   "title": "Offshore Leaks Database: поиск «ENRC Kazakhstan Holding»",
+   "publisher": "ICIJ",
+   "published": "2026-12-18",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://offshoreleaks.icij.org/search?q=ENRC+Kazakhstan+Holding",
+   "locator": "точного совпадения нет",
+   "depends_on": []
+  },
+  {
+   "id": "P656",
+   "title": "Постановление Кабинета Министров РК от 12.05.1995 № 656 «О передаче неплатежеспособных предприятий в государственный Реабилитационный банк» (редакции 19.09.1996 и действующая, последняя поправка 16.07.1999)",
+   "publisher": "Әділет",
+   "published": "1999-07-16",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://adilet.zan.kz/rus/docs/P950000656_",
+   "locator": "п. 1–3; приложение; хронология девяти редакций",
+   "depends_on": []
+  },
+  {
+   "id": "P1145",
+   "title": "Постановление Правительства РК от 19.09.1996 № 1145",
+   "publisher": "Әділет",
+   "published": "1996-09-19",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P960001145_",
+   "locator": "п. 1, 3",
+   "depends_on": []
+  },
+  {
+   "id": "P1351",
+   "title": "Постановление Правительства РК от 06.11.1996 № 1351 «О финансово-экономическом оздоровлении АО «Кустанайасбест»»",
+   "publisher": "Әділет",
+   "published": "1996-11-06",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P960001351_",
+   "locator": "п. 1–2",
+   "depends_on": []
+  },
+  {
+   "id": "P1358",
+   "title": "Постановление Правительства РК от 08.11.1996 № 1358 о реорганизации АК «Каскор»",
+   "publisher": "Әділет",
+   "published": "1996-11-08",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P960001358_",
+   "locator": "п. 1–2",
+   "depends_on": []
+  },
+  {
+   "id": "P668",
+   "title": "Постановление Правительства РК от 28.04.1997 № 668 о приватизации госпакета АО «Карагандашахтострой»",
+   "publisher": "Әділет",
+   "published": "1997-04-28",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P970000668_",
+   "locator": "п. 1–2",
+   "depends_on": []
+  },
+  {
+   "id": "P698",
+   "title": "Постановление Правительства РК от 30.04.1997 № 698 о выводе из кризиса АО «Текелийский свинцово-цинковый комбинат» (утратило силу в 2008 году)",
+   "publisher": "Әділет",
+   "published": "1997-04-30",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P970000698_",
+   "locator": "преамбула; п. 1–4, 7, 9",
+   "depends_on": []
+  },
+  {
+   "id": "P1144",
+   "title": "Постановление Правительства РК от 22.07.1997 № 1144",
+   "publisher": "Әділет",
+   "published": "1997-07-22",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P970001144_",
+   "locator": "п. 1–2",
+   "depends_on": []
+  },
+  {
+   "id": "P1424",
+   "title": "Постановление Правительства РК от 08.10.1997 № 1424",
+   "publisher": "Әділет",
+   "published": "1997-10-08",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P970001424_",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "P294",
+   "title": "Постановление Правительства РК от 07.04.1998 № 294",
+   "publisher": "Әділет",
+   "published": "1998-04-07",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P980000294_",
+   "locator": "п. 1, 3, 4",
+   "depends_on": []
+  },
+  {
+   "id": "P988",
+   "title": "Постановление Правительства РК от 16.07.1999 № 988 об АО «Акмоласельмаш» (редакция с поправками 2000 года)",
+   "publisher": "Әділет",
+   "published": "2000-09-22",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P990000988_",
+   "locator": "п. 1–3",
+   "depends_on": []
+  },
+  {
+   "id": "IMFWP9896",
+   "title": "Hoelscher D. Banking System Restructuring in Kazakhstan, IMF Working Paper 98/96",
+   "publisher": "МВФ",
+   "published": "1998-06-01",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.elibrary.imf.org/view/journals/001/1998/096/article-A001-en.xml",
+   "locator": "пп. 31–34, 57–64; взгляды автора, не позиция МВФ",
+   "depends_on": []
+  },
+  {
+   "id": "WB18013T",
+   "title": "Implementation Completion Report № 18013: Financial Sector Adjustment Loan (текстовая версия с приложениями A и B)",
+   "publisher": "Всемирный банк",
+   "published": "1998-06-18",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://documents1.worldbank.org/curated/en/891381468272046760/text/multi-page.txt",
+   "locator": "пп. 13–14, 19, 21, 24; табл. 5 и 5-A; прил. A пп. 7, 18; прил. B пп. 16, 31, 36–37, 42",
+   "depends_on": []
+  },
+  {
+   "id": "K2044",
+   "title": "Постановление Президента РК от 15.02.1995 № 2044 «Об утверждении Программы реформирования банковской системы в Казахстане на 1995 год» (утратило силу в 2006 году)",
+   "publisher": "zakon.uchet.kz",
+   "published": "1995-02-15",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://zakon.uchet.kz/rus/docs/K950002044_",
+   "locator": "разделы 3.1–3.3; план, а не итог",
+   "depends_on": []
+  },
+  {
+   "id": "P98025",
+   "title": "Постановление Правительства РК от 21.01.1998 № 25 «О приватизации ЗАО «Банк Туран Алем»» (с поправкой № 158 от 27.02.1998)",
+   "publisher": "Әділет",
+   "published": "1998-02-27",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P980000025_",
+   "locator": "п. 1–4; положение о комиссии; состав комиссии",
+   "depends_on": []
+  },
+  {
+   "id": "P951158",
+   "title": "Постановление Кабинета Министров РК от 22.08.1995 № 1158 «О реализации государственных пакетов акций акционерных банков»",
+   "publisher": "Әділет",
+   "published": "1996-02-08",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P950001158_",
+   "locator": "п. 1–3; перечень банков (редакция с поправкой № 180)",
+   "depends_on": []
+  },
+  {
+   "id": "P95106",
+   "title": "Постановление Кабинета Министров РК от 31.01.1995 № 106 «Об утверждении Временного положения о продаже части государственного пакета акций руководителям акционерных обществ» (утратило силу в 2005 году)",
+   "publisher": "Әділет",
+   "published": "1995-01-31",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P950000106_",
+   "locator": "п. 1–11 положения",
+   "depends_on": []
+  },
+  {
+   "id": "P951154",
+   "title": "Постановление Кабинета Министров РК от 21.08.1995 № 1154 «О продаже части государственного пакета акций приватизированных предприятий на фондовой бирже» (с поправками 1995–1996 годов)",
+   "publisher": "Әділет",
+   "published": "1996-08-20",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P950001154_",
+   "locator": "п. 1–5; приложения 1 и 2",
+   "depends_on": []
+  },
+  {
+   "id": "P961716",
+   "title": "Постановление Правительства РК от 31.12.1996 № 1716 «Об утверждении перечней хозяйствующих субъектов, часть государственного пакета акций которых будет реализована на фондовой бирже» (с поправками 1997–1999 годов; утратило силу в 1999 году)",
+   "publisher": "Әділет",
+   "published": "1999-01-07",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P960001716_",
+   "locator": "п. 1–4; приложения 1 и 2",
+   "depends_on": []
+  },
+  {
+   "id": "P97936",
+   "title": "Постановление Правительства РК от 06.06.1997 № 936 об определении величины госпакетов для продажи на фондовой бирже (с поправками 1997–1998 годов; утратило силу в 1999 году)",
+   "publisher": "Әділет",
+   "published": "1998-07-24",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P970000936_",
+   "locator": "п. 1–3",
+   "depends_on": []
+  },
+  {
+   "id": "KASE990916",
+   "title": "Reuters / KASE, 16.09.1999: «Казахстан продаст около 20% акций Халык банка на тендере до конца 99 г — глава банка»",
+   "publisher": "KASE (перепечатка Reuters)",
+   "published": "1999-09-16",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/news/show/84267",
+   "locator": "весь текст; парное сообщение — https://kase.kz/ru/news/show/84275",
+   "depends_on": []
+  },
+  {
+   "id": "JMT97",
+   "title": "Jamestown Foundation, Monitor, 12.01.1997 (американская запись даты — 1 декабря 1997): Kazakhstan offers more mixed signals on foreign investment",
+   "publisher": "Jamestown Foundation",
+   "published": "1997-12-01",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://jamestown.org/kazakhstan-offers-more-mixed-signals-on-foreign-investment/",
+   "locator": "выдержка в поиске; со ссылкой на Reuters. Дата прочитана как 01.12.1997: текст говорит об отставке премьер-министра «в прошлом месяце» и о решении 21 ноября",
+   "depends_on": []
+  },
+  {
+   "id": "JMT98",
+   "title": "Jamestown Foundation, Monitor, vol. 4, no. 81 (1998): Kazakhstan takes first steps toward «blue chips» sale",
+   "publisher": "Jamestown Foundation",
+   "published": "1998",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://jamestown.org/?p=52038",
+   "locator": "выдержка в поиске",
+   "depends_on": []
+  },
+  {
+   "id": "P971758",
+   "title": "Постановление Правительства РК от 1997 г. № 1758 «О размещении акций Акционерного Народного Сберегательного Банка Казахстана» (с поправкой № 41 от 27.01.1998)",
+   "publisher": "zakon.uchet.kz",
+   "published": "1998-01-27",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://zakon.uchet.kz/rus/docs/P970001758_",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "KASEL00",
+   "title": "Заключение листинговой комиссии KASE по ОАО «Народный Сберегательный Банк Казахстана», 26.06.2000",
+   "publisher": "KASE",
+   "published": "2000-06-26",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkb1_list.pdf",
+   "locator": "с. 3–4: сведения об акциях, табл. 1 (акционеры на 25.01.2000), табл. 2 (оплаченный капитал)",
+   "depends_on": []
+  },
+  {
+   "id": "KASE990813",
+   "title": "Reuters / KASE, 13.08.1999: «Халыкбанк (Казахстан) настаивает на приватизации через эмиссию»",
+   "publisher": "KASE (перепечатка Reuters)",
+   "published": "1999-08-13",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/news/show/83765",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "KASE991222T",
+   "title": "KASE, 22.12.1999: «16.7% shares of Halyk Savings Bank of Kazakhstan was sold at the closed tender» (сообщение Комитета приватизации Минфина)",
+   "publisher": "KASE",
+   "published": "1999-12-22",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/news/show/121263",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "KASE991222E",
+   "title": "KASE, 22.12.1999: «Placement of the 4-th issue of Halyk Savings Bank of Kazakhstan shares» (пресс-релиз банка)",
+   "publisher": "KASE",
+   "published": "1999-12-22",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/news/show/121259",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "KASE991110",
+   "title": "KASE, 10.11.1999: «Halyk Bank of Kazakhstan floats the fourth issue of its shares from November 10 trough 23»",
+   "publisher": "KASE",
+   "published": "1999-11-10",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/news/show/120383",
+   "locator": "выдержка в поиске",
+   "depends_on": []
+  },
+  {
+   "id": "IRB000621",
+   "title": "ИРБИС / Reuters, 21.06.2000: «1999 dividends to the shares of Halyk Bank (Kazakhstan) — 10.4% of face value»",
+   "publisher": "KASE",
+   "published": "2000-06-21",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/news/show/124325",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "KASEW001130",
+   "title": "KASE / ИРБИС: «Неделя биржевого фондового рынка Казахстана», 30.11–06.12.2000",
+   "publisher": "KASE",
+   "published": "2000-12-06",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/weekly_reports/ru/2000/nbfr11301206.pdf",
+   "locator": "раздел о торгах акциями; HSBK",
+   "depends_on": []
+  },
+  {
+   "id": "KASE001201",
+   "title": "ИРБИС, 01.12.2000: «В ноябре 2000 года на KASE объём сделок по НЦБ … достиг $31,6 млн»",
+   "publisher": "KASE",
+   "published": "2000-12-01",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/news/show/92179",
+   "locator": "абзац о HSBK",
+   "depends_on": []
+  },
+  {
+   "id": "CAR01C",
+   "title": "Караван: «Стартовая цена госпакета акций Народного банка большой роли не играет — вице-премьер РК», 2001",
+   "publisher": "Караван",
+   "published": "2001",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.caravan.kz/?p=168496",
+   "locator": "выдержка в поиске",
+   "depends_on": []
+  },
+  {
+   "id": "CAR01D",
+   "title": "Караван: «Пенсионные активы ЗАО «НПФ НБК» превысили уровень в 30 млрд тенге», 29.06.2001",
+   "publisher": "Караван",
+   "published": "2001-06-29",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.caravan.kz/?p=167135",
+   "locator": "выдержка в поиске",
+   "depends_on": []
+  },
+  {
+   "id": "KASEL03",
+   "title": "Заключение листинговой комиссии KASE по облигациям Народного банка третьего выпуска (HSBKb3), 11.06.2003",
+   "publisher": "KASE",
+   "published": "2003-06-11",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkb3_list.pdf",
+   "locator": "выписка из реестра на 01.04.2003; сведения об акциях",
+   "depends_on": []
+  },
+  {
+   "id": "KASEL02",
+   "title": "Заключение листинговой комиссии KASE по облигациям Народного банка второго выпуска (HSBKb2), 12.05.2002",
+   "publisher": "KASE",
+   "published": "2002-05-12",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkb2_list.pdf",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "HALAR08",
+   "title": "Консолидированный ежегодный отчёт АО «Народный Банк Казахстана» за 2008 год",
+   "publisher": "Народный банк / KASE",
+   "published": "2009",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkp_2008_cons.pdf",
+   "locator": "с. 4 (раздел 2.2, акционеры и акции); с. 19 (события 2009 года)",
+   "depends_on": []
+  },
+  {
+   "id": "HSBK04IM",
+   "title": "Инвестиционный меморандум АО «Народный Банк Казахстана» по облигациям четвёртого выпуска, 2004",
+   "publisher": "Народный банк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf7b4_2004.pdf",
+   "locator": "с. 11–12 (сделки со связанными сторонами); с. 14–15 (акционеры на 01.04.2004, косвенные крупные участники); с. 17 (органы управления)",
+   "depends_on": []
+  },
+  {
+   "id": "KZIS03P",
+   "title": "Проспект эмиссии акций ЗАО «Казахинстрах»",
+   "publisher": "Казахинстрах / KASE",
+   "published": "2003-05-26",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZIS/kzisf9_2004.pdf",
+   "locator": "с. 11 (п. 17, акционеры); с. 12 (п. 21, аффилиированные лица)",
+   "depends_on": []
+  },
+  {
+   "id": "HSBK05P",
+   "title": "Проспект выпуска акций АО «Народный Банк Казахстана» (с изменениями), 2005",
+   "publisher": "Народный банк / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf9_2005_izm.pdf",
+   "locator": "п. 15 (крупные акционеры); органы управления",
+   "depends_on": []
+  },
+  {
+   "id": "HSBK06B",
+   "title": "Проспект второй облигационной программы АО «Народный Банк Казахстана», 2006",
+   "publisher": "Народный банк / KASE",
+   "published": "2006",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf4_2006.pdf",
+   "locator": "с. 31–32 (акционеры на 01.01.2006, косвенные участники); с. 36–37 (сделки со связанными сторонами)",
+   "depends_on": []
+  },
+  {
+   "id": "HSBK07B",
+   "title": "Проспект третьей облигационной программы АО «Народный Банк Казахстана», 2007",
+   "publisher": "Народный банк / KASE",
+   "published": "2007",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf4_2007_03.pdf",
+   "locator": "таблица крупных акционеров (выдержка в поиске)",
+   "depends_on": []
+  },
+  {
+   "id": "ALMX06P",
+   "title": "Проспект первого выпуска облигаций АО «Холдинговая группа «АЛМЭКС»",
+   "publisher": "Алмэкс / KASE",
+   "published": "2006",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ALMX/almxf9b1_2006.pdf",
+   "locator": "[ТОЛЬКО ПОИСКОВЫЙ ИНДЕКС: оригинал на KASE не скачивается, визуальной сверки нет] п. 34 (уставный и собственный капитал); файл сейчас недоступен (404), прочитаны только выдержки поисковика",
+   "depends_on": []
+  },
+  {
+   "id": "CB060919",
+   "title": "KASE / Cbonds, 19.09.2006: «АО «Холдинговая группа «АЛМЭКС» разместило на KASE 19 сентября 870,0 млн своих облигаций (ALMXb1)»",
+   "publisher": "Cbonds (сообщение KASE)",
+   "published": "2006-09-19",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://cbonds.ru/news/350020/",
+   "locator": "выдержка",
+   "depends_on": []
+  },
+  {
+   "id": "ALMXFS04",
+   "title": "Almex LLP. Consolidated Financial Statements 2004 (аудированные; балансы на 31.12.2004, 2003, 2002; отчёты о прибылях и движении денег за 2004 и 2003 годы)",
+   "publisher": "Алмэкс / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ALMX/almxf6_2004e.pdf",
+   "locator": "[ТОЛЬКО ПОИСКОВЫЙ ИНДЕКС: оригинал на KASE не скачивается, визуальной сверки нет] с. 2 (баланс), примечания 2, 9, 25 (с. 38–39). Цифры извлечены владельцем репозитория из текста поискового индекса KASE; оригинальный PDF не скачивается (ошибка сайта); визуальная сверка со страницами не проведена. Строки 10 133 558 (прочий доход от приобретения банка) и (5 862 551) (денежные средства, уплаченные при приобретении) подтверждены выдержкой поисковика 19.12.2026",
+   "depends_on": []
+  },
+  {
+   "id": "HSBK04C",
+   "title": "Циркуляр (проспект нот) АО «Народный Банк Казахстана», 2004, русская версия",
+   "publisher": "Народный банк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf9e1_2004.pdf",
+   "locator": "с. 6, 8, 10 (аукцион сентября 2004 года); с. 30–33 (пруденциальные нормативы по связанным лицам). Финансовая отчётность в извлечённом тексте не найдена",
+   "depends_on": []
+  },
+  {
+   "id": "HSBK04M5",
+   "title": "Инвестиционный меморандум АО «Народный Банк Казахстана» по облигациям пятого выпуска, 01.07.2004",
+   "publisher": "Народный банк / KASE",
+   "published": "2004-07-01",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf7b5_2004.pdf",
+   "locator": "с. 11 («Казахинстрах»); с. 13–14 (сделки со связанными сторонами); с. 17–18 (акционеры на 01.07.2004)",
+   "depends_on": []
+  },
+  {
+   "id": "HSBKQ304",
+   "title": "Отчёт АО «Народный Банк Казахстана» по приложению 2 к договору о листинге за 3-й квартал 2004 года",
+   "publisher": "Народный банк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkpq3_2004.pdf",
+   "locator": "раздел о событиях квартала (выдержка поисковика)",
+   "depends_on": []
+  },
+  {
+   "id": "HSBK04P1",
+   "title": "Проспект выпуска облигационной программы АО «Народный Банк Казахстана», 2004",
+   "publisher": "Народный банк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf4_2004_01.pdf",
+   "locator": "сведения об акциях (выдержка поисковика)",
+   "depends_on": []
+  },
+  {
+   "id": "ICSID08",
+   "title": "Rumeli Telekom A.S. and Telsim Mobil Telekomikasyon Hizmetleri A.S. v. Republic of Kazakhstan, ICSID Case No. ARB/05/16, Award",
+   "publisher": "ICSID (опубликовано в материалах дела ARB/05/16 как приложение CL-0268)",
+   "published": "2008-07-29",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Claimants'%20documents/CL%20-%20Exhibits/CL-0268.pdf",
+   "locator": "п. 78–80, 99, 104–107, 134–137, 156",
+   "depends_on": []
+  },
+  {
+   "id": "KASEW040629",
+   "title": "KASE / ИРБИС: «Неделя биржевого фондового рынка Казахстана», 23–29 июня 2004 года",
+   "publisher": "KASE",
+   "published": "2004-06-29",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/uploads/NBFR_06230629_2b81be96e7.pdf",
+   "locator": "раздел о рынке акций; таблица результатов торгов акциями (HSBK)",
+   "depends_on": []
+  },
+  {
+   "id": "KASEW04AJ",
+   "title": "KASE / ИРБИС: «Неделя биржевого фондового рынка Казахстана», еженедельные выпуски 01.04–22.06.2004 (12 выпусков)",
+   "publisher": "KASE",
+   "published": "2004-06-22",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/uploads/NBFR_04010407_29e2098d7e.pdf",
+   "locator": "таблицы результатов торгов акциями (HSBK) в выпусках NBFR_04010407, 04080414, 04150421, 04220428, 04290505, 05060512, 05130519, 05200526, 05270602, 06030608, 06090615, 06160622 (каталог kase.kz/uploads)",
+   "depends_on": []
+  },
+  {
+   "id": "HSBKB04",
+   "title": "АО «Народный Банк Казахстана», бухгалтерский баланс (форма № 1) на 01.01.2005",
+   "publisher": "Народный банк / KASE",
+   "published": "2005-01-01",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf_2004.pdf",
+   "locator": "строки «уставный капитал», «простые акции» (выдержка поисковика)",
+   "depends_on": []
+  },
+  {
+   "id": "HALIPO06",
+   "title": "Halyk Savings Bank of Kazakhstan, Prospectus (Global Offer of GDRs by Holding Group Almex JSC), ноябрь 2006, с финансовой отчётностью за 2005 и 2004 годы",
+   "publisher": "Halyk Bank",
+   "published": "2006-11-27",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://halykbank.com/storage/187/IPO-2006.pdf",
+   "locator": "с. 2; F-37 (прим. 1); F-49 (прим. 9); с. 28 (прим. 17) и 42–43 (прим. 25) отчётности за 2005 год. Вероятно, тот же документ, что HAL06 (копия на KASE), — не сверено",
+   "depends_on": []
+  },
+  {
+   "id": "NB337",
+   "title": "Постановление Правления Национального Банка РК от 02.09.2002 № 337 о присвоении ТОО «Фирма «АЛМЭКС» статуса банковского холдинга АО «Народный Банк Казахстана» (по ссылке в меморандуме банка)",
+   "publisher": "Народный банк / KASE",
+   "published": "2009",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf7e4_2009.pdf",
+   "locator": "раздел об акционерах (выдержка поисковика); текст самого постановления не найден",
+   "depends_on": []
+  },
+  {
+   "id": "ALMXFS05",
+   "title": "Almex / АО «Холдинговая группа «АЛМЭКС». Consolidated Financial Statements 2005",
+   "publisher": "Алмэкс / KASE",
+   "published": "2006",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ALMX/almxf6_2005e.pdf",
+   "locator": "[ТОЛЬКО ПОИСКОВЫЙ ИНДЕКС: оригинал на KASE не скачивается, визуальной сверки нет] с. 8 (движение денег); с. 27 (прим. 15 — повтор таблицы движения инвестиций в ассоциированные компании за 2004 год). Извлечено владельцем репозитория из текста поискового индекса KASE 19.12.2026",
+   "depends_on": []
+  },
+  {
+   "id": "IFRS3EU",
+   "title": "Регламент Комиссии (ЕС) № 2236/2004 от 29.12.2004 — текст IFRS 3 «Объединения бизнеса» (2004), п. 56, 58–60, 78",
+   "publisher": "EUR-Lex",
+   "published": "2004-12-29",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32004R2236:EN:HTML",
+   "locator": "IFRS 3: п. 56 (превышение доли над стоимостью), п. 58–60 (поэтапное приобретение), п. 78 (дата вступления в силу)",
+   "depends_on": []
+  },
+  {
+   "id": "HALAR10",
+   "title": "JSC Halyk Bank, Annual Report 2010 (биографии членов совета директоров)",
+   "publisher": "Halyk Bank / annualreports.com",
+   "published": "2011",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.annualreports.com/HostedData/AnnualReportArchive/j/jsc-halyk-bank_2010.pdf",
+   "locator": "раздел о совете директоров (выдержка поисковика)",
+   "depends_on": []
+  },
+  {
+   "id": "WL2407",
+   "title": "US Embassy Almaty, cable 05ALMATY2407 «GOK announces purchase of Almaty Power Consolidated (APK)», 28.06.2005, UNCLASSIFIED",
+   "publisher": "WikiLeaks (PlusD)",
+   "published": "2005-06-28",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY2407_a.html",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "WL2637",
+   "title": "US Embassy Almaty, cable 05ALMATY2637 «Marchenko believes elections to be early…», 18.07.2005, CONFIDENTIAL",
+   "publisher": "WikiLeaks (PlusD)",
+   "published": "2005-07-18",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY2637_a.html",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "MARCHKAP",
+   "title": "Kapital.kz: «Назарбаев оценил работу Марченко» (биографическая справка)",
+   "publisher": "Kapital.kz",
+   "published": "2013",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kapital.kz/gosudarstvo/21596/nazarbaev-ocenil-rabotu-marchenko.html",
+   "locator": "биографическая справка",
+   "depends_on": []
+  },
+  {
+   "id": "MARCHFKZ",
+   "title": "Finance.kz: «Марченко Григорий Александрович» (биография)",
+   "publisher": "Finance.kz",
+   "published": "2013",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://finance.kz/persons/marchenko_grigoriy_aleksandrovich-436",
+   "locator": "биография",
+   "depends_on": []
+  },
+  {
+   "id": "MARCHZAK",
+   "title": "Zakon.kz: «Григорий Марченко освобождён от должности Председателя Национального Банка РК» (биография)",
+   "publisher": "Zakon.kz",
+   "published": "2013-10-01",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.zakon.kz/politika/4579101-grigorijj-marchenko-osvobozhden-ot.html",
+   "locator": "биография: советник президента, совет директоров «Казахинстраха»",
+   "depends_on": []
+  },
+  {
+   "id": "MARCHWIKI",
+   "title": "Wikipedia: Grigori Marchenko",
+   "publisher": "Wikipedia",
+   "published": "2026",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://en.wikipedia.org/wiki/Grigori_Marchenko",
+   "locator": "карточка должностей с датами",
+   "depends_on": []
+  },
+  {
+   "id": "KASEW040921",
+   "title": "KASE / ИРБИС: «Неделя биржевого фондового рынка Казахстана», 15–21 сентября 2004 года",
+   "publisher": "KASE",
+   "published": "2004-09-21",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/uploads/NBFR_09150921_604b0a179b.pdf",
+   "locator": "раздел о рынке акций (HSBK), таблица торгов акциями",
+   "depends_on": []
+  },
+  {
+   "id": "KASEW040928",
+   "title": "KASE / ИРБИС: «Неделя биржевого фондового рынка Казахстана», 22–28 сентября 2004 года",
+   "publisher": "KASE",
+   "published": "2004-09-28",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/uploads/NBFR_09220928_610ee484ac.pdf",
+   "locator": "таблица торгов акциями (HSBK)",
+   "depends_on": []
+  },
+  {
+   "id": "KASEW040706",
+   "title": "KASE / ИРБИС: «Неделя биржевого фондового рынка Казахстана», 30 июня – 6 июля 2004 года",
+   "publisher": "KASE",
+   "published": "2004-07-06",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/uploads/NBFR_06300706_db4858ab68.pdf",
+   "locator": "таблица торгов акциями (HSBK); облигации HSBKb4",
+   "depends_on": []
+  },
+  {
+   "id": "IAS27NZ",
+   "title": "NZ IAS 27 — новозеландский эквивалент IAS 27 «Консолидированная и отдельная финансовая отчётность» (ред. 2003), п. 12–13",
+   "publisher": "External Reporting Board (NZ)",
+   "published": "2005",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.xrb.govt.nz/dmsdocument/815/",
+   "locator": "п. 13 (презумпция контроля); текст совпадает с IAS 27 (2003), но это национальный эквивалент, не оригинал IASB",
+   "depends_on": []
+  },
+  {
+   "id": "BMB06",
+   "title": "BMB Munai Inc., Form 10-KSB за год, закончившийся 31.03.2006 (раздел о связанных сторонах)",
+   "publisher": "SEC EDGAR",
+   "published": "2006",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000924805/000103883806000540/k033106.htm",
+   "locator": "примечание 18 (выдержка поисковика): изложение нормы казахстанского права о покупке акций банка на заёмные средства",
+   "depends_on": []
+  },
+  {
+   "id": "WL3912",
+   "title": "US Embassy Almaty, cable 05ALMATY3912, 31.10.2005, CONFIDENTIAL",
+   "publisher": "WikiLeaks (PlusD)",
+   "published": "2005-10-31",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY3912_a.html",
+   "locator": "выдержка поисковика",
+   "depends_on": []
+  },
+  {
+   "id": "WL215",
+   "title": "US Embassy Almaty, cable 05ALMATY215 «Independent media outlets coveted by Nazarbayev family empire», 21.01.2005, SBU",
+   "publisher": "WikiLeaks (PlusD)",
+   "published": "2005-01-21",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY215_a.html",
+   "locator": "выдержка поисковика",
+   "depends_on": []
+  },
+  {
+   "id": "KMGEP12",
+   "title": "KazMunaiGas Exploration Production, Annual Report 2012 (сообщение на LSE), примечание о связанных сторонах",
+   "publisher": "LSE RNS",
+   "published": "2013-04-30",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.rns-pdf.londonstockexchange.com/rns/6650D_1-2013-4-30.pdf",
+   "locator": "таблица связанных сторон: депозиты и средние ставки по банкам",
+   "depends_on": []
+  },
+  {
+   "id": "KASEW04JA",
+   "title": "KASE / ИРБИС: «Неделя биржевого фондового рынка Казахстана», выпуски 07.07–14.09.2004 (10 выпусков)",
+   "publisher": "KASE",
+   "published": "2004-09-14",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/uploads/NBFR_07070713_f4875376f8.pdf",
+   "locator": "таблицы торгов акциями (HSBK, HSBKp) в выпусках NBFR_07070713, 07140720, 07210727, 07280803, 08040810, 08110817, 08180824, 08250831, 09010907, 09080914 (каталог kase.kz/uploads)",
+   "depends_on": []
+  },
+  {
+   "id": "KASER4",
+   "title": "KASE, Приложение R4 к Правилам биржевой торговли: регламент расчётов (редакция с изменениями от 29.12.2004)",
+   "publisher": "KASE",
+   "published": "2004-12-29",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/normative_base/reglment.pdf",
+   "locator": "определения схем Т+0 и Т+N (выдержка поисковика)",
+   "depends_on": []
+  },
+  {
+   "id": "KASETM",
+   "title": "KASE, перечень режимов торгов и кодов расчётов (поздняя редакция)",
+   "publisher": "KASE",
+   "published": "2010",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/normative_base/trading_modes_list.pdf",
+   "locator": "строка «Прямые сделки — Т0» (выдержка поисковика)",
+   "depends_on": []
+  },
+  {
+   "id": "KASE060314",
+   "title": "KASE, 14.03.2006: Halyk savings bank provided KASE with extract from shareholders register as of January 1, 2006",
+   "publisher": "KASE",
+   "published": "2006-03-14",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/information/news/show/189509/",
+   "locator": "число размещённых и выкупленных акций на 01.01.2006",
+   "depends_on": []
+  },
+  {
+   "id": "KASEHSBKEN",
+   "title": "KASE, страница инструмента HSBK (сведения о сплитах)",
+   "publisher": "KASE",
+   "published": "2026",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/en/shares/show/HSBK/",
+   "locator": "раздел «Details of the splits carried out»",
+   "depends_on": []
+  },
+  {
+   "id": "KULWIKI",
+   "title": "Википедия: «Кулибаев, Тимур Аскарович» (раздел «Карьера», «Сведения о доходах»)",
+   "publisher": "Wikipedia",
+   "published": "2026",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://ru.wikipedia.org/wiki/Кулибаев,_Тимур_Аскарович",
+   "locator": "биография; утверждения без ссылок помечены отдельно",
+   "depends_on": []
+  },
+  {
+   "id": "KULTENGRI",
+   "title": "Tengrinews: «Кулибаев Тимур — предприниматель: биография»",
+   "publisher": "Tengrinews",
+   "published": "2026",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://tengrinews.kz/tag/кулибаев-тимур/",
+   "locator": "биографическая справка",
+   "depends_on": []
+  },
+  {
+   "id": "LENTAKUL",
+   "title": "Лентапедия: «Кулибаев, Тимур» (на Викитеке)",
+   "publisher": "Lenta.ru / Wikisource",
+   "published": "2018",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://ru.wikisource.org/wiki/Лентапедия/Кулибаев,_Тимур",
+   "locator": "абзац о продаже АТФБанка и покупке акций Народного банка",
+   "depends_on": []
+  },
+  {
+   "id": "ATFACAD",
+   "title": "Статья «АТФБанк» (копия Википедии на dic.academic.ru)",
+   "publisher": "Academic",
+   "published": "2010",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://dic.academic.ru/dic.nsf/ruwiki/1276064",
+   "locator": "раздел «История»",
+   "depends_on": []
+  },
+  {
+   "id": "BAIDTG",
+   "title": "Telegram-канал «Байдильдинов. Нефть», запись 1177",
+   "publisher": "Telegram",
+   "published": "2024",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://t.me/s/baidildinovoil/1177",
+   "locator": "упоминание финансового директора АО «Алтын-Алма»",
+   "depends_on": []
+  },
+  {
+   "id": "ALMS24",
+   "title": "Инвестиционный меморандум АО «АК Алтыналмас» (облигации), 2024",
+   "publisher": "Алтыналмас / KASE",
+   "published": "2024",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ALMS/almsf7b1_2024.pdf",
+   "locator": "раздел об истории компании (выдержка поисковика)",
+   "depends_on": []
+  },
+  {
+   "id": "ALMSAR17",
+   "title": "Годовой отчёт АО «АК Алтыналмас» за 2017 год",
+   "publisher": "Алтыналмас / KASE",
+   "published": "2018",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ALMS/almsp_2017_rus.pdf",
+   "locator": "раздел «История»",
+   "depends_on": []
+  },
+  {
+   "id": "P961241",
+   "title": "Постановление Правительства РК от 1996 г. № 1241 «О приватизации акционерного общества „Акбакайский горно-обогатительный комбинат“» (утратило силу 09.10.1997, № 1429)",
+   "publisher": "Әділет",
+   "published": "1996",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://adilet.zan.kz/rus/docs/P960001241_",
+   "locator": "п. 1",
+   "depends_on": []
+  },
+  {
+   "id": "FORBESALM",
+   "title": "Forbes Kazakhstan: АО «Алтыналмас» в рейтинге 50 крупнейших частных компаний (декабрь 2018)",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2018-12",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://forbes.kz/ranking/object/962",
+   "locator": "карточка компании",
+   "depends_on": []
+  },
+  {
+   "id": "FORBESGOLD",
+   "title": "Forbes Kazakhstan: «Золотая лихорадка»",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2024",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://forbes.kz/articles/zolotaya_lihoradka_1",
+   "locator": "раздел о Бакырчике и «Алтыналмасе»",
+   "depends_on": []
+  },
+  {
+   "id": "HSBK09M",
+   "title": "Инвестиционный меморандум АО «Народный Банк Казахстана», 2009 (перечень аффилиированных организаций)",
+   "publisher": "Народный банк / KASE",
+   "published": "2009",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf7e4_2009.pdf",
+   "locator": "разд. II, п. 6, с. 17–18",
+   "depends_on": []
+  },
+  {
+   "id": "CHEUG",
+   "title": "Companies House: EU GUARDLINE LLP (OC308407) и назначения SPARTI INVESTMENTS B.V.",
+   "publisher": "Companies House (UK)",
+   "published": "2026",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/OC308407",
+   "locator": "карточка компании; страница назначений участника Sparti Investments B.V.",
+   "depends_on": []
+  },
+  {
+   "id": "FORBESPRES",
+   "title": "Пересказ досье Forbes Kazakhstan о Т. Кулибаеве в региональной прессе («Топ-50 богатейших людей Казахстана», «Ак Жайык»)",
+   "publisher": "Ак Жайык",
+   "published": "2012",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://azh.kz/ru/news/view/10100",
+   "locator": "абзац о ТОО «Кипрос» и его дочерних компаниях",
+   "depends_on": []
+  },
+  {
+   "id": "WB97MP",
+   "title": "Lieberman I., Nestor S., Desai R. (eds.). Between State and Market: Mass Privatization in Transition Economies. Глава «Kazakhstan» (K. Lorch, E. Karlova), с. 201–208",
+   "publisher": "World Bank / OECD",
+   "published": "1997-09",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://documents1.worldbank.org/curated/en/661531468753344945/pdf/multi0page.pdf",
+   "locator": "с. 203–208 сверены визуально по страницам PDF (19.12.2026); с. 201–202 — через пересказ",
+   "depends_on": []
+  },
+  {
+   "id": "WBSAL95",
+   "title": "World Bank. Report No. P-6554-KZ: Structural Adjustment Loan US$180 million to the Republic of Kazakhstan",
+   "publisher": "World Bank",
+   "published": "1995-05-09",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://documents1.worldbank.org/curated/en/586171468089688380/pdf/multi0page.pdf",
+   "locator": "раздел о Национальной программе приватизации",
+   "depends_on": []
+  },
+  {
+   "id": "WBSALICR",
+   "title": "World Bank. Kazakhstan — Structural Adjustment Project: implementation completion report",
+   "publisher": "World Bank",
+   "published": "1997",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://documents1.worldbank.org/curated/en/294841568012831140/pdf/Kazakhstan-Structural-Adjustment-Project.pdf",
+   "locator": "раздел о приватизации",
+   "depends_on": []
+  },
+  {
+   "id": "P931290",
+   "title": "Постановление Президента РК от 23.06.1993 № 1290 «О мерах по организации инвестиционных приватизационных фондов»",
+   "publisher": "zakon.uchet.kz (ИПС)",
+   "published": "1993-06-23",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://zakon.uchet.kz/rus/history/K930001290_/23.02.1994",
+   "locator": "Положение об ИПФ",
+   "depends_on": []
+  },
+  {
+   "id": "Z970082",
+   "title": "Закон РК от 06.03.1997 № 82-1 «Об инвестиционных фондах в Республике Казахстан» (утратил силу)",
+   "publisher": "Әділет",
+   "published": "1997-03-06",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://adilet.zan.kz/rus/docs/Z970000082_",
+   "locator": "ст. 8",
+   "depends_on": []
+  },
+  {
+   "id": "TOUIF",
+   "title": "Учебник «Теория и практика портфельного инвестирования в Республике Казахстан», раздел 5.4",
+   "publisher": "Торайгыров университет",
+   "published": "2010",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://textbook.tou.edu.kz/books/145/1.22.html",
+   "locator": "раздел 5.4",
+   "depends_on": []
+  },
+  {
+   "id": "KOMM94",
+   "title": "Коммерсантъ: «Приватизация по-казахски»",
+   "publisher": "Коммерсантъ",
+   "published": "1994-07-21",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.kommersant.ru/doc/84379",
+   "locator": "заметка",
+   "depends_on": []
+  },
+  {
+   "id": "RGVALUES",
+   "title": "«Values, Relations and Changing Bodies: Industrial Privatisation in Kazakhstan» (академическая статья)",
+   "publisher": "ResearchGate",
+   "published": "2003",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.researchgate.net/publication/27224499_Values_Relations_and_Changing_Bodies_Industrial_Privatisation_in_Kazakhstan",
+   "locator": "раздел о второй стадии",
+   "depends_on": []
+  },
+  {
+   "id": "CZHR25",
+   "title": "Центр журналистских расследований: «ПИКовая нагрузка» (для канала Politprosvet.kz)",
+   "publisher": "ЦЖР",
+   "published": "2025-11-07",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.czhr.info/post/%D0%BF%D0%B8%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F-%D0%BD%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0",
+   "locator": "вся статья; данные о 2006 годе — по базе «Параграф»",
+   "depends_on": []
+  },
+  {
+   "id": "CRONOS24",
+   "title": "Cronos.asia: «Как проходила приватизация госсобственности в 90-е годы в Казахстане — эксперты»",
+   "publisher": "Cronos.asia",
+   "published": "2025",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://cronos.asia/ekonomika/kak-prohodila-privatizaciya-v-90-gody-v-kazahstane-experty",
+   "locator": "абзац о купонных аукционах",
+   "depends_on": []
+  },
+  {
+   "id": "DIAP16",
+   "title": "Диапазон: «Кандидата в депутаты сняли из-за ПИКов» (с цитатой официального ответа о фондах)",
+   "publisher": "Диапазон (Актобе)",
+   "published": "2016",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://diapazon.kz/news/62937-kandidata-v-deputaty-snyali-iz-za-pikov",
+   "locator": "цитата ответа госоргана; номера фондов в комментариях читателей — не проверены",
+   "depends_on": []
+  },
+  {
+   "id": "ABILFB21",
+   "title": "Forbes Kazakhstan / Business FM: интервью Б. Абилова о фонде «Бутя Капитал»",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2021",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://forbes.kz/articles/bulat_abilov_ya_edinstvennyiy_kto_vyiplatil_svoim_vkladchikam_dengi",
+   "locator": "ответы в интервью — заявление заинтересованного лица",
+   "depends_on": []
+  },
+  {
+   "id": "DDP03",
+   "title": "Газета ДДП, 2003, № 17 (пересказ статьи «Каравана» 2002 года о фонде «Бутя-капитал»)",
+   "publisher": "ДДП (архив narod.ru)",
+   "published": "2003",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://ddp-main.narod.ru/2003/nomer_17/e_moe.htm",
+   "locator": "статья",
+   "depends_on": []
+  },
+  {
+   "id": "U931257",
+   "title": "Указ Президента РК от 21.06.1993 № 1257 «Об образовании Национальной акционерной компании „КРАМДС“» (утратил силу 15.03.1995, № 2096)",
+   "publisher": "PRG.kz",
+   "published": "1993-06-21",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://prg.kz/document/?doc_id=1002117",
+   "locator": "п. 1",
+   "depends_on": []
+  },
+  {
+   "id": "P940175",
+   "title": "Постановление Кабинета Министров РК «О холдинговых компаниях в составе национальной акционерной компании „КРАМДС“» (1994)",
+   "publisher": "Әділет",
+   "published": "1994",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://adilet.zan.kz/rus/docs/P940000175_",
+   "locator": "приложение — перечень холдингов",
+   "depends_on": []
+  },
+  {
+   "id": "CARAV93",
+   "title": "Караван: «Вспомнить то, что нельзя забыть. 1993»",
+   "publisher": "Караван",
+   "published": "2020",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.caravan.kz/news/vspomnit-to-chto-nelzya-zabyt-1993-730313/",
+   "locator": "разделы о КРАМДС и купонной приватизации",
+   "depends_on": []
+  },
+  {
+   "id": "NEWEUR7",
+   "title": "Книга о госгарантиях по иностранным кредитам 1990-х, глава 7 (публикация на neweurasia.info)",
+   "publisher": "neweurasia.info",
+   "published": "2000",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.neweurasia.info/archive/credit/07.html",
+   "locator": "цитата постановления № 308 от 13.03.1996",
+   "depends_on": []
+  },
+  {
+   "id": "TENGBAT",
+   "title": "Tengrinews: справка «Раимбек Баталов»",
+   "publisher": "Tengrinews",
+   "published": "2026",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://tengrinews.kz/tag/раимбек_баталов/",
+   "locator": "биография",
+   "depends_on": []
+  },
+  {
+   "id": "FBINV17",
+   "title": "Forbes Kazakhstan: «Рейтинг инвестиционных компаний Казахстана — 2017»",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2017",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://forbes.kz/articles/reyting_investitsionnyih_kompaniy_kazahstana",
+   "locator": "раздел «АО ИД „Астана-Инвест“»",
+   "depends_on": []
+  },
+  {
+   "id": "PROGVEK",
+   "title": "Архив газеты одного из ИПФ 1994–1996 годов (рубрики «Финансовый отчёт за 9 месяцев 1994 г.», «Чем же мы владеем?»)",
+   "publisher": "progvek.com (сайт ныне перенаправляет на посторонний домен; не открывался)",
+   "published": "1995",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "http://progvek.com/we/article/zametki.htm",
+   "locator": "только выдержка поисковика; страницу не открывать",
+   "depends_on": []
+  },
+  {
+   "id": "NOMAD02",
+   "title": "«Тайна аблязовских миллионов (часть 2)», колонка «Доживем до понедельника»",
+   "publisher": "nomad.su",
+   "published": "2002-12-06",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://nomadkz.su/?a=13-200212060017",
+   "locator": "опирается на анонимную книгу; враждебный источник",
+   "depends_on": []
+  },
+  {
+   "id": "FB13TOP",
+   "title": "Forbes Kazakhstan: «50 самых богатых людей Казахстана» (2013)",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2013",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://forbes.kz/articles/50_samyih_bogatyih_lyudey_kazahstana",
+   "locator": "карточки № 6 и соседние",
+   "depends_on": []
+  },
+  {
+   "id": "WBCAE",
+   "title": "World Bank. Report No. 21862: Republic of Kazakhstan — Country Assistance Evaluation",
+   "publisher": "World Bank OED",
+   "published": "2000",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://ieg.worldbankgroup.org/sites/default/files/Data/reports/kazak_cae.pdf",
+   "locator": "п. 3.7–3.10",
+   "depends_on": []
+  },
+  {
+   "id": "WBPAR",
+   "title": "World Bank. Report No. 20522: Performance Audit Report — Structural Adjustment Loan 3900-KZ",
+   "publisher": "World Bank OED",
+   "published": "2000",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://documents1.worldbank.org/curated/en/928811511188993330/pdf/multi-page.pdf",
+   "locator": "раздел о массовой приватизации",
+   "depends_on": []
+  },
+  {
+   "id": "DFOALMS",
+   "title": "Система раскрытия информации финансового регулятора (ОПИ): аффилиированные лица АО «АК Алтыналмас» (БИН 950640000810)",
+   "publisher": "АРРФР / opi.dfo.kz",
+   "published": "2026",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://opi.dfo.kz/p/ru/DfoObjects/objects/teaser-view/25938?RevisionId=0&ReportNodeId=14&PluginId=9b9be0e602084339b22ed1007a3c219b&ReportId=8782",
+   "locator": "перечень аффилиированных лиц с датами (выдержка поисковика)",
+   "depends_on": []
+  },
+  {
+   "id": "NOMAD20",
+   "title": "«Страсти по золоту»",
+   "publisher": "nomad.su",
+   "published": "2020-04-20",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://nomad.su/?a=3-202004200035",
+   "locator": "хронология владения «Алтыналмасом»",
+   "depends_on": []
+  },
+  {
+   "id": "KURSIV24",
+   "title": "Kursiv: «Под какие проценты привлекает деньги Алтыналмас»",
+   "publisher": "Kursiv",
+   "published": "2024-12-26",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kz.kursiv.media/2024-12-26/zhnb-altynalmasbondsplans/",
+   "locator": "абзацы о владельцах",
+   "depends_on": []
+  },
+  {
+   "id": "KASEATF00",
+   "title": "KASE / IRBIS: «AMB CJSC (Kazakhstan): brief outline» (допуск облигаций в категорию «А»)",
+   "publisher": "KASE",
+   "published": "2000-09-27",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/news/show/126058/",
+   "locator": "разделы «Capital and shareholders», финансовые показатели",
+   "depends_on": []
+  },
+  {
+   "id": "ATFFS03",
+   "title": "АО «АТФБанк»: пояснительная записка к консолидированной отчётности за 2003 год",
+   "publisher": "АТФБанк / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/ATFB/atfbf5_2003.pdf",
+   "locator": "примечание 1",
+   "depends_on": []
+  },
+  {
+   "id": "ATFIM07",
+   "title": "АО «АТФБанк»: инвестиционный меморандум 2007 года, раздел «Краткая история»",
+   "publisher": "АТФБанк / KASE",
+   "published": "2007",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ATFB/atfbf7b6_2007.pdf",
+   "locator": "раздел 2",
+   "depends_on": []
+  },
+  {
+   "id": "CAMEDIA13",
+   "title": "CentralAsia.media: «Кому принадлежит „Казахмыс“, добывающий золото на месторождении Бозымчак в Кыргызстане?»",
+   "publisher": "CentralAsia.media",
+   "published": "2014",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://centralasia.media/news:1066935",
+   "locator": "абзац о покупке Казпромбанка в 2001 году",
+   "depends_on": []
+  },
+  {
+   "id": "BBGUTEM",
+   "title": "Bloomberg (перепечатка): «Kazakh billionaire says he’s got nothing to hide»",
+   "publisher": "Bloomberg / Ак Жайык",
+   "published": "2013",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://azh.kz/en/news/view/2591",
+   "locator": "интервью Б. Утемуратова",
+   "depends_on": []
+  },
+  {
+   "id": "EXCLAT08",
+   "title": "Exclusive.kz, рубрика «Антресоли»: «Focusing on»",
+   "publisher": "Exclusive.kz",
+   "published": "2008-10-07",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://exclusive.kz/expertiza-antresoli-11302/",
+   "locator": "абзацы об АТФ; ссылки на «экспертов» и ca-oasis.info",
+   "depends_on": []
+  },
+  {
+   "id": "ALMXFS04B",
+   "title": "Almex LLP: Consolidated Financial Statements 2004 — таблица ассоциированных компаний и строки баланса 2002 года",
+   "publisher": "Almex / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ALMX/almxf6_2004e.pdf",
+   "locator": "[ТОЛЬКО ПОИСКОВЫЙ ИНДЕКС: оригинал на KASE не скачивается, визуальной сверки нет] прим. 11 (ассоциированные компании, графа 2002), баланс",
+   "depends_on": []
+  },
+  {
+   "id": "KASEHSBK03",
+   "title": "KASE: «ОАО „Народный Банк Казахстана“ намерено продолжать увеличение собственного и уставного капиталов»",
+   "publisher": "KASE",
+   "published": "2003-04",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/ru/news/show/109173/",
+   "locator": "пресс-релиз банка: собственный капитал на 01.04.2003 и 01.04.2002 (казахстанские стандарты)",
+   "depends_on": []
+  },
+  {
+   "id": "ALMXP06R",
+   "title": "Проспект первого выпуска облигаций АО «Холдинговая группа «АЛМЭКС» (2006), раздел «Сведения о реорганизации»",
+   "publisher": "Алмэкс / KASE",
+   "published": "2006",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ALMX/almxf9b1_2006.pdf",
+   "locator": "[ТОЛЬКО ПОИСКОВЫЙ ИНДЕКС: оригинал на KASE не скачивается, визуальной сверки нет] раздел 3 и сведения о реорганизации",
+   "depends_on": []
+  },
+  {
+   "id": "ALVZ06",
+   "title": "АО «Алматинский ликеро-водочный завод»: инвестиционный меморандум 2006 года",
+   "publisher": "АЛВЗ / KASE",
+   "published": "2006",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/ALVZ/alvzf7_2006.pdf",
+   "locator": "раздел об истории выпусков акций",
+   "depends_on": []
+  },
+  {
+   "id": "HAL02P9",
+   "title": "Тот же документ, что HAL02P (проспект на 01.01.2002): биографии членов совета директоров и правления — повторное чтение, не независимый источник",
+   "publisher": "Народный банк / KASE",
+   "published": "2002-01-01",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf",
+   "locator": "раздел о членах органов управления",
+   "depends_on": []
+  },
+  {
+   "id": "KZIS03PF",
+   "title": "Проспект эмиссии акций ЗАО «Казахинстрах» (май 2003), финансовые разделы",
+   "publisher": "Казахинстрах / KASE",
+   "published": "2003-05",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZIS/kzisf9_2004.pdf",
+   "locator": "разд. 1 п. 3–4, разд. 3 п. 22–27, разд. 4 п. 43–46, разд. 5 п. 49",
+   "depends_on": []
+  },
+  {
+   "id": "KZISP20",
+   "title": "АО «Казахинстрах»: проспект 2020 года, история",
+   "publisher": "Казахинстрах / KASE",
+   "published": "2020",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/KZIS/kzisp_2020_rus.pdf",
+   "locator": "раздел об истории",
+   "depends_on": []
+  },
+  {
+   "id": "HSBK04MD",
+   "title": "Инвестиционный меморандум АО «Народный Банк Казахстана» на 01.04.2004 — сведения о крупных акционерах",
+   "publisher": "Народный банк / KASE",
+   "published": "2004-04-01",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf7b4_2004.pdf",
+   "locator": "раздел о крупных акционерах (выдержка, полный текст обрезан)",
+   "depends_on": []
+  },
+  {
+   "id": "KAPKUL",
+   "title": "Kapital.kz: досье «Кулибаев Тимур Аскарович»",
+   "publisher": "Kapital.kz",
+   "published": "2020",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kapital.kz/dossier/kulibaev-timur",
+   "locator": "биография",
+   "depends_on": []
+  },
+  {
+   "id": "WIKIKULM",
+   "title": "Википедия: «Кулибаев, Тимур Аскарович», раздел «Карьера» (месяцы назначений)",
+   "publisher": "Wikipedia",
+   "published": "2024",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://ru.m.wikipedia.org/wiki/Кулибаев,_Тимур_Аскарович",
+   "locator": "раздел «Карьера»",
+   "depends_on": []
+  },
+  {
+   "id": "HSBK04M7",
+   "title": "Инвестиционный меморандум АО «Народный Банк Казахстана» на 01.07.2004 — сведения о крупных акционерах",
+   "publisher": "Народный банк / KASE",
+   "published": "2004-07-01",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf7b5_2004.pdf",
+   "locator": "раздел о крупных акционерах; фраза о годе создания и капитале — только в выдержке поисковика",
+   "depends_on": []
+  },
+  {
+   "id": "DFOAI",
+   "title": "Электронный сервис финансового регулятора (ОПИ): ТОО «Корпорация „Азия-Инвест“», БИН 991040000422, рег. № 89-1904-09-ТОО",
+   "publisher": "АРРФР / opi.dfo.kz",
+   "published": "2026",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://opi.dfo.kz/ru/archive/WebMsfoReport/not-submitted?p=723",
+   "locator": "строка реестра; первичная регистрация в таблице — 02.09.2013 (перерегистрация), Актюбинская область",
+   "depends_on": []
+  },
+  {
+   "id": "GEOKZ07",
+   "title": "Реестр контрактов на недропользование (выдержка), 2007",
+   "publisher": "geoportal-kz.org",
+   "published": "2007",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://geoportal-kz.org/wp-content/uploads/tpi.pdf",
+   "locator": "строки 304–306: никель-кобальтовые месторождения",
+   "depends_on": []
+  },
+  {
+   "id": "BAIG12",
+   "title": "Baigabylova N. Internationalization of production in Kazakhstan and its economic implications: the role of foreign investment and transnational corporations. Licentiate thesis",
+   "publisher": "Lund University, Department of Economic History",
+   "published": "2012",
+   "doc_class": "аналитический пересказ",
+   "read_as": "автоматическая выписка",
+   "url": "https://scispace.com/pdf/internationalization-of-production-in-kazakhstan-and-its-199ve93fi0.pdf",
+   "locator": "с. 29, 32 (табл. 3:2), 41–48; номера страниц по колонтитулам, ±1",
+   "depends_on": []
+  },
+  {
+   "id": "KARAG95",
+   "title": "Карагусов Ф. С. «Содержание права доверительного управления имуществом» (статья)",
+   "publisher": "Zakon.kz",
+   "published": "2010",
+   "doc_class": "аналитический пересказ",
+   "read_as": "выдержка в поиске",
+   "url": "https://online.zakon.kz/Document/?doc_id=30061094",
+   "locator": "абзац об Указе «О приватизации» от 23.12.1995",
+   "depends_on": []
+  },
+  {
+   "id": "ZGRESON",
+   "title": "Handelsregister des Kantons Zug: Reson Holding AG (in Liquidation), CHE-100.849.705 — выписка с погашёнными записями",
+   "publisher": "Handelsregisteramt des Kantons Zug",
+   "published": "2026",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://zg.chregister.ch/cr-portal/auszug/auszug.xhtml?loeschung=20061207&uid=CHE-100.849.705",
+   "locator": "выписка, просмотрена 19.12.2026 в облачном браузере",
+   "depends_on": []
+  },
+  {
+   "id": "WL08A618",
+   "title": "US Embassy Astana, cable 08ASTANA618 «Kazakhstan economic and energy update, February 23 – March 7, 2008», UNCLASSIFIED (WikiLeaks)",
+   "publisher": "WikiLeaks",
+   "published": "2008-03",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://wikileaks.org/plusd/cables/08ASTANA618_a.html",
+   "locator": "абзац о Troika Dialog и Almex Asset Management; по оговорке депеши — пересказ местной прессы",
+   "depends_on": []
+  },
+  {
+   "id": "WL09A662",
+   "title": "US Embassy Astana, cable 09ASTANA662 «Kazakhstan: future of largest banks remains unclear», SBU (WikiLeaks, зеркало wikileakskz)",
+   "publisher": "WikiLeaks",
+   "published": "2009-04",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://wikileakskz.wordpress.com/category/unclassifiedfor-official-use-only/page/9/",
+   "locator": "абзац о Народном банке и примечание посольства",
+   "depends_on": []
+  },
+  {
+   "id": "WL07A125",
+   "title": "US Embassy Astana, cable 07ASTANA125 «Kazakhstan: new cabinet to maintain policy course», CONFIDENTIAL (WikiLeaks, зеркало wikileakskz)",
+   "publisher": "WikiLeaks",
+   "published": "2007-01-16",
+   "doc_class": "первичный документ",
+   "read_as": "выдержка в поиске",
+   "url": "https://wikileakskz.wordpress.com/category/confidential/page/9/",
+   "locator": "аннотация: оценка посольства о соперничестве элитных групп",
+   "depends_on": []
+  },
+  {
+   "id": "IDB26",
+   "title": "«Inside Deutsche Bank» — публикации консорциума журналистов по утечке 15 млн внутренних файлов банка (The Black Sea, Follow the Money и др.)",
+   "publisher": "The Black Sea / FTM",
+   "published": "2026-11-17",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://theblacksea.eu/investigations/idb/inside-deutsche-bank/",
+   "locator": "раздел «Room to Manoeuvre»; позиция юристов Т. Кулибаева приведена там же",
+   "depends_on": []
+  },
+  {
+   "id": "ZGNAKOSTA",
+   "title": "Handelsregister des Kantons Zug: Nakosta AG (in Liquidation), CHE-107.518.161, прежнее название — Nakosta K. & K. Enterprise AG",
+   "publisher": "Handelsregisteramt des Kantons Zug",
+   "published": "2026",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://zg.chregister.ch/cr-portal/auszug/auszug.xhtml?loeschung=20101123&uid=CHE-107.518.161",
+   "locator": "выписка, просмотрена 19.12.2026 в облачном браузере",
+   "depends_on": []
+  },
+  {
+   "id": "ZEFIXCAM",
+   "title": "Zefix (центральный индекс фирм Швейцарии): поиск «CAM Finance» с удалёнными фирмами",
+   "publisher": "Federal Office of Justice / Zefix",
+   "published": "2026",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.zefix.ch/en/search/entity/list?deletedFirms=true&formerNames=true&mainSearch=CAM%20Finance",
+   "locator": "строки результатов; карточка без UID не открывается",
+   "depends_on": []
+  }
+ ],
+ "upstream": {
+  "PECK98": "A. Peck, исследование 1998 года",
+  "USAID97": "USAID, справки о ценных бумагах",
+  "DOE99": "Министерство энергетики США, 1999",
+  "KALY98": "Ю. Калюжнова, 1998",
+  "MFDB": "данные ведомств Казахстана",
+  "SHNISS": "материалы самой компании",
+  "DNED": "«Деловая неделя» и «Панорама»",
+  "ABL": "показания М. Аблязова",
+  "TWGPR": "пресс-релиз Trans World Group",
+  "DID99": "Didenko, 1999",
+  "HALISS": "материалы Halyk Bank",
+  "KKBISS": "материалы Казкоммерцбанка",
+  "BCCISS": "материалы Банка ЦентрКредит",
+  "BTAISS": "материалы ТуранАлема",
+  "EIU": "Economist Intelligence Unit",
+  "PRESSREP": "сообщения прессы без названия",
+  "WIKI": "Википедия",
+  "NBKCH": "председатель Нацбанка Г. Марченко",
+  "MOFPR": "пресс-релиз Минфина",
+  "HALDOC": "документы акционеров Народного банка",
+  "ENRCISS": "материалы ENRC и ERG",
+  "QAZPUP": "qazpolit.net, первоисточник не указан",
+  "CONTUP": "журнал «Континент», статья Д. Ашимбаева, дата не установлена"
+ },
+ "links": [
+  {
+   "source": "USGS97",
+   "depends_on": "PECK98",
+   "basis": "отчёт прямо ссылается на A. Peck, 1998"
+  },
+  {
+   "source": "USGS97",
+   "depends_on": "USAID97",
+   "basis": "справки USAID Securities Market Development Project"
+  },
+  {
+   "source": "USGS97",
+   "depends_on": "DOE99",
+   "basis": "Министерство энергетики США, 1999"
+  },
+  {
+   "source": "LUND",
+   "depends_on": "PECK04",
+   "basis": "большинство сделок взято из книги Peck"
+  },
+  {
+   "source": "LUND",
+   "depends_on": "KALY98",
+   "basis": "цены «Казхрома» и Павлодара по Ю. Калюжновой, 1998"
+  },
+  {
+   "source": "LUND",
+   "depends_on": "USGS97",
+   "basis": "ссылки на обзоры Levine — это ежегодники USGS"
+  },
+  {
+   "source": "LUND",
+   "depends_on": "MFDB",
+   "basis": "база Минфина Казахстана"
+  },
+  {
+   "source": "PECK04",
+   "depends_on": "PECK98",
+   "basis": "та же исследовательница, более поздняя книга"
+  },
+  {
+   "source": "SHN01",
+   "depends_on": "SHNISS",
+   "basis": "сведения дал сам эмитент"
+  },
+  {
+   "source": "PKZ04",
+   "depends_on": "SHNISS",
+   "basis": "та же компания и её владелец"
+  },
+  {
+   "source": "IMF98",
+   "depends_on": "MFDB",
+   "basis": "вероятно, данные ведомств Казахстана; подпись под таблицей не прочитана"
+  },
+  {
+   "source": "WB98",
+   "depends_on": "MFDB",
+   "basis": "вероятно, данные ведомств Казахстана; не проверено"
+  },
+  {
+   "source": "JAM98",
+   "depends_on": "DNED",
+   "basis": "казахстанские газеты"
+  },
+  {
+   "source": "ICSBTA",
+   "depends_on": "ABL",
+   "basis": "слова самого М. Аблязова"
+  },
+  {
+   "source": "USGS98",
+   "depends_on": "TWGPR",
+   "basis": "пресс-релиз TWG от 17.02.1999 и Rozhkova, Frolov 1999"
+  },
+  {
+   "source": "USGS98",
+   "depends_on": "PECK98",
+   "basis": "A. Peck, 1998"
+  },
+  {
+   "source": "NUK",
+   "depends_on": "DID99",
+   "basis": "Didenko, 1999"
+  },
+  {
+   "source": "HAL06",
+   "depends_on": "HALISS",
+   "basis": "материалы самого банка"
+  },
+  {
+   "source": "KKB01",
+   "depends_on": "KKBISS",
+   "basis": "материалы самого банка"
+  },
+  {
+   "source": "BCC00",
+   "depends_on": "BCCISS",
+   "basis": "материалы самого банка"
+  },
+  {
+   "source": "BTAK",
+   "depends_on": "BTAISS",
+   "basis": "материалы самого банка"
+  },
+  {
+   "source": "CCG99W",
+   "depends_on": "CCG99",
+   "basis": "та же книга, веб-версия главы"
+  },
+  {
+   "source": "JAM98T",
+   "depends_on": "EIU",
+   "basis": "EIU Country Profile"
+  },
+  {
+   "source": "PLD99",
+   "depends_on": "PRESSREP",
+   "basis": "ссылка на сообщения прессы"
+  },
+  {
+   "source": "WSEM",
+   "depends_on": "WIKI",
+   "basis": "энциклопедия, вторичный источник"
+  },
+  {
+   "source": "WATF",
+   "depends_on": "WIKI",
+   "basis": "энциклопедия, вторичный источник"
+  },
+  {
+   "source": "WEUB",
+   "depends_on": "WIKI",
+   "basis": "энциклопедия, вторичный источник"
+  },
+  {
+   "source": "WDAM",
+   "depends_on": "WIKI",
+   "basis": "энциклопедия, вторичный источник"
+  },
+  {
+   "source": "ICRR98",
+   "depends_on": "WB98",
+   "basis": "обзор отчёта № 18013"
+  },
+  {
+   "source": "MAR01",
+   "depends_on": "NBKCH",
+   "basis": "слова председателя Нацбанка"
+  },
+  {
+   "source": "KAB01",
+   "depends_on": "NBKCH",
+   "basis": "ссылка на данные Нацбанка"
+  },
+  {
+   "source": "MOF01",
+   "depends_on": "MOFPR",
+   "basis": "пресс-релиз Минфина; о 32% — ссылка на Нацбанк"
+  },
+  {
+   "source": "IRB01",
+   "depends_on": "HALDOC",
+   "basis": "документы, полученные биржей"
+  },
+  {
+   "source": "ENRCP",
+   "depends_on": "ENRCISS",
+   "basis": "материалы самой компании"
+  },
+  {
+   "source": "ERG16",
+   "depends_on": "ENRCISS",
+   "basis": "материалы самой компании"
+  },
+  {
+   "source": "WALL",
+   "depends_on": "WIKI",
+   "basis": "энциклопедия"
+  },
+  {
+   "source": "WTEM",
+   "depends_on": "WIKI",
+   "basis": "энциклопедия"
+  },
+  {
+   "source": "QAZP",
+   "depends_on": "QAZPUP",
+   "basis": "сайт, критикующий М. Аблязова; первоисточник не назван"
+  },
+  {
+   "source": "KAZB",
+   "depends_on": "WIKI",
+   "basis": "справочный сайт"
+  },
+  {
+   "source": "WHAL",
+   "depends_on": "WIKI",
+   "basis": "энциклопедия"
+  },
+  {
+   "source": "CONT",
+   "depends_on": "CONTUP",
+   "basis": "перепечатка журнальной статьи"
+  }
+ ]
+}

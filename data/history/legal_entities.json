@@ -1,0 +1,114 @@
+{
+ "entities": [
+  {
+   "id": "tykaz",
+   "name": "Tykaz Chrome Corporation Ltd",
+   "registered": "БВО",
+   "controlled_by": "Trans World Group: Лев Черной, братья Рубен",
+   "source": "BVI99"
+  },
+  {
+   "id": "kmrc",
+   "name": "Kazakhstan Mineral Resources Corporation",
+   "registered": "БВО",
+   "controlled_by": "группа Шодиева: П. Шодиев, А. Машкевич, А. Ибрагимов",
+   "source": "BVI99"
+  },
+  {
+   "id": "jcc",
+   "name": "Japan Chrome Corporation",
+   "registered": "БВО",
+   "controlled_by": "по 50% у Tykaz и KMRC",
+   "source": "BVI99"
+  },
+  {
+   "id": "ivedon",
+   "name": "Ivedon International",
+   "registered": "БВО по решению суда; Исландия по USGS",
+   "controlled_by": "по 50% у Tykaz и KMRC",
+   "source": "BVI99"
+  },
+  {
+   "id": "ww",
+   "name": "Whiteswan Worldwide",
+   "registered": "БВО",
+   "controlled_by": "по 50% у Tykaz и KMRC; акции держала Whiteswan Ltd.",
+   "source": "BVI99"
+  },
+  {
+   "id": "mil2000",
+   "name": "Millenium 2000 Investments Ltd",
+   "registered": "БВО",
+   "controlled_by": "не названо",
+   "source": "BVI99"
+  },
+  {
+   "id": "kazvit",
+   "name": "Kazvit Holdings Limited",
+   "registered": "Гибралтар",
+   "controlled_by": "связана с Казкоммерцбанком",
+   "source": "SHN01"
+  },
+  {
+   "id": "caih",
+   "name": "Central Asian Industrial Holdings N.V., прежде Central Asian Industrial Investments N.V.",
+   "registered": "Кюрасао, Нидерландские Антилы",
+   "controlled_by": "не названо",
+   "source": "SHN01"
+  },
+  {
+   "id": "caic",
+   "name": "Central Asian Investment Company",
+   "registered": "Астана",
+   "controlled_by": "не названо в документе банка; по научной статье до 2009 года 87% у Н. Субханбердина",
+   "source": "KKB01"
+  },
+  {
+   "id": "astbank",
+   "name": "Банк «Астана-Холдинг»",
+   "registered": "Казахстан",
+   "controlled_by": "не названо; влит в Казкоммерцбанк в 1994 году",
+   "source": "KKB01"
+  },
+  {
+   "id": "astgroup",
+   "name": "Группа «Астана-Холдинг»",
+   "registered": "Казахстан",
+   "controlled_by": "компании-участники консорциума 1998 года",
+   "source": "BTAK"
+  },
+  {
+   "id": "cap",
+   "name": "Central Asia Petroleum",
+   "registered": "Индонезия по USGS и посольству",
+   "controlled_by": "не названо",
+   "source": "USGS97"
+  },
+  {
+   "id": "eubank",
+   "name": "Евразийский банк",
+   "registered": "Казахстан",
+   "controlled_by": "учредители по энциклопедии: Машкевич, Ибрагимов, Шодиев",
+   "source": "WEUB"
+  },
+  {
+   "id": "almex",
+   "name": "Холдинговая группа «Алмекс»",
+   "registered": "Казахстан",
+   "controlled_by": "в прочитанной части проспекта не названо",
+   "source": "HAL06"
+  }
+ ],
+ "not_merged": [
+  {
+   "a": "caih",
+   "b": "caic",
+   "why": "похожие названия, разные лица"
+  },
+  {
+   "a": "astbank",
+   "b": "astgroup",
+   "why": "похожие названия, разные лица"
+  }
+ ]
+}

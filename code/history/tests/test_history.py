@@ -1,0 +1,300 @@
+import json, pathlib, re, sys, datetime
+import pytest
+R = pathlib.Path(__file__).resolve().parents[3]
+for k in ("build", "report", "data", "finance"): sys.modules.pop(k, None)
+sys.path.insert(0, str(R/"code/history"))
+import build, report, finance as FN
+from data import *
+L = lambda n: json.loads((R/f"data/history/{n}.json").read_text(encoding="utf-8"))
+YR = build.YR
+def test_tables_match_code(tmp_path, monkeypatch):
+    monkeypatch.setattr(build, "D", tmp_path); build.main(); q = sorted((R/"data/history").glob("*.json")); assert [p.name for p in q] == sorted(p.name for p in tmp_path.glob("*.json"))
+    for p in q: assert json.loads(p.read_text(encoding="utf-8")) == json.loads((tmp_path/p.name).read_text(encoding="utf-8")), p.name
+def test_reports_match_code():
+    for p, f in report.FILES.items(): assert p.read_text(encoding="utf-8") == f(), p.name
+def test_claims_and_flows_reference_registries():
+    for c in L("historical_claims"): assert c["asset"] in ASSETS and c["source"] in SRC and SRC[c["source"]][5].startswith("http")
+    for f in L("financing_claims"):
+        assert f["source"] in SRC and f["currency"] in ("USD", "KZT") and (f["amount"] is None or f["amount"] > 0) and all(a in ASSETS for a in f["assets"]), f["id"]
+def test_every_asset_and_source_used():
+    Q = L("historical_claims"); assert {c["asset"] for c in Q} == set(ASSETS)
+    used = {c["source"] for c in Q} | {f["source"] for f in L("financing_claims")} | {s["source"] for s in L("ownership_snapshots")} | {k["source"] for k in L("careers_historical")} | {t["source"] for t in L("trans_world_dossier")} | {b for x in L("historical_bank_registry")["banks"] for b in x["sources"]} | {c["source"] for c in L("historical_bank_registry")["bank_count"]} | {c["source"] for c in L("historical_bank_registry")["licences_cancelled"]} | {x["source"] for x in L("historical_bank_shareholders")+L("historical_credit_flows")["flows"]+L("collateral_registry")} | {s["source"] for c in L("historical_credit_flows")["reinvestment_chains"] for s in c["steps"]} | {s for x in L("source_conflicts") for s in x["sources"]} | {x["source"] for x in L("halyk_state_relations")["ledger"]+L("halyk_state_relations")["before_support"]+L("capital_flow_graph")["roles"]+L("eurasian_bank_track")["steps"]} | {s for o in L("halyk_state_relations")["options"] for s in o["sources"]} | {L("halyk_state_relations")["decree_644"]["source"]} | {s for c in L("foreign_source_families")["swiss_cases"] for s in c["sources"]} | {x["source"] for x in L("foreign_source_families")["mfi_findings"]+L("foreign_source_families")["foia"]}
+    assert set(SRC)-used <= {"IMF96"}, set(SRC)-used
+def test_dates_valid():
+    for c in L("historical_claims")+L("ownership_snapshots"):
+        d = c.get("event_date", c.get("date"))
+        if d:
+            assert re.fullmatch(r"\d{4}(-\d\d){0,2}", d), d; p = [int(x) for x in d.split("-")]; datetime.date(p[0], p[1] if len(p) > 1 else 1, p[2] if len(p) > 2 else 1)
+def test_no_time_leak():
+    """Событие не позже публикации; период не позже последнего документа об объекте."""
+    for c in L("historical_claims")+L("financing_claims"):
+        if YR(c["event_date"]) and YR(c["published"]): assert YR(c["event_date"]) <= YR(c["published"]), c["id"]
+    S = {s["id"]: s for s in L("ownership_snapshots")}
+    for r in L("historical_asset_registry"):
+        last = max([YR(SRC[s][2]) or 0 for s in r["sources"]]+[2012 if r["later_owner_in_ranking"] else 0])
+        for p in r["periods"]: assert p["start"] < p["last_confirmed"] <= last+1, r["id"]
+def test_bank_founding_before_events():
+    Q = L("historical_claims")
+    for b in L("historical_bank_registry")["banks"]:
+        if YR(b["founded"]): assert all(YR(c["event_date"]) >= YR(b["founded"]) for c in Q if c["asset"] == b["id"] and c["event_date"]), b["id"]
+def test_shares_consistent():
+    for s in L("ownership_snapshots"):
+        assert all(0 < h["share"] <= 100 for h in s["holders"]) and s["total_known"] <= 100.0001, s["id"]
+    for c in L("historical_claims"): assert c["stake_pct"] is None or 0 < c["stake_pct"] <= 100
+def test_management_tender_not_ownership():
+    for c in L("historical_claims"):
+        if c["mechanism"] in (MAN, CON, AWD, FN.ANNOUNCE, FN.AGR, FN.INTENT): assert not c["is_ownership"] and c["price_usd_m"] is None, c["id"]
+def test_money_kinds_kept_apart():
+    F = L("financing_claims"); assert {"платёж", "обязательство вложить", "принятый долг", "фактические вложения"} <= {f["kind"] for f in F}
+    for c in L("historical_claims"): assert not (c["price_usd_m"] and c["pledged_usd_m"] and c["price_usd_m"] == c["pledged_usd_m"])
+def test_graph_matches_registry():
+    g = L("financial_flows"); n = {x["id"] for x in g["nodes"]}; assert {e["id"] for e in g["edges"]} == {f["id"] for f in L("financing_claims")} and all(e["source"] in n and e["target"] in n for e in g["edges"])
+    page = (R/"docs/history/index.html").read_text(encoding="utf-8"); d = json.loads(re.search(r"const D=(\{.*?\}),\$=", page, re.S).group(1))
+    assert {f["id"] for f in d["F"]} == {f["id"] for f in L("financing_claims")} and {c["id"] for c in d["Q"]} == {c["id"] for c in L("historical_claims")} and {s["id"] for s in d["SN"]} == {s["id"] for s in L("ownership_snapshots")}
+    assert 'max="2012"' in page
+def test_entities_not_merged():
+    E = {e["id"]: e for e in L("legal_entities")["entities"]}
+    for p in L("legal_entities")["not_merged"]: assert p["a"] in E and p["b"] in E and E[p["a"]]["name"] != E[p["b"]]["name"]
+def test_conflicts_kept_with_status():
+    X = L("source_conflicts"); assert all(len(x["values"]) >= 2 and len(x["values"]) == len(x["sources"]) and x["status"] and all(s in SRC for s in x["sources"]) for x in X)
+    k = {(x["asset"], x["field"]) for x in X}; assert {("mmg", "доля"), ("kazchrome", "цена"), ("shnos", "покупатель"), ("ktk", "размер пакета банка")} <= k
+def test_first_pass_audit():
+    s = L("summary"); assert sum(s["first_pass_check"].values()) == 100
+    for c in L("historical_claims")[:100]:
+        if c["check"] == FN.NOT: assert c["note"], c["id"]
+def test_dependent_sources_not_counted_twice():
+    assert not build.independent("LUND", "USGS97") and not build.independent("SHN01", "PKZ04") and build.independent("CCG99", "PKZ04") and not build.independent("CCG99", "CCG99W")
+def test_unknown_stays_unknown():
+    s = L("summary"); assert sum(s["first_holder_kind"].values()) == s["first_holder_assets"] and s["first_holder_later_in_ranking"]["не установлено"] > 0
+    assert any(f["amount"] is None for f in L("financing_claims"))
+def test_no_winner_hypothesis():
+    H = L("accumulation_hypotheses"); assert "не выбран" in H["verdict"] and len(H["hypotheses"]) == 6
+
+import banks3 as B3
+def test_evidence_grades():
+    for c in L("historical_claims"): assert c["evidence"] in "ABCD", c["id"]
+    for x in L("historical_bank_shareholders")+L("historical_credit_flows")["flows"]+L("collateral_registry"): assert x["evidence"] == B3.CLS(x["source"]) and x["source"] in SRC
+def test_control_forms_valid_and_distinct():
+    forms = L("bank_industry_network")["control_forms"]; assert len(set(forms)) == len(forms) == 9
+    for z in L("collateral_registry"): assert z["form"] in forms and z["asset"] in ASSETS, z["id"]
+    for x in L("historical_bank_shareholders"): assert x["form"] in forms and x["bank"] in ASSETS and (x["share"] is None or 0 < x["share"] <= 100)
+def test_bank_shares_not_over_100():
+    from collections import defaultdict
+    t = defaultdict(float)
+    for x in L("historical_bank_shareholders"):
+        if x["form"] not in (B3.PLG, B3.BEN) and x["share"]: t[(x["bank"], x["date"])] += x["share"]
+    assert all(v <= 100.0001 for v in t.values()), t
+def test_bta_support_not_summed():
+    F = {f["id"]: f for f in L("historical_credit_flows")["flows"]}; assert F["K07"]["amount"] == 60 and F["K08"]["amount"] == 62 and F["K07"]["lender"] != F["K08"]["lender"]
+    t = "".join(p.read_text(encoding="utf-8") for p in (R/"reports/history").glob("*.md")); assert not re.search(r"\$122 млн|\$212 млн[^»]", t) and "212 млн»" in t
+    assert "не суммиру" in L("historical_credit_flows")["note"]
+def test_halyk_pledge_not_linked_to_almex():
+    t = (R/"reports/history/HALYK_PRIVATIZATION.md").read_text(encoding="utf-8"); assert "не задокументирована" in t
+    for z in L("collateral_registry"): assert "Алмекс" not in z["holder"]
+    assert all(f["source"] != "MAR01" or "Алмекс" not in f["borrower"] for f in L("historical_credit_flows")["flows"])
+def test_unknown_amounts_stay_none():
+    F = {f["id"]: f for f in L("historical_credit_flows")["flows"]}; assert F["K01"]["amount"] is None and F["K03"]["amount"] == 6900 and "номинал" in F["K28"]["evidence_note"]
+def test_conflicts_classified():
+    for x in L("source_conflicts"): assert x["kind"] in ("дата", "доля", "цена", "механизм", "владелец", "название") and len(x["original_wording"]) >= 2, x["id"]
+def test_page_has_bank_layer():
+    page = (R/"docs/history/index.html").read_text(encoding="utf-8"); d = json.loads(re.search(r"const D=(\{.*?\}),\$=", page, re.S).group(1))
+    assert {f["id"] for f in d["BC"]} == {f["id"] for f in L("historical_credit_flows")["flows"]} and {z["id"] for z in d["BZ"]} == {z["id"] for z in L("collateral_registry")} and len(d["BS"]) == len(L("historical_bank_shareholders"))
+
+def test_ownership_pledge_and_beneficial_control_kept_apart():
+    cats = set(B3.CATEGORY.values()); assert len(cats) == len(B3.CATEGORY)
+    for x in L("historical_bank_shareholders") + L("collateral_registry"): assert x["category"] == B3.CATEGORY[x["form"]]
+    # залог не входит в сумму долей и не записан как владение того же держателя на ту же дату
+    sh = L("historical_bank_shareholders")
+    pl = {(x["bank"], x["date"], x["holder"]) for x in sh if x["form"] == B3.PLG}
+    own = {(x["bank"], x["date"], x["holder"]) for x in sh if x["form"] == B3.DIR}
+    assert not (pl & own)
+    # показания стороны о бенефициаре не превращаются в запись о владении
+    for c in L("historical_claims"):
+        if c["claim_type"] == B3.PARTY: assert c["stake_pct"] is None or c["mechanism"] in (B3.BAL, B3.ANN), c["id"]
+def test_halyk_option_payments_total():
+    F = {f["id"]: f for f in L("historical_credit_flows")["flows"]}; assert F["K43"]["amount"] + F["K58"]["amount"] == 19981
+
+def test_state_ledger_flows_and_balances_apart():
+    import halyk_state as HS
+    D = L("halyk_state_relations"); led = {x["id"]: x for x in D["ledger"]}
+    assert {x["kind"] for x in D["ledger"]} <= {"поток", "остаток"} and {x["category"] for x in D["ledger"]} <= set(HS.CATS)
+    assert sum(x["amount_kzt_m"] for x in D["ledger"] if x["category"] == "прямая капитализация") == 60000
+    # то, что пересекается, перечислено и не складывается
+    ns = {x["item"] for x in D["not_summed"]}; assert {"G03", "G21", "G22", "G24", "G25"} <= ns
+    assert all(led[i]["kind"] == "остаток" for i in ("G07", "G21", "G22"))
+    assert "не государственный расход" in led["G24"]["note"]
+def test_documented_money_is_conserved():
+    P = {p["party"].split(" ")[0]: p["net_equity_cash"] for p in L("halyk_state_relations")["participants"]}
+    assert P["государство"] == 8296 and P["банк"] == -22436 and P["«Алмэкс»"] == 14140
+    assert P["государство"] + P["банк"] + P["«Алмэкс»"] == 0
+    assert P["миноритарные"] is None and P["заёмщики"] is None
+def test_unknown_terms_stay_none():
+    D = L("halyk_state_relations"); assert D["economics"]["deposit"]["rate_paid"] is None
+    assert all(o["premium"] is None and o["approvals"] is None for o in D["options"])
+    assert L("eurasian_bank_track")["world_bank_table_date"] is None
+def test_counterfactuals_kept_apart():
+    C = L("counterfactuals"); assert "не установленные факты" in C["note"]
+    assert all("контрфакт" not in (x["note"] or "") for x in L("halyk_state_relations")["ledger"])
+    assert [s["block_discount"] for s in C["scenarios"]] == [0, 0.2, 0.4]
+def test_gap_259_not_resolved_by_guess():
+    G = L("halyk_state_relations")["gap_259"]; assert G["difference"] == 259 and G["verdict"].startswith("Не разрешено") and len(G["candidates"]) >= 3
+def test_capital_flow_graph_is_money_only():
+    G = L("capital_flow_graph"); nd = set(G["nodes"])
+    for e in G["edges"]: assert e["source"] in nd and e["target"] in nd and "владение" not in e["kind"]
+    assert all(set(r) >= {"financier", "acquirer", "risk", "owner_after", "income", "returned_to_state"} for r in G["roles"])
+def test_halyk_reports_ru_en_agree():
+    ru = (R/"reports/history/HALYK_CAPITAL_HISTORY.md").read_text(encoding="utf-8"); en = (R/"reports/history/HALYK_CAPITAL_HISTORY_EN.md").read_text(encoding="utf-8")
+    for a, b in (("19 981", "19,981"), ("8 296", "8,296"), ("68 296", "68,296"), ("14 140", "14,140")): assert a in ru and b in en, (a, b)
+def test_page_has_capital_mode():
+    page = (R/"docs/history/index.html").read_text(encoding="utf-8"); d = json.loads(re.search(r"const D=(\{.*?\}),\$=", page, re.S).group(1))
+    assert '"cap","Капитал"' in page and len(d["CG"]["edges"]) == len(L("capital_flow_graph")["edges"])
+def test_pref_dividends_consistent_with_option_terms():
+    E = L("halyk_state_relations")["economics"]; assert abs(E["irr_pref_with_dividends"] - E["contractual_pref_return"]) < 0.3
+    assert E["irr_pref_without_dividends"] < E["irr_pref_with_dividends"]
+def test_interested_parties_dates_without_verdict():
+    I = L("halyk_state_relations")["interested_parties"]; assert "не доказывает" in I["conclusion"] and len(I["timeline"]) >= 8
+    assert [t["date"] for t in I["timeline"]] == sorted(t["date"] for t in I["timeline"])
+def test_pre_support_uses_contemporaneous_report():
+    P = L("halyk_state_relations")["before_support"]; assert sum(x["source"] == "HAL08" for x in P) >= 10
+def test_state_shares_in_private_trust_kept_as_trust():
+    z = [x for x in L("collateral_registry") if x["id"] == "Z32"][0]; assert z["form"] == B3.TRU and z["category"] == "доверительное управление"
+def test_remaining_preferred_shares_reconcile():
+    L_ = {x["id"]: x for x in L("halyk_state_relations")["ledger"]}; assert L_["G32"]["amount_kzt_m"] == round(6232399 * 200.28 / 1e6)
+    assert 196232499 - 150000000 - 40000000 - 6232399 == 100
+def test_foreign_families_cover_all_sources():
+    D = L("foreign_source_families"); ids = [s for f in D["families"] for s in f["sources"]]
+    assert len(ids) == len(set(ids)) and D["domestic_sources"] + D["foreign_sources"] == len(SRC)
+    assert all(f["sources"] for f in D["families"])
+def test_leaks_are_pointers_not_ownership():
+    import foreign_sources as FS
+    for c in L("historical_claims"):
+        if c["source"] in FS.LEAK_SRC:
+            assert c["stake_pct"] is None and c["claim_type"] != B3.PARTY and ("не установлен" in (c["note"] or "") or "не найдено" in (c["note"] or "")), c["id"]
+def test_indictments_are_party_positions():
+    for c in L("historical_claims"):
+        if c["source"] in ("DOJG03", "DOJG04"): assert c["claim_type"] == B3.PARTY and "позиция обвинения" in c["note"].lower()
+def test_closed_investigations_marked_closed():
+    for c in L("foreign_source_families")["swiss_cases"]: assert c["status"].startswith("закрыто")
+
+
+def test_halyk_ownership_graph_sums_and_unknowns():
+    """Снимки владения складываются в 100%, залог и бенефициары не суммируются, неизвестные стороны помечены."""
+    import halyk_graph as HG
+    assert HG.check() == []
+    out = HG.output()
+    for s in out["snapshots"]:
+        assert all(r["form"] not in HG.SUMMED for r in s["extra"])
+    unk = [e for e in out["edges"] if "не установлен" in e["source"] + e["target"] or "Не установленные" in e["source"]]
+    assert unk and all(not e["known"] for e in unk)
+    page = (R / "docs/history/index.html").read_text(encoding="utf-8")
+    assert '"hg","Граф Народного"' in page and "function hg()" in page
+def test_index_only_sources_marked():
+    import foreign_sources as FS
+    for k in FS.INDEX_ONLY:
+        s = B3.SRC3[k]; assert s[4] == FS.SNIP and s[6].startswith(FS.INDEX_MARK), k
+    cl = [c for c in L("historical_claims") if c.get("source") in FS.INDEX_ONLY or c.get("src") in FS.INDEX_ONLY]
+    assert cl and all("поисковому индексу" in (c.get("note") or "") for c in cl)
+def test_almex_2004_note11_and_cashflow_arithmetic():
+    n11 = [9283171, 5862551, -672, -114728, -14904, 3324602, -18316848]
+    assert sum(n11) == 23172
+    assert abs(18316848 - (12454296 + 5862551)) <= 1
+    cf = [14039249, -5862701, -47528417, 14192793, 20981668, -1080200, 33690]
+    assert sum(cf) == -5223918 and 5862701 - 5862551 == 150
+    assert 34729498 - 6279093 - 12454296 - 5862551 == 10133558
+    kmg = {"loans": (6105694, 1196362), "dep": (72995966, 627549)}
+    assert kmg["loans"][0] - kmg["loans"][1] == 4909332 and kmg["dep"][0] - kmg["dep"][1] == 72368417
+    c = L("historical_claims"); t = " ".join(x["note"] or "" for x in c if x["source"] == "ALMXFS04")
+    assert "4 093 439" in t and "23 172" in t
+def test_marchenko_layer_and_almex_conflicts():
+    K = [x for x in L("careers_historical") if x["person"] == "Г. Марченко"]
+    assert len(K) >= 6 and any("помощник президента" in x["role"] for x in K)
+    X = L("source_conflicts"); f = {x["field"] for x in X if x["asset"] in ("almex", "halyk")}
+    assert {"дата получения контроля над банком", "доля группы в банке на 30.09.2004"} <= f
+def test_halyk_2004_share_balance_closes():
+    # 01.07 → 27.09.2004: «Дельта» + «Азия-Инвест» → серия 16.09; прочие ← серия 21.09; +13 у «Алмэкса»
+    assert 4077431 + 7202837 == 11280268
+    others_0107 = 74060461 - 57432451 - 7202837 - 7156566
+    assert 13548862 - others_0107 == 11280255
+    assert 11280268 - 11280255 == 13 == 70533075 - 57432451 - 13100611
+    assert 87161072 - 13100611 == 74060461
+    # сценарии дохода (тыс. ₸)
+    assert 34729498 - 6279093 - 12454296 - 5862551 - 4093439 == 6040119
+def test_sept_2004_series_recorded():
+    c = [x for x in L("historical_claims") if x["source"] == "KASEW040921"]
+    assert any("778,78" in (x["note"] or "") for x in c) and any("ГИПОТЕЗЫ" in (x["note"] or "") for x in c)
+    E = L("halyk_ownership_graph")["edges"]; assert sum(1 for e in E if e["date"] in ("2004-09-16", "2004-09-21") and not e["known"]) == 2
+def test_halyk_2006_trace_arithmetic():
+    assert 736122100 == 10 * (70533075 + 3079135)
+    assert round(736122100 / (899016660 - 1633610) * 100, 2) == 82.03
+    assert 899016660 - 736122100 - 1633610 == 161260950 >= 11280255 * 10
+    assert 39023403 - 34634779 == 4388624
+
+def test_coupon_layer():
+    C = L("coupon_privatization"); S = {x["id"] for x in L("source_dependency")["sources"]}
+    assert len(C["funds"]) >= 10 and {f["no"] for f in C["funds"]} >= {"041", "169"}
+    assert all(s in S for f in C["funds"] for s in f["sources"]) and all(e["ref"] in S for e in C["edges"]) and all(f["source"] in S for f in C["funnel"])
+    nodes = {r.split(",")[0] for r in (R/"data/elite/nodes.csv").read_text(encoding="utf-8-sig").splitlines()[1:]}
+    assert all(f["ranking_node"] in nodes for f in C["funds"] if f["ranking_node"])
+    assert any("Кулибаев" in a for a in C["absent"]) and len(C["not_linked"]) >= 3
+    assert all(h["refute"] for h in C["hypotheses"])
+    # 1,1 млрд купонов → 3,1 млрд ₸ номинала ≈ 2,8 ₸ на купон
+    assert round(3.1 / 1.1, 1) == 2.8 and round(90 / 1100 * 100) == 8
+
+def test_altynalmas_2008_shares_and_coupon_concentration():
+    assert round(13168 / 47406 * 100, 2) == 27.78 and round((13168 + 32483) / (47406 + 32483) * 100, 2) == 57.14
+    assert round(424403034 / 725032533 * 100, 1) == 58.5
+    Q = L("historical_claims")
+    assert any(c["asset"] == "altynalmas" and c["event_date"] == "2008-05" and c["stake_pct"] == 27.78 for c in Q)
+    assert any(c["source"] == "WB97MP" and "Сверено визуально" in c["note"] for c in Q)
+
+def test_atf_2000_shareholders_and_hatf_bound():
+    sh = [x for x in L("historical_bank_shareholders") if x["bank"] == "atf" and x["date"] == "2000-08-04"]
+    assert len(sh) == 6 and round(sum(x["share"] for x in sh), 1) == 97.6
+    assert not any("лмэкс" in x["holder"] or "Кулибаев" in x["holder"] for x in sh)
+    assert round(1.48 / 7.196878 * 100, 1) == 20.6 and round(2.96 / 7.196878 * 100) == 41
+
+def test_hacc_lower_bound():
+    eq, hal, re_, issue7 = 7226236, 5901842, 7196878, 13020620 * 100 // 1000
+    assert eq - hal == 1324394 and round(hal / eq * 100) == 82
+    assert re_ - (hal - issue7) == 2597098 and re_ > hal
+    assert any(c["source"] == "ALMXFS04B" and "2 597 098" in c["note"] and c["note"].startswith("[по поисковому индексу") for c in L("historical_claims"))
+
+def test_step32_early_traces():
+    Q = L("historical_claims")
+    assert any(c["source"] == "ALMXP06R" and c["event_date"] == "1996-06-24" for c in Q)
+    assert any(c["source"] == "HAL02P9" and "H-DELTA" in c["note"] for c in Q)
+    assert round((53 + 241 + 287228) / 1e6, 2) == 0.29
+
+def test_step33_delta_and_careers():
+    K = L("careers_historical")
+    assert sum(1 for k in K if k["person"] == "Т. Кулибаев") >= 6
+    assert any(c["source"] == "HSBK04MD" and "Азербаева, 58" in c["note"] for c in L("historical_claims"))
+    assert any("H-OIL" in (c["note"] or "") for c in L("historical_claims"))
+
+def test_step34_asia_invest_ratio():
+    assert round(1387283180 / 1320000) == 1051
+    assert any(c["source"] == "DFOAI" and "НЕ подтверждено" in c["note"] for c in L("historical_claims"))
+
+def test_origin_map():
+    O = L("almex_origin_map"); S = {x["id"] for x in L("source_dependency")["sources"]}
+    assert O["target"]["unexplained_min_kzt_thousand"] == 2597098
+    assert all(s in S for h in O["hypotheses"] for s in h["sources"]), [s for h in O["hypotheses"] for s in h["sources"] if s not in S]
+    assert {h["id"] for h in O["hypotheses"]} >= {"H-ATF", "H-ACC", "H-DELTA", "H-OIL", "H-AI"} and len(O["requests"]) >= 6
+
+def test_step36_channels():
+    assert 5 + 17 + 29 + 5 == 56 and 23 + 19 + 41 + 10 == 93 and round(56 / 93 * 100) == 60
+    C = L("coupon_privatization")
+    assert any(h["id"] == "C6" for h in C["hypotheses"]) and any("канал 3" in f["step"] for f in C["funnel"])
+
+def test_c6_registry_tally():
+    A = {a["id"]: a for a in L("historical_asset_registry")}
+    ids = ["zhez", "balkh", "karmet", "kazchrome", "ssgpo", "paz", "zhairem", "kazzinc", "uktmp"]
+    passed = [i for i in ids if any(p["kind"] in ("иностранный", "совместный") or (i == "kazzinc" and "Metalou" in p["holder"]) for p in A[i]["periods"])]
+    later_kz = [i for i in passed if A[i]["periods"][-1]["kind"] == "казахстанский"]
+    assert len(passed) == 9 and len(later_kz) == 6, (passed, later_kz)
+
+def test_step37_foreign_archives():
+    Q = L("historical_claims")
+    r = [c for c in Q if c["source"] == "ZGRESON"]
+    assert r and "НА ПРЕДЪЯВИТЕЛЯ" in r[0]["note"] and r[0]["event_date"] == "2006-12-07"
+    assert any(c["source"] == "IDB26" and c["claim_type"] != "факт" and "УКАЗАТЕЛЬ ИЗ УТЕЧКИ" in c["note"] for c in Q)
