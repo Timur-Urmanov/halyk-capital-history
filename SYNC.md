@@ -14,7 +14,8 @@ python scripts/import_upstream.py ../kazakhstan-elite-network --ref FETCH_HEAD -
 python scripts/verify_snapshot.py
 python code/history/build.py
 python code/history/report.py
-python -m pytest -q code/history/tests
+python scripts/build_halyk_page.py
+python -m pytest -q code/history/tests code/halyk/tests
 python scripts/verify_snapshot.py
 git diff --stat
 ```
@@ -22,3 +23,5 @@ git diff --stat
 The importer reads Git blobs from the chosen commit, not the upstream working tree; preserves paths; records the exact upstream commit, Git blob IDs and sizes; and refuses to overwrite locally modified imported files. Review the diff, commit and push normally. No automatic push, tag, release or Pages deployment occurs. If the historical module acquires new external dependencies, update the explicit allowlist after reviewing them.
 
 The snapshot intentionally excludes the upstream Git history, v7/v8 research branches, ranking datasets other than the minimal referenced dependencies, procurement data, and unrelated workflows. Imported historical reports and data include comparative material because the historical generator uses a shared registry.
+
+The standalone dashboard is generated from the snapshot, but its template and generator are maintained independently here. Review the numerical tests and regenerate `docs/index.html` on every import.

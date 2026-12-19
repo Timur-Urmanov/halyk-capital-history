@@ -8,6 +8,10 @@ Independent research by Timur Urmanov. [Русская версия](README.ru.m
 
 This study reconstructs the privatization of Kazakhstan's former state savings bank, the evolution of ownership and voting control, potential sources of acquisition financing, the 2004 capital transactions, and state support and subsequent share repurchases in 2009–2013. It asks how formerly public assets became concentrated in private hands and what can be established using surviving documentary evidence.
 
+## Interactive dashboard
+
+[Halyk Capital History dashboard](docs/index.html) — ownership snapshots, 2004 transaction volumes/prices and conditional funding reconstruction, retained earnings, public support, and searchable evidence. Download the HTML and open locally, or download the `halyk-dashboard` artifact from a successful [CI run](https://github.com/Timur-Urmanov/halyk-capital-history/actions). Runs offline without external scripts. GitHub Pages remains disabled.
+
 ## Read the study
 
 | Topic | Report |
@@ -38,7 +42,8 @@ python -m pip install pytest==9.1.1
 python scripts/verify_snapshot.py
 python code/history/build.py
 python code/history/report.py
-python -m pytest -q code/history/tests
+python scripts/build_halyk_page.py
+python -m pytest -q code/history/tests code/halyk/tests
 python scripts/verify_snapshot.py
 ```
 
@@ -48,6 +53,7 @@ Open `docs/history/index.html` locally for the inherited interactive historical 
 
 - `reports/history/`: reports in Russian and English.
 - `data/history/`: machine-readable claims, ownership, financing, source provenance and unresolved questions.
+- `code/halyk/`: dashboard template and tests; `scripts/build_halyk_page.py` derives the page from the pinned research data.
 - `code/history/`: upstream calculation and report generation code and tests.
 - `data/elite/`: the minimal upstream reference inputs required for the historical generator, tests and licensing.
 - `UPSTREAM_SNAPSHOT.json`: exact originating commit and Git blob identities.

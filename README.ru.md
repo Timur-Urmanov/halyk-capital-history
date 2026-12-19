@@ -8,6 +8,10 @@
 
 Исследование реконструирует переход государственного банка в частную собственность, движение голосующих акций, первоначальное накопление капитала, финансирование операций 2004 года и государственную поддержку с последующим выкупом долей в 2009–2013 годах. Оно не устанавливает факт правонарушения.
 
+## Интерактивная страница
+
+[История капитала Народного банка — графики и документы](docs/index.html). Включает динамику долей, объём и цены сделок 2004 года, условную реконструкцию финансирования, первоначальный капитал, государственную поддержку и поиск по источникам. Скачайте HTML и откройте локально либо скачайте архив `halyk-dashboard` из успешного [CI](https://github.com/Timur-Urmanov/halyk-capital-history/actions). Страница работает без сети; публикации через Pages нет.
+
 ## Основные материалы
 
 - [История капитала Народного банка](reports/history/HALYK_CAPITAL_HISTORY.md) · [EN](reports/history/HALYK_CAPITAL_HISTORY_EN.md).
@@ -30,7 +34,8 @@ python -m pip install pytest==9.1.1
 python scripts/verify_snapshot.py
 python code/history/build.py
 python code/history/report.py
-python -m pytest -q code/history/tests
+python scripts/build_halyk_page.py
+python -m pytest -q code/history/tests code/halyk/tests
 python scripts/verify_snapshot.py
 ```
 

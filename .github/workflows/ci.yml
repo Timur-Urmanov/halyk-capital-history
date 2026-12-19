@@ -17,7 +17,14 @@ jobs:
           python-version: "3.13"
       - run: python -m pip install pytest==9.1.1
       - run: python scripts/verify_snapshot.py
-      - run: python -m pytest -q code/history/tests
+      - run: python -m pytest -q code/history/tests code/halyk/tests
       - run: python code/history/build.py && python code/history/report.py
+      - run: python scripts/build_halyk_page.py
+      - run: node code/halyk/tests/dashboard_smoke.cjs
       - run: python scripts/verify_snapshot.py
       - run: git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: halyk-dashboard
+          path: docs/index.html
+          if-no-files-found: error
