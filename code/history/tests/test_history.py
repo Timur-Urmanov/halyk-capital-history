@@ -571,3 +571,19 @@ def test_step58_early_capital():
     assert all(s in SRC for s in e["source_ids"])
     assert not any(x["source"] in {"CHFM03","CHFM04","KWR01MMG","VISOR03KZT"} for x in L("financing_claims"))
     assert "Не доказанный минимум" in o["target"]["note"]
+
+def test_step59_nelson_capital():
+    o=L("almex_origin_map"); n=o["early_capital"]["nelson"]
+    assert n["announced_subscription"]["actual_payment_usd"] is None
+    assert n["announced_subscription"]["korinth_halyk_pct"] is None
+    assert n["auction_date"]<n["first_koa_oil"]<n["exit_date"]
+    assert n["csfb"]["draw_2003_usd"]+n["csfb"]["draw_2004_usd"]==n["csfb"]["facility_usd"]
+    assert n["csfb"]["guarantee_paid_usd"] is None
+    assert n["chaparral"]["cash_at_acquisition_usd"]==0
+    assert sum(x["shares"] for x in n["exits"])==566393162
+    assert sum(x["proceeds_usd"] for x in n["exits"])==1241318582
+    for x in n["cash"]:
+        assert x["opening_cash"]+x["operating_net"]+x["investing_net"]+x["financing_net"]==x["closing_cash"]
+    assert n["sparti_members"]["company"]=="EU GUARDLINE LLP"
+    assert {"H-KORINTH-2000","H-NELSON-HSBK","H-NELSON-EII-TRACE","H-XENA-SPARTI"} <= {h["id"] for h in o["hypotheses"]}
+    assert not any(x["source"] in {"NELRNS04","NELRNS05","NELSEC04","NELWSJ00"} for x in L("financing_claims"))

@@ -2156,6 +2156,196 @@
     "kind": "доля из проспекта",
     "source": "CHFM03",
     "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2000-10-11",
+    "origin": "Korinth Trade & Investment",
+    "destination": "Народный банк",
+    "label": "крупный пакет, сообщение WSJ",
+    "kind": "сообщение прессы",
+    "source": "NELWSJ00",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2000-10-11",
+    "origin": "Korinth Trade & Investment",
+    "destination": "Nelson Resources",
+    "label": "план 35%",
+    "kind": "план подписки",
+    "source": "NELWSJ00",
+    "planned": true
+   },
+   {
+    "group": "capital",
+    "date": "2002-05",
+    "origin": "CAIH",
+    "destination": "Nelson Resources",
+    "label": "35%",
+    "kind": "раскрытие SEC",
+    "source": "NELSEC02",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2000-07",
+    "origin": "Nelson Resources",
+    "destination": "Казахойл Актобе",
+    "label": "50%",
+    "kind": "хронология эмитента",
+    "source": "KOAHIST",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2003-12-15",
+    "origin": "Народный банк",
+    "destination": "Nelson Petroleum Buzachi BV",
+    "label": "гарантия до $45 млн",
+    "kind": "гарантия, не выдача",
+    "source": "NELRNS04",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2003-12-15",
+    "origin": "CSFB",
+    "destination": "Nelson Petroleum Buzachi BV",
+    "label": "кредитная линия $90 млн",
+    "kind": "кредитная линия",
+    "source": "NELRNS04",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2002-05",
+    "origin": "Казкоммерцбанк",
+    "destination": "KKM",
+    "label": "кредитная линия $33 млн",
+    "kind": "кредитная линия",
+    "source": "NELSEC02",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2004-05-17",
+    "origin": "CAIH",
+    "destination": "Nelson Resources",
+    "label": "вексель $23,912 млн за Chaparral",
+    "kind": "неденежная сделка",
+    "source": "NELSEC04",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2004-05",
+    "origin": "Мирбулат Абуов",
+    "destination": "Nelson Resources",
+    "label": "директор",
+    "kind": "карьерное раскрытие",
+    "source": "NELSEC04",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2004-05",
+    "origin": "Мирбулат Абуов",
+    "destination": "Народный банк",
+    "label": "директор",
+    "kind": "карьерное раскрытие",
+    "source": "NELSEC04",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2004-05",
+    "origin": "Асқар Алшынбаев",
+    "destination": "CAIH",
+    "label": "CEO",
+    "kind": "карьерное раскрытие",
+    "source": "NELSEC04",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2004-05",
+    "origin": "Нуржан Субханбердин",
+    "destination": "CAIH",
+    "label": "председатель",
+    "kind": "карьерное раскрытие",
+    "source": "NELSEC04",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2004-05",
+    "origin": "Арвинд Тику",
+    "destination": "Nelson Resources",
+    "label": "директор",
+    "kind": "карьерное раскрытие",
+    "source": "NELSEC04",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2006-01-02",
+    "origin": "Sparti Investments B.V.",
+    "destination": "EU GUARDLINE LLP",
+    "label": "член 2006–2013",
+    "kind": "реестр участников",
+    "source": "CHEUGOFF",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2006-01-02",
+    "origin": "Xena Investments SARL",
+    "destination": "EU GUARDLINE LLP",
+    "label": "член 2006–2013",
+    "kind": "реестр участников",
+    "source": "CHEUGOFF",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2005-10-14",
+    "origin": "CAIH",
+    "destination": "ЛУКОЙЛ",
+    "label": "USD 378.059 млн за акции Nelson",
+    "kind": "корпоративная продажа",
+    "source": "NELRNS05",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2005-10-14",
+    "origin": "Energy Investments International (EII)",
+    "destination": "ЛУКОЙЛ",
+    "label": "USD 375.519 млн за акции Nelson",
+    "kind": "корпоративная продажа",
+    "source": "NELRNS05",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2005-10-14",
+    "origin": "Cott",
+    "destination": "ЛУКОЙЛ",
+    "label": "USD 337.968 млн за акции Nelson",
+    "kind": "корпоративная продажа",
+    "source": "NELRNS05",
+    "planned": false
+   },
+   {
+    "group": "capital",
+    "date": "2005-10-14",
+    "origin": "Center Finance Corporation",
+    "destination": "ЛУКОЙЛ",
+    "label": "USD 149.773 млн за акции Nelson",
+    "kind": "корпоративная продажа",
+    "source": "NELRNS05",
+    "planned": false
    }
   ],
   "npf_stakes": [
@@ -2221,7 +2411,7 @@
    "yield_pct": 10.29,
    "source": "KTOB01BUY"
   },
-  "note": "Связи подтверждают отдельные операции и роли. Ни залог, ни пенсионные активы, ни целевой кредит, ни перечисление в капитал контрагента не доказывают источник средств покупателей банка. Телекоммуникационные и кадровые связи добавлены как самостоятельные типы; не доказывают причинность назначений или принадлежность Халыку. Заявленный капитал и paid-in не смешивать. Шаг 55: выделены расчётный объём пакета КМГ, фактический оборот биржи, договор управления и поздний кредит Халык; не смешивать их. Шаг 56: развёрнута история структуры НПФ, покупки KEGOC, эмиссий, доходов и обратного портфельного владения за счёт активов клиентов. Шаг 57: позиции НПФ в акциях Халык, знаменатели, дробление, отдельный портфель ЕНПФ; источник оплаты размещения 2002 уточнён как неизвестный. Шаг 58: ранние доли и карьерные связи; ни одна не является доказанным финансированием покупки банка.",
+  "note": "Связи подтверждают отдельные операции и роли. Ни залог, ни пенсионные активы, ни целевой кредит, ни перечисление в капитал контрагента не доказывают источник средств покупателей банка. Телекоммуникационные и кадровые связи добавлены как самостоятельные типы; не доказывают причинность назначений или принадлежность Халыку. Заявленный капитал и paid-in не смешивать. Шаг 55: выделены расчётный объём пакета КМГ, фактический оборот биржи, договор управления и поздний кредит Халык; не смешивать их. Шаг 56: развёрнута история структуры НПФ, покупки KEGOC, эмиссий, доходов и обратного портфельного владения за счёт активов клиентов. Шаг 57: позиции НПФ в акциях Халык, знаменатели, дробление, отдельный портфель ЕНПФ; источник оплаты размещения 2002 уточнён как неизвестный. Шаг 58: ранние доли и карьерные связи; ни одна не является доказанным финансированием покупки банка. Шаг 59: нефтяной контур Nelson, гарантии и выход 2005, поздний британский LLP; не доказательство финансирования приватизации Халыка.",
   "npc": {
    "stakes": [
     {

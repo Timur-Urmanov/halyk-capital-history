@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 607, утверждений: 876.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 624, утверждений: 900.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -16,7 +16,7 @@
 
 ## Как прочитаны все утверждения
 - Текст оригинала: 101.
-- Автоматическая выписка: 509.
+- Автоматическая выписка: 533.
 - Выдержка в поиске: 266.
 
 ## Источники
@@ -629,6 +629,23 @@
 | `IRBIS01AUC` | [Акционеры Народного банка могут использовать высокую цену продажи ГПА](https://kase.kz/ru/information/news/show/98820/) | ИРБИС для Панорамы / KASE | 2001-11-22 | пресса | автоматическая выписка |
 | `KWR01MMG` | [Week of stock market of Kazakhstan, Dec 27 2001–Jan 9 2002](https://old.kase.kz/files/weekly_reports/en/2001/nbfr12270109.pdf) | ИРБИС / KASE | 2002-01-09 | пресса | автоматическая выписка |
 | `CHFM12SP` | [S&P: рейтинг Химфарм](https://kase.kz/ru/information/news/show/1170201/) | Standard & Poor’s / KASE | 2012 | пресса | автоматическая выписка |
+| `NELWSJ00` | [WSJ: Семья Назарбаева вышла на международный рынок](https://www.vedomosti.ru/newspaper/articles/2000/10/11/semya-nazarbaeva-vyshla-na-mezhdunarodnyj-rynok) | Ведомости / WSJ | 2000-10-11 | пресса | автоматическая выписка |
+| `NELPECK04` | [Economic Development in Kazakhstan: The Role of Large Enterprises](https://ndl.ethernet.edu.et/bitstream/123456789/8396/1/23%20.%20Anne_E._Peck.pdf#page=267) | Anne E. Peck | 2004 | пресса | автоматическая выписка |
+| `KOAHIST` | [Хронология Казахойл Актобе](https://www.koa.kz/en/chronology-of-events/) | КОА |  | первичный документ | автоматическая выписка |
+| `OGJKOA02` | [Oil pipelines on tap to connect fields in western Kazakhstan](https://www.ogj.com/home/article/17234182/oil-pipelines-on-tap-to-connect-fields-in-western-kazakhstan) | Oil & Gas Journal | 2002 | пресса | автоматическая выписка |
+| `NELKZT04` | [Nelson Resources планирует добычу в Алибекмоле](https://www.caravan.kz/amp/news/v-2004-godu-kanadskaya-kompaniya-nelson-resources-planiruet-dobyt-na-mestorozhdenii-alibekmola-v-aktyubinskojj-oblasti-bolee-1-mln-192474/) | Kazakhstan Today / Caravan | 2004 | пресса | автоматическая выписка |
+| `NELSEC02` | [Chaparral Resources Form 8-K](https://www.sec.gov/Archives/edgar/data/19252/000100009602000330/chaparral8k051002.txt) | SEC / Chaparral | 2002-05-10 | первичный документ | автоматическая выписка |
+| `NELSEC04` | [Nelson Resources Schedule 13D](https://www.sec.gov/Archives/edgar/data/1290361/000095013604001707/file001.txt) | SEC / Nelson | 2004-05 | первичный документ | автоматическая выписка |
+| `NELRNS04` | [Nelson Resources Final Results, 2004](https://www.lse.co.uk/rns/NLG/final-results-bzimvuf4z62g5oq.html) | Nelson / RNS | 2005-04-01 | первичный документ | автоматическая выписка |
+| `NELRNS05` | [Holdings in Company](https://www.lse.co.uk/rns/NLG/holdings-in-company-iz35huw9pn43cci.html) | Nelson / RNS | 2005-10-31 | первичный документ | автоматическая выписка |
+| `NELRNS13` | [Lukoil Update](https://www.lse.co.uk/rns/NLG/lukoil-update-2hxomfvc58j9m1e.html) | Nelson / RNS | 2005-10-13 | первичный документ | автоматическая выписка |
+| `NELCLOSE05` | [Acquisition of Nelson Resources](https://www.lukoil.com/InvestorAndShareholderCenter/RegulatoryDisclosure/ArchiveRegulatoryDisclosure2005/06122005AcquisitionofNelson) | ЛУКОЙЛ | 2005-12-06 | первичный документ | автоматическая выписка |
+| `NELENER03` | [Nelson Resources financing and shareholder profile](https://www.energyintel.com/0000017b-a7a2-de4c-a17b-e7e29c9e0000) | Energy Intelligence | 2003 | пресса | автоматическая выписка |
+| `CHEUGOFF` | [EU GUARDLINE LLP officers](https://find-and-update.company-information.service.gov.uk/company/OC308407/officers) | Companies House |  | обзор госоргана или международной организации | автоматическая выписка |
+| `CHEUGFIL` | [EU GUARDLINE LLP filing history](https://find-and-update.company-information.service.gov.uk/company/OC308407/filing-history?page=2) | Companies House |  | обзор госоргана или международной организации | автоматическая выписка |
+| `CHEUGFIL2` | [EU GUARDLINE LLP filing history](https://find-and-update.company-information.service.gov.uk/company/OC308407/filing-history) | Companies House |  | обзор госоргана или международной организации | автоматическая выписка |
+| `XENALUX10` | [Mémorial C 713, Oilex / Xena Investments](https://memorialc.public.lu/memorial/2010/C/Pdf/c0713064.pdf#page=40) | Journal officiel Luxembourg | 2010 | обзор госоргана или международной организации | автоматическая выписка |
+| `VITOLPE18` | [Vitol in Kazakhstan](https://stories.publiceye.ch/vitolinkazakhstan/) | Public Eye | 2018 | пресса | автоматическая выписка |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
@@ -708,5 +725,8 @@
 | `ALMXFS04FULL` | `ALMXFS04` | тот же аудит, теперь прочитан полный извлечённый текст; не независимый источник |
 | `KZT01AUC` | `MOF01` | обе публикации ссылаются на сообщение Минфина, цена в тенге различается |
 | `IRBIS01AUC` | `MOF01` | тот же аукцион; число акций и расчёт по рыночному курсу |
+| `CHEUGFIL` | `CHEUGOFF` | тот же реестр, другой вид |
+| `CHEUGFIL2` | `CHEUGOFF` | тот же реестр, другой вид |
+| `CHEUGOFF` | `CHEUG` | тот же реестр Companies House |
 
 Хотя бы два независимых источника есть у 47 объектов из 65.
