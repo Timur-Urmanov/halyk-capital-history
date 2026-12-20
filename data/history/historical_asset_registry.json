@@ -636,18 +636,22 @@
    "H625",
    "H626",
    "H632",
-   "H633"
+   "H633",
+   "H660",
+   "H661"
   ],
   "snapshots": [],
   "sources": [
+   "JICA97LEAD",
    "KURSIV18",
    "P637",
    "P97936",
    "PECK04SH",
+   "USGS01ELL",
    "USGS96PB",
    "USGS97"
   ],
-  "independent_sources": 6,
+  "independent_sources": 8,
   "first_holder_kind": "иностранный",
   "first_holder_later_in_ranking": "не установлено",
   "first_holder_kept": "не установлено",
@@ -1703,7 +1707,18 @@
    "H538",
    "H539",
    "H541",
-   "H548"
+   "H548",
+   "H646",
+   "H647",
+   "H648",
+   "H649",
+   "H650",
+   "H651",
+   "H652",
+   "H653",
+   "H654",
+   "H655",
+   "H656"
   ],
   "snapshots": [
    "S32",
@@ -1725,11 +1740,15 @@
    "CAR01C",
    "CAR01D",
    "CCG99",
+   "CHHAL00",
+   "CHHAL02",
+   "CHHAL04",
    "DFOAI",
    "HAL02",
    "HAL02P",
    "HAL02P6",
    "HAL02P9",
+   "HAL03",
    "HAL03FS",
    "HAL04E",
    "HAL04M",
@@ -1754,8 +1773,10 @@
    "HALAR11R",
    "HALAR12",
    "HALAR12R",
+   "HALDIV",
    "HALIPO06",
    "HALPR120629",
+   "HALQ103",
    "HSBK04C",
    "HSBK04IM",
    "HSBK04M5",
@@ -1807,6 +1828,9 @@
    "KWR011129",
    "KWR020425",
    "LENTAKUL",
+   "MAOKO02",
+   "MAOKO04",
+   "MAOKORULE",
    "MAR01",
    "MOF01",
    "P1051",
@@ -1834,7 +1858,7 @@
    "WL2637",
    "WL3912"
   ],
-  "independent_sources": 114,
+  "independent_sources": 122,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -2346,11 +2370,15 @@
    "H614",
    "H615",
    "H616",
-   "H617"
+   "H617",
+   "H657",
+   "H658"
   ],
   "snapshots": [],
   "sources": [
    "EVI186088",
+   "KANTLIST03",
+   "KANTP02",
    "KANTP03",
    "KASE06KANT",
    "NEWEUR07AL",
@@ -2358,7 +2386,7 @@
    "WIKIALIEV",
    "ZAKON07SC"
   ],
-  "independent_sources": 7,
+  "independent_sources": 9,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,
@@ -2605,13 +2633,15 @@
   "sector": "банк",
   "original_owner": "Государство",
   "claims": [
-   "H139"
+   "H139",
+   "H659"
   ],
   "snapshots": [],
   "sources": [
-   "FKZ12"
+   "FKZ12",
+   "NUR06INT"
   ],
-  "independent_sources": 1,
+  "independent_sources": 2,
   "first_holder_kind": null,
   "first_holder_later_in_ranking": null,
   "first_holder_kept": null,

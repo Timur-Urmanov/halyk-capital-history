@@ -29,6 +29,7 @@ def build_data():
     ownership = load("halyk_ownership_graph")
     state = load("halyk_state_relations")
     origins = load("almex_origin_map")
+    dormant = load("dormant_hypotheses")
     claims = [c for c in load("historical_claims") if c["asset"] in {"halyk", "almex"}]
     byid = {c["id"]: c for c in claims}
 
@@ -80,14 +81,14 @@ def build_data():
     refs.update(x["source"] for x in ownership["snapshots"])
     refs.update(x["ref"] for x in ownership["edges"])
     refs.update(x["source"] for x in state["ledger"]+state["before_support"]+state["after_support"])
-    for x in state["options"]+conflicts+origins["hypotheses"]:
+    for x in state["options"]+conflicts+origins["hypotheses"]+dormant["hypotheses"]:
         refs.update(x.get("sources", []))
     sources = [s for s in load("source_dependency")["sources"] if s["id"] in refs]
     missing = refs - {s["id"] for s in sources}
     if missing:
         raise ValueError(f"Missing source records: {missing}")
     manifest = json.loads((ROOT/"UPSTREAM_SNAPSHOT.json").read_text())
-    return dict(snapshot=manifest["commit"], ownership=ownership, state=state, origins=origins,
+    return dict(snapshot=manifest["commit"], ownership=ownership, state=state, origins=origins, dormant=dormant,
                 claims=claims, conflicts=conflicts, archives=archive, sources=sources, deals=deals,
                 history=dict(summary=load("summary"), hypotheses=load("hypothesis_register"),
                              deval=load("deval_hypothesis")["summary"],

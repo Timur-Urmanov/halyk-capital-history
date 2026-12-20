@@ -3,7 +3,7 @@ import json, pathlib, re, sys
 from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from data import *
-import finance as FN, banks3 as B3, halyk_state as HS, foreign_sources as FS, aviso as AV, deval as DV, mgmt as MG, sugar as SG, metal as MT, restruct as RS, halyk_graph as HG, coupon as CP, origins as OR
+import finance as FN, banks3 as B3, halyk_state as HS, foreign_sources as FS, aviso as AV, deval as DV, mgmt as MG, sugar as SG, metal as MT, restruct as RS, halyk_graph as HG, coupon as CP, origins as OR, dormant as DM, archive_round49
 SRC.update(FN.NEW_SRC); DEP.extend(FN.NEW_DEP); UP.update(FN.NEW_UP); ASSETS.update(FN.NEW_ASSETS)
 SRC.update(B3.SRC3); DEP.extend(B3.DEP3); UP.update(B3.UP3); ASSETS.update(B3.NEW_ASSETS3); FN.VER.update(B3.VER3)
 FN.SNAP.extend(B3.SNAP3); FN.BANKS.extend(B3.BANKS3); FN.CAREER.extend(B3.CAREER3)
@@ -114,9 +114,9 @@ def main():
     out += (("historical_bank_shareholders", sh), ("historical_credit_flows", dict(note="Займ Нацбанка $60 млн и выкуп долгов Реабилитационным банком $62 млн — разные задокументированные операции; не суммируются.", flows=cf, balance_turanalem=bta, balance_halyk=hal, reinvestment_chains=ch)), ("collateral_registry", col), ("bank_industry_network", net), ("evidence_grades", dict(grades=B3.WHY, sources={i: B3.CLS(i) for i in SRC})))
     out += (("halyk_state_relations", HS.output(SRC)), ("capital_flow_graph", HS.capital_flow_graph()), ("counterfactuals", HS.counterfactuals()),
         ("bank_mechanism_matrix", dict(mechanisms=HS.MECH, banks=[dict(bank=b, cells=dict(zip(HS.MECH, v))) for b, v in HS.MATRIX.items()], verdict=HS.VERDICT)),
-        ("foreign_source_families", FS.output(SRC)), ("halyk_ownership_graph", HG.output()), ("coupon_privatization", CP.output()), ("almex_origin_map", OR.output()), ("aviso_hypothesis", AV.output(Q, sh)), ("deval_hypothesis", DV.output()), ("mgmt_rotation", MG.output()), ("sugar_case", SG.output()), ("metal_rr", MT.output()), ("restruct_hypothesis", RS.output()),
+        ("foreign_source_families", FS.output(SRC)), ("halyk_ownership_graph", HG.output()), ("coupon_privatization", CP.output()), ("almex_origin_map", OR.output()), ("aviso_hypothesis", AV.output(Q, sh)), ("deval_hypothesis", DV.output()), ("mgmt_rotation", MG.output()), ("sugar_case", SG.output()), ("metal_rr", MT.output()), ("restruct_hypothesis", RS.output()), ("dormant_hypotheses", DM.output()),
         ("hypothesis_register", [dict(id=h[0], text=h[1], status=h[2], module="origins") for h in OR.HYP] + [dict(id=h[0], text=h[1], status="см. купонный слой", module="coupon") for h in CP.HYP]
-            + [dict(id=x["id"], text=x["text"], status=x.get("status", "открыта"), module=m) for m, x in (("aviso", AV.HYP), ("deval", DV.HYP), ("mgmt", MG.HYP), ("sugar", SG.HYP), ("restruct", RS.HYP))]),
+            + [dict(id=x["id"], text=x["text"], status=x.get("status", "открыта"), module=m) for m, x in (("aviso", AV.HYP), ("deval", DV.HYP), ("mgmt", MG.HYP), ("sugar", SG.HYP), ("restruct", RS.HYP))] + [dict(id=x["id"], text=x["text"], status=x["status"], module="dormant") for x in DM.HYPOTHESES]),
         ("eurasian_bank_track", dict(steps=[dict(date=d, what=w, source=s, claim_type=t) for d, w, s, t in HS.EUB_TRACK], offshore_holders=[dict(name=n, jurisdiction=j, status=st) for n, j, st in HS.OFFSHORE], world_bank_table_date=None)))
     for n, d in out: save(n, d)
     return summary(Q, A, X, F)

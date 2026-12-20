@@ -16,22 +16,24 @@ How did ownership of Kazakhstan's former state savings bank change, how was cont
 
 ## Published snapshot
 
-Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/0f2bcc0cbcbb76f35fd8535120e55b563a1993fa). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
+Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/b34f376b032f5179f2a6a9a03fe34fc419d78230). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
 
-The Halyk dashboard presents ownership snapshots and a directed graph of transactions, the 2004 exchange and issuance reconstruction, origins of capital, public support and its repayment, and a searchable evidence register. The historical explorer covers the wider comparative context: banks, industrial assets, privatization, financing, control and hypotheses.
+The Halyk dashboard presents ownership snapshots and a directed graph of transactions, the 2004 exchange and issuance reconstruction, origins of capital, public support and its repayment, dormant Soviet-era deposits and state compensation, and a searchable evidence register. The historical explorer covers the wider comparative context: banks, industrial assets, privatization, financing, control and hypotheses.
 
 Snapshot coverage (20 December 2026; counts refer to the research register, not unique independently verified facts):
 
 | Coverage | Halyk / Almex dashboard | Shared historical module |
 | --- | ---: | ---: |
-| Claims | 209 | 645 |
-| Source records | 156 | 461 |
-| Conflicts between source records | 32 | 87 |
+| Claims | 220 | 661 |
+| Source records | 164 | 474 |
+| Conflicts between source records | 32 | 88 |
 | Historical assets / objects | — | 65 |
 
 These columns overlap; do not add them together. The Halyk ownership graph contains 14 dated snapshots and 25 transaction or related-operation records. These are not all completed transfers of ownership.
 
 ## Read the research
+
+New: [H-DORMANT and H-COMP (RU)](reports/history/DORMANT_DEPOSITS.md) — separate accounting profit, customer repayments and state compensation bonds; the impact on shareholder wealth remains open.
 
 | Topic | Report |
 | --- | --- |

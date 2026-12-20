@@ -73,6 +73,15 @@ class TestDashboard(unittest.TestCase):
         self.assertEqual(h["deval"]["chain_complete"], 0)
         self.assertIn("relationGraph", render())
 
+    def test_dormant_accounting_and_bonds_stay_separate(self):
+        d = self.data["dormant"]
+        self.assertEqual(d["profit_2002"]["pretax_excluding_writeback"], -1524890)
+        self.assertEqual(d["total_repaid_kzt_thousand"], 629874)
+        self.assertEqual(d["compensation"]["issue_kzt_thousand"], 12500000)
+        self.assertEqual({h["id"] for h in d["hypotheses"]}, {"H-DORMANT", "H-COMP"})
+        refs = {s["id"] for s in self.data["sources"]}
+        self.assertTrue(all(set(h["sources"]) <= refs for h in d["hypotheses"]))
+
     def test_origins_are_not_cash(self):
         self.assertEqual(self.data["contributed_m"], 263.697)
         self.assertEqual(self.data["earnings"][0]["amount_m"], 7196.878)

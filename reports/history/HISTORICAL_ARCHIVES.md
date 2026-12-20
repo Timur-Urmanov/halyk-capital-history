@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 461, утверждений: 645.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 474, утверждений: 661.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -16,8 +16,8 @@
 
 ## Как прочитаны все утверждения
 - Текст оригинала: 101.
-- Автоматическая выписка: 278.
-- Выдержка в поиске: 266.
+- Автоматическая выписка: 295.
+- Выдержка в поиске: 265.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -460,7 +460,7 @@
 | `NOMAD14` | [«Жамбылские сподвижники криминального Рахата» // nomad.su, 09.04.2014](https://nomad.su/?a=13-201404090007) | nomad.su | 2014-04-09 | пресса | выдержка в поиске |
 | `NOMAD15` | [«Игра на выбывание. Часть 1» // nomad.su, 17.03.2015](https://nomad.su/?a=3-201503170013) | nomad.su | 2015-03-17 | пресса | выдержка в поиске |
 | `NEWEUR07AL` | [«Два противника президента Казахстана: две правды» // neweurasia, 2007 — заявление Р. Алиева о «Сахарном центре»](https://neweurasia.info/politicheskij-protsess/%D0%B4%D0%B2%D0%B0-%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BD%D0%B8%D0%BA%D0%B0-%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0-%D0%BA%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD%D0%B0-%D0%B4%D0%B2%D0%B5-%D0%BF%D1%80%D0%B0%D0%B2%D0%B4%D1%8B) | neweurasia | 2007 | пресса | выдержка в поиске |
-| `KANTP03` | [АО «Кант» (Тараз): документ эмитента за 2003 год (kantp_2003.pdf) — структура акционеров на конец 2003 года](https://kase.kz/files/emitters/KANT/kantp_2003.pdf) | KASE | 2003 | первичный документ | выдержка в поиске |
+| `KANTP03` | [АО «Кант» (Тараз): документ эмитента за 2003 год (kantp_2003.pdf) — структура акционеров на конец 2003 года](https://kase.kz/files/emitters/KANT/kantp_2003.pdf) | KASE | 2003 | первичный документ | автоматическая выписка |
 | `KASE06KANT` | [Kant JSC provided KASE with the extract from shareholders registers system complied as of January 1, 2006](https://kase.kz/en/news/show/188779) | KASE | 2006-03-01 | первичный документ | автоматическая выписка |
 | `EVI186088` | [Firmenbuch Австрии: S.T.A.R.T. Managementconsulting GmbH in Liqu., Вена, FN 186088i; публикация об удалении, Amtsblatt zur Wiener Zeitung № 021 от 01.02.2012](https://www.evi.gv.at/f/186088i) | evi.gv.at | 2012-02-01 | обзор госоргана или международной организации | текст оригинала |
 | `WIKIALIEV` | [Rakhat Aliyev — статья английской Википедии](https://en.wikipedia.org/wiki/Rakhat_Aliyev) | Википедия | 2026 | аналитический пересказ | выдержка в поиске |
@@ -483,6 +483,19 @@
 | `KAPITAL17` | [«На свинцовый завод Южполиметалл не нашлось покупателя» // Kapital.kz, 05.2017](https://kapital.kz/economic/59586/na-svincovyj-zavod-yuzhpolimetall-ne-nashlos-pokupatelya.html) | Kapital.kz | 2017-05 | пресса | выдержка в поиске |
 | `TITUS18` | [«Отходы шымкентского свинцового завода проданы за 24 млн тенге» // titus.kz, около 2018 года](https://titus.kz/?previd=100954) | titus.kz | 2018 | пресса | выдержка в поиске |
 | `CACI11KZ` | [«How Glencore does what it does in Kazakhstan» // CACI Analyst, 13.04.2011](https://www.cacianalyst.org/publications/analytical-articles/item/12260-analytical-articles-caci-analyst-2011-4-13-art-12260.html) | Central Asia-Caucasus Institute | 2011-04-13 | аналитический пересказ | выдержка в поиске |
+| `CHHAL00` | [Halyk Bank: отчётность за 1998–2000 гг., подана 22.09.2003](https://find-and-update.company-information.service.gov.uk/company/FC022506/filing-history/MTIyNTA2OTUzYWRpcXprY3g/document) | Народный банк / Companies House (FC022506) | 2001-03-07 | первичный документ | автоматическая выписка |
+| `CHHAL02` | [Halyk Bank: аудированная отчётность за 2002 г., подана 08.05.2003](https://find-and-update.company-information.service.gov.uk/company/FC022506/filing-history/NzI3MTQ3MzJhZGlxemtjeA/document) | Народный банк / Companies House (FC022506) | 2003-03-25 | первичный документ | автоматическая выписка |
+| `CHHAL04` | [Halyk Bank: отчётность за 2004 г., подана 11.11.2005](https://find-and-update.company-information.service.gov.uk/company/FC022506/filing-history?page=2) | Народный банк / Companies House (FC022506) | 2005 | первичный документ | автоматическая выписка |
+| `MAOKO02` | [Годовой отчёт KASE за 2002 г., выпуск МАОКО](https://kase.kz/files/reports/2002_ru.pdf#page=23) | KASE | 2003 | обзор госоргана или международной организации | автоматическая выписка |
+| `MAOKO04` | [Годовой отчёт KASE за 2004 г., структура долга Минфина](https://kase.kz/files/reports/2004_ru.pdf#page=28) | KASE | 2005 | обзор госоргана или международной организации | автоматическая выписка |
+| `MAOKORULE` | [Правила выпуска и обращения государственных специальных компенсационных казначейских облигаций, постановление № 1406](https://adilet.zan.kz/rus/docs/P020001406_) | Правительство РК / Әділет | 2002-12-29 | обзор госоргана или международной организации | автоматическая выписка |
+| `HALQ103` | [Отчёт Народного банка за I квартал 2003 г.](https://kase.kz/files/emitters/HSBK/hsbkpq1_2003.pdf#page=9) | Народный банк / KASE | 2003 | первичный документ | автоматическая выписка |
+| `HALDIV` | [Дивиденды по простым акциям Народного банка: исторический перечень решений](https://halykbank.kz/storage/app/media/Investers%20ang/1.pdf#page=1) | Народный банк | дата не указана | первичный документ | автоматическая выписка |
+| `KANTP02` | [Годовой отчёт АО «Кант» за 2002 г., приложение 1, раздел 2](https://kase.kz/files/emitters/KANT/kantp_2002.pdf) | АО «Кант» / KASE | 2003 | первичный документ | автоматическая выписка |
+| `KANTLIST03` | [Заключение листинговой комиссии KASE по АО «Кант», 2003 г.](https://kase.kz/files/emitters/KANT/kant_list.pdf) | KASE | 2003 | первичный документ | автоматическая выписка |
+| `NUR06INT` | [Nurbank / NurFinance B.V., международный проспект 2006 г.](https://kase.kz/files/emitters/NRBN/nrbnf9e2_2006_e.pdf#page=67) | Нурбанк / международное размещение, копия KASE | 2006 | первичный документ | автоматическая выписка |
+| `USGS01ELL` | [USGS: The Mineral Industries of the Commonwealth of Independent States in 2001](https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/2001/cismyb01.pdf) | US Geological Survey | 2002 | обзор госоргана или международной организации | автоматическая выписка |
+| `JICA97LEAD` | [The master plan study on promotion of non-ferrous metals industry in the Republic of Kazakhstan, final report, appendix](https://openjicareport.jica.go.jp/pdf/11356045_02.pdf#page=61) | JICA | 1997-03 | обзор госоргана или международной организации | автоматическая выписка |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
@@ -530,5 +543,8 @@
 | `KAZB` | Википедия | справочный сайт |
 | `WHAL` | Википедия | энциклопедия |
 | `CONT` | журнал «Континент», статья Д. Ашимбаева, дата не установлена | перепечатка журнальной статьи |
+| `CHHAL02` | `HAL02` | та же аудированная отчётность эмитента в британском архиве и на KASE |
+| `CHHAL04` | `HAL04F` | та же аудированная отчётность эмитента за 2004 г., английская и русская копии |
+| `USGS01ELL` | Rainer Ellmies (2001), Kazakhstan—Rohstoffwirtschaft und Lagerstättenpotential—Entwicklung seit der Unabhängigkeit, BGR, №25, 57 с.; с. 43–45 (оригинал не получен) | USGS прямо ссылается на отчёт Ellmies, не независимый от него источник |
 
-Хотя бы два независимых источника есть у 46 объектов из 65.
+Хотя бы два независимых источника есть у 47 объектов из 65.

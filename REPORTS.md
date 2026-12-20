@@ -6,10 +6,11 @@
 
 ## Дополнительный поиск / Ongoing verification
 
-- [Журнал проверки гипотез / Hypothesis research log](RESEARCH_LOG.md) — новые документы, расхождения и очередь проверки вне закреплённого снимка; not yet included in dashboard statistics.
+- [Журнал проверки гипотез / Hypothesis research log](RESEARCH_LOG.md) — новые документы, расхождения и очередь проверки; часть материалов перенесена в закреплённый снимок, статус указан в журнале.
 
 ## Народный банк и «Алмэкс» / Halyk Bank and Almex
 
+- [H-DORMANT и H-COMP: советские вклады, компенсация и капитал](reports/history/DORMANT_DEPOSITS.md).
 - [История капитала и отношения с государством, 1991–2015](reports/history/HALYK_CAPITAL_HISTORY.md) · [EN](reports/history/HALYK_CAPITAL_HISTORY_EN.md).
 - [Приватизация и цепочка собственников, 1993–2006](reports/history/HALYK_PRIVATIZATION.md).
 - [Что есть и чего не хватает для графа собственности](reports/history/HALYK_GRAPH_GAPS.md).

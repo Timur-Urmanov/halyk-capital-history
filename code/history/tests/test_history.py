@@ -428,3 +428,18 @@ def test_step48_ypm_end_value():
     st = {s["step"]: s for s in c["steps"]}
     assert st["оценка активов в конце цикла"]["status"] == "пресса"
     assert any(x["asset"] == "kazzinc" and "1997" in x["field"] for x in L("source_conflicts"))
+
+def test_step49_dormant_and_compensation():
+    d = L("dormant_hypotheses"); p = d["profit_2002"]; c = d["compensation"]
+    assert p["pretax"] - p["writeback"] == p["pretax_excluding_writeback"] == -1524890
+    assert p["net"] == 1871163
+    assert sum(r["amount_kzt_thousand"] for r in d["repayments"]) == d["total_repaid_kzt_thousand"] == 629874
+    assert c["issue_kzt_thousand"] == 12500000 and c["outstanding"][0]["amount_kzt_thousand"] == 7070000
+    assert d["dividends"]["common_declared"] == 0 and d["dividends"]["preferred_paid_2003"] == 383142
+    assert {h["id"] for h in d["hypotheses"]} == {"H-DORMANT", "H-COMP"}
+    assert {"H-DORMANT", "H-COMP"} <= {h["id"] for h in L("hypothesis_register")}
+    assert all(h["confirm"] and h["refute"] and h["not_claimed"] and set(h["sources"]) <= set(SRC) for h in d["hypotheses"])
+    assert all(r["amount"] != 12500 for r in L("financing_claims") if r["source"] == "MAOKO02")
+    assert {r["year"] for r in d["early_related_party_balances"]} == {1998, 1999, 2000}
+    assert not build.independent("CHHAL02", "HAL02")
+    assert not build.independent("CHHAL04", "HAL04F")

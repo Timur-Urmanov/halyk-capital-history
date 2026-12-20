@@ -4904,9 +4904,9 @@
    "publisher": "KASE",
    "published": "2003",
    "doc_class": "первичный документ",
-   "read_as": "выдержка в поиске",
+   "read_as": "автоматическая выписка",
    "url": "https://kase.kz/files/emitters/KANT/kantp_2003.pdf",
-   "locator": "[ТОЛЬКО ПОИСКОВЫЙ ИНДЕКС: оригинал на KASE не скачивается, визуальной сверки нет] файл на KASE отвечает 404; по сообщению владельца репозитория, в другой поисковой среде доступен полный извлечённый текст 10-страничного PDF, но визуальная сверка страниц не удалась — оговорка сохраняется",
+   "locator": "с. 3–4, текст таблицы и существенных сделок; оригинал как изображение не сверен",
    "depends_on": []
   },
   {
@@ -5150,6 +5150,155 @@
    "url": "https://www.cacianalyst.org/publications/analytical-articles/item/12260-analytical-articles-caci-analyst-2011-4-13-art-12260.html",
    "locator": "строка поисковой выдачи",
    "depends_on": []
+  },
+  {
+   "id": "CHHAL00",
+   "title": "Halyk Bank: отчётность за 1998–2000 гг., подана 22.09.2003",
+   "publisher": "Народный банк / Companies House (FC022506)",
+   "published": "2001-03-07",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/FC022506/filing-history/MTIyNTA2OTUzYWRpcXprY3g/document",
+   "locator": "прим. 26 и 30; печатные с. 21, 23; PDF 25, 27",
+   "depends_on": []
+  },
+  {
+   "id": "CHHAL02",
+   "title": "Halyk Bank: аудированная отчётность за 2002 г., подана 08.05.2003",
+   "publisher": "Народный банк / Companies House (FC022506)",
+   "published": "2003-03-25",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/FC022506/filing-history/NzI3MTQ3MzJhZGlxemtjeA/document",
+   "locator": "отчёт о прибыли и прим. 18; PDF 9, 23",
+   "depends_on": [
+    "HAL02"
+   ]
+  },
+  {
+   "id": "CHHAL04",
+   "title": "Halyk Bank: отчётность за 2004 г., подана 11.11.2005",
+   "publisher": "Народный банк / Companies House (FC022506)",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/FC022506/filing-history?page=2",
+   "locator": "Full accounts made up to 31 December 2004 (88 страниц), прим. 21, печатная с. 28; текст извлечён из вложенного PDF",
+   "depends_on": [
+    "HAL04F"
+   ]
+  },
+  {
+   "id": "MAOKO02",
+   "title": "Годовой отчёт KASE за 2002 г., выпуск МАОКО",
+   "publisher": "KASE",
+   "published": "2003",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/reports/2002_ru.pdf#page=23",
+   "locator": "с. 23, первичный рынок ГЦБ",
+   "depends_on": []
+  },
+  {
+   "id": "MAOKO04",
+   "title": "Годовой отчёт KASE за 2004 г., структура долга Минфина",
+   "publisher": "KASE",
+   "published": "2005",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/reports/2004_ru.pdf#page=28",
+   "locator": "таблица 16",
+   "depends_on": []
+  },
+  {
+   "id": "MAOKORULE",
+   "title": "Правила выпуска и обращения государственных специальных компенсационных казначейских облигаций, постановление № 1406",
+   "publisher": "Правительство РК / Әділет",
+   "published": "2002-12-29",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://adilet.zan.kz/rus/docs/P020001406_",
+   "locator": "действующие счета финансового агента; исторический акт",
+   "depends_on": []
+  },
+  {
+   "id": "HALQ103",
+   "title": "Отчёт Народного банка за I квартал 2003 г.",
+   "publisher": "Народный банк / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkpq1_2003.pdf#page=9",
+   "locator": "раздел 8.5.2, начало компенсаций; раздел 8.5.1, размещение акций",
+   "depends_on": []
+  },
+  {
+   "id": "HALDIV",
+   "title": "Дивиденды по простым акциям Народного банка: исторический перечень решений",
+   "publisher": "Народный банк",
+   "published": "дата не указана",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://halykbank.kz/storage/app/media/Investers%20ang/1.pdf#page=1",
+   "locator": "решение AGM №12 от 29.04.2003",
+   "depends_on": []
+  },
+  {
+   "id": "KANTP02",
+   "title": "Годовой отчёт АО «Кант» за 2002 г., приложение 1, раздел 2",
+   "publisher": "АО «Кант» / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KANT/kantp_2002.pdf",
+   "locator": "существенные сделки и акционеры, с. 3–4",
+   "depends_on": []
+  },
+  {
+   "id": "KANTLIST03",
+   "title": "Заключение листинговой комиссии KASE по АО «Кант», 2003 г.",
+   "publisher": "KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KANT/kant_list.pdf",
+   "locator": "аккредитивы под закупку сахара, с. 7; ограничения аудитора",
+   "depends_on": []
+  },
+  {
+   "id": "NUR06INT",
+   "title": "Nurbank / NurFinance B.V., международный проспект 2006 г.",
+   "publisher": "Нурбанк / международное размещение, копия KASE",
+   "published": "2006",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/NRBN/nrbnf9e2_2006_e.pdf#page=67",
+   "locator": "раздел History, 1999",
+   "depends_on": []
+  },
+  {
+   "id": "USGS01ELL",
+   "title": "USGS: The Mineral Industries of the Commonwealth of Independent States in 2001",
+   "publisher": "US Geological Survey",
+   "published": "2002",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/2001/cismyb01.pdf",
+   "locator": "раздел Lead and Zinc—Kazakhstan; Ellmies 2001, p. 43–45",
+   "depends_on": [
+    "ELL01"
+   ]
+  },
+  {
+   "id": "JICA97LEAD",
+   "title": "The master plan study on promotion of non-ferrous metals industry in the Republic of Kazakhstan, final report, appendix",
+   "publisher": "JICA",
+   "published": "1997-03",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://openjicareport.jica.go.jp/pdf/11356045_02.pdf#page=61",
+   "locator": "раздел 2.1-10, Features and problems of each smelter; обследование",
+   "depends_on": []
   }
  ],
  "upstream": {
@@ -5175,7 +5324,8 @@
   "HALDOC": "документы акционеров Народного банка",
   "ENRCISS": "материалы ENRC и ERG",
   "QAZPUP": "qazpolit.net, первоисточник не указан",
-  "CONTUP": "журнал «Континент», статья Д. Ашимбаева, дата не установлена"
+  "CONTUP": "журнал «Континент», статья Д. Ашимбаева, дата не установлена",
+  "ELL01": "Rainer Ellmies (2001), Kazakhstan—Rohstoffwirtschaft und Lagerstättenpotential—Entwicklung seit der Unabhängigkeit, BGR, №25, 57 с.; с. 43–45 (оригинал не получен)"
  },
  "links": [
   {
@@ -5382,6 +5532,21 @@
    "source": "CONT",
    "depends_on": "CONTUP",
    "basis": "перепечатка журнальной статьи"
+  },
+  {
+   "source": "CHHAL02",
+   "depends_on": "HAL02",
+   "basis": "та же аудированная отчётность эмитента в британском архиве и на KASE"
+  },
+  {
+   "source": "CHHAL04",
+   "depends_on": "HAL04F",
+   "basis": "та же аудированная отчётность эмитента за 2004 г., английская и русская копии"
+  },
+  {
+   "source": "USGS01ELL",
+   "depends_on": "ELL01",
+   "basis": "USGS прямо ссылается на отчёт Ellmies, не независимый от него источник"
   }
  ]
 }

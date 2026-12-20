@@ -15,6 +15,7 @@ This is an ongoing review queue, not a finding of misconduct or a replacement fo
 - Review hypothesis tables for logically correct confirmation and falsification conditions, and distinguish a consortium's payment from each participant's contribution.
 - Identify missing source documents, including early shareholder registers, standalone financial statements and the origin and terms of any relevant financing. Absence from accessible excerpts does not prove absence from the underlying records.
 - Review the broader comparative snapshot for third-party rights, personal data, source access limitations, and relevance in every subsequent public update.
+- Reconcile H-DORMANT / H-COMP: regulator approval, ledger date, tax and provision effects, overlap of dormant-account and compensation registers, government bond placement/redemptions and the separate distribution of dividends. See [the report](reports/history/DORMANT_DEPOSITS.md).
 - Seek external expert review, particularly on the accounting reconstruction, before describing results as established.
 
 The repository and Pages are public. No formal release tag or independent review is implied by publication. On every new snapshot, complete CI, verify provenance, update public documentation, and preserve unresolved limitations. Report corrections via [CONTRIBUTING.md](CONTRIBUTING.md).
