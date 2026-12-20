@@ -111,6 +111,8 @@
 | Народный банк | 2001-11-16 | снимок долей |  |  | — | — | [KASE / ИРБИС по Reuters](https://kase.kz/en/information/news/show/133746/) |
 | Народный банк | 2001-11-20 | покупка доли | Государство | консорциум с Мангистаумунайгазом | 33,33 | 41 | [Reuters по пресс-релизу Минфина, на сайте KASE](https://kase.kz/en/information/news/show/133807/) |
 | Народный банк | 2001-11-20 | покупка доли | Государство | консорциум с Мангистаумунайгазом | 33,33 | 41 | [KASE / ИРБИС](https://kase.kz/en/news/show/133856) |
+| Народный банк | 2001-11-20 | снимок долей | Консорциум Мангистаумунайгаза | Госпакет Халык | — | — | [Kazakhstan Today, со ссылкой на Минфин / Caravan](https://www.caravan.kz/amp/news/v-aukcione-po-prodazhe-gospaketa-akcijj-narodnogo-banka-pobedil-konsorcium-v-kotoryjj-vkhodit-mangistaumunajjgaz-i-drugie-kompanii-170449/) |
+| Народный банк | 2001-11-22 | снимок долей | Консорциум Мангистаумунайгаза | Госпакет Халык | — | — | [ИРБИС для Панорамы / KASE](https://kase.kz/ru/information/news/show/98820/) |
 | Народный банк | 2001-12 | покупка доли | консорциум | группа компаний, в том числе Agys Ltd. и АТФ Банк | 33,33 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2001-12 | покупка доли | консорциум с Мангистаумунайгазом | Дакот, Карат 24, Аргыс Лтд | 23,3 | — | [KASE / ИРБИС по официальным документам, полученным биржей 25.12.2001](https://kase.kz/en/information/news/show/134480/) |
 | Народный банк | 2001-12 | покупка доли | вторичный рынок | Холдинговая группа «Алмекс» | 9,96 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |

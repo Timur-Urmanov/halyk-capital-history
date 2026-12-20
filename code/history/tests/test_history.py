@@ -525,7 +525,7 @@ def test_step55_ktc_sale_and_halyk_credit():
     assert k["exact_transaction_price"] is None and k["exact_transaction_share_count"] is None
     assert p["drawn_kzt_thousand"]==1200000 and p["ending_balance_kzt_thousand"]==0
     assert p["repayment_date"]<p["due_date"] and p["acquisition_financing"] is None
-    assert len(c["links"])==131
+    assert len(c["links"][:131])==131 and all(x["group"]=="capital" for x in c["links"][131:])
     assert {"H-KTC-CONTRACT","H-KTC-HALYK-CREDIT"}<={h["id"] for h in d["hypotheses"]}
     assert not any(x["source"]=="KZTCDEC05" and x["is_ownership"] for x in L("historical_claims"))
 
@@ -559,3 +559,15 @@ def test_step57_npf_portfolio():
     assert r["2014-12-31"]["holder"]=="ЕНПФ"
     assert "H-NPF-2009-JUMP" in {h["id"] for h in d["hypotheses"]}
     assert all(x["source"] in SRC for x in r.values())
+
+def test_step58_early_capital():
+    o=L("almex_origin_map"); e=o["early_capital"]; h={x["id"] for x in o["hypotheses"]}
+    assert {"H-SPARTI","H-FOREIGN-PAIR","H-CHFM-PERIMETER","H-MMG-CASH"} <= h
+    assert [r["other_assets_kzt_thousand"] for r in e["foreign_pairs"]]==[1957198,2166995]
+    assert all(x["other_assets_kzt_thousand"]==x["other_liabilities_kzt_thousand"] for x in e["foreign_pairs"])
+    assert e["cash_2003"]["opening_cash"]+e["cash_2003"]["operating_net"]+e["cash_2003"]["investing_net"]==e["cash_2003"]["closing_cash"]
+    assert e["auction"]["payment_source"] is None and e["mmg"]["actual_contribution"] is None
+    assert e["chimpharm"][0]["visor_shares"]-e["chimpharm"][1]["visor_shares"]==59010
+    assert all(s in SRC for s in e["source_ids"])
+    assert not any(x["source"] in {"CHFM03","CHFM04","KWR01MMG","VISOR03KZT"} for x in L("financing_claims"))
+    assert "Не доказанный минимум" in o["target"]["note"]

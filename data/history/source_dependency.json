@@ -6697,6 +6697,135 @@
    "url": "https://kase.kz/ru/information/news/show/105061/",
    "locator": "поисковая выдержка: влияние размещения Халык на общий портфель НПФ; не названы конкретные покупатели",
    "depends_on": []
+  },
+  {
+   "id": "ALMXFS04FULL",
+   "title": "Almex LLP Consolidated Financial Statements 2004 — полный извлечённый текст",
+   "publisher": "Алмэкс / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/ALMX/almxf6_2004e.pdf",
+   "locator": "географическая и валютная концентрация, отчёты о прибылях и движении денег; полное текстовое извлечение, ранее только поисковый индекс",
+   "depends_on": [
+    "ALMXFS04"
+   ]
+  },
+  {
+   "id": "CHFM03",
+   "title": "Проспект третьего выпуска акций ОАО Химфарм",
+   "publisher": "Химфарм / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/CHFM/chfmf9_2003.pdf",
+   "locator": "с. 3, 7, 18–19; собственники и участие акционеров в других юрлицах",
+   "depends_on": []
+  },
+  {
+   "id": "CHFM04",
+   "title": "Проспект выпуска акций ОАО Химфарм, 30.03.2004",
+   "publisher": "Химфарм / KASE",
+   "published": "2004-03-30",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/CHFM/chfmf9_300304.pdf#page=10",
+   "locator": "с. 10; акционеры",
+   "depends_on": []
+  },
+  {
+   "id": "VISOR03INT",
+   "title": "Интервью Николая Варенко о приобретении Химфарма",
+   "publisher": "Номад, интервью руководителя VISOR",
+   "published": "2003-07-24",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://nomad.su/?a=10-200307240025",
+   "locator": "описание покупки и поиска инвесторов со слов участника",
+   "depends_on": []
+  },
+  {
+   "id": "VISOR03KZT",
+   "title": "VISOR планирует вложить в Химфарм до $20 млн",
+   "publisher": "Kazakhstan Today / Caravan",
+   "published": "2003",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.caravan.kz/news/kompaniya-visor-investment-solutions-planiruet-vlozhit-v-oao-khimfarm-do-20-mln-185740/",
+   "locator": "план модернизации, не цена приобретения",
+   "depends_on": []
+  },
+  {
+   "id": "VISOR13INT",
+   "title": "Айдан Карибжанов: Кулибаев не владеет Визором",
+   "publisher": "LS, интервью",
+   "published": "2013",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://lsm.kz/archive-ajdan-karibzhanov-kulibaev-ne-vladeet-vizorom",
+   "locator": "самораскрытие совместных проектов и отрицание владения; не независимый реестр",
+   "depends_on": []
+  },
+  {
+   "id": "GAPP14",
+   "title": "30 апреля — календарь Казинформа",
+   "publisher": "Казинформ",
+   "published": "2014-04-30",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.inform.kz/ru/30-aprelya-kalendar-kazinforma-daty-sobytiya-imena_a2653758",
+   "locator": "профессиональная биография Р. Гаппарова",
+   "depends_on": []
+  },
+  {
+   "id": "KZT01AUC",
+   "title": "Победитель аукциона по продаже госпакета Халык",
+   "publisher": "Kazakhstan Today, со ссылкой на Минфин / Caravan",
+   "published": "2001-11-20",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.caravan.kz/amp/news/v-aukcione-po-prodazhe-gospaketa-akcijj-narodnogo-banka-pobedil-konsorcium-v-kotoryjj-vkhodit-mangistaumunajjgaz-i-drugie-kompanii-170449/",
+   "locator": "точная цена в тенге, старт, участники",
+   "depends_on": [
+    "MOF01",
+    "MOFPR"
+   ]
+  },
+  {
+   "id": "IRBIS01AUC",
+   "title": "Акционеры Народного банка могут использовать высокую цену продажи ГПА",
+   "publisher": "ИРБИС для Панорамы / KASE",
+   "published": "2001-11-22",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/information/news/show/98820/",
+   "locator": "число акций и цена одной акции по курсу",
+   "depends_on": [
+    "MOF01",
+    "MOFPR"
+   ]
+  },
+  {
+   "id": "KWR01MMG",
+   "title": "Week of stock market of Kazakhstan, Dec 27 2001–Jan 9 2002",
+   "publisher": "ИРБИС / KASE",
+   "published": "2002-01-09",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/weekly_reports/en/2001/nbfr12270109.pdf",
+   "locator": "финансовые показатели Мангистаумунайгаза за 9 месяцев 2001",
+   "depends_on": []
+  },
+  {
+   "id": "CHFM12SP",
+   "title": "S&P: рейтинг Химфарм",
+   "publisher": "Standard & Poor’s / KASE",
+   "published": "2012",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/information/news/show/1170201/",
+   "locator": "структура акционеров после входа Polpharma; не ретроспективное раскрытие 2003",
+   "depends_on": []
   }
  ],
  "upstream": {
@@ -7075,6 +7204,21 @@
    "source": "HALAR14UAPF",
    "depends_on": "HAL14NPF",
    "basis": "тот же годовой отчёт банка на другом хосте"
+  },
+  {
+   "source": "ALMXFS04FULL",
+   "depends_on": "ALMXFS04",
+   "basis": "тот же аудит, теперь прочитан полный извлечённый текст; не независимый источник"
+  },
+  {
+   "source": "KZT01AUC",
+   "depends_on": "MOF01",
+   "basis": "обе публикации ссылаются на сообщение Минфина, цена в тенге различается"
+  },
+  {
+   "source": "IRBIS01AUC",
+   "depends_on": "MOF01",
+   "basis": "тот же аукцион; число акций и расчёт по рыночному курсу"
   }
  ]
 }

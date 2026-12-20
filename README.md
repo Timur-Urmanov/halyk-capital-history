@@ -16,7 +16,7 @@ How did ownership of Kazakhstan's former state savings bank change, how was cont
 
 ## Published snapshot
 
-Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/eadc42e047dc05ddb1cc8786ed91f5a92bb080ca). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
+Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/93c30d6db3b04d273ff6b7588bbcdbf802950baa). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
 
 The Halyk dashboard presents ownership snapshots and a directed graph of transactions, the 2004 exchange and issuance reconstruction, origins of capital, public support and its repayment, dormant Soviet-era deposits and state compensation, pre-privatization public debt, pension agency, government securities, FX hedges and foreign trade finance, and a searchable evidence register. The historical explorer covers the wider comparative context: banks, industrial assets, privatization, financing, control and hypotheses.
 
@@ -24,8 +24,8 @@ Snapshot coverage (20 December 2026; counts refer to the research register, not 
 
 | Coverage | Halyk / Almex dashboard | Shared historical module |
 | --- | ---: | ---: |
-| Claims | 403 | 845 |
-| Source records | 286 | 596 |
+| Claims | 433 | 876 |
+| Source records | 297 | 607 |
 | Conflicts between source records | 45 | 101 |
 | Historical assets / objects | — | 65 |
 
@@ -33,7 +33,7 @@ These columns overlap; do not add them together. The Halyk ownership graph conta
 
 ## Read the research
 
-[Thirty testable hypotheses on public debt, pension agency, tax, FX, trade, dormant deposits and counterparty networks (RU)](reports/history/DORMANT_DEPOSITS.md) — budget appropriations, balance-sheet positions, estimated pension flows, tax reconciliation and signed credit lines are kept separate from actual cash transfers and ownership. The impact on shareholder wealth remains open. Step 57 expands the counterparty network to 131 typed links, including the National Processing Center, postal and card-processing infrastructure, venture funds, telecom ownership, and career networks. The Halyk, KazTransCom and Visor branches are separately identified; disputed ultimate ownership and causal claims about appointments are not treated as established facts. These are not all cash flows. Step 57 traces the bank-share holdings of the pension fund in 2002–2013, distinguishes the 2012 share split and shrinking preferred-share denominator from purchases, and registers the unexplained 2009 increase. The 2002 primary placement is documented at par only; its payment source is not known. Step 56 reconstructs the pension fund capital history, from five equal founders to 95.5981% Halyk ownership in 2012, including KEGOC’s sale and the 2008/2010 subscriptions. The fund’s 5.05% holding of its parent was explicitly funded by customers’ pension assets, not by its own capital; brokerage and custody services are distinct from ownership. Step 55 identifies Rodnik as the buyer on 29 December 2005, reconciles the calculated KMG share count with rounded KASE turnover (not a verified individual sale price), and documents Halyk’s 2012 loan to KazTransCom and its 2013 repayment. Step 53 reconstructs the 2005 NPC share acquisition, state transfer and 2013 liquidation; the seller and final distributions remain unknown.
+[Thirty testable hypotheses on public debt, pension agency, tax, FX, trade, dormant deposits and counterparty networks (RU)](reports/history/DORMANT_DEPOSITS.md) — budget appropriations, balance-sheet positions, estimated pension flows, tax reconciliation and signed credit lines are kept separate from actual cash transfers and ownership. The impact on shareholder wealth remains open. Step 58 adds four testable capital-origin hypotheses and 17 typed links (148 in total), including historical shareholdings disclosed by Chimpharm, Sparti Investments B.V., and matched foreign balance-sheet positions. No acquisition payment source is established. Step 57 expands the counterparty network to 131 typed links, including the National Processing Center, postal and card-processing infrastructure, venture funds, telecom ownership, and career networks. The Halyk, KazTransCom and Visor branches are separately identified; disputed ultimate ownership and causal claims about appointments are not treated as established facts. These are not all cash flows. Step 57 traces the bank-share holdings of the pension fund in 2002–2013, distinguishes the 2012 share split and shrinking preferred-share denominator from purchases, and registers the unexplained 2009 increase. The 2002 primary placement is documented at par only; its payment source is not known. Step 56 reconstructs the pension fund capital history, from five equal founders to 95.5981% Halyk ownership in 2012, including KEGOC’s sale and the 2008/2010 subscriptions. The fund’s 5.05% holding of its parent was explicitly funded by customers’ pension assets, not by its own capital; brokerage and custody services are distinct from ownership. Step 55 identifies Rodnik as the buyer on 29 December 2005, reconciles the calculated KMG share count with rounded KASE turnover (not a verified individual sale price), and documents Halyk’s 2012 loan to KazTransCom and its 2013 repayment. Step 53 reconstructs the 2005 NPC share acquisition, state transfer and 2013 liquidation; the seller and final distributions remain unknown.
 
 | Topic | Report |
 | --- | --- |

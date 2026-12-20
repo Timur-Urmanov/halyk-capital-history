@@ -78,6 +78,7 @@ def build_data():
     archive = [dict(x, category="Недоступен") for x in gaps["not_accessible"] if term.search(json.dumps(x, ensure_ascii=False))]
     archive += [dict(x, category="Не найден") for x in gaps["missing_primary"] if term.search(json.dumps(x, ensure_ascii=False))]
     refs = set(c["source"] for c in claims)
+    refs.update(origins.get("early_capital", {}).get("source_ids", []))
     refs.update(x["source"] for x in ownership["snapshots"])
     refs.update(x["ref"] for x in ownership["edges"])
     refs.update(x["source"] for x in state["ledger"]+state["before_support"]+state["after_support"])

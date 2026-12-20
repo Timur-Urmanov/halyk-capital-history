@@ -27,7 +27,8 @@ REQUESTS = [
  ("Публикации SHAB 1994–1998 годов о Reson Holding AG (изменения органов и капитала)", "архив Швейцарского торгового бюллетеня (оцифрованные выпуски до 2001 года)", "кто входил в органы до 2003 года; акции на предъявителя владельца не покажут", "H-ATF"),
  ("Депеши посольства США в Алматы 1994–2002 годов о приватизации банков и нефтяных компаний", "запрос по закону о свободе информации (FOIA) в Госдепартамент США; массив WikiLeaks покрывает в основном 2003–2010 годы", "наблюдения дипломатов о покупателях Народного банка и АТФ", "H-DELTA, H-AI, H-OIL"),
 ]
+EARLY = {}
 def output():
-    return dict(target=TARGET, hypotheses=[dict(id=a, text=b, status=c, basis=d, sources=e) for a, b, c, d, e in HYP],
+    return dict(target=TARGET, early_capital=EARLY, hypotheses=[dict(id=a, text=b, status=c, basis=d, sources=e) for a, b, c, d, e in HYP],
                 requests=[dict(document=a, where=b, shows=c, tests=d) for a, b, c, d in REQUESTS],
                 note="Иностранные архивы: швейцарский реестр — первичный документ по Reson Holding AG; депеши WikiLeaks по Казахстану покрывают в основном 2003–2010 годы и о 1990-х почти ничего не дают; утечка Deutsche Bank — только указатель. Портал финансового регулятора (opi.dfo.kz) при открытии карточек перенаправляет на вход; доступ не обходился.")
