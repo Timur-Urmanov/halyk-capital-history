@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 568, утверждений: 788.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 579, утверждений: 801.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -16,7 +16,7 @@
 
 ## Как прочитаны все утверждения
 - Текст оригинала: 101.
-- Автоматическая выписка: 422.
+- Автоматическая выписка: 435.
 - Выдержка в поиске: 265.
 
 ## Источники
@@ -590,6 +590,17 @@
 | `TELIA18` | [Annual and Sustainability Report 2018](https://www.teliacompany.com/assets/u5c1v3pt22v8/5SivgcEgnmWhZgPshUQBmw/4961ed2e5212f9b7a502fecb244e573a/Telia_Company_____Annual_and_Sustainability_Report_2018.pdf#page=177) | Telia Company | 2019 | первичный документ | автоматическая выписка |
 | `FFE21KTC` | [Bad Connection, Corruption in Kazakh Telecoms](https://freedomforeurasia.org/wp-content/uploads/2023/06/Bad-Connection-Corruption-in-Kazakhtelecoms-0.pdf) | Freedom for Eurasia, Vienna | 2021 | пресса | автоматическая выписка |
 | `ICIJ24VIS` | [Caspian Cabals](https://www.icij.org/investigations/caspian-cabals/timur-kulibayev-nazarbayev-kazakhstan-oil-riches/) | ICIJ | 2024 | пресса | автоматическая выписка |
+| `KTCFIN02E` | [Audited financial statements KazTransCom 2002, share capital](https://kase.kz/files/emitters/KZTC/kztcf6_2002_e.pdf#page=15) | KazTransCom / KASE | 2003 | первичный документ | автоматическая выписка |
+| `KTCAGM04D` | [Решение ОСА KazTransCom о дивидендах и допэмиссии](https://kase.kz/ru/information/news/show/164949/) | KazTransCom / KASE | 2004-11-24 | первичный документ | автоматическая выписка |
+| `KTCFIN06` | [Аудированная отчётность KazTransCom 2006](https://kase.kz/files/emitters/KZTC/kztcf6_2006.pdf) | KazTransCom / KPMG / KASE | 2007 | первичный документ | автоматическая выписка |
+| `KZTCDEC05` | [Итоги торгов KASE за декабрь 2005](https://kase.kz/en/information/news/show/186240/) | ИРБИС / KASE | 2006-01 | обзор госоргана или международной организации | автоматическая выписка |
+| `KZTCWEEK05` | [Неделя биржевого фондового рынка 29.12.2005–09.01.2006](https://old.kase.kz/files/weekly_reports/ru/2005/nbfr12290109.pdf#page=4) | ИРБИС / KASE | 2006-01 | обзор госоргана или международной организации | автоматическая выписка |
+| `KZTCOPEN05` | [Week of stock market 15–28 December 2005](https://kase.kz/files/weekly_reports/en/2005/nbfr12151228.pdf#page=10) | KASE / ИРБИС | 2005-12 | обзор госоргана или международной организации | автоматическая выписка |
+| `KTCREU04` | [KazTransCom is the second main-line communication operator](https://kase.kz/en/information/news/show/165687/) | Reuters / KASE | 2004-12-07 | пресса | автоматическая выписка |
+| `KMGAR12KTC` | [Годовой отчёт КМГ 2012, закупки из одного источника](https://www.kmg.kz/upload/iblock/626/%D0%93%D0%BE%D0%B4%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%BE%D1%82%D1%87%D0%B5%D1%82_2012.pdf#page=105) | КазМунайГаз | 2013 | первичный документ | автоматическая выписка |
+| `KTCHAL12` | [Аудированная консолидированная отчётность KazTransCom 2012](https://kase.kz/files/emitters/KZTC/kztcf6_2012_nb_cons_rus.pdf#page=43) | KazTransCom / KASE | 2013 | первичный документ | автоматическая выписка |
+| `KTCHAL13Q` | [Промежуточная отчётность KazTransCom 30.06.2013](https://kase.kz/files/emitters/KZTC/kztcf5q2_2013_cons_rus.pdf#page=11) | KazTransCom / KASE | 2013 | первичный документ | автоматическая выписка |
+| `KTCESCAP14` | [Broadband Infrastructure in North and Central Asia](https://www.unescap.org/sites/default/files/Broadband%20Infrastructure%20in%20North%20and%20Central%20Asia%20FINAL%20_English_0.pdf#page=69) | UN ESCAP | 2014 | обзор госоргана или международной организации | автоматическая выписка |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
@@ -658,5 +669,8 @@
 | `KTCFIN14` | `KTCFIN13` | один эмитент, повторяемое раскрытие |
 | `KTCREL20` | `KTCFIN18` | один эмитент, последовательное раскрытие |
 | `KTP2004` | `HALNPC05` | один эмитент, разные периоды |
+| `KZTCWEEK05` | `KZTCDEC05` | общий биржевой массив сделок; не независимые обороты |
+| `KTCHAL13Q` | `KTCHAL12` | тот же заём, последующее раскрытие погашения |
+| `KTCFIN06` | `KTCMEM09` | тот же эмитент, раскрытие приватизации |
 
 Хотя бы два независимых источника есть у 47 объектов из 65.

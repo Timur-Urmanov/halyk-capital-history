@@ -6372,6 +6372,134 @@
    "url": "https://www.icij.org/investigations/caspian-cabals/timur-kulibayev-nazarbayev-kazakhstan-oil-riches/",
    "locator": "позиция представителей Кулибаева об отсутствии владения/контроля Visor",
    "depends_on": []
+  },
+  {
+   "id": "KTCFIN02E",
+   "title": "Audited financial statements KazTransCom 2002, share capital",
+   "publisher": "KazTransCom / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZTC/kztcf6_2002_e.pdf#page=15",
+   "locator": "с. 13, число обыкновенных акций",
+   "depends_on": []
+  },
+  {
+   "id": "KTCAGM04D",
+   "title": "Решение ОСА KazTransCom о дивидендах и допэмиссии",
+   "publisher": "KazTransCom / KASE",
+   "published": "2004-11-24",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/information/news/show/164949/",
+   "locator": "ОСА 09.08.2004, сохранение долей",
+   "depends_on": []
+  },
+  {
+   "id": "KTCFIN06",
+   "title": "Аудированная отчётность KazTransCom 2006",
+   "publisher": "KazTransCom / KPMG / KASE",
+   "published": "2007",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZTC/kztcf6_2006.pdf",
+   "locator": "с. 5, 10, 35, 44–45 PDF; дата покупки и капитал",
+   "depends_on": [
+    "KTCMEM09",
+    "KTCPROS09"
+   ]
+  },
+  {
+   "id": "KZTCDEC05",
+   "title": "Итоги торгов KASE за декабрь 2005",
+   "publisher": "ИРБИС / KASE",
+   "published": "2006-01",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/information/news/show/186240/",
+   "locator": "таблица оборотов; четыре сделки",
+   "depends_on": []
+  },
+  {
+   "id": "KZTCWEEK05",
+   "title": "Неделя биржевого фондового рынка 29.12.2005–09.01.2006",
+   "publisher": "ИРБИС / KASE",
+   "published": "2006-01",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/weekly_reports/ru/2005/nbfr12290109.pdf#page=4",
+   "locator": "открытые торги, 1450 ₸ за акцию",
+   "depends_on": [
+    "KZTCDEC05"
+   ]
+  },
+  {
+   "id": "KZTCOPEN05",
+   "title": "Week of stock market 15–28 December 2005",
+   "publisher": "KASE / ИРБИС",
+   "published": "2005-12",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/weekly_reports/en/2005/nbfr12151228.pdf#page=10",
+   "locator": "торги с 28.12, маркет-мейкер AIM",
+   "depends_on": []
+  },
+  {
+   "id": "KTCREU04",
+   "title": "KazTransCom is the second main-line communication operator",
+   "publisher": "Reuters / KASE",
+   "published": "2004-12-07",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/information/news/show/165687/",
+   "locator": "лицензия, государственный контроль по сообщению",
+   "depends_on": []
+  },
+  {
+   "id": "KMGAR12KTC",
+   "title": "Годовой отчёт КМГ 2012, закупки из одного источника",
+   "publisher": "КазМунайГаз",
+   "published": "2013",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.kmg.kz/upload/iblock/626/%D0%93%D0%BE%D0%B4%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%BE%D1%82%D1%87%D0%B5%D1%82_2012.pdf#page=105",
+   "locator": "договор 08.08.2005 и допсоглашение 2012",
+   "depends_on": []
+  },
+  {
+   "id": "KTCHAL12",
+   "title": "Аудированная консолидированная отчётность KazTransCom 2012",
+   "publisher": "KazTransCom / KASE",
+   "published": "2013",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZTC/kztcf6_2012_nb_cons_rus.pdf#page=43",
+   "locator": "примечание о кредите Халык",
+   "depends_on": []
+  },
+  {
+   "id": "KTCHAL13Q",
+   "title": "Промежуточная отчётность KazTransCom 30.06.2013",
+   "publisher": "KazTransCom / KASE",
+   "published": "2013",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZTC/kztcf5q2_2013_cons_rus.pdf#page=11",
+   "locator": "таблица займов, погашение и ставка",
+   "depends_on": [
+    "KTCHAL12"
+   ]
+  },
+  {
+   "id": "KTCESCAP14",
+   "title": "Broadband Infrastructure in North and Central Asia",
+   "publisher": "UN ESCAP",
+   "published": "2014",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.unescap.org/sites/default/files/Broadband%20Infrastructure%20in%20North%20and%20Central%20Asia%20FINAL%20_English_0.pdf#page=69",
+   "locator": "ретроспектива структуры собственности, не раскрытие бенефициаров",
+   "depends_on": []
   }
  ],
  "upstream": {
@@ -6710,6 +6838,21 @@
    "source": "KTP2004",
    "depends_on": "HALNPC05",
    "basis": "один эмитент, разные периоды"
+  },
+  {
+   "source": "KZTCWEEK05",
+   "depends_on": "KZTCDEC05",
+   "basis": "общий биржевой массив сделок; не независимые обороты"
+  },
+  {
+   "source": "KTCHAL13Q",
+   "depends_on": "KTCHAL12",
+   "basis": "тот же заём, последующее раскрытие погашения"
+  },
+  {
+   "source": "KTCFIN06",
+   "depends_on": "KTCMEM09",
+   "basis": "тот же эмитент, раскрытие приватизации"
   }
  ]
 }

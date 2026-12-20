@@ -199,7 +199,7 @@
 | 2004 | КазМунайГаз | KazTransCom | 47,20% | отчётная доля | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf9_2004.pdf) |
 | 2004 | Родник Инк | KazTransCom | 47,25% | отчётная доля | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf9_2004.pdf) |
 | 2004-07-26 | КазМунайГаз | KazTransCom | Договор связи и обслуживания | договор, цена неизвестна | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf9_2004.pdf) |
-| 2004–2006 | КазМунайГаз | KazTransCom | Реализация госпакета, покупатель неизвестен | сообщение о торгах | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf) |
+| 2004–2006 | КазМунайГаз | KazTransCom | Реализация госпакета по программе 2004–2006; последующая сверка — 29.12.2005 | сообщение о торгах | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf) |
 | 2008-09-03 | KazTransCom | Родник Инк | 300 млн ₸, 15% | договор займа | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf) |
 | 2009-04-01 | Родник Инк | KazTransCom | 79,92% | отчётная доля | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf) |
 | 2012-10-13 | Sonera Holding | Родник Инк | 25%, $20 млн до корректировки | SPA, план | [Kcell](https://static.kcell.kz/files/new_investors/Kcell_JSC_Prospectus_en.pdf#page=69) |
@@ -213,8 +213,15 @@
 | 2018-12-31 | AMUN SERVICES DMCC | Родник Инк | 50% | отчётная доля | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2018_cons_eng.pdf#page=15) |
 | 2018-12-31 | Almaty Engineering Company | Родник Инк | 50% | отчётная доля | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2018_cons_eng.pdf#page=15) |
 | 2021-01-08 | Jysan Ventures | KazTransCom | Новый акционер | выкуп по отчёту | [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcp_2020_rus.pdf#page=25) |
+| 2005-12-28 | Алматы Инвестмент Менеджмент | KazTransCom | Маркет-мейкер KZTC | роль биржевого посредника | [KASE / ИРБИС](https://kase.kz/files/weekly_reports/en/2005/nbfr12151228.pdf#page=10) |
+| 2005-12-29 | КазМунайГаз | Родник Инк | Покупка акций KTC; цена неизвестна | смена контроля по отчёту | [KazTransCom / KPMG / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2006.pdf) |
+| 2005-12-31 | Родник Инк | KazTransCom | 79,95% простых | отчётная доля | [KazTransCom / KPMG / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2006.pdf) |
+| 2005-08-08 | КазМунайГаз | KazTransCom | Доверительное управление IT-комплексом | договор управления | [КазМунайГаз](https://www.kmg.kz/upload/iblock/626/%D0%93%D0%BE%D0%B4%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%BE%D1%82%D1%87%D0%B5%D1%82_2012.pdf#page=105) |
+| 2012 | КазМунайГаз | KazTransCom | 11,041 млн ₸ с НДС | решение о закупке из одного источника | [КазМунайГаз](https://www.kmg.kz/upload/iblock/626/%D0%93%D0%BE%D0%B4%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%BE%D1%82%D1%87%D0%B5%D1%82_2012.pdf#page=105) |
+| 2012 | Народный банк | KazTransCom | 1 200 млн ₸ освоено; лимит 1 800 млн | кредит | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2012_nb_cons_rus.pdf#page=43) |
+| 2013-06-12 | KazTransCom | Народный банк | 1 200 млн ₸, сальдо 0 | погашение кредита | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf5q2_2013_cons_rus.pdf#page=11) |
 
-Связи подтверждают отдельные операции и роли. Ни залог, ни пенсионные активы, ни целевой кредит, ни перечисление в капитал контрагента не доказывают источник средств покупателей банка. Телекоммуникационные и кадровые связи добавлены как самостоятельные типы; не доказывают причинность назначений или принадлежность Халыку. Заявленный капитал и paid-in не смешивать.
+Связи подтверждают отдельные операции и роли. Ни залог, ни пенсионные активы, ни целевой кредит, ни перечисление в капитал контрагента не доказывают источник средств покупателей банка. Телекоммуникационные и кадровые связи добавлены как самостоятельные типы; не доказывают причинность назначений или принадлежность Халыку. Заявленный капитал и paid-in не смешивать. Шаг 55: выделены расчётный объём пакета КМГ, фактический оборот биржи, договор управления и поздний кредит Халык; не смешивать их.
 
 План экономии Халык: 100 000 тыс. ₸ в год и 300 офисов ([Народный банк / KASE](https://kase.kz/en/information/news/show/124911/)). Не факт исполнения. Управление 07.01.2000–10.05.2001 ([Правительство РК](https://old.adilet.zan.kz/rus/docs/P060000210_)); агентские услуги продолжались. В 2003 Халык заплатил Казпочте 496 млн ₸ комиссии ([Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e1_eng_2004.pdf)).
 Отдельно: ИБР предоставил финансирование Казпочте $9 млн из проекта $14,35 млн ([Исламский банк развития](https://idb-40.org/assets/2014/7/10/pdf/531afdd3-34ce-4606-838f-913e249b5b90.pdf)); соглашение 02.09.2003 с госгарантией ([Правительство РК](https://old.adilet.zan.kz/rus/docs/P060000210_)).
@@ -249,6 +256,16 @@
 | 2007 | 80.4 | [НБК](https://nationalbank.kz/file/download/1106#page=84) |
 
 Убыток НПЦ не означает прибыль собственных процессингов банков; показатели 2007 в разных периметрах не суммируются.
+
+### KazTransCom: смена контроля, оценка оборота и кредит Халык
+
+Дата перехода к материнской компании Родник — 2005-12-29 ([KazTransCom / KPMG / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2006.pdf)). В отчётности продавец указан как ТОО «КазМунайГаз»; правовая форма требует проверки.
+Расчёт: 993 615 простых акций КМГ ([KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2002_e.pdf#page=15)); допэмиссия 397 850 с сохранением долей ([KazTransCom / KASE](https://kase.kz/ru/information/news/show/164949/)) даёт условно 1 192 338. Четыре сделки по 1 450 ₸ ([ИРБИС / KASE](https://old.kase.kz/files/weekly_reports/ru/2005/nbfr12290109.pdf#page=4)) дают 1 728 890 100 ₸ — совпадает с округлённым месячным оборотом 1 728.9 млн ₸ ([ИРБИС / KASE](https://kase.kz/en/information/news/show/186240/)).
+Совпадение с округлённым оборотом сильное; не идентифицирует стороны четырёх торгов, фактическую цену пакета Родник или объём каждого лота. Отчётность называет продавца ТОО, ранний проспект — АО НК КМГ; точное юрлицо требует реестра.
+Торги открылись 28.12.2005, маркет-мейкер — Алматы Инвестмент Менеджмент ([KASE / ИРБИС](https://kase.kz/files/weekly_reports/en/2005/nbfr12151228.pdf#page=10)). Не доказано, что он покупатель либо продавец.
+Договор управления IT-комплексом КМГ от 08.08.2005; допсоглашение 2012 на 11 041 316 ₸ с НДС, закупка из одного источника ([КазМунайГаз](https://www.kmg.kz/upload/iblock/626/%D0%93%D0%BE%D0%B4%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%BE%D1%82%D1%87%D0%B5%D1%82_2012.pdf#page=105)); не факт оплаченной суммы.
+Халык: лимит линии 1 800 000 тыс. ₸ в 2012, освоено 1 200 000 тыс. ₸ ([KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2012_nb_cons_rus.pdf#page=43)), погашено 2013-06-12 ([KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf5q2_2013_cons_rus.pdf#page=11)), ставка 9,5%, сальдо 0. Срок доступности линии расходится в отчётности. Связь кредита с приобретением долей не установлена.
+
 
 ## Проверяемые гипотезы
 
@@ -554,15 +571,15 @@
 ### H-KTC-PRIV
 Проверить переход от управления государственным телеком-активом к частному владению и условия продажи.
 
-**Статус:** КМГ 47,20% в 2004, реализация по программе 2004–2006, Абдрахманов 9,99% голосующих в 2016; покупатель и цена госпакета не найдены..
+**Статус:** Покупатель Родник и дата 29.12.2005 установлены; биржевой оборот 1 728,9 млн ₸ соответствует расчётному объёму пакета КМГ по 1 450 ₸; точная цена конкретной сделки, лоты, финансирование и конечные покупатели не установлены..
 
-**Подтвердит:** Протоколы аукциона, реестры, оценки, финансирование, договоры и цены услуг до и после продажи.
+**Подтвердит:** Реестр на 28–31.12.2005, четыре биржевые сделки, договор КМГ–Родник, цена и платёж, конкурсные условия и оценка.
 
 **Опровергнет или ограничит:** Рыночная продажа независимому покупателю и самостоятельное приобретение пакета менеджером позже.
 
 Не утверждается приобретение госдоли Абдрахмановым или Кулибаевым, не считать заём 2008 финансированием покупки.
 
-Источники: [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf9_2004.pdf); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztc_minutes_general_meeting_240316.pdf#page=1); [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcp_2020_rus.pdf#page=25).
+Источники: [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf9_2004.pdf); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztc_minutes_general_meeting_240316.pdf#page=1); [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcp_2020_rus.pdf#page=25); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2002_e.pdf#page=15); [KazTransCom / KASE](https://kase.kz/ru/information/news/show/164949/); [KazTransCom / KPMG / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2006.pdf); [ИРБИС / KASE](https://kase.kz/en/information/news/show/186240/); [ИРБИС / KASE](https://old.kase.kz/files/weekly_reports/ru/2005/nbfr12290109.pdf#page=4); [KASE / ИРБИС](https://kase.kz/files/weekly_reports/en/2005/nbfr12151228.pdf#page=10).
 
 ### H-KTC-VISOR
 Проверить происхождение и конечный контроль пакетов Родник, приобретённых Visor/Sonera, и последующий выход.
@@ -576,4 +593,30 @@
 Не выводить ребро владения Кулибаев–Visor; не приписывать лицам нарушение без доказательств.
 
 Источники: [Kcell](https://static.kcell.kz/files/new_investors/Kcell_JSC_Prospectus_en.pdf#page=69); [Kcell](https://static.kcell.kz/files/investors_reports/Investors_year_reports/Interim_Financial_Statements_6m%202013.pdf#page=19); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2014_cons_eng.pdf#page=10); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2018_cons_eng.pdf#page=15); [Правительство РК](https://adilet.zan.kz/rus/docs/P1800000653); [Telia Company](https://www.teliacompany.com/assets/u5c1v3pt22v8/5SivgcEgnmWhZgPshUQBmw/4961ed2e5212f9b7a502fecb244e573a/Telia_Company_____Annual_and_Sustainability_Report_2018.pdf#page=177); [Freedom for Eurasia, Vienna](https://freedomforeurasia.org/wp-content/uploads/2023/06/Bad-Connection-Corruption-in-Kazakhtelecoms-0.pdf); [ICIJ](https://www.icij.org/investigations/caspian-cabals/timur-kulibayev-nazarbayev-kazakhstan-oil-riches/).
+
+### H-KTC-CONTRACT
+Проверить, сохраняли ли закупки бывшего государственного собственника экономическую стоимость KazTransCom после приватизации.
+
+**Статус:** Договор управления IT-комплексом от 08.08.2005 и допсоглашение 2012 из одного источника на 11,041 млн ₸ подтверждены; действительная оплата и сравнительная стоимость неизвестны..
+
+**Подтвердит:** Акты, счета, закупочные протоколы, альтернативные предложения, полная динамика выручки по клиентам до и после 2005.
+
+**Опровергнет или ограничит:** Рыночная цена и объективная техническая непрерывность обслуживания.
+
+Не утверждается незаконность закупки, безвозмездная передача или причинность назначений.
+
+Источники: [КазМунайГаз](https://www.kmg.kz/upload/iblock/626/%D0%93%D0%BE%D0%B4%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%BE%D1%82%D1%87%D0%B5%D1%82_2012.pdf#page=105); [KazTransCom / KPMG / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2006.pdf); [Reuters / KASE](https://kase.kz/en/information/news/show/165687/).
+
+### H-KTC-HALYK-CREDIT
+Проверить условия кредитования KazTransCom Народным банком в 2012–2013 и связь с коммерческими операциями группы.
+
+**Статус:** Лимит 1,8 млрд ₸, освоено 1,2 млрд ₸, погашено 12.06.2013; связь с приобретением Родник в 2013 и приватизацией 2005 не установлена..
+
+**Подтвердит:** Договор, целевое использование, выписки, обеспечение, сопоставимые условия, идентификация получателей средств.
+
+**Опровергнет или ограничит:** Обычный рыночный краткосрочный кредит на операционную деятельность с полным погашением.
+
+Не считать кредит финансированием покупки акций, доходом банка в полном размере или доказательством аффилированности.
+
+Источники: [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2012_nb_cons_rus.pdf#page=43); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf5q2_2013_cons_rus.pdf#page=11); [Kcell](https://static.kcell.kz/files/new_investors/Kcell_JSC_Prospectus_en.pdf#page=69).
 

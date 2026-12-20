@@ -503,9 +503,11 @@ def test_step53_npc_lifecycle():
 def test_step54_telecom_venture_and_career_networks():
     d=L("dormant_hypotheses"); c=d["counterparties"]; h={x["id"]:x for x in d["hypotheses"]}
     assert {"H-DIANETLINE", "H-TELECOM","H-VENTURE-JV","H-ALMATY-VC","H-ABG-TELECOM","H-CAREER-NET","H-KTC-PRIV","H-KTC-VISOR"} <= set(h)
-    assert len(c["links"])==101
+    import archive_round55 as a55
+    old_links=[x for x in c["links"] if x["source"] not in a55.sources]
+    assert len(old_links)==101
     for g,n in {"career":11,"telecom":23,"venture":9}.items():
-        assert len([x for x in c["links"] if x["group"]==g])==n
+        assert len([x for x in old_links if x["group"]==g])==n
     assert not any("Кулибаев" in x["origin"] and "Visor" in x["destination"] for x in c["links"])
     assert any(x["date"]=="2004-01-05" and "Артыгалин" in x["origin"] and x["destination"]=="КазМунайГаз" for x in c["links"])
     assert any(x["date"]=="2004-01-05" and "Абдрахманов" in x["origin"] and x["destination"]=="KazTransCom" for x in c["links"])
@@ -513,3 +515,15 @@ def test_step54_telecom_venture_and_career_networks():
     assert not any(f["source"] in a54.sources for f in L("financing_claims"))
     assert round(50/2600*100,2)==1.92
     assert "без" in h["H-KTC-VISOR"]["not_claimed"] or "Не выводить" in h["H-KTC-VISOR"]["not_claimed"]
+
+def test_step55_ktc_sale_and_halyk_credit():
+    d=L("dormant_hypotheses"); c=d["counterparties"]; k=c["ktc_sale"]; p=c["ktc_halyk_credit"]
+    assert k["calculated_kmg_common"]==1192338
+    assert k["calculated_gross_kzt"]==1728890100
+    assert round(k["calculated_gross_kzt"]/1e6,1)==k["monthly_turnover_kzt_m"]
+    assert k["exact_transaction_price"] is None and k["exact_transaction_share_count"] is None
+    assert p["drawn_kzt_thousand"]==1200000 and p["ending_balance_kzt_thousand"]==0
+    assert p["repayment_date"]<p["due_date"] and p["acquisition_financing"] is None
+    assert len(c["links"])==108
+    assert {"H-KTC-CONTRACT","H-KTC-HALYK-CREDIT"}<={h["id"] for h in d["hypotheses"]}
+    assert not any(x["source"]=="KZTCDEC05" and x["is_ownership"] for x in L("historical_claims"))
