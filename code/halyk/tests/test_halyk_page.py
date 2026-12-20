@@ -65,6 +65,14 @@ class TestDashboard(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         self.assertNotIn("G03", ids)
 
+    def test_context_matches_imported_snapshot(self):
+        h = self.data["history"]
+        for key, filename in (("summary", "summary"), ("hypotheses", "hypothesis_register")):
+            expected = json.loads((ROOT/"data/history"/(filename+".json")).read_text(encoding="utf-8"))
+            self.assertEqual(h[key], expected)
+        self.assertEqual(h["deval"]["chain_complete"], 0)
+        self.assertIn("relationGraph", render())
+
     def test_origins_are_not_cash(self):
         self.assertEqual(self.data["contributed_m"], 263.697)
         self.assertEqual(self.data["earnings"][0]["amount_m"], 7196.878)

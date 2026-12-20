@@ -298,3 +298,133 @@ def test_step37_foreign_archives():
     r = [c for c in Q if c["source"] == "ZGRESON"]
     assert r and "НА ПРЕДЪЯВИТЕЛЯ" in r[0]["note"] and r[0]["event_date"] == "2006-12-07"
     assert any(c["source"] == "IDB26" and c["claim_type"] != "факт" and "УКАЗАТЕЛЬ ИЗ УТЕЧКИ" in c["note"] for c in Q)
+
+
+def test_step37c_shab_archive():
+    Q = L("historical_claims")
+    n = {c["event_date"]: c for c in Q if c["source"].startswith("SHAB9")}
+    assert "ИМЕННЫХ" in n["1993-09-22"]["note"]
+    assert "ТРАСТОВЫЕ МАНДАТЫ" in n["1995-02-22"]["note"]
+    assert "НА ПРЕДЪЯВИТЕЛЯ" in n["1995-07-13"]["note"]
+    assert "Kasachstan" in n["1995-08-28"]["note"] and "НЕ показывает" in n["1995-08-28"]["note"]
+    assert "2 600 000" in n["1997-06-19"]["note"]
+    assert any(c["source"] == "EPRESON" and "НЕ создавалась" in c["note"] for c in Q)
+
+
+def test_step38_zhairem_chain():
+    Q = [c for c in L("historical_claims") if c["asset"] == "zhairem"]
+    src = {c["source"] for c in Q}
+    assert {"KARAV98ZH", "JGOKM02", "SHAB99OLBA", "SHAB99OLBB", "PECK04N"} <= src
+    p = [c for c in Q if c["source"] == "PECK04N"][0]
+    assert "НЕ СВЕРЕН" in p["note"] and p["claim_type"] != "факт"
+    assert all(c["note"].startswith("[по поисковому индексу") for c in Q if c["source"] == "JGOKM02")
+    assert any("оболочка" in c["note"] for c in Q if c["source"] == "SHAB99OLBA")
+    cp = L("coupon_privatization")
+    assert any("Тутынушы" in f["name"] for f in cp["funds"])
+    assert any(e["target"] == "Olberg Holding AG (Цуг)" for e in cp["edges"])
+
+
+def test_step39_rule_and_us_case():
+    Q = L("historical_claims")
+    r = [c for c in Q if c["asset"] == "zhairem" and "РАСЧЁТ ПО НОРМЕ" in c["note"]][0]
+    assert "2,31" in r["note"] and "НЕ ВЫВОД О НАРУШЕНИИ" in r["note"]
+    us = [c for c in Q if c["asset"] == "nakosta_ext"]
+    assert all(c["claim_type"] != "факт по документу" for c in us if c["source"] in ("USAMC05", "USCMP04", "USDEP16A", "USDEP16C"))
+    assert any("нельзя" in c["note"] for c in us if c["source"] == "USDEP16C")
+    srcs = json.dumps(L("historical_claims"), ensure_ascii=False)
+    for name in ("Куркаев", "Kurkaev", "Krukayev", "Kiritchenko", "Кириченко"):
+        assert name not in srcs
+def test_step40_aviso_hypothesis():
+    d = L("aviso_hypothesis"); h = d["hypothesis"]
+    assert h["id"] == "H-AVISO" and h["confirm"] and h["refute"] and h["against_note"] and h["recipients"] and all(r["final"] for r in h["recipients"]) and "не подтверждена" in h["status"]
+    Q = [c for c in L("historical_claims") if c["asset"] == "aviso"]
+    assert len(Q) >= 10 and all(c["event_date"][:4] <= "1995" or c["source"] in ("JAMES99", "ECHR06NAK", "EVI127107", "TIMEKZ14", "OTS14LG", "TENGRI15") for c in Q)
+    # версия следствия и позиция стороны не выдаются за факт
+    assert all(c["claim_type"] != "факт по документу" for c in Q if c["source"] in ("KOMM99AV", "KOMM99SM", "KOMM94MOD", "AQMOLA21", "INFORM16"))
+    # частные лица и обвинения третьим лицам из показаний — не вносятся
+    blob = json.dumps([Q, d], ensure_ascii=False)
+    for bad in ("Смоленск", "Байназаров", "Нечаев", "Аманов", "Гайтукаев", "Ковальков"): assert bad not in blob, bad
+    assert all(r["result"] != "есть совпадение корня названия — требует ручной проверки, связью не считается" or r["hits"] for r in d["participants_matched"])
+def test_step41_deval_cards():
+    d = L("deval_hypothesis"); S = {s["id"] for s in L("source_dependency")["sources"]}
+    assert d["hypothesis"]["confirm"] and d["hypothesis"]["refute"] and d["cards"]
+    for c in d["cards"]:
+        assert [x["step"] for x in c["steps"]] == ["ухудшение до продажи", "заниженная цена", "восстановление после продажи", "перепродажа иностранцу с премией"], c["asset"]
+        assert all(x["status"] in ("документ", "косвенно", "не установлено", "против") and x["sources"] and set(x["sources"]) <= S for x in c["steps"]), c["asset"]
+        assert c["alternatives"] and c["comparator"]
+        assert c["chain_complete"] == all(x["status"] == "документ" for x in c["steps"])
+    # отраслевой фон обязателен и берётся из источника
+    assert all(v["source"] in S for v in d["sector_background"].values())
+def test_step41_mgmt_graph():
+    d = L("mgmt_rotation"); names = {p for p, *_ in FN.CAREER}
+    assert d["matches"] and {"P5"} <= set(d["counts"])  # контрольный (ожидаемый) паттерн присутствует
+    for m in d["matches"]:
+        assert m["alternatives"] and m["refute_if"] and len(m["sequence"]) >= 2
+        # люди — либо уже названные в проекте, либо роли
+        assert m["person"] in names or not re.search(r"^[А-ЯA-Z]\. ", m["person"]), m["person"]
+    blob = json.dumps(d, ensure_ascii=False)
+    for bad in ("Салихов", "Сарсенов", "Крымкулов", "Гинатулин", "Абишев", "Саддики", "Бизаков"): assert bad not in blob, bad
+def test_no_private_names_anywhere():
+    # фамилии частных лиц из судебных материалов не должны попадать ни в данные, ни в отчёты
+    for p in list((R/"data/history").glob("*.json")) + list((R/"reports/history").glob("*.md")) + [R/"docs/history/index.html"]:
+        t = p.read_text(encoding="utf-8")
+        for bad in ("Kiritchenko", "Кириченко", "Куркаев", "Kurkaev", "Krukayev", "Petron"): assert bad not in t, (p.name, bad)
+def test_step44_sugar_and_ties():
+    d = L("sugar_case"); h = d["hypothesis"]
+    assert h["id"] == "H-SUGAR" and h["confirm"] and h["refute"] and h["not_claimed"]
+    assert {t["layer"] for t in d["ties"]} == {"социальная", "финансовая"}
+    # самая ранняя документированная дата социальной связи — не 1992 год
+    assert all(t["earliest_documented"] in (None, "2010") for t in d["ties"] if t["layer"] == "социальная")
+    # 1992 → приватизация: финансовая цепочка не установлена
+    assert any(t["layer"] == "финансовая" and "авизо" in t["a"] and t["status"] == "не установлено" for t in d["ties"])
+    av = L("aviso_hypothesis")["hypothesis"]; assert "revision_2026_12_20" in av
+    reg = {x["id"] for x in L("hypothesis_register")}; assert {"H-AVISO", "H-DEVAL", "H-MGMT", "H-SUGAR", "H-ATF"} <= reg
+    # частные лица из венского дела и банкир — только ролями
+    blob = json.dumps(d, ensure_ascii=False)
+    for bad in ("Кошляк", "Koshlyak", "Тимралиев", "Хасенов", "Zeitlinger"): assert bad not in blob, bad
+def test_step45_rr_metal():
+    m = L("metal_rr"); dv = L("deval_hypothesis")
+    assert {c["asset"] for c in dv["cards"]} >= {"lead", "tekeli"} and dv["summary"]["chain_complete"] == 0
+    assert m["managers"][0]["assets"] == ["lead", "tekeli"] and m["managers"][0]["alternatives"] and m["managers"][0]["refute_if"]
+    assert "нет" in m["sugar_metal_flows"]["result"]  # потоки сахар↔металлургия не установлены
+    Q = {c["source"]: c for c in L("historical_claims") if c["asset"] in ("lead", "tekeli")}
+    assert {"P637", "P1187", "P698"} <= set(Q)
+    # управление — не собственность, цены нет
+    assert all(c["price_usd_m"] is None for c in L("historical_claims") if c["asset"] in ("lead", "tekeli") and c["mechanism"] == "управление")
+    assert L("mgmt_rotation")["counts"]["P6"] == 1
+def test_step46_restruct():
+    d = L("restruct_hypothesis"); h = d["hypothesis"]
+    assert h["id"] == "H-RESTRUCT" and h["confirm"] and h["refute"] and "не утверждает" in h["not_claimed"]
+    for c in d["chains"]:
+        st = {s["step"]: s for s in c["steps"]}
+        # стоимость, платежи и судьба обязательств документами не установлены — не выдаём их за установленные
+        assert st["стоимость активов и платежи"]["status"] == "не установлено" and st["судьба обязательств"]["status"] == "не установлено"
+        # вывод аналитика о собственнике не повышается до документа (кейсы, где источник — Пек)
+        if "PECK04SH" in st["собственник"]["sources"]: assert st["собственник"]["status"] != "документ"
+    X = [x for x in L("source_conflicts") if x["asset"] == "ypm"]; assert any("владел" in x["field"] for x in X)
+    assert "H-RESTRUCT" in {x["id"] for x in L("hypothesis_register")}
+def test_step47_kazzinc_restruct():
+    d = L("restruct_hypothesis"); c = [x for x in d["chains"] if x["case"].startswith("Три")][0]
+    st = {s["step"]: s for s in c["steps"]}
+    assert st["отделение ценных активов"]["status"] == "документ" and st["стоимость активов и платежи"]["status"] == "не установлено"
+    Q = [q for q in L("historical_claims") if q["source"] in ("P1453", "P890")]; assert len(Q) == 2
+
+
+def test_removed_surname_hashed():
+    """Фамилия, удалённая из истории по решению владельца, проверяется только по хешу, чтобы не хранить её в репозитории."""
+    import hashlib, re as _re
+    H = {(4, "7f9b8afa4d00835eadb5e352e6912edfb6edc2abc86d4a1658434315c1b8f67a")}
+    root = R
+    for d in ("data", "reports", "docs", "code"):
+        for p in (root / d).rglob("*"):
+            if not p.is_file() or p.suffix not in (".py", ".json", ".md", ".html", ".csv", ".txt"): continue
+            for w in set(_re.findall(r"[A-Za-z]{4,}", p.read_text(errors="ignore"))):
+                for n, h in H:
+                    assert len(w) != n or hashlib.sha256(w.lower().encode()).hexdigest() != h, p.name
+
+
+def test_step48_ypm_end_value():
+    d = L("restruct_hypothesis"); c = [x for x in d["chains"] if x["case"].startswith("Шымкентский")][0]
+    st = {s["step"]: s for s in c["steps"]}
+    assert st["оценка активов в конце цикла"]["status"] == "пресса"
+    assert any(x["asset"] == "kazzinc" and "1997" in x["field"] for x in L("source_conflicts"))

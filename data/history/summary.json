@@ -1,12 +1,12 @@
 {
- "assets": 60,
- "claims": 552,
+ "assets": 65,
+ "claims": 645,
  "first_pass_claims": 100,
- "sources": 383,
- "conflicts": 75,
+ "sources": 461,
+ "conflicts": 87,
  "conflicts_by_status": {
-  "частично объяснено": 4,
-  "не разрешено": 58,
+  "частично объяснено": 5,
+  "не разрешено": 68,
   "объяснено": 1,
   "объяснено датами": 2,
   "разные операции по документам": 1,
@@ -17,13 +17,14 @@
   "объяснено частично": 2,
   "не разрешено: разные знаменатели (выданные или положенные купоны)": 1,
   "не разрешено: нужен указ о завершении (P950000871)": 1,
-  "частично: компания с госпакетами; кто учреждал ИПФ группы, не установлено": 1
+  "частично: компания с госпакетами; кто учреждал ИПФ группы, не установлено": 1,
+  "не разрешено: CACI — вторичная аналитика 2011 года, вероятно округление или более поздняя доля": 1
  },
  "claims_undated": 16,
  "claims_by_reading": {
-  "автоматическая выписка": 243,
-  "выдержка в поиске": 226,
-  "текст оригинала": 83
+  "автоматическая выписка": 278,
+  "выдержка в поиске": 266,
+  "текст оригинала": 101
  },
  "first_pass_check": {
   "сверено: повторная выписка": 33,
@@ -33,7 +34,7 @@
   "прочитано в оригинале": 11,
   "не перепроверено": 3
  },
- "assets_two_independent": 41,
+ "assets_two_independent": 46,
  "first_holder_assets": 34,
  "first_holder_kind": {
   "иностранный": 24,
@@ -53,10 +54,11 @@
  "kept_known": 18,
  "later_in_ranking": 8,
  "later_not_first": 5,
- "started_with_management": 16,
+ "started_with_management": 17,
  "manager_became_buyer": [
   "karmet",
   "paz",
+  "zhairem",
   "zhez"
  ],
  "flows": 40,
@@ -91,7 +93,9 @@
   "halyk",
   "karmet",
   "kazchrome",
+  "kazzinc",
   "kkb",
+  "mmg",
   "paz",
   "shnos",
   "tco",
@@ -114,6 +118,7 @@
   "asiainvest",
   "atf",
   "atyrau",
+  "aviso",
   "balkh",
   "bcc",
   "borly",
@@ -132,13 +137,16 @@
   "kzis",
   "lead",
   "maik",
+  "nakosta_ext",
   "nur",
   "phos",
   "rehab",
   "sever",
   "shnos",
   "step",
+  "sugar",
   "tco",
+  "tekeli",
   "tem",
   "tgk",
   "tobac",
@@ -146,6 +154,7 @@
   "uktmp",
   "uzen",
   "vost",
+  "ypm",
   "zhairem"
  ],
  "v7_not_covered": [
@@ -161,7 +170,9 @@
   "atyrau",
   "bogat",
   "kazchrome",
+  "kazzinc",
   "kkb",
+  "mmg",
   "paz",
   "shnos",
   "tco",

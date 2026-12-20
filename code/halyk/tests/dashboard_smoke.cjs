@@ -21,7 +21,7 @@ for(const m of h.matchAll(/<([a-z][a-z0-9]*)[^>]*\bid="([^"]+)"/gi)){
 const buttons=['amount_m','price','shares'].map(mode=>{let b=new El('button');b.dataset.mode=mode;return b})
 const document={
  getElementById(id){if(!ids[id])throw Error('Missing '+id);return ids[id]},
- createElement(t){return new El(t)},createTextNode(x){return x},
+ createElement(t){return new El(t)},createElementNS(ns,t){return new El(t)},createTextNode(x){return x},
  querySelectorAll(s){if(s==='#tradeMode button')return buttons;if(s==='.snap-row')return ids.snapshots.children;return []}
 };
 const ctx={document,window:{},URL,Intl,console};
@@ -32,6 +32,10 @@ assert.equal(ids.shareChart.children.length,3);
 assert.equal(ids.stateFlows.children.length,5);
 assert.equal(ids.ledgerRows.children.length,34);
 assert.equal(ids.hypotheses.children.length,9);
+assert.equal(ids.contextStats.children.length,4);
+assert.ok(ids.contextHypotheses.children.length>=5);
+assert.equal(ids.relationGraph.children[0].tag,'svg');
+ids.edgeFilter.value='2004';ids.edgeFilter.onchange();assert.ok(ids.edgeRows.children.length>0);assert.ok(ids.edgeRows.children.length<25);
 assert.equal(ids.heroStats.children.length,4);
 assert.equal(ids.heroStats.children[1].children[1].textContent,'80,92%');
 ids.snapshots.children[0].events.click();

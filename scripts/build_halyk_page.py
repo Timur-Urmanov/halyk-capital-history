@@ -89,6 +89,10 @@ def build_data():
     manifest = json.loads((ROOT/"UPSTREAM_SNAPSHOT.json").read_text())
     return dict(snapshot=manifest["commit"], ownership=ownership, state=state, origins=origins,
                 claims=claims, conflicts=conflicts, archives=archive, sources=sources, deals=deals,
+                history=dict(summary=load("summary"), hypotheses=load("hypothesis_register"),
+                             deval=load("deval_hypothesis")["summary"],
+                             mgmt=load("mgmt_rotation")["counts"],
+                             metal=load("metal_rr")["sugar_metal_flows"]["result"]),
                 share_count=share_count, earnings=earnings, contributed_m=capital,
                 scenario=dict(gross_m=scenario, issue_m=issue_amount, remainder_m=scenario-issue_amount,
                               share_difference=deals[1]["shares"]-deals[2]["shares"]),

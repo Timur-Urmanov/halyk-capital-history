@@ -4,13 +4,13 @@
 
 Independent research by Timur Urmanov. [Русская версия](README.ru.md).
 
-**Status: private, preliminary research snapshot. No release or independent peer review yet.**
+**Status: preliminary research snapshot. No independent peer review or formal release yet.**
 
 This study reconstructs the privatization of Kazakhstan's former state savings bank, the evolution of ownership and voting control, potential sources of acquisition financing, the 2004 capital transactions, and state support and subsequent share repurchases in 2009–2013. It asks how formerly public assets became concentrated in private hands and what can be established using surviving documentary evidence.
 
 ## Interactive dashboard
 
-[Halyk Capital History dashboard](docs/index.html) — ownership snapshots, 2004 transaction volumes/prices and conditional funding reconstruction, retained earnings, public support, and searchable evidence. Download the HTML and open locally, or download the `halyk-dashboard` artifact from a successful [CI run](https://github.com/Timur-Urmanov/halyk-capital-history/actions). Runs offline without external scripts. GitHub Pages remains disabled.
+[Halyk Capital History dashboard](docs/index.html) — ownership snapshots, interactive relationship graph, comparative hypothesis register, 2004 transaction volumes/prices and conditional funding reconstruction, retained earnings, public support, and searchable evidence. Download the HTML and open locally, or download the `halyk-dashboard` artifact from a successful [CI run](https://github.com/Timur-Urmanov/halyk-capital-history/actions). Runs offline without external scripts. For the deployed edition (once Pages is enabled), open the [public dashboard](https://timur-urmanov.github.io/halyk-capital-history/).
 
 ## Read the study
 
@@ -47,7 +47,7 @@ python -m pytest -q code/history/tests code/halyk/tests
 python scripts/verify_snapshot.py
 ```
 
-Open `docs/history/index.html` locally for the inherited interactive historical graph. It includes comparative assets and is not a Halyk-only visualization. GitHub Pages publication is not enabled by this repository.
+Open `docs/history/index.html` locally for the inherited interactive historical graph. It includes comparative assets and is not a Halyk-only visualization. The Pages deployment includes both dashboards.
 
 ## Repository structure and updates
 
