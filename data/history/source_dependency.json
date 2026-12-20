@@ -7021,6 +7021,151 @@
    "url": "https://stories.publiceye.ch/vitolinkazakhstan/",
    "locator": "сообщение о Xena и Ingma, со ссылкой на Vitol; не прямое раскрытие платежей",
    "depends_on": []
+  },
+  {
+   "id": "HSBKAF23K",
+   "title": "Список аффилированных лиц Халыка на 01.04.2023",
+   "publisher": "Халык / KASE",
+   "published": "2023-04-01",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/NSBK_/hsbk_af_01.04.2023.pdf#page=37",
+   "locator": "строки 7–8, 12, 21: ретроспективные даты",
+   "depends_on": []
+  },
+  {
+   "id": "HSBKAF19K",
+   "title": "Список аффилированных лиц Халыка на 01.04.2019",
+   "publisher": "Халык / KASE",
+   "published": "2019-04-01",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkaf_1_2019.pdf#page=34",
+   "locator": "строка 13: Кипрос",
+   "depends_on": [
+    "HSBKAF23K"
+   ]
+  },
+  {
+   "id": "HSBKAF17R",
+   "title": "Список аффилированных лиц Халыка на 01.10.2017",
+   "publisher": "Халык / KASE",
+   "published": "2017-10-01",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkaf_3_2017.pdf#page=45",
+   "locator": "строка 57: Рахимжан Петролеум",
+   "depends_on": []
+  },
+  {
+   "id": "EIHAL02",
+   "title": "Kazakstan: Halyk Bank Sells Stock",
+   "publisher": "Energy Intelligence",
+   "published": "2002-01-09",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.energyintel.com/0000017b-a79b-de4c-a17b-e7db9f900000",
+   "locator": "аукцион и конкурирующие заявки; не расчётные документы",
+   "depends_on": []
+  },
+  {
+   "id": "RMB01",
+   "title": "RG BRANDS LLP: brief characteristics",
+   "publisher": "KASE / ИРБИС, материалы RG Brands",
+   "published": "2001-02-06",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/information/news/show/128484/",
+   "locator": "оценка рынка соков и конкурентов",
+   "depends_on": []
+  },
+  {
+   "id": "KZCH98",
+   "title": "Независимый Казахстан: день за днем",
+   "publisher": "Историческая хроника / Казахстанская правда",
+   "published": "1998-03-13",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://e-history.kz/media/upload/55/2013/08/10/83139fe0e8d3c919803fed4aaf9efa2d.pdf#page=150",
+   "locator": "с. 150: обнародованное обращение деловых кругов; газетный оригинал не сверен",
+   "depends_on": []
+  },
+  {
+   "id": "ATREG22",
+   "title": "ТФК Алтын-Тараз: карточка поставщика",
+   "publisher": "Портал госзакупок РК",
+   "published": "2022-05-30",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.goszakup.gov.kz/ru/registry/show_supplier/548229",
+   "locator": "БИН и корпоративный РНН; дата записи поставщика, не учреждения",
+   "depends_on": []
+  },
+  {
+   "id": "ATPK13",
+   "title": "Парк некультурного отдыха",
+   "publisher": "Мегаполис / Informburo",
+   "published": "2013-07-29",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://informburo.kz/sport/old/park-nekulturnogo-otdyha-998.html",
+   "locator": "интервью заместителя акима, пересказ условий 1997 года",
+   "depends_on": []
+  },
+  {
+   "id": "ATPK04",
+   "title": "Прощай, любимый город?",
+   "publisher": "Central Asia Monitor",
+   "published": "2014",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://camonitor.kz/12498-proschay-lyubimyy-gorod.html",
+   "locator": "сообщение о выкупе 30.01.2004; договор не сверен",
+   "depends_on": []
+  },
+  {
+   "id": "ATPK16",
+   "title": "Акиму Алматы представили проект реконструкции Центрального парка",
+   "publisher": "Kapital.kz",
+   "published": "2016-06-01",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kapital.kz/gosudarstvo/50782/akimu-almaty-predstavili-proyekt-rekonstruktsii-tsentral-nogo-parka.html",
+   "locator": "слова руководителя о плановом финансировании",
+   "depends_on": []
+  },
+  {
+   "id": "RKH95REG",
+   "title": "ТОО Рахимжан, БИН 950740000295",
+   "publisher": "Adata, агрегатор",
+   "published": "",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://pk.adata.kz/counterparty/main/company/950740000295/basic-info",
+   "locator": "кандидат; историческая выписка не получена",
+   "depends_on": []
+  },
+  {
+   "id": "RKH00REG",
+   "title": "ТОО Рахимжан, БИН 000140006705",
+   "publisher": "Statsnet, агрегатор",
+   "published": "",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://statsnet.co/companies/kz/33537937",
+   "locator": "второй кандидат; историческая выписка не получена",
+   "depends_on": []
+  },
+  {
+   "id": "MERK13",
+   "title": "Тимур Кулибаев консолидирует управление активами",
+   "publisher": "Kapital.kz",
+   "published": "2013-11-14",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kapital.kz/finance/23353/timur-kulibayev-konsolidiruyet-upravleniye-aktivami.html",
+   "locator": "пересказ уведомления о реорганизации; оригинал не сверен",
+   "depends_on": []
   }
  ],
  "upstream": {
@@ -7429,6 +7574,11 @@
    "source": "CHEUGOFF",
    "depends_on": "CHEUG",
    "basis": "тот же реестр Companies House"
+  },
+  {
+   "source": "HSBKAF19K",
+   "depends_on": "HSBKAF23K",
+   "basis": "тот же эмитент и ретроспективный реестр; не независимое подтверждение"
   }
  ]
 }

@@ -587,3 +587,20 @@ def test_step59_nelson_capital():
     assert n["sparti_members"]["company"]=="EU GUARDLINE LLP"
     assert {"H-KORINTH-2000","H-NELSON-HSBK","H-NELSON-EII-TRACE","H-XENA-SPARTI"} <= {h["id"] for h in o["hypotheses"]}
     assert not any(x["source"] in {"NELRNS04","NELRNS05","NELSEC04","NELWSJ00"} for x in L("financing_claims"))
+
+def test_step60_consortium_and_nelson_advance():
+    o=L("almex_origin_map"); e=o["early_capital"]; c=e["consortium_perimeter"]; a=e["nelson"]["shareholder_advance"]
+    assert c["auction_date"] < c["kipros"]["affiliation_date"] < c["kipros"]["disclosure_date"]
+    assert c["kipros"]["controller_at_auction"] is None and c["bid_payment_source"] is None
+    assert c["alt_taraz"]["bid_contribution"] is None and c["alt_taraz"]["historical_identity"] is None
+    assert c["auction_date"] < c["alt_taraz"]["reported_buyout"]
+    assert c["rakhimzhan"]["bidder_bin"] is None and len({x["bin"] for x in c["rakhimzhan"]["candidates"]} | {c["rakhimzhan"]["petroleum"]["bin"]})==3
+    assert c["mercury"]["bidder_identity"] is None and c["raimbek"]["revenue"] is None
+    assert a["opening_usd"]+a["interest_2003_usd"]-a["offset_warrants_usd"]==a["closing_usd"]
+    assert a["warrants_gross_usd"]-a["offset_warrants_usd"]==a["warrants_net_equity_usd"]
+    assert a["payer"] is None and a["payment_date"] is None and a["halyk_payment"] is None
+    assert {"H-KIPROS-2001","H-ALTYN-TARAZ","H-RAKHIMZHAN-ID","H-CONSORTIUM-NET","H-MERCURY-SUCCESSION","H-NELSON-ADVANCE"} <= {h["id"] for h in o["hypotheses"]}
+    import archive_round60 as r
+    assert len(r.links)==13
+    assert not any(x["source"] in r.sources for x in L("financing_claims"))
+    assert all(s in SRC for s in r.sources)

@@ -31,7 +31,7 @@ assert.equal(ids.tradeChart.children.length,4);
 assert.equal(ids.shareChart.children.length,3);
 assert.equal(ids.stateFlows.children.length,5);
 assert.equal(ids.ledgerRows.children.length,34);
-assert.equal(ids.hypotheses.children.length,17);
+assert.equal(ids.hypotheses.children.length,23);
 assert.ok(ids.earlyCapital.children.length>10);
 assert.ok(ids.nelsonCapital.children.length>15);
 assert.equal(ids.dormantProfit.children.length,3);
@@ -43,13 +43,14 @@ assert.equal(ids.preprivEdges.children.length,13);
 ids.preprivFilter.value='deal';ids.preprivFilter.onchange();assert.ok(ids.preprivEdges.children.length>0 && ids.preprivEdges.children.length<13);
 assert.equal(ids.counterGraph.children[0].tag,'svg');
 assert.ok(ids.npfCapitalDetails.children.length>5);
+assert.ok(ids.consortiumCapital.children.length>=6);
 assert.ok(ids.npfPortfolio.children.length>10);
 assert.ok(ids.counterNpf.children.length>5);
-assert.equal(ids.counterEdges.children.length,167);
+assert.equal(ids.counterEdges.children.length,180);
 ids.counterFilter.value='post';ids.counterFilter.onchange();assert.equal(ids.counterEdges.children.length,11);
 ids.counterFilter.value='npc';ids.counterFilter.onchange();assert.equal(ids.counterEdges.children.length,19);assert.ok(ids.counterNpc.children.length>1);
 ids.counterFilter.value='card';ids.counterFilter.onchange();assert.equal(ids.counterEdges.children.length,7);
-for (const [filter,count] of [['career',11],['telecom',30],['venture',9],['capital',36]]) {ids.counterFilter.value=filter;ids.counterFilter.onchange();assert.equal(ids.counterEdges.children.length,count);}
+for (const [filter,count] of [['career',11],['telecom',30],['venture',9],['capital',49]]) {ids.counterFilter.value=filter;ids.counterFilter.onchange();assert.equal(ids.counterEdges.children.length,count);}
 assert.ok(ids.contextHypotheses.children.length>=5);
 assert.equal(ids.relationGraph.children[0].tag,'svg');
 ids.edgeFilter.value='2004';ids.edgeFilter.onchange();assert.ok(ids.edgeRows.children.length>0);assert.ok(ids.edgeRows.children.length<25);

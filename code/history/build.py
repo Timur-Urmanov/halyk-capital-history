@@ -1,9 +1,10 @@
 """Собирает исторический реестр, банки и финансовые потоки. Запуск: python code/history/build.py"""
 import json, pathlib, re, sys
 from collections import Counter
+from functools import lru_cache
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from data import *
-import finance as FN, banks3 as B3, halyk_state as HS, foreign_sources as FS, aviso as AV, deval as DV, mgmt as MG, sugar as SG, metal as MT, restruct as RS, halyk_graph as HG, coupon as CP, origins as OR, dormant as DM, archive_round49, archive_round50, archive_round51, archive_round52, archive_round53, archive_round54, archive_round55, archive_round56, archive_round57, archive_round58, archive_round59
+import finance as FN, banks3 as B3, halyk_state as HS, foreign_sources as FS, aviso as AV, deval as DV, mgmt as MG, sugar as SG, metal as MT, restruct as RS, halyk_graph as HG, coupon as CP, origins as OR, dormant as DM, archive_round49, archive_round50, archive_round51, archive_round52, archive_round53, archive_round54, archive_round55, archive_round56, archive_round57, archive_round58, archive_round59, archive_round60
 SRC.update(FN.NEW_SRC); DEP.extend(FN.NEW_DEP); UP.update(FN.NEW_UP); ASSETS.update(FN.NEW_ASSETS)
 SRC.update(B3.SRC3); DEP.extend(B3.DEP3); UP.update(B3.UP3); ASSETS.update(B3.NEW_ASSETS3); FN.VER.update(B3.VER3)
 FN.SNAP.extend(B3.SNAP3); FN.BANKS.extend(B3.BANKS3); FN.CAREER.extend(B3.CAREER3)
@@ -12,13 +13,14 @@ R = pathlib.Path(__file__).resolve().parents[2]; D = R/"data/history"
 V = lambda n: json.loads((R/f"data/elite/{n}.json").read_text(encoding="utf-8"))
 YR = lambda s: int(m.group()) if s and (m := re.search(r"(19|20)\d\d", s)) else None
 def save(n, d): (D/f"{n}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1)+"\n", encoding="utf-8")
+@lru_cache(maxsize=None)
 def roots(s):
     out, q = set(), [s]
     while q:
         x = q.pop()
         for a, b, _ in DEP:
             if a == x and b not in out: out.add(b); q.append(b)
-    return out
+    return frozenset(out)
 def independent(a, b): return a != b and a not in roots(b) and b not in roots(a) and not (roots(a) & roots(b))
 PREC = {0: "не датировано", 4: "год", 7: "месяц", 10: "день"}
 def claims():

@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 624, утверждений: 900.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 637, утверждений: 918.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -16,7 +16,7 @@
 
 ## Как прочитаны все утверждения
 - Текст оригинала: 101.
-- Автоматическая выписка: 533.
+- Автоматическая выписка: 551.
 - Выдержка в поиске: 266.
 
 ## Источники
@@ -646,6 +646,19 @@
 | `CHEUGFIL2` | [EU GUARDLINE LLP filing history](https://find-and-update.company-information.service.gov.uk/company/OC308407/filing-history) | Companies House |  | обзор госоргана или международной организации | автоматическая выписка |
 | `XENALUX10` | [Mémorial C 713, Oilex / Xena Investments](https://memorialc.public.lu/memorial/2010/C/Pdf/c0713064.pdf#page=40) | Journal officiel Luxembourg | 2010 | обзор госоргана или международной организации | автоматическая выписка |
 | `VITOLPE18` | [Vitol in Kazakhstan](https://stories.publiceye.ch/vitolinkazakhstan/) | Public Eye | 2018 | пресса | автоматическая выписка |
+| `HSBKAF23K` | [Список аффилированных лиц Халыка на 01.04.2023](https://kase.kz/files/emitters/NSBK_/hsbk_af_01.04.2023.pdf#page=37) | Халык / KASE | 2023-04-01 | первичный документ | автоматическая выписка |
+| `HSBKAF19K` | [Список аффилированных лиц Халыка на 01.04.2019](https://kase.kz/files/emitters/HSBK/hsbkaf_1_2019.pdf#page=34) | Халык / KASE | 2019-04-01 | первичный документ | автоматическая выписка |
+| `HSBKAF17R` | [Список аффилированных лиц Халыка на 01.10.2017](https://kase.kz/files/emitters/HSBK/hsbkaf_3_2017.pdf#page=45) | Халык / KASE | 2017-10-01 | первичный документ | автоматическая выписка |
+| `EIHAL02` | [Kazakstan: Halyk Bank Sells Stock](https://www.energyintel.com/0000017b-a79b-de4c-a17b-e7db9f900000) | Energy Intelligence | 2002-01-09 | пресса | автоматическая выписка |
+| `RMB01` | [RG BRANDS LLP: brief characteristics](https://kase.kz/en/information/news/show/128484/) | KASE / ИРБИС, материалы RG Brands | 2001-02-06 | пресса | автоматическая выписка |
+| `KZCH98` | [Независимый Казахстан: день за днем](https://e-history.kz/media/upload/55/2013/08/10/83139fe0e8d3c919803fed4aaf9efa2d.pdf#page=150) | Историческая хроника / Казахстанская правда | 1998-03-13 | пресса | автоматическая выписка |
+| `ATREG22` | [ТФК Алтын-Тараз: карточка поставщика](https://old.goszakup.gov.kz/ru/registry/show_supplier/548229) | Портал госзакупок РК | 2022-05-30 | обзор госоргана или международной организации | автоматическая выписка |
+| `ATPK13` | [Парк некультурного отдыха](https://informburo.kz/sport/old/park-nekulturnogo-otdyha-998.html) | Мегаполис / Informburo | 2013-07-29 | пресса | автоматическая выписка |
+| `ATPK04` | [Прощай, любимый город?](https://camonitor.kz/12498-proschay-lyubimyy-gorod.html) | Central Asia Monitor | 2014 | пресса | автоматическая выписка |
+| `ATPK16` | [Акиму Алматы представили проект реконструкции Центрального парка](https://kapital.kz/gosudarstvo/50782/akimu-almaty-predstavili-proyekt-rekonstruktsii-tsentral-nogo-parka.html) | Kapital.kz | 2016-06-01 | пресса | автоматическая выписка |
+| `RKH95REG` | [ТОО Рахимжан, БИН 950740000295](https://pk.adata.kz/counterparty/main/company/950740000295/basic-info) | Adata, агрегатор |  | пресса | автоматическая выписка |
+| `RKH00REG` | [ТОО Рахимжан, БИН 000140006705](https://statsnet.co/companies/kz/33537937) | Statsnet, агрегатор |  | пресса | автоматическая выписка |
+| `MERK13` | [Тимур Кулибаев консолидирует управление активами](https://kapital.kz/finance/23353/timur-kulibayev-konsolidiruyet-upravleniye-aktivami.html) | Kapital.kz | 2013-11-14 | пресса | автоматическая выписка |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
@@ -728,5 +741,6 @@
 | `CHEUGFIL` | `CHEUGOFF` | тот же реестр, другой вид |
 | `CHEUGFIL2` | `CHEUGOFF` | тот же реестр, другой вид |
 | `CHEUGOFF` | `CHEUG` | тот же реестр Companies House |
+| `HSBKAF19K` | `HSBKAF23K` | тот же эмитент и ретроспективный реестр; не независимое подтверждение |
 
 Хотя бы два независимых источника есть у 47 объектов из 65.
