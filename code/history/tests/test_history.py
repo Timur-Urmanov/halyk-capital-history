@@ -467,8 +467,8 @@ def test_step51_counterparties():
     c = d["counterparties"]
     ids = {h["id"] for h in L("hypothesis_register")}
     assert {"H-NPF-FOUNDERS","H-OIL-PROJECT","H-OIL-NOTES","H-POST-RESTRUCT","H-OIL-BONDS"} <= ids
-    assert len(c["links"]) == 28
-    assert {x["group"] for x in c["links"]} == {"npf","oil","post"}
+    assert len(c["links"][:28]) == 28
+    assert {x["group"] for x in c["links"][:28]} == {"npf","oil","post"}
     assert all(x["source"] in SRC and x["kind"] for x in c["links"])
     assert [r["pct"] for r in c["npf_stakes"]]==[20.8,10.18,5,10]
     assert c["npf_stakes"][1]["date"]=="2003-05"
@@ -478,3 +478,16 @@ def test_step51_counterparties():
     assert c["oil"]["facility_usd_m"]==c["oil"]["refinance_usd_m"]==81.6
     assert round(sum(c["bond"][x] for x in ("bank_pct","pension_pct","other_pct")),2)==100
     assert not any(f["source"] in {"KTO04AUD","EBRD28462","POST99DEC","POST00PROG","POST00AGM","POST03MEM","ISDBPOST14","NPF99REU"} for f in L("financing_claims"))
+
+
+def test_step52_payment_infrastructure():
+    c=L("dormant_hypotheses")["counterparties"]; a,b=c["npc"]["stakes"]
+    assert len(c["links"])==50 and len([x for x in c["links"] if x["group"]=="npc"])==18
+    assert b["capital_kzt_thousand"]-a["capital_kzt_thousand"]==500000
+    assert a["shares"]==b["shares"]==27650 and a["investment_kzt_thousand"]==b["investment_kzt_thousand"]==138250
+    assert round(100*a["investment_kzt_thousand"]/a["capital_kzt_thousand"],2)==a["halyk_pct"]
+    assert round(100*b["investment_kzt_thousand"]/b["capital_kzt_thousand"],2)==b["halyk_pct"]
+    assert c["post"]["management_end"]=="2001-05-10"
+    assert c["post"]["repayment_date"] < c["post"]["bond_placement_date"]
+    assert {h["id"] for h in L("hypothesis_register")} >= {"H-NPC","H-CARD-INFRA","H-POST-REFINANCE"}
+    assert len(c["npc"]["card_earnings_conflict"])==2

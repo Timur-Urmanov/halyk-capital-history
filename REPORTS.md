@@ -10,7 +10,7 @@
 
 ## Народный банк и «Алмэкс» / Halyk Bank and Almex
 
-- [H-DORMANT и H-COMP: советские вклады, компенсация и капитал](reports/history/DORMANT_DEPOSITS.md).
+- [15 гипотез: вклады, докапитализация, НПФ, НПЦ, карточная и почтовая инфраструктура](reports/history/DORMANT_DEPOSITS.md).
 - [История капитала и отношения с государством, 1991–2015](reports/history/HALYK_CAPITAL_HISTORY.md) · [EN](reports/history/HALYK_CAPITAL_HISTORY_EN.md).
 - [Приватизация и цепочка собственников, 1993–2006](reports/history/HALYK_PRIVATIZATION.md).
 - [Что есть и чего не хватает для графа собственности](reports/history/HALYK_GRAPH_GAPS.md).
