@@ -7166,6 +7166,109 @@
    "url": "https://kapital.kz/finance/23353/timur-kulibayev-konsolidiruyet-upravleniye-aktivami.html",
    "locator": "пересказ уведомления о реорганизации; оригинал не сверен",
    "depends_on": []
+  },
+  {
+   "id": "MERK06MEM",
+   "title": "Инвестиционный меморандум АО Меркурий",
+   "publisher": "Меркурий / KASE (финансовый консультант Халык)",
+   "published": "2006",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/MERK/merkf7.pdf",
+   "locator": "с. 4–8, таблицы 1, 3–4, 26–27; исторические регистрации и остатки на 01.10.2006",
+   "depends_on": []
+  },
+  {
+   "id": "MERK06AR",
+   "title": "Годовой отчёт АО Меркурий за 2006",
+   "publisher": "Меркурий / KASE",
+   "published": "2007",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/MERK/merkp_2006.pdf",
+   "locator": "решение единственного акционера 29.12.2006, состав группы, биографии",
+   "depends_on": [
+    "MERK06MEM"
+   ]
+  },
+  {
+   "id": "MERK08REG",
+   "title": "Выписка из реестра акционеров Меркурия на 01.07.2008",
+   "publisher": "KASE / регистратор",
+   "published": "2008-07-22",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/information/news/show/1052584/",
+   "locator": "единственный акционер Кипрос",
+   "depends_on": []
+  },
+  {
+   "id": "MERK08DEL",
+   "title": "Исключение акций Меркурия из списка KASE",
+   "publisher": "KASE",
+   "published": "2008-11-28",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/information/news/show/1061444/",
+   "locator": "решение 23.10.2008 о преобразовании в ТОО; два акционера; торги не открывались",
+   "depends_on": []
+  },
+  {
+   "id": "MERKLUX02",
+   "title": "Mercury Munai Holding S.A., B 89063, учредительный акт",
+   "publisher": "Mémorial C, Luxembourg, №1573",
+   "published": "2002-11-02",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://memorialc.public.lu/memorial/2002/C/Pdf/c157302B.pdf#page=35",
+   "locator": "нотариальный акт 03.09.2002; распределение 310 оплаченных акций",
+   "depends_on": []
+  },
+  {
+   "id": "MERKLUX12",
+   "title": "Mercury Munai Holding S.A., B 89063, прекращение",
+   "publisher": "Mémorial C, Luxembourg",
+   "published": "2013",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://memorialc.public.lu/memorial/2013/C/Pdf/c0308082.pdf#page=15",
+   "locator": "акт 18.12.2012; единственный акционер и передача активов и обязательств",
+   "depends_on": []
+  },
+  {
+   "id": "KZBG12M",
+   "title": "Информационный меморандум Казбургаз",
+   "publisher": "Казбургаз / KASE",
+   "published": "2012",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZBG/kzbgf7_2012.pdf#page=30",
+   "locator": "цепочка владения Жайык Курылыс-Газ; регистрационный номер Меркурий 1999",
+   "depends_on": []
+  },
+  {
+   "id": "HAL05LIST",
+   "title": "Листинговое заключение Халыка, реестр на 01.10.2005",
+   "publisher": "KASE / регистратор",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkb10_list.pdf#page=3",
+   "locator": "сведения о держателях и контроле Алмэкса на 01.06.2005",
+   "depends_on": []
+  },
+  {
+   "id": "HAL06REGFEB",
+   "title": "Выписка из реестра Халыка на 01.01.2006",
+   "publisher": "KASE / Фондовый центр",
+   "published": "2006-02-23",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/information/news/show/188498/",
+   "locator": "акции Цхая, Алмэкса, номинального держателя; база размещённых акций",
+   "depends_on": [
+    "HAL05LIST"
+   ]
   }
  ],
  "upstream": {
@@ -7579,6 +7682,16 @@
    "source": "HSBKAF19K",
    "depends_on": "HSBKAF23K",
    "basis": "тот же эмитент и ретроспективный реестр; не независимое подтверждение"
+  },
+  {
+   "source": "MERK06AR",
+   "depends_on": "MERK06MEM",
+   "basis": "тот же эмитент; не независимое подтверждение сообщаемой истории"
+  },
+  {
+   "source": "HAL06REGFEB",
+   "depends_on": "HAL05LIST",
+   "basis": "выписки реестра на разные даты; не независимое подтверждение одной позиции"
   }
  ]
 }

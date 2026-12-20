@@ -604,3 +604,22 @@ def test_step60_consortium_and_nelson_advance():
     assert len(r.links)==13
     assert not any(x["source"] in r.sources for x in L("financing_claims"))
     assert all(s in SRC for s in r.sources)
+
+def test_step61_mercury_trace():
+    import archive_round61 as r
+    o=L("almex_origin_map"); m=o["early_capital"]["mercury_trace"]; d=m["debt"]; l=m["lux"]
+    assert m["origin_date"] < "2001-11-20" < m["transfer_date"] < m["ao_date"] < m["sale_date"]
+    assert m["auction_bidder_rnn"] is None and m["auction_contribution"] is None and m["cash_settlement"] is None
+    assert m["decision_2008"] < m["successor_registration_date"] and m["shareholders_at_decision"]==2 and m["transfer_act"] is None
+    assert l["mercury_shares"]+l["sakiyev_shares"]==l["total_shares"] and l["paid_eur"]==l["total_shares"]*100 < l["authorized_eur"]
+    assert l["founder_rnn"] is None and l["assets_value"] is None
+    assert len(d["rows"])==11 and len(d["by_lender"])==6
+    assert sum(x["balance_kzt_thousand"] for x in d["rows"])==sum(d["by_lender"].values())==d["row_sum"]==11927282
+    assert d["halyk_balance"]==8030680 and d["delta"]==3 and d["halyk_pct"]==67.33 and d["auction_payment"] is None
+    assert m["sale_price_kzt"]==640000000 and m["sale_shares"]==100000
+    assert m["tsai_holdings"][0]["shares"]==m["tsai_holdings"][1]["shares"]==68860770
+    assert {"H-MERCURY-SUCCESSION","H-MERCURY-CREDIT","H-MERCURY-TSKHAI"} <= {h["id"] for h in o["hypotheses"]}
+    assert sum(h["id"]=="H-MERCURY-SUCCESSION" for h in o["hypotheses"])==1
+    assert len(r.links)==31
+    assert all(s in SRC for s in r.sources)
+    assert not any(x["source"] in r.sources for x in L("financing_claims"))
