@@ -5487,6 +5487,177 @@
    "url": "https://kase.kz/en/information/news/show/146155/",
    "locator": "подписано 16.07.2003, организаторы, агент, участники и ставка",
    "depends_on": []
+  },
+  {
+   "id": "NPF99REU",
+   "title": "Активы пенсионного фонда Народного банка — 9,3 млрд ₸",
+   "publisher": "Reuters / ИРБИС / KASE",
+   "published": "1999-10-20",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/information/news/show/84893/",
+   "locator": "обе языковые версии одной публикации",
+   "depends_on": []
+  },
+  {
+   "id": "KTO00LIST",
+   "title": "KazTransOil NOTC CJSC — Brief Information",
+   "publisher": "KASE, документы эмитента",
+   "published": "2000-10-20",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/information/news/show/126518",
+   "locator": "доли компании на 01.01.2000",
+   "depends_on": []
+  },
+  {
+   "id": "KTO04AUD",
+   "title": "KazTransOil annual consolidated financial statements 2004",
+   "publisher": "КазТрансОйл / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZTO/kztof6_2004e.pdf",
+   "locator": "прим. 7, 8, 14–16, 26; печатные с. 14–19, 24–25",
+   "depends_on": []
+  },
+  {
+   "id": "KTO12MEM",
+   "title": "KazTransOil investment memorandum",
+   "publisher": "КазТрансОйл / KASE",
+   "published": "2012",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/emitters/KZTO/kztof7_2012_e.pdf#page=138",
+   "locator": "с. 138; год договора ЕБРР в тексте не согласуется с аудированной отчётностью 2004",
+   "depends_on": []
+  },
+  {
+   "id": "EBRD28462",
+   "title": "Kenkiyak–Atyrau Oil Pipeline, Project 28462",
+   "publisher": "ЕБРР",
+   "published": "2004",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.ebrd.com/home/work-with-us/projects/psd/28462.procurement.html",
+   "locator": "спонсоры проекта, объём линии, стоимость проекта",
+   "depends_on": []
+  },
+  {
+   "id": "EBRD14TX",
+   "title": "EBRD evaluation transactions list",
+   "publisher": "ЕБРР",
+   "published": "2014",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.ebrd.com/downloads/about/evaluation/1405Transactions.pdf#page=10",
+   "locator": "строка Kenkiyak–Atyrau, 29.07.2004",
+   "depends_on": [
+    "EBRD28462"
+   ]
+  },
+  {
+   "id": "KTOB01ADV",
+   "title": "Выплата первого купона по облигациям КазТрансОйла",
+   "publisher": "КазТрансОйл / ИРБИС / KASE",
+   "published": "2001-06-11",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/information/news/show/95706/",
+   "locator": "пресс-релиз 30.05.2001; финансовые консультанты",
+   "depends_on": []
+  },
+  {
+   "id": "KTOB01BUY",
+   "title": "Week of share market of Kazakhstan 15–21 November 2001",
+   "publisher": "ИРБИС / KASE; информация Казкоммерц Секьюритиз",
+   "published": "2001-11-21",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/weekly_reports/en/2001/nbfr11151121.pdf#page=10",
+   "locator": "первичное размещение KZTOb, группы приобретателей",
+   "depends_on": [
+    "KTOB01ADV"
+   ]
+  },
+  {
+   "id": "POST99DEC",
+   "title": "О реорганизации РГП почтовой связи, постановление №1940",
+   "publisher": "Правительство РК",
+   "published": "1999-12-20",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://adilet.zan.kz/rus/docs/P990001940_",
+   "locator": "п. 1–4, критерий 50% плюс одна акция, оценка районных активов",
+   "depends_on": []
+  },
+  {
+   "id": "POST00PROG",
+   "title": "Программа развития почтовой отрасли 2000–2003, №1716",
+   "publisher": "Правительство РК",
+   "published": "2000-11-15",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.adilet.zan.kz/rus/docs/P000001716_",
+   "locator": "раздел о контракте, создание почтово-сберегательной системы; поздняя редакция",
+   "depends_on": [
+    "POST99DEC"
+   ]
+  },
+  {
+   "id": "POST00AGM",
+   "title": "Results of annual general meeting of Halyk Bank shareholders, 21 June 2000",
+   "publisher": "Народный банк / KASE",
+   "published": "2000-07-24",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/information/news/show/124911/",
+   "locator": "отчёт руководства, передача управления, план снижения затрат",
+   "depends_on": []
+  },
+  {
+   "id": "POST03MEM",
+   "title": "Инвестиционный меморандум ОАО Казпочта",
+   "publisher": "Казпочта / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZPS/kzpsf7.pdf#page=30",
+   "locator": "с. 30–32, дебиторская задолженность, заём, депозиты, капитал",
+   "depends_on": []
+  },
+  {
+   "id": "POST06PLAN",
+   "title": "План развития АО Казпочта на 2006–2008, №210",
+   "publisher": "Правительство РК",
+   "published": "2006",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.adilet.zan.kz/rus/docs/P060000210_",
+   "locator": "подписание 02.09.2003 соглашения ИБР под госгарантию",
+   "depends_on": []
+  },
+  {
+   "id": "ISDBPOST14",
+   "title": "Modernizing the postal services in Kazakhstan; success story",
+   "publisher": "Исламский банк развития",
+   "published": "2014",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://idb-40.org/assets/2014/7/10/pdf/531afdd3-34ce-4606-838f-913e249b5b90.pdf",
+   "locator": "проектная оценка 2012 и предложение 2003; финансирование и модернизация",
+   "depends_on": []
+  },
+  {
+   "id": "WBPOST06",
+   "title": "Country Cases of Postal Financial Services: Kazakhstan",
+   "publisher": "Всемирный банк",
+   "published": "2006",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://documents1.worldbank.org/curated/en/306051468153556802/pdf/694490ESW0P0850PUBLIC0000Kazakhstan.pdf#page=10",
+   "locator": "страницы о перераспределении пенсионных функций и централизации ликвидности; ранняя стадия 1996",
+   "depends_on": []
   }
  ],
  "upstream": {
@@ -5760,6 +5931,21 @@
    "source": "NBK00FWD",
    "depends_on": "NBK99FWD",
    "basis": "разъяснение исполнения тех же правил"
+  },
+  {
+   "source": "EBRD14TX",
+   "depends_on": "EBRD28462",
+   "basis": "одна программа ЕБРР, разные документы"
+  },
+  {
+   "source": "POST00PROG",
+   "depends_on": "POST99DEC",
+   "basis": "программа ссылается на постановление и описывает последующий контракт"
+  },
+  {
+   "source": "KTOB01BUY",
+   "depends_on": "KTOB01ADV",
+   "basis": "тот же выпуск облигаций; разные раскрытия ролей и распределения, не две эмиссии"
   }
  ]
 }

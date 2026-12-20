@@ -461,3 +461,20 @@ def test_step50_preprivilege_mechanisms():
     assert not build.independent("BUD94EXEC", "BUD94SAV")
     assert not build.independent("IMF98PF", "IMF98")
     assert not any(f["source"] in {"BUD94EXEC","BUD97SAV","PEN97BUD","WB93SAV"} for f in L("financing_claims"))
+
+def test_step51_counterparties():
+    d = L("dormant_hypotheses")
+    c = d["counterparties"]
+    ids = {h["id"] for h in L("hypothesis_register")}
+    assert {"H-NPF-FOUNDERS","H-OIL-PROJECT","H-OIL-NOTES","H-POST-RESTRUCT","H-OIL-BONDS"} <= ids
+    assert len(c["links"]) == 28
+    assert {x["group"] for x in c["links"]} == {"npf","oil","post"}
+    assert all(x["source"] in SRC and x["kind"] for x in c["links"])
+    assert [r["pct"] for r in c["npf_stakes"]]==[20.8,10.18,5,10]
+    assert c["npf_stakes"][1]["date"]=="2003-05"
+    assert c["post"]["office_reduction_plan"]==300 and c["post"]["savings_plan_kzt_thousand"]==100000
+    assert c["post"]["repayment_date"]=="2003-02-17"
+    assert c["oil"]["collateral_deposit_kzt_thousand"]==11800000
+    assert c["oil"]["facility_usd_m"]==c["oil"]["refinance_usd_m"]==81.6
+    assert round(sum(c["bond"][x] for x in ("bank_pct","pension_pct","other_pct")),2)==100
+    assert not any(f["source"] in {"KTO04AUD","EBRD28462","POST99DEC","POST00PROG","POST00AGM","POST03MEM","ISDBPOST14","NPF99REU"} for f in L("financing_claims"))

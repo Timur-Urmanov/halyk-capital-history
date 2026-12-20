@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 490, утверждений: 682.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 505, утверждений: 703.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -16,7 +16,7 @@
 
 ## Как прочитаны все утверждения
 - Текст оригинала: 101.
-- Автоматическая выписка: 316.
+- Автоматическая выписка: 337.
 - Выдержка в поиске: 265.
 
 ## Источники
@@ -512,6 +512,21 @@
 | `IAS3901` | [IAS 39 Implementation Guidance, July 2001](https://iasplus.com/content/d53b56f3-b87c-4b2e-be72-fbd9b1bf44e0#page=47) | IAS 39 IGC / IAS Plus | 2001-07 | первичный документ | автоматическая выписка |
 | `EBRD04KZ` | [Strategy for Kazakhstan, 16.11.2004 — project portfolio](https://www.ebrd.com/downloads/about/policies/2004-11-16%2C_Strategy_for_Kazakhstan-_English_web.pdf#page=57) | ЕБРР | 2004-11-16 | обзор госоргана или международной организации | автоматическая выписка |
 | `HALSYN03` | [Halyk Bank has signed agreement about syndicated loan for $150m, 25.07.2003](https://kase.kz/en/information/news/show/146155/) | Народный банк / KASE | 2003-07-25 | первичный документ | автоматическая выписка |
+| `NPF99REU` | [Активы пенсионного фонда Народного банка — 9,3 млрд ₸](https://kase.kz/ru/information/news/show/84893/) | Reuters / ИРБИС / KASE | 1999-10-20 | пресса | автоматическая выписка |
+| `KTO00LIST` | [KazTransOil NOTC CJSC — Brief Information](https://kase.kz/en/information/news/show/126518) | KASE, документы эмитента | 2000-10-20 | обзор госоргана или международной организации | автоматическая выписка |
+| `KTO04AUD` | [KazTransOil annual consolidated financial statements 2004](https://kase.kz/files/emitters/KZTO/kztof6_2004e.pdf) | КазТрансОйл / KASE | 2005 | первичный документ | автоматическая выписка |
+| `KTO12MEM` | [KazTransOil investment memorandum](https://old.kase.kz/files/emitters/KZTO/kztof7_2012_e.pdf#page=138) | КазТрансОйл / KASE | 2012 | первичный документ | автоматическая выписка |
+| `EBRD28462` | [Kenkiyak–Atyrau Oil Pipeline, Project 28462](https://www.ebrd.com/home/work-with-us/projects/psd/28462.procurement.html) | ЕБРР | 2004 | обзор госоргана или международной организации | автоматическая выписка |
+| `EBRD14TX` | [EBRD evaluation transactions list](https://www.ebrd.com/downloads/about/evaluation/1405Transactions.pdf#page=10) | ЕБРР | 2014 | обзор госоргана или международной организации | автоматическая выписка |
+| `KTOB01ADV` | [Выплата первого купона по облигациям КазТрансОйла](https://kase.kz/ru/information/news/show/95706/) | КазТрансОйл / ИРБИС / KASE | 2001-06-11 | первичный документ | автоматическая выписка |
+| `KTOB01BUY` | [Week of share market of Kazakhstan 15–21 November 2001](https://old.kase.kz/files/weekly_reports/en/2001/nbfr11151121.pdf#page=10) | ИРБИС / KASE; информация Казкоммерц Секьюритиз | 2001-11-21 | пресса | автоматическая выписка |
+| `POST99DEC` | [О реорганизации РГП почтовой связи, постановление №1940](https://adilet.zan.kz/rus/docs/P990001940_) | Правительство РК | 1999-12-20 | обзор госоргана или международной организации | автоматическая выписка |
+| `POST00PROG` | [Программа развития почтовой отрасли 2000–2003, №1716](https://old.adilet.zan.kz/rus/docs/P000001716_) | Правительство РК | 2000-11-15 | обзор госоргана или международной организации | автоматическая выписка |
+| `POST00AGM` | [Results of annual general meeting of Halyk Bank shareholders, 21 June 2000](https://kase.kz/en/information/news/show/124911/) | Народный банк / KASE | 2000-07-24 | первичный документ | автоматическая выписка |
+| `POST03MEM` | [Инвестиционный меморандум ОАО Казпочта](https://kase.kz/files/emitters/KZPS/kzpsf7.pdf#page=30) | Казпочта / KASE | 2003 | первичный документ | автоматическая выписка |
+| `POST06PLAN` | [План развития АО Казпочта на 2006–2008, №210](https://old.adilet.zan.kz/rus/docs/P060000210_) | Правительство РК | 2006 | обзор госоргана или международной организации | автоматическая выписка |
+| `ISDBPOST14` | [Modernizing the postal services in Kazakhstan; success story](https://idb-40.org/assets/2014/7/10/pdf/531afdd3-34ce-4606-838f-913e249b5b90.pdf) | Исламский банк развития | 2014 | обзор госоргана или международной организации | автоматическая выписка |
+| `WBPOST06` | [Country Cases of Postal Financial Services: Kazakhstan](https://documents1.worldbank.org/curated/en/306051468153556802/pdf/694490ESW0P0850PUBLIC0000Kazakhstan.pdf#page=10) | Всемирный банк | 2006 | обзор госоргана или международной организации | автоматическая выписка |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
@@ -567,5 +582,8 @@
 | `BUD97EXEC` | `BUD97SAV` | постановление реализует бюджетный закон |
 | `BUD97SAV` | `COMP96AGE` | ассигнования на исполнение указа |
 | `NBK00FWD` | `NBK99FWD` | разъяснение исполнения тех же правил |
+| `EBRD14TX` | `EBRD28462` | одна программа ЕБРР, разные документы |
+| `POST00PROG` | `POST99DEC` | программа ссылается на постановление и описывает последующий контракт |
+| `KTOB01BUY` | `KTOB01ADV` | тот же выпуск облигаций; разные раскрытия ролей и распределения, не две эмиссии |
 
 Хотя бы два независимых источника есть у 47 объектов из 65.

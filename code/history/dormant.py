@@ -46,6 +46,7 @@ B3.NEW_C3.extend([
     ("halyk","2004",BAL,"","банк: последующие выплаты",None,None,None,"HAL04E",
      "Раздел Write-Back of Dormant Accounts (PDF 45): после введения государственной программы компенсации банк решил возмещать списанные суммы предъявившим требования вкладчикам; расходы покрывались резервами по условным обязательствам. Новых существенных списаний в 2003 и H1 2004 не было. Это связь программ по раскрытию эмитента, но не доказательство совпадения всех счетов.",FACT),
 ])
+COUNTERPARTIES = {}  # Датированные связи шага 51.
 PREPRIV = {}  # Заполняется после шага 49 модулем archive_round50.
 HYPOTHESES = [
     dict(id="H-DORMANT", text="Списание унаследованных неактивных вкладов существенно повлияло на бухгалтерское накопление капитала Народного банка после приватизации.",
@@ -66,7 +67,7 @@ def output():
     profit = 2_173_408
     repaid = [dict(year=2003, amount_kzt_thousand=523_658, source="CHHAL04"),
               dict(year=2004, amount_kzt_thousand=106_216, source="CHHAL04")]
-    return dict(hypotheses=HYPOTHESES, prepriv=PREPRIV, unit="тыс. ₸", profit_2002=dict(writeback=income, pretax=profit, net=1_871_163,
+    return dict(hypotheses=HYPOTHESES, prepriv=PREPRIV, counterparties=COUNTERPARTIES, unit="тыс. ₸", profit_2002=dict(writeback=income, pretax=profit, net=1_871_163,
              pretax_excluding_writeback=profit-income, source="CHHAL02",
              method="Остальные строки неизменны; без пересчёта налогов, резервов и взаимосвязей. Не денежный поток."),
         repayments=repaid, total_repaid_kzt_thousand=sum(x["amount_kzt_thousand"] for x in repaid),
@@ -123,6 +124,19 @@ def report(d, lk):
               "### Карта документированных институциональных связей (не граф денежных потоков)", "",
               "| Дата | Откуда | Куда | Связь | Тип | Источник |", "|---|---|---|---|---|---|"]
     lines += [f"| {x['date']} | {x['origin']} | {x['destination']} | {x['label']} | {x['kind']} | {lk(x['source'])} |" for x in e["links"]]
+    cpt=d["counterparties"]
+    lines += ["", "## Непрямые связи по документам контрагентов (1999–2004)", "",
+              "Доли КазТрансОйла в собственном капитале НПФ (не пенсионные активы):", "",
+              "| Дата | Доля | Источник |", "|---|---:|---|"]
+    lines += [f"| {x['date']} | {x['pct']}% | {lk(x['source'])} |" for x in cpt["npf_stakes"]]
+    lines += ["", "Отчётные даты различаются; причины изменений не установлены. Равные доли по Reuters в 1999 г. не являются выпиской о регистрации.", "",
+              "### НПФ, проектное финансирование, банковские услуги и почтовая инфраструктура", "",
+              "| Дата | Откуда | Куда | Запись | Тип | Источник |", "|---|---|---|---|---|---|"]
+    lines += [f"| {x['date']} | {x['origin']} | {x['destination']} | {x['label']} | {x['kind']} | {lk(x['source'])} |" for x in cpt["links"]]
+    lines += ["", cpt["note"], "",
+              f"План экономии Халык: {n(cpt['post']['savings_plan_kzt_thousand'])} тыс. ₸ в год и {cpt['post']['office_reduction_plan']} офисов ({lk('POST00AGM')}). Не факт исполнения. Контракт связывал срок управления с сохранением госпакета банка; точная дата прекращения неизвестна.",
+              f"Отдельно: ИБР предоставил финансирование Казпочте $9 млн из проекта $14,35 млн ({lk('ISDBPOST14')}); соглашение 02.09.2003 с госгарантией ({lk('POST06PLAN')}).",
+              f"Облигации КТО: распределение размещения по группам банков 43,47%, частных НПФ 38,90%, прочих 17,63% ({lk('KTOB01BUY')}); конкретные подписчики неизвестны.", ""]
     lines += ["", "## Проверяемые гипотезы", ""]
     for h in d["hypotheses"]:
         lines += [f"### {h['id']}", h["text"], "", f"**Статус:** {h['status']}.", "",
