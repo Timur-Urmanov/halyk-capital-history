@@ -482,7 +482,7 @@ def test_step51_counterparties():
 
 def test_step52_payment_infrastructure():
     c=L("dormant_hypotheses")["counterparties"]; a,b=c["npc"]["stakes"]
-    assert len(c["links"])==50 and len([x for x in c["links"] if x["group"]=="npc"])==18
+    assert len(c["links"])==58 and len([x for x in c["links"] if x["group"]=="npc"])==26
     assert b["capital_kzt_thousand"]-a["capital_kzt_thousand"]==500000
     assert a["shares"]==b["shares"]==27650 and a["investment_kzt_thousand"]==b["investment_kzt_thousand"]==138250
     assert round(100*a["investment_kzt_thousand"]/a["capital_kzt_thousand"],2)==a["halyk_pct"]
@@ -491,3 +491,11 @@ def test_step52_payment_infrastructure():
     assert c["post"]["repayment_date"] < c["post"]["bond_placement_date"]
     assert {h["id"] for h in L("hypothesis_register")} >= {"H-NPC","H-CARD-INFRA","H-POST-REFINANCE"}
     assert len(c["npc"]["card_earnings_conflict"])==2
+
+def test_step53_npc_lifecycle():
+    c=L("dormant_hypotheses")["counterparties"]["npc"]
+    p=c["purchase_2005"]
+    assert p["shares"]*p["price_kzt"]==p["calculated_gross_kzt"]==170508200
+    assert p["seller"] is None
+    assert len(c["later"])==3 and c["losses"][-1]["loss_m"]==80.4
+    assert {"H-NPC-STAKE","H-NPC-COMPETITION"} <= {h["id"] for h in L("hypothesis_register")}

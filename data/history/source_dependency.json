@@ -5823,6 +5823,169 @@
    "url": "https://kase.kz/en/information/news/show/144417/",
    "locator": "объём торгов, распределение и дата",
    "depends_on": []
+  },
+  {
+   "id": "HALNPC05",
+   "title": "Отчёт Халык за 2005",
+   "publisher": "Народный банк / KASE",
+   "published": "2006",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkp_2005.pdf#page=9",
+   "locator": "раздел о сделках с акциями, решения СД №161 от 10.10.2005",
+   "depends_on": []
+  },
+  {
+   "id": "HALNPC06Q",
+   "title": "Промежуточная консолидированная отчётность Халык 30.09.2006",
+   "publisher": "Народный банк",
+   "published": "2006-11-23",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://halykbank.kz/s3/media/O%20banke/Investoram/Ot4ety/2006%20-%202.pdf#page=11",
+   "locator": "прим. 2, ассоциированные компании; тыс. ₸",
+   "depends_on": []
+  },
+  {
+   "id": "HALNPC06P",
+   "title": "Offering circular Халык 2006, associated companies",
+   "publisher": "Народный банк / KASE",
+   "published": "2006",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf#page=111",
+   "locator": "с. 106, НПЦ и Halyk Private Equity",
+   "depends_on": [
+    "HAL06",
+    "HALISS"
+   ]
+  },
+  {
+   "id": "HALNPC07P",
+   "title": "Проспект облигационной программы Халык 2007",
+   "publisher": "Народный банк / KASE",
+   "published": "2007",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf4_2007_03.pdf#page=21",
+   "locator": "с. 21, доля, регистрационные данные НПЦ",
+   "depends_on": []
+  },
+  {
+   "id": "HALNPC07M",
+   "title": "Меморандум Халык 2007",
+   "publisher": "Народный банк / KASE",
+   "published": "2007",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/emitters/HSBK/hsbkf7b12_2007.pdf#page=9",
+   "locator": "с. 9, доля 25,01%",
+   "depends_on": []
+  },
+  {
+   "id": "NBKNPC05A",
+   "title": "Annual Report 2005, Appendix 4",
+   "publisher": "НБК",
+   "published": "2006",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://nationalbank.kz/file/download/1104#page=101",
+   "locator": "приложение 4, доля 66,9%, результаты 2004/2005",
+   "depends_on": [
+    "NBKNPC05"
+   ]
+  },
+  {
+   "id": "NBKNPC05R",
+   "title": "Годовой отчёт НБК 2005",
+   "publisher": "НБК",
+   "published": "2006",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://nationalbank.kz/file/download/1088#page=53",
+   "locator": "раздел XI.1: доля 80,6%, не согласуется с приложением; с. 60 совокупные взносы",
+   "depends_on": [
+    "NBKNPC05"
+   ]
+  },
+  {
+   "id": "NBKNPC07F",
+   "title": "Консолидированная финансовая отчётность НБК 2007",
+   "publisher": "НБК",
+   "published": "2008",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://nationalbank.kz/file/download/1077#page=40",
+   "locator": "прим. 30, выбытие НПЦ и баланс",
+   "depends_on": []
+  },
+  {
+   "id": "NBKNPC07A",
+   "title": "Annual Report 2007, Attachment 4",
+   "publisher": "НБК",
+   "published": "2008",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://nationalbank.kz/file/download/1106#page=84",
+   "locator": "результаты НПЦ 2006/2007, постановление правления №108",
+   "depends_on": []
+  },
+  {
+   "id": "NPCSAM07",
+   "title": "Постановление Правительства №375",
+   "publisher": "Правительство РК",
+   "published": "2007-05-10",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://insecure.zan.kz/kaz/docs/P070000375_/compare",
+   "locator": "п. 8, поручение о передаче госпакета для оплаты акций Самғау",
+   "depends_on": []
+  },
+  {
+   "id": "NPCZER08",
+   "title": "Постановление Правительства №668",
+   "publisher": "Правительство РК",
+   "published": "2008-07-03",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://adilet.zan.kz/rus/docs/P080000668_",
+   "locator": "приложение, раздел Зерде, п. 10: 66,85%",
+   "depends_on": [
+    "NPCSAM07"
+   ]
+  },
+  {
+   "id": "KAZNPC09",
+   "title": "Счётный комитет: результаты проверки Зерде",
+   "publisher": "Казинформ / Счётный комитет",
+   "published": "2009-12-23",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.inform.kz/ru/schetnyy-komitet-vyyavil-neeffektivnoe-ispol-zovanie-byudzhetnyh-sredstv-v-ao-nacional-nyy-infokommunikacionnyy-holding-zerde_a2222314",
+   "locator": "пересказ сообщения пресс-службы о результатах проверки",
+   "depends_on": []
+  },
+  {
+   "id": "AFKNPC13",
+   "title": "Нацбанк vs АФК: Единый процессинг",
+   "publisher": "Параграф / позиция АФК",
+   "published": "2013-05-06",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://prg.kz/m/amp/document/31383220/",
+   "locator": "позиция отраслевой ассоциации, п. 3; не независимый аудит",
+   "depends_on": []
+  },
+  {
+   "id": "HALNPC13",
+   "title": "Консолидированная отчётность Халык 2013",
+   "publisher": "Народный банк / KASE",
+   "published": "2014",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2013_cons_rus.pdf#page=20",
+   "locator": "прим. 2, ассоциированная компания, решение 1/2013, аннулирование выпуска А4528",
+   "depends_on": []
   }
  ],
  "upstream": {
@@ -6111,6 +6274,26 @@
    "source": "KTOB01BUY",
    "depends_on": "KTOB01ADV",
    "basis": "тот же выпуск облигаций; разные раскрытия ролей и распределения, не две эмиссии"
+  },
+  {
+   "source": "NBKNPC05A",
+   "depends_on": "NBKNPC05",
+   "basis": "один годовой отчёт НБК, разные страницы"
+  },
+  {
+   "source": "NBKNPC05R",
+   "depends_on": "NBKNPC05",
+   "basis": "русская версия того же годового отчёта"
+  },
+  {
+   "source": "HALNPC06P",
+   "depends_on": "HAL06",
+   "basis": "тот же проспект Халык 2006"
+  },
+  {
+   "source": "NPCZER08",
+   "depends_on": "NPCSAM07",
+   "basis": "последующая реорганизация и передача государственного пакета"
   }
  ]
 }
