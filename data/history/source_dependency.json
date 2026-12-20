@@ -7269,6 +7269,105 @@
    "depends_on": [
     "HAL05LIST"
    ]
+  },
+  {
+   "id": "MERK06PRO",
+   "title": "Проспект выпуска акций АО Меркурий",
+   "publisher": "Меркурий / KASE",
+   "published": "2006-12",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/MERK/merkf9.pdf",
+   "locator": "таблицы 6, 8-1, 18, разделы 11, 30–31; родство, договор консультанта, суммы займов в тенге",
+   "depends_on": [
+    "MERK06MEM"
+   ]
+  },
+  {
+   "id": "KZPD14AF",
+   "title": "Список аффилированных лиц KazPetroDrilling на 01.10.2014",
+   "publisher": "KazPetroDrilling / KASE",
+   "published": "2014-10-01",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZPD/kzpdaf_3.pdf",
+   "locator": "строки 33–40, юридические лица; ретроспективные даты 24.04.2012",
+   "depends_on": []
+  },
+  {
+   "id": "CSBN03P",
+   "title": "Проспект 7-го выпуска акций Банка Каспийский",
+   "publisher": "Банк Каспийский / KASE",
+   "published": "2003-08",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/CSBN/csbnf9_190803.pdf#page=4",
+   "locator": "сведения о совете директоров и долях",
+   "depends_on": [
+    "CSBN04P",
+    "CSBN05P",
+    "CSBN06FS"
+   ]
+  },
+  {
+   "id": "CSBN04P",
+   "title": "Проспект акций Банка Каспийский 2004",
+   "publisher": "Банк Каспийский / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/CSBN/csbnf9_2004.pdf#page=5",
+   "locator": "доля в УК Юрия Цхая, должности",
+   "depends_on": [
+    "CSBN05P",
+    "CSBN06FS"
+   ]
+  },
+  {
+   "id": "CSBN05P",
+   "title": "Проспект акций Банка Каспийский 2005",
+   "publisher": "Банк Каспийский / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/CSBN/csbnf9_2005.pdf#page=6",
+   "locator": "доля в УК Юрия Цхая",
+   "depends_on": [
+    "CSBN06FS"
+   ]
+  },
+  {
+   "id": "CSBN06FS",
+   "title": "Консолидированная отчётность Банка Каспийский 2006",
+   "publisher": "Банк Каспийский / KASE",
+   "published": "2007",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/CSBN/csbnf6_2006.pdf#page=11",
+   "locator": "примечание 1, акционеры >5% выпущенных акций на 31.12.2005 и 30.12.2006",
+   "depends_on": []
+  },
+  {
+   "id": "CSBN02IRB",
+   "title": "Обзор фондового рынка 17–23 января 2002",
+   "publisher": "ИРБИС / KASE",
+   "published": "2002-01-24",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/weekly_reports/ru/2002/nbfr01170123.pdf#page=7",
+   "locator": "сообщение банка от 22 января, беседа с Цхаем 24 января, выписка на 21 января",
+   "depends_on": []
+  },
+  {
+   "id": "YUTSK25BIO",
+   "title": "14 октября. Календарь Казинформа",
+   "publisher": "Казинформ",
+   "published": "2025-10-14",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.inform.kz/ru/14-oktyabrya-kalendar-kazinforma-dni-rozhdeniya-9d7d58",
+   "locator": "ретроспективная биография: Достар 1991–2007, Сенат 2007–2013",
+   "depends_on": []
   }
  ],
  "upstream": {
@@ -7692,6 +7791,26 @@
    "source": "HAL06REGFEB",
    "depends_on": "HAL05LIST",
    "basis": "выписки реестра на разные даты; не независимое подтверждение одной позиции"
+  },
+  {
+   "source": "MERK06PRO",
+   "depends_on": "MERK06MEM",
+   "basis": "один эмитент, общий отчётный период; суммы разной точности"
+  },
+  {
+   "source": "CSBN03P",
+   "depends_on": "CSBN04P",
+   "basis": "тот же эмитент, разные периоды"
+  },
+  {
+   "source": "CSBN04P",
+   "depends_on": "CSBN05P",
+   "basis": "тот же эмитент, разные периоды"
+  },
+  {
+   "source": "CSBN05P",
+   "depends_on": "CSBN06FS",
+   "basis": "тот же эмитент, разные даты и знаменатели долей"
   }
  ]
 }

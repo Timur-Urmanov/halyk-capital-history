@@ -80,7 +80,7 @@ class TestDashboard(unittest.TestCase):
         self.assertEqual(d["compensation"]["issue_kzt_thousand"], 12500000)
         self.assertEqual({h["id"] for h in d["hypotheses"]}, {"H-DORMANT", "H-COMP", "H-PREDEBT", "H-PENSION-AGENT", "H-GSEC-TAX", "H-FX-HEDGE", "H-TRADE-FUND", "H-NPF-FOUNDERS", "H-OIL-PROJECT", "H-OIL-NOTES", "H-POST-RESTRUCT", "H-OIL-BONDS", "H-NPC", "H-CARD-INFRA", "H-POST-REFINANCE", "H-NPC-STAKE", "H-NPC-COMPETITION", "H-DIANETLINE", "H-TELECOM", "H-VENTURE-JV", "H-ALMATY-VC", "H-ABG-TELECOM", "H-CAREER-NET", "H-KTC-PRIV", "H-KTC-VISOR", "H-KTC-CONTRACT", "H-KTC-HALYK-CREDIT", "H-NPF-SELF-HOLD", "H-NPF-COMMISSION", "H-NPF-2009-JUMP"})
         self.assertEqual(len(d["prepriv"]["links"]), 13)
-        self.assertEqual(len(d["counterparties"]["links"]), 211)
+        self.assertEqual(len(d["counterparties"]["links"]), 224)
         self.assertTrue(all(x["source"] in {s["id"] for s in self.data["sources"]} for x in d["counterparties"]["links"]))
         portfolio=d["counterparties"]["npf_portfolio"]
         self.assertEqual(portfolio["jump_2009"]["delta"],100334636)
@@ -97,7 +97,7 @@ class TestDashboard(unittest.TestCase):
     def test_step60_origin_perimeter(self):
         e=self.data["origins"]["early_capital"]
         c=e["consortium_perimeter"]
-        self.assertEqual(len(self.data["origins"]["hypotheses"]), 25)
+        self.assertEqual(len(self.data["origins"]["hypotheses"]), 26)
         self.assertIsNone(c["bid_payment_source"])
         self.assertIsNone(c["rakhimzhan"]["bidder_bin"])
         a=e["nelson"]["shareholder_advance"]
@@ -114,6 +114,15 @@ class TestDashboard(unittest.TestCase):
         self.assertTrue(set(m["source_ids"]) <= {s["id"] for s in d["sources"]})
         self.assertEqual(len(d["ownership"]["snapshots"]),16)
         self.assertIn("mercuryTrace",render())
+
+    def test_step62_family_and_caspian(self):
+        m=self.data["origins"]["early_capital"]["mercury_trace"]
+        self.assertEqual(m["family"]["yuri"],"Цхай Юрий Андреевич")
+        self.assertEqual(m["debt"]["exact"]["total_kzt"],11927285000)
+        self.assertTrue(m["debt"]["exact"]["rounded_delta_explained"])
+        self.assertEqual(m["caspian"]["holdings"][-1]["pct"],5.9)
+        self.assertIsNone(m["caspian"]["halyk_payment"])
+        self.assertIn("Семейный и банковский контур",render())
 
     def test_origins_are_not_cash(self):
         self.assertEqual(self.data["contributed_m"], 263.697)

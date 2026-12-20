@@ -256,7 +256,7 @@
 | Народный банк | 2005-06-30 | снимок долей | КазТрансОйл | НПФ Народного банка | — | — | [КазТрансОйл / KASE](https://old.kase.kz/files/emitters/KZTO/kztopq2_2005.pdf#page=2) |
 | Народный банк | 2005-07-11 | снимок долей |  |  | — | — | [WikiLeaks (PlusD)](https://wikileaks.org/plusd/cables/05ALMATY2637_a.html) |
 | Народный банк | 2005-08-08 | снимок долей | КазМунайГаз | KazTransCom | — | — | [КазМунайГаз](https://www.kmg.kz/upload/iblock/626/%D0%93%D0%BE%D0%B4%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%BE%D1%82%D1%87%D0%B5%D1%82_2012.pdf#page=105) |
-| Народный банк | 2005-10-01 | снимок долей | Цхай Я.А. | Народный банк | — | — | [KASE / регистратор](https://kase.kz/files/emitters/HSBK/hsbkb10_list.pdf#page=3) |
+| Народный банк | 2005-10-01 | снимок долей | Цхай Яков Андреевич | Народный банк | — | — | [KASE / регистратор](https://kase.kz/files/emitters/HSBK/hsbkb10_list.pdf#page=3) |
 | Народный банк | 2005-10-10 | снимок долей | Народный банк | Национальный процессинговый центр | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2005.pdf#page=9) |
 | Народный банк | 2005-10-31 | снимок долей |  |  | — | — | [WikiLeaks (PlusD)](https://wikileaks.org/plusd/cables/05ALMATY3912_a.html) |
 | Народный банк | 2005-10-31 | снимок долей | Народный банк | Halyk Private Equity | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2005.pdf#page=9) |

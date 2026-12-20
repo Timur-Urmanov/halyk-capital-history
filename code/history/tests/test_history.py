@@ -623,3 +623,21 @@ def test_step61_mercury_trace():
     assert len(r.links)==31
     assert all(s in SRC for s in r.sources)
     assert not any(x["source"] in r.sources for x in L("financing_claims"))
+
+def test_step62_family_caspian_and_exact_credit():
+    import archive_round62 as r
+    o=L("almex_origin_map"); m=o["early_capital"]["mercury_trace"]
+    assert m["founder"]=="Цхай Яков Андреевич" and m["transferee"]=="Ли Татьяна Андреевна"
+    assert len(m["family"]["relations"])==2
+    assert m["family"]["transfer_price"] is None and m["family"]["auction_bidder_identity"] is None
+    assert m["family"]["relations"][1]["disclosed"]=="2014-10-01"
+    d=m["debt"]; e=d["exact"]
+    assert sum(e["rows_kzt"])==e["total_kzt"]==d["printed_total"]*1000
+    assert all(a//1000==b["balance_kzt_thousand"] for a,b in zip(e["rows_kzt"],d["rows"]))
+    assert e["halyk_kzt"]==8030682370 and e["rounded_delta_explained"] and e["table_total_unit_conflict"]
+    c=m["caspian"]
+    assert c["mercury_participation"] is None and c["halyk_payment"] is None
+    assert [h["pct"] for h in c["holdings"]]==[.00002,2.82,3.65,5.9]
+    assert c["holdings"][-1]["basis"]!="уставный капитал"
+    assert "H-TSKHAI-CASPIAN" in {h["id"] for h in o["hypotheses"]}
+    assert len(r.links)==13 and not any(x["source"] in r.sources for x in L("financing_claims"))
