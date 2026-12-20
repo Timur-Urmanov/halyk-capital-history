@@ -4,6 +4,10 @@
 
 Все материалы ниже являются предварительным исследованием, открытым для независимой проверки. The reports are preliminary research and include unresolved questions and conditional hypotheses. Russian documents contain the primary detailed tables; English companion reports or summaries are linked where available.
 
+## Дополнительный поиск / Ongoing verification
+
+- [Журнал проверки гипотез / Hypothesis research log](RESEARCH_LOG.md) — новые документы, расхождения и очередь проверки вне закреплённого снимка; not yet included in dashboard statistics.
+
 ## Народный банк и «Алмэкс» / Halyk Bank and Almex
 
 - [История капитала и отношения с государством, 1991–2015](reports/history/HALYK_CAPITAL_HISTORY.md) · [EN](reports/history/HALYK_CAPITAL_HISTORY_EN.md).
