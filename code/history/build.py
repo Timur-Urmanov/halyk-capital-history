@@ -3,7 +3,7 @@ import json, pathlib, re, sys
 from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from data import *
-import finance as FN, banks3 as B3, halyk_state as HS, foreign_sources as FS, aviso as AV, deval as DV, mgmt as MG, sugar as SG, metal as MT, restruct as RS, halyk_graph as HG, coupon as CP, origins as OR, dormant as DM, archive_round49, archive_round50, archive_round51, archive_round52, archive_round53, archive_round54, archive_round55
+import finance as FN, banks3 as B3, halyk_state as HS, foreign_sources as FS, aviso as AV, deval as DV, mgmt as MG, sugar as SG, metal as MT, restruct as RS, halyk_graph as HG, coupon as CP, origins as OR, dormant as DM, archive_round49, archive_round50, archive_round51, archive_round52, archive_round53, archive_round54, archive_round55, archive_round56
 SRC.update(FN.NEW_SRC); DEP.extend(FN.NEW_DEP); UP.update(FN.NEW_UP); ASSETS.update(FN.NEW_ASSETS)
 SRC.update(B3.SRC3); DEP.extend(B3.DEP3); UP.update(B3.UP3); ASSETS.update(B3.NEW_ASSETS3); FN.VER.update(B3.VER3)
 FN.SNAP.extend(B3.SNAP3); FN.BANKS.extend(B3.BANKS3); FN.CAREER.extend(B3.CAREER3)

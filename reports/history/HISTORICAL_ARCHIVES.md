@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 579, утверждений: 801.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 590, утверждений: 828.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -16,7 +16,7 @@
 
 ## Как прочитаны все утверждения
 - Текст оригинала: 101.
-- Автоматическая выписка: 435.
+- Автоматическая выписка: 462.
 - Выдержка в поиске: 265.
 
 ## Источники
@@ -601,6 +601,17 @@
 | `KTCHAL12` | [Аудированная консолидированная отчётность KazTransCom 2012](https://kase.kz/files/emitters/KZTC/kztcf6_2012_nb_cons_rus.pdf#page=43) | KazTransCom / KASE | 2013 | первичный документ | автоматическая выписка |
 | `KTCHAL13Q` | [Промежуточная отчётность KazTransCom 30.06.2013](https://kase.kz/files/emitters/KZTC/kztcf5q2_2013_cons_rus.pdf#page=11) | KazTransCom / KASE | 2013 | первичный документ | автоматическая выписка |
 | `KTCESCAP14` | [Broadband Infrastructure in North and Central Asia](https://www.unescap.org/sites/default/files/Broadband%20Infrastructure%20in%20North%20and%20Central%20Asia%20FINAL%20_English_0.pdf#page=69) | UN ESCAP | 2014 | обзор госоргана или международной организации | автоматическая выписка |
+| `NBPFMEM12` | [Инвестиционный меморандум НПФ Народного банка, 2012](https://kase.kz/files/emitters/NBPF/nbpff7_2012.pdf) | НПФ / KASE | 2012 | первичный документ | автоматическая выписка |
+| `HALNPF05` | [Audited consolidated financial statements Halyk Bank 2005](https://kase.kz/files/emitters/HSBK/hsbkf6_2005e.pdf#page=11) | Народный банк / KASE | 2006 | первичный документ | автоматическая выписка |
+| `KEGNPF00` | [Листинговая характеристика KEGOC](https://kase.kz/ru/information/news/show/89313) | KEGOC / ИРБИС / KASE | 2000 | первичный документ | автоматическая выписка |
+| `KTO05NPF` | [Отчёт КазТрансОйл за 2 квартал 2005](https://old.kase.kz/files/emitters/KZTO/kztopq2_2005.pdf#page=2) | КазТрансОйл / KASE | 2005 | первичный документ | автоматическая выписка |
+| `KTO09NPF` | [Audited consolidated financial statements KazTransOil 2009](https://kase.kz/files/emitters/KZTO/kztof6_2009_cons_eng.pdf#page=35) | КазТрансОйл / KASE | 2010 | первичный документ | автоматическая выписка |
+| `KTO14NPFE` | [Annual report KazTransOil 2014](https://kase.kz/files/emitters/KZTO/kztop_2014_eng_2.pdf#page=75) | КазТрансОйл / KASE | 2015 | первичный документ | автоматическая выписка |
+| `KTO14NPFR` | [Годовой отчёт КазТрансОйл 2014](https://kase.kz/files/emitters/KZTO/kztop_2014_rus_2.pdf#page=75) | КазТрансОйл / KASE | 2015 | первичный документ | автоматическая выписка |
+| `HAL14NPF` | [Annual report Halyk Bank 2014, consolidated statements](https://old.kase.kz/files/emitters/HSBK/hsbkp_2014_eng_2.pdf#page=143) | Народный банк / KASE | 2015 | первичный документ | автоматическая выписка |
+| `HAL15NPF` | [Annual report Halyk Bank 2015, consolidated statements](https://old.kase.kz/files/emitters/HSBK/hsbkp_2015_eng.pdf#page=159) | Народный банк / KASE | 2016 | первичный документ | автоматическая выписка |
+| `IMF02NPF` | [Republic of Kazakhstan: Selected Issues and Statistical Appendix](https://www.elibrary.imf.org/view/journals/002/2002/064/article-A003-en.xml) | МВФ | 2002 | обзор госоргана или международной организации | автоматическая выписка |
+| `OECD06NPF` | [Local Capital Markets for Environmental Infrastructure](https://www.oecd.org/content/dam/oecd/en/publications/reports/2006/01/local-capital-markets-for-environmental-infrastructure_g1gh6089/9789264035966-en.pdf#page=127) | OECD | 2006 | обзор госоргана или международной организации | автоматическая выписка |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
@@ -672,5 +683,8 @@
 | `KZTCWEEK05` | `KZTCDEC05` | общий биржевой массив сделок; не независимые обороты |
 | `KTCHAL13Q` | `KTCHAL12` | тот же заём, последующее раскрытие погашения |
 | `KTCFIN06` | `KTCMEM09` | тот же эмитент, раскрытие приватизации |
+| `HALNPF05` | `HALIPO06` | та же финансовая отчётность за 2005, включённая в проспект |
+| `KTO14NPFR` | `KTO14NPFE` | две языковые версии одного отчёта; OCR проверять по скану |
+| `HAL15NPF` | `HAL14NPF` | повтор сравнительных показателей 2013–2014 |
 
 Хотя бы два независимых источника есть у 47 объектов из 65.

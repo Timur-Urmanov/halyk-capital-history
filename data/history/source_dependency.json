@@ -6500,6 +6500,133 @@
    "url": "https://www.unescap.org/sites/default/files/Broadband%20Infrastructure%20in%20North%20and%20Central%20Asia%20FINAL%20_English_0.pdf#page=69",
    "locator": "ретроспектива структуры собственности, не раскрытие бенефициаров",
    "depends_on": []
+  },
+  {
+   "id": "NBPFMEM12",
+   "title": "Инвестиционный меморандум НПФ Народного банка, 2012",
+   "publisher": "НПФ / KASE",
+   "published": "2012",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/NBPF/nbpff7_2012.pdf",
+   "locator": "с. 9, 12–13, 30–31, 34–35, 58: капитал, услуги, комиссии",
+   "depends_on": []
+  },
+  {
+   "id": "HALNPF05",
+   "title": "Audited consolidated financial statements Halyk Bank 2005",
+   "publisher": "Народный банк / KASE",
+   "published": "2006",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2005e.pdf#page=11",
+   "locator": "с. 8–9, консолидация НПФ и покупка 2003",
+   "depends_on": [
+    "HALIPO06"
+   ]
+  },
+  {
+   "id": "KEGNPF00",
+   "title": "Листинговая характеристика KEGOC",
+   "publisher": "KEGOC / ИРБИС / KASE",
+   "published": "2000",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/information/news/show/89313",
+   "locator": "инвестиционная деятельность, 20% участия",
+   "depends_on": []
+  },
+  {
+   "id": "KTO05NPF",
+   "title": "Отчёт КазТрансОйл за 2 квартал 2005",
+   "publisher": "КазТрансОйл / KASE",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/emitters/KZTO/kztopq2_2005.pdf#page=2",
+   "locator": "доля 9,992%",
+   "depends_on": []
+  },
+  {
+   "id": "KTO09NPF",
+   "title": "Audited consolidated financial statements KazTransOil 2009",
+   "publisher": "КазТрансОйл / KASE",
+   "published": "2010",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZTO/kztof6_2009_cons_eng.pdf#page=35",
+   "locator": "примечание о финансовых активах: 0,91% в 2008–2009; 1 января 2008 также указан 0,91%",
+   "depends_on": []
+  },
+  {
+   "id": "KTO14NPFE",
+   "title": "Annual report KazTransOil 2014",
+   "publisher": "КазТрансОйл / KASE",
+   "published": "2015",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZTO/kztop_2014_eng_2.pdf#page=75",
+   "locator": "с. 73, дивидендный доход и дата отчуждения",
+   "depends_on": []
+  },
+  {
+   "id": "KTO14NPFR",
+   "title": "Годовой отчёт КазТрансОйл 2014",
+   "publisher": "КазТрансОйл / KASE",
+   "published": "2015",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZTO/kztop_2014_rus_2.pdf#page=75",
+   "locator": "с. 73, поисковая выписка процента расходится с английской версией",
+   "depends_on": [
+    "KTO14NPFE"
+   ]
+  },
+  {
+   "id": "HAL14NPF",
+   "title": "Annual report Halyk Bank 2014, consolidated statements",
+   "publisher": "Народный банк / KASE",
+   "published": "2015",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/emitters/HSBK/hsbkp_2014_eng_2.pdf#page=143",
+   "locator": "прим. 28, комиссии и передача активов в ЕНПФ",
+   "depends_on": []
+  },
+  {
+   "id": "HAL15NPF",
+   "title": "Annual report Halyk Bank 2015, consolidated statements",
+   "publisher": "Народный банк / KASE",
+   "published": "2016",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/emitters/HSBK/hsbkp_2015_eng.pdf#page=159",
+   "locator": "прим. 29, прекращение комиссий управления",
+   "depends_on": [
+    "HAL14NPF"
+   ]
+  },
+  {
+   "id": "IMF02NPF",
+   "title": "Republic of Kazakhstan: Selected Issues and Statistical Appendix",
+   "publisher": "МВФ",
+   "published": "2002",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.elibrary.imf.org/view/journals/002/2002/064/article-A003-en.xml",
+   "locator": "п. 72, 75–76, системный риск связанных сторон, не вывод по НПФ Халык",
+   "depends_on": []
+  },
+  {
+   "id": "OECD06NPF",
+   "title": "Local Capital Markets for Environmental Infrastructure",
+   "publisher": "OECD",
+   "published": "2006",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2006/01/local-capital-markets-for-environmental-infrastructure_g1gh6089/9789264035966-en.pdf#page=127",
+   "locator": "Box 8, право двух пенсионных фондов самостоятельно управлять активами",
+   "depends_on": []
   }
  ],
  "upstream": {
@@ -6853,6 +6980,21 @@
    "source": "KTCFIN06",
    "depends_on": "KTCMEM09",
    "basis": "тот же эмитент, раскрытие приватизации"
+  },
+  {
+   "source": "HALNPF05",
+   "depends_on": "HALIPO06",
+   "basis": "та же финансовая отчётность за 2005, включённая в проспект"
+  },
+  {
+   "source": "KTO14NPFR",
+   "depends_on": "KTO14NPFE",
+   "basis": "две языковые версии одного отчёта; OCR проверять по скану"
+  },
+  {
+   "source": "HAL15NPF",
+   "depends_on": "HAL14NPF",
+   "basis": "повтор сравнительных показателей 2013–2014"
   }
  ]
 }
