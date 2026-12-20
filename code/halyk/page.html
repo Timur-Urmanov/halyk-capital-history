@@ -46,6 +46,17 @@
 <article class="panel" style="margin-top:16px"><div class="selected-head"><h3>Советские вклады и государственная компенсация</h3><a class="action" data-report="DORMANT_DEPOSITS.md">Документы и методика ↗</a></div>
 <div class="grid12"><div><h4>Прибыль до налога и списание, 2002</h4><div id="dormantProfit"></div><p class="chart-caption">Контрфактический результат без пересчёта налогов и резервов. Бухгалтерский эффект, не приток денег.</p><div id="dormantProfitRefs" class="references"></div></div><div><h4>Выплаты по требованиям клиентов</h4><div id="dormantRepayments"></div><p class="chart-caption">Погашение отдельных требований; остаток обязательств неизвестен.</p><div id="dormantRepayRefs" class="references"></div></div></div>
 <div class="grid12" style="margin-top:20px"><div><h4>Государственные облигации МАОКО</h4><div id="dormantBonds"></div><p class="chart-caption">Номинал выпуска и остатки государственного долга. Не деньги банка; не суммировать.</p><div id="dormantBondRefs" class="references"></div></div><div><h4>Дивиденды за 2002 год</h4><div id="dormantDividends"></div><p class="chart-caption">Простые и привилегированные акции имеют разные права. Источник средств конкретного платежа неизвестен.</p><div id="dormantDivRefs" class="references"></div></div></div>
+<h3 style="margin-top:24px">Институциональные связи до и во время приватизации</h3>
+<div class="callout" id="preprivLoss"></div>
+<div class="grid12" style="margin-top:20px"><div><h4>Бюджетные назначения, 1994–1997</h4><div id="preprivBudget"></div><p class="chart-caption">Разные статьи и годы. Не фактическая выплата, не размер капитала банка.</p></div><div><h4>Государственный Пенсионный фонд</h4><div id="preprivPension"></div><p class="chart-caption">Верхние два показателя — бюджет 1997 года; ниже — чистые потоки в фонд по МВФ. Не частный НПФ банка.</p></div></div>
+<div class="grid12" style="margin-top:20px"><div><h4>Баланс всех ценных бумаг</h4><div id="preprivSecurities"></div><p class="chart-caption">Включая ноты НБК и прочие бумаги; не суммировать остатки разных лет.</p></div><div><h4>Налоговый эффект доходов от госбумаг</h4><div id="preprivTax"></div><p class="chart-caption">Корректировки налогового расчёта, не доходы от бумаг и не доказанная чистая экономия налога.</p></div></div>
+<div class="callout" style="margin-top:16px" id="preprivFX"></div>
+<h4 style="margin-top:20px">Граф разных видов связи</h4>
+<div class="controls"><label for="preprivFilter">Категория</label><select id="preprivFilter"><option value="all">Все связи</option><option value="norm">Бюджет, правила и обязательства</option><option value="balance">Баланс и оценки</option><option value="deal">Расчёт и подписанные договоры</option></select></div>
+<div class="relation-legend"><span>━━ Раскрытие баланса, оценки, расчёта или договора</span><span>┄┄ Бюджет и нормативный механизм</span></div>
+<div class="relation-scroll"><div id="preprivGraph"></div></div><div id="preprivDetail" class="callout" aria-live="polite"></div>
+<p class="chart-caption">Каждое ребро — отдельная документированная связь, не обязательно денежный поток. Одинаковые названия с разных сторон отражают разные роли.</p>
+<div class="scroll"><table class="table"><thead><tr><th>Дата</th><th>Участники / связь</th><th>Тип</th><th>Источник</th></tr></thead><tbody id="preprivEdges"></tbody></table></div>
 <h4 style="margin-top:20px">Открытые гипотезы</h4><div id="dormantHypotheses" class="hyp-list"></div></article>
 
 </section>
@@ -101,16 +112,16 @@ function renderSelected(){let s=D.ownership.snapshots[selected];let hd=E("div","
 function td(tr,text,klass){let d=tr.insertCell();if(klass)d.className=klass;if(text!=null)d.textContent=text;return d}
 function edgeRender(){let v=$("edgeFilter").value,unknown=$("edgeUnknown").checked;let arr=D.ownership.edges.filter(e=>{let y=+e.date.slice(0,4);return (v==="all"||v==="early"&&y<=2003||v==="2004"&&y>=2004&&y<=2005||v==="later"&&y>=2006)&&(!unknown||!e.known)}).sort((a,b)=>a.date.localeCompare(b.date));let body=$("edgeRows");body.replaceChildren();for(let e of arr){let tr=body.insertRow();td(tr,shortDate(e.date),"datecol");let d=td(tr,null,"wide");d.append(E("strong",null,e.source+" → "+e.target));if(!e.known)d.append(document.createTextNode(" "),pill("Не установлено","calc"));d.append(E("div","small",e.what));td(tr,pct(e.pct),"n");td(tr,e.price);td(tr).append(sourceButton(e.ref))}relationGraph(arr);if(!arr.length){let tr=body.insertRow();let d=td(tr,"Нет записей","no-results");d.colSpan=5}}
 $("edgeFilter").onchange=edgeRender;$("edgeUnknown").onchange=edgeRender;
-function relationGraph(edges){
-  const root=$("relationGraph"), detail=$("relationDetail");
+function relationGraph(edges,graphId="relationGraph",detailId="relationDetail",institutional=false){
+  const root=$(graphId), detail=$(detailId);
   if(!edges.length){root.replaceChildren(E("p","no-results","Нет переходов в выбранном периоде"));detail.replaceChildren(E("p",null,"Измените фильтр."));return}
   const L=[...new Set(edges.map(e=>e.source))], R=[...new Set(edges.map(e=>e.target))];
   const W=1000, H=Math.max(260,Math.max(L.length,R.length)*60+55);
   const ns="http://www.w3.org/2000/svg";
   const svg=(tag,attrs={},text)=>{let el=document.createElementNS(ns,tag);for(let [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));if(text!=null)el.textContent=text;return el};
-  const chart=svg("svg",{viewBox:"0 0 "+W+" "+H,role:"group","aria-label":"Направленный граф документированных и предполагаемых переходов"});
+  const chart=svg("svg",{viewBox:"0 0 "+W+" "+H,role:"group","aria-label":institutional?"Направленный граф различных институциональных связей":"Направленный граф документированных и предполагаемых переходов"});
   const pos=(list,name)=>45+list.indexOf(name)*(H-75)/Math.max(1,list.length-1);
-  const show=e=>{detail.replaceChildren(E("strong",null,shortDate(e.date)+" · "+e.source+" → "+e.target),E("p",null,e.what),E("p","small",pct(e.pct)+" · "+e.price+" · "+(e.known?"Документированный переход":"Стороны или переход не установлены")),sourceButton(e.ref))};
+  const show=e=>{detail.replaceChildren(E("strong",null,shortDate(e.date)+" · "+e.source+" → "+e.target),E("p",null,e.what),E("p","small",institutional?e.kind:pct(e.pct)+" · "+e.price+" · "+(e.known?"Документированный переход":"Стороны или переход не установлены")),sourceButton(e.ref))};
   chart.append(svg("text",{x:18,y:20,fill:"#52646b","font-size":12},"ОТКУДА"),svg("text",{x:690,y:20,fill:"#52646b","font-size":12},"КОМУ"));
   edges.forEach((e,i)=>{let y1=pos(L,e.source),y2=pos(R,e.target),mid=(y1+y2)/2,stroke=e.known?"#146c66":"#a96a24",d="M 310 "+y1+" C 445 "+y1+", 555 "+y2+", 683 "+y2;
     let g=svg("g",{class:"rel-edge",tabindex:0,role:"button","aria-label":e.date+": "+e.source+" → "+e.target});
@@ -145,6 +156,24 @@ add("dormantBondRefs",sources([c.issue_source,c.outstanding_source,c.placement_s
 add("dormantDividends",...([["Простые: не объявлены",v.common_declared],["Привилегированные: объявлено",v.preferred_declared],["Привилегированные: выплачено",v.preferred_paid_2003]].map(([l,x])=>bar(l,x,v.preferred_declared,mt(x),"teal"))));
 add("dormantDivRefs",sources(v.sources));
 add("dormantHypotheses",...d.hypotheses.map(h=>{let a=E("article","hyp");a.append(pill(h.status,"calc"),E("h4",null,h.id+" · "+h.text),E("p",null,"Подтвердит: "+h.confirm),E("p",null,"Опровергнет: "+h.refute),E("p","small",h.not_claimed),sources(h.sources));return a}))}
+function prepriv(){
+ const e=D.dormant.prepriv, p=e.pension, mln=x=>fmt(x/1000,3)+" млн ₸";
+ add("preprivLoss",E("strong",null,"Более "+e.lost_assets_pct_lower_bound+"% активов предшественника утрачено на конец 1992 г."),E("p",null,"Всемирный банк в 1993 г. описывал принятие утраченных активов в государственный долг, но отмечал отсутствие выпущенных для замещения облигаций."),sourceButton(e.lost_assets_source));
+ add("preprivBudget",...e.allocations.map(x=>bar(x.year+" · "+x.label,x.amount,Math.max(...e.allocations.map(y=>y.amount)),mln(x.amount),"gray")),sources(e.allocations.map(x=>x.source)));
+ add("preprivPension",...([["Кредиты (план)",p.planned_borrowing],["Возвраты (план)",p.planned_return]].map(([l,x])=>bar(l,x,p.planned_return,mln(x),"gray"))),sourceButton(p.budget_source),E("h4",null,"Чистый приток из Сбербанка, млн ₸"),...p.net_to_fund.map(x=>bar(String(x.year)+(x.estimated?" (оценка)":""),x.amount,Math.max(...p.net_to_fund.map(y=>y.amount)),mln(x.amount),"teal")),sourceButton(p.net_source));
+ add("preprivSecurities",...e.securities.map(x=>bar(String(x.year),x.carrying_value,Math.max(...e.securities.map(y=>y.carrying_value)),mln(x.carrying_value),"gray")),sourceButton(e.securities[0].source));
+ add("preprivTax",...e.securities.map(x=>bar(String(x.year),x.tax_effect,Math.max(...e.securities.map(y=>y.tax_effect)),mln(x.tax_effect),"teal")),sourceButton(e.securities[0].source));
+ add("preprivFX",E("strong",null,"Форвард НБК: "+mln(e.fx.amount)),E("p",null,shortDate(e.fx.receivable_date)+" — требование; "+shortDate(e.fx.settlement_date)+" — расчёт. "+e.fx.note),sources([e.fx.source,"NBK99FWD","NBK00FWD"]));
+}
+function preprivRender(){
+ let f=$("preprivFilter").value;
+ let cat=x=>/бюджет|нормативный|обязательство \(описание\)/.test(x.kind)?"norm":/остаток|баланс|оценка/.test(x.kind)?"balance":"deal";
+ let links=D.dormant.prepriv.links.filter(x=>f==="all"||cat(x)===f);
+ let body=$("preprivEdges");body.replaceChildren();
+ for(let x of links){let tr=body.insertRow();td(tr,shortDate(x.date));let cell=td(tr);cell.append(E("strong",null,x.origin+" → "+x.destination),E("div","small",x.label));td(tr,x.kind);td(tr).append(sourceButton(x.source))}
+ relationGraph(links.map(x=>({date:x.date,source:x.origin,target:x.destination,what:x.label,kind:x.kind,ref:x.source,known:cat(x)!=="norm"})),"preprivGraph","preprivDetail",true);
+}
+$("preprivFilter").onchange=preprivRender;
 function state(){let max=Math.max(...D.state_groups.map(x=>x.amount_m));add("stateFlows",...D.state_groups.map(g=>{let card=E("div","flow"),head=E("div","flow-header");let label=g.label;head.append(E("span","flow-label",label),E("strong",null,billion(g.amount_m)+" млрд ₸"));let t=E("div","track"),f=E("div","fill "+(g.id==="options"?"hatch":g.from==="Самрук-Казына"?"teal":"gray"));f.style.width=g.amount_m/max*100+"%";t.append(f);card.append(head,E("div","route",g.from+" → "+g.to),t,E("p",null,g.note),sources(g.sources));return card}));let cards=D.state.options.map(o=>{let d=E("div","detail-card");d.append(E("strong",null,o.agreement),E("p",null,"Цена исполнения: "+o.strike),E("p","small",o.exercise),E("p","muted","Не установлено: "+o.unknown.join("; ")),sources(o.sources));return d});add("optionDetail",...cards);let g=D.state.participants.find(x=>x.party.startsWith("государство"));add("stateBalance",E("strong",null,"+"+billion(g.net_equity_cash)+" млрд ₸"),E("p",null,"Расчётное сальдо известных платежей государства за акции и при их выкупе, включая 2014 год. Не итоговая доходность: проценты по депозиту, дивиденды и альтернативная стоимость учитываются отдельно."));ledgerRender()}
 function ledgerRender(){let type=$("ledgerFilter").value,q=$("ledgerSearch").value.trim().toLowerCase();let arr=D.state.ledger.filter(x=>(type==="all"||type==="flow"&&x.kind==="поток"||type==="balance"&&x.kind==="остаток"||type==="option"&&x.category.includes("опцион")||type==="unknown"&&x.amount_kzt_m==null)&&JSON.stringify(x).toLowerCase().includes(q));let body=$("ledgerRows");body.replaceChildren();for(let x of arr){let tr=body.insertRow();td(tr,shortDate(x.date),"datecol");let cat=td(tr);cat.append(E("div",null,x.category),pill(x.kind,x.kind==="остаток"?"calc":""));let d=td(tr,null,"wide");d.append(E("strong",null,x.direction),E("div","small",x.what));if(x.note)d.append(E("div","small",x.note));td(tr,x.amount_kzt_m==null?"не названа":billion(x.amount_kzt_m),"n");td(tr).append(sourceButton(x.source,x.id+" · "+x.source))}if(!arr.length){let d=td(body.insertRow(),"Нет записей","no-results");d.colSpan=5}}
 $("ledgerFilter").onchange=ledgerRender;$("ledgerSearch").oninput=ledgerRender;
@@ -155,7 +184,7 @@ function archives(){add("archives",...D.archives.map(x=>{let d=E("details","deta
 function sourceRender(){let q=$("sourceSearch").value.toLowerCase().trim(),f=$("sourceFilter").value;let filtered=D.sources.filter(x=>JSON.stringify(x).toLowerCase().includes(q)&&(f==="all"||f==="original"&&x.read_as==="текст оригинала"||f==="extract"&&x.read_as==="автоматическая выписка"||f==="index"&&x.read_as==="выдержка в поиске"));$("sourceCount").textContent="("+fmt(filtered.length)+")";paginated("sources","sourcePager",filtered,x=>{let d=E("div","source-card"),l=E("div");l.append(pill(x.read_as,x.read_as==="выдержка в поиске"?"index":""),E("h4",null,x.title),E("p",null,x.publisher+" · "+(x.published||"дата не указана")));d.append(l,sourceButton(x.id));return d},8)}
 function claimRender(){let q=$("claimSearch").value.toLowerCase().trim(),f=$("claimFilter").value;let arr=D.claims.filter(x=>(f==="all"||x.asset===f)&&JSON.stringify(x).toLowerCase().includes(q));$("claimCount").textContent="("+fmt(arr.length)+")";paginated("claims","claimPager",arr,x=>{let d=E("details","detail-card");d.append(E("summary",null,x.id+" · "+shortDate(x.event_date)+" · "+x.mechanism),E("p",null,([x.seller,x.buyer].filter(Boolean).join(" → ")||"")+" "+(x.stake_pct==null?"":pct(x.stake_pct))),E("p",null,x.note||"Примечание не указано"),...(/гипотез|предполож|не установлено/i.test(x.note||"")?[pill("Содержит гипотезу / оговорку","calc")]:[]),E("p","small","Маркировка реестра: "+x.claim_type+" · "+x.read_as+" · "+x.check),sources([x.source]));return d},8)}
 $("sourceSearch").oninput=sourceRender;$("sourceFilter").onchange=sourceRender;$("claimSearch").oninput=claimRender;$("claimFilter").onchange=claimRender;
-reportLinks();hero();renderSnapshots();edgeRender();tradeRender();tradeOther();origins();dormant();state();context();conflicts();archives();sourceRender();claimRender();
+reportLinks();hero();renderSnapshots();edgeRender();tradeRender();tradeOther();origins();dormant();prepriv();preprivRender();state();context();conflicts();archives();sourceRender();claimRender();
 if("IntersectionObserver" in window){let links=[...document.querySelectorAll(".nav a")];let obs=new IntersectionObserver(entries=>{for(let e of entries)if(e.isIntersecting){links.forEach(a=>a.classList.toggle("active",a.hash==="#"+e.target.id))}},{rootMargin:"-65px 0px -60% 0px"});document.querySelectorAll("main section").forEach(s=>obs.observe(s))}
 </script>
 </body>

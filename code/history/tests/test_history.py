@@ -436,10 +436,28 @@ def test_step49_dormant_and_compensation():
     assert sum(r["amount_kzt_thousand"] for r in d["repayments"]) == d["total_repaid_kzt_thousand"] == 629874
     assert c["issue_kzt_thousand"] == 12500000 and c["outstanding"][0]["amount_kzt_thousand"] == 7070000
     assert d["dividends"]["common_declared"] == 0 and d["dividends"]["preferred_paid_2003"] == 383142
-    assert {h["id"] for h in d["hypotheses"]} == {"H-DORMANT", "H-COMP"}
+    assert {"H-DORMANT", "H-COMP"} <= {h["id"] for h in d["hypotheses"]}
     assert {"H-DORMANT", "H-COMP"} <= {h["id"] for h in L("hypothesis_register")}
     assert all(h["confirm"] and h["refute"] and h["not_claimed"] and set(h["sources"]) <= set(SRC) for h in d["hypotheses"])
     assert all(r["amount"] != 12500 for r in L("financing_claims") if r["source"] == "MAOKO02")
     assert {r["year"] for r in d["early_related_party_balances"]} == {1998, 1999, 2000}
     assert not build.independent("CHHAL02", "HAL02")
     assert not build.independent("CHHAL04", "HAL04F")
+
+
+def test_step50_preprivilege_mechanisms():
+    d = L("dormant_hypotheses"); e = d["prepriv"]
+    assert {"H-PREDEBT", "H-PENSION-AGENT", "H-GSEC-TAX", "H-FX-HEDGE", "H-TRADE-FUND"} <= {h["id"] for h in L("hypothesis_register")}
+    assert e["lost_assets_pct_lower_bound"] == 65 and e["lost_assets_date"] == "1992-12-31"
+    assert sum(x["amount"] for x in e["allocations"][:2]) == 42536
+    assert all(x["kind"] in {"бюджетное назначение", "ассигнования"} for x in e["allocations"])
+    p = e["pension"]
+    assert (p["planned_borrowing"], p["planned_return"]) == (10403400, 14171700)
+    assert p["net_to_fund"][-1] == dict(year=1997, amount=900000, estimated=True)
+    assert [x["tax_effect"] for x in e["securities"]] == [253171,568226,707496]
+    assert e["fx"]["amount"] == 939991 and e["fx"]["settlement_date"] > e["fx"]["receivable_date"]
+    assert all(x["source"] in SRC and x["kind"] for x in e["links"])
+    assert len(e["links"]) == 13 and len({x["kind"] for x in e["links"]}) >= 5
+    assert not build.independent("BUD94EXEC", "BUD94SAV")
+    assert not build.independent("IMF98PF", "IMF98")
+    assert not any(f["source"] in {"BUD94EXEC","BUD97SAV","PEN97BUD","WB93SAV"} for f in L("financing_claims"))

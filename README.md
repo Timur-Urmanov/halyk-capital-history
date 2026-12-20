@@ -16,16 +16,16 @@ How did ownership of Kazakhstan's former state savings bank change, how was cont
 
 ## Published snapshot
 
-Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/b34f376b032f5179f2a6a9a03fe34fc419d78230). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
+Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/08c3898691b19018b2d7352b35531d7f0104bf7b). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
 
-The Halyk dashboard presents ownership snapshots and a directed graph of transactions, the 2004 exchange and issuance reconstruction, origins of capital, public support and its repayment, dormant Soviet-era deposits and state compensation, and a searchable evidence register. The historical explorer covers the wider comparative context: banks, industrial assets, privatization, financing, control and hypotheses.
+The Halyk dashboard presents ownership snapshots and a directed graph of transactions, the 2004 exchange and issuance reconstruction, origins of capital, public support and its repayment, dormant Soviet-era deposits and state compensation, pre-privatization public debt, pension agency, government securities, FX hedges and foreign trade finance, and a searchable evidence register. The historical explorer covers the wider comparative context: banks, industrial assets, privatization, financing, control and hypotheses.
 
 Snapshot coverage (20 December 2026; counts refer to the research register, not unique independently verified facts):
 
 | Coverage | Halyk / Almex dashboard | Shared historical module |
 | --- | ---: | ---: |
-| Claims | 220 | 661 |
-| Source records | 164 | 474 |
+| Claims | 240 | 682 |
+| Source records | 180 | 490 |
 | Conflicts between source records | 32 | 88 |
 | Historical assets / objects | — | 65 |
 
@@ -33,7 +33,7 @@ These columns overlap; do not add them together. The Halyk ownership graph conta
 
 ## Read the research
 
-New: [H-DORMANT and H-COMP (RU)](reports/history/DORMANT_DEPOSITS.md) — separate accounting profit, customer repayments and state compensation bonds; the impact on shareholder wealth remains open.
+[Seven testable hypotheses on public-debt mechanisms, pension agency, tax treatment, FX hedges, trade credit and dormant deposits (RU)](reports/history/DORMANT_DEPOSITS.md) — budget appropriations, balance-sheet positions, estimated pension flows, tax reconciliation and signed credit lines are kept separate from actual cash transfers and ownership. The impact on shareholder wealth remains open.
 
 | Topic | Report |
 | --- | --- |

@@ -15,6 +15,7 @@ This is an ongoing review queue, not a finding of misconduct or a replacement fo
 - Review hypothesis tables for logically correct confirmation and falsification conditions, and distinguish a consortium's payment from each participant's contribution.
 - Identify missing source documents, including early shareholder registers, standalone financial statements and the origin and terms of any relevant financing. Absence from accessible excerpts does not prove absence from the underlying records.
 - Review the broader comparative snapshot for third-party rights, personal data, source access limitations, and relevance in every subsequent public update.
+- New step 50: H-PREDEBT, H-PENSION-AGENT, H-GSEC-TAX, H-FX-HEDGE, H-TRADE-FUND are open. Obtain Treasury execution reports, compare bank tax regimes and credit contracts, trace deposit hedges and EBRD trade facilities; distinguish the state pay-as-you-go Pension Fund from the later private Halyk fund. The 13 institutional links are not a cash-flow graph.
 - Reconcile H-DORMANT / H-COMP: regulator approval, ledger date, tax and provision effects, overlap of dormant-account and compensation registers, government bond placement/redemptions and the separate distribution of dividends. See [the report](reports/history/DORMANT_DEPOSITS.md).
 - Seek external expert review, particularly on the accounting reconstruction, before describing results as established.
 

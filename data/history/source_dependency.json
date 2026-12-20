@@ -5299,6 +5299,194 @@
    "url": "https://openjicareport.jica.go.jp/pdf/11356045_02.pdf#page=61",
    "locator": "раздел 2.1-10, Features and problems of each smelter; обследование",
    "depends_on": []
+  },
+  {
+   "id": "WB93SAV",
+   "title": "Kazakhstan — The Banking Sector at a Crossroads: A Blueprint for Reform, report 11866",
+   "publisher": "Всемирный банк",
+   "published": "1993-09-29",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://documents1.worldbank.org/curated/en/788901707771087380/pdf/Kazakhstan-The-Banking-Sector-at-a-Crossroads-A-Blueprint-for-Reform.pdf",
+   "locator": "печатные с. 33–34, §10, прим. 27–29; с. 51–52 — предложения",
+   "depends_on": []
+  },
+  {
+   "id": "BUD94SAV",
+   "title": "Об уточнённом республиканском бюджете на 1994 год",
+   "publisher": "Верховный Совет РК / Әділет",
+   "published": "1994-07-14",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://adilet.kz/ru/laws/1994-ekb-104337/",
+   "locator": "ст. 37–38; зеркальная публикация, официальная копия old.adilet.zan.kz/rus/docs/Z940001000_",
+   "depends_on": []
+  },
+  {
+   "id": "BUD94EXEC",
+   "title": "О реализации уточнённого бюджета на 1994 год, постановление №959",
+   "publisher": "Правительство РК / Әділет",
+   "published": "1994",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://adilet.zan.kz/rus/docs/P940000959_",
+   "locator": "приложение, обслуживание госдолга; извлечение из индексируемого текста",
+   "depends_on": [
+    "BUD94SAV"
+   ]
+  },
+  {
+   "id": "COMP96AGE",
+   "title": "О компенсации вкладов граждан от 60 лет, указ №2988",
+   "publisher": "Президент РК / Әділет",
+   "published": "1996-05-20",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://adilet.zan.kz/rus/docs/U960002988_",
+   "locator": "п. 1–5; исключение ранее компенсированных",
+   "depends_on": []
+  },
+  {
+   "id": "BUD97SAV",
+   "title": "О республиканском бюджете на 1997 год №59-I",
+   "publisher": "Республика Казахстан / Әділет",
+   "published": "1996-12-31",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.adilet.zan.kz/rus/docs/Z960000059_",
+   "locator": "ст. 30: ассигнования",
+   "depends_on": [
+    "COMP96AGE"
+   ]
+  },
+  {
+   "id": "BUD97EXEC",
+   "title": "О реализации Закона о республиканском бюджете на 1997 год №1737",
+   "publisher": "Правительство РК / Әділет",
+   "published": "1996",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.adilet.zan.kz/rus/docs/P960001737_",
+   "locator": "п. 50: возмещение фактических расходов, квартальные отчёты",
+   "depends_on": [
+    "BUD97SAV",
+    "COMP96AGE"
+   ]
+  },
+  {
+   "id": "COMP02DEC",
+   "title": "О компенсации вкладов граждан Республики Казахстан, указ №1006",
+   "publisher": "Президент РК / Әділет",
+   "published": "2002-12-28",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://adilet.zan.kz/rus/docs/U020001006_",
+   "locator": "п. 1–4: переоформление госдолга, действующие счета, исключения 1996",
+   "depends_on": []
+  },
+  {
+   "id": "PEN97BUD",
+   "title": "Уточнённый бюджет Пенсионного фонда на 1997 год, постановление №1048",
+   "publisher": "Правительство РК / ЭКБ НПА",
+   "published": "1997-07-02",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://zan.gov.kz/api/documents/82191/rus/download/pdf",
+   "locator": "редакция 30.12.1997; п. 2–4, 8–9, приложение PDF 4–5",
+   "depends_on": []
+  },
+  {
+   "id": "IMF98PF",
+   "title": "Kazakhstan: Recent Economic Developments, IMF Country Report 98/84",
+   "publisher": "МВФ",
+   "published": "1998-09-23",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.imf.org/-/media/websites/imf/imported-full-text-pdf/external/pubs/ft/scr/1998/_cr9884.pdf#page=81",
+   "locator": "приложение I, табл. 38, с. 79; с. 68, прим. 8",
+   "depends_on": [
+    "IMF98",
+    "MFDB"
+   ]
+  },
+  {
+   "id": "MASS98AGM",
+   "title": "Обращение к акционерам Народного банка 6 июля 1998 г.",
+   "publisher": "К. Масимов / архив публикаций",
+   "published": "1998-07-06",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.massimov.kz/publications/pbl_6.07.98.html",
+   "locator": "доклад о результатах 1997 г.; заявление руководителя о налоговом эффекте",
+   "depends_on": []
+  },
+  {
+   "id": "NBK99FWD",
+   "title": "Правила конвертации тенговых депозитов, постановление НБК №62 от 05.04.1999",
+   "publisher": "НБК / Параграф",
+   "published": "1999-04-05",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://prg.kz/m/amp/document/1012992/",
+   "locator": "порядок форвардов; опубликована поздняя консолидированная редакция, проверена пресс-службой НБК 07.01.2000",
+   "depends_on": []
+  },
+  {
+   "id": "NBK00FWD",
+   "title": "Пресс-релиз НБК о конвертации депозитов, 07.01.2000",
+   "publisher": "НБК / KASE",
+   "published": "2000-01-07",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/information/news/show/86212/",
+   "locator": "порядок расчёта 88,3 ₸/$ и период 05–15.01.2000; в одном предложении явная несогласованность года",
+   "depends_on": [
+    "NBK99FWD"
+   ]
+  },
+  {
+   "id": "IMF04PROF",
+   "title": "Kazakhstan — FSAP Update, Technical Note: Bank Profitability and Competition, IMF 04/336",
+   "publisher": "МВФ / Всемирный банк",
+   "published": "2004-10",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.imf.org/-/media/websites/imf/imported-full-text-pdf/external/pubs/ft/scr/2004/_cr04336.pdf",
+   "locator": "с. 8–15, таблицы 1–2, график 5",
+   "depends_on": []
+  },
+  {
+   "id": "IAS3901",
+   "title": "IAS 39 Implementation Guidance, July 2001",
+   "publisher": "IAS 39 IGC / IAS Plus",
+   "published": "2001-07",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://iasplus.com/content/d53b56f3-b87c-4b2e-be72-fbd9b1bf44e0#page=47",
+   "locator": "PDF 47, ссылка на §57: прекращение признания обязательств",
+   "depends_on": []
+  },
+  {
+   "id": "EBRD04KZ",
+   "title": "Strategy for Kazakhstan, 16.11.2004 — project portfolio",
+   "publisher": "ЕБРР",
+   "published": "2004-11-16",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.ebrd.com/downloads/about/policies/2004-11-16%2C_Strategy_for_Kazakhstan-_English_web.pdf#page=57",
+   "locator": "с. 52–54, таблица подписанных проектов, EUR млн",
+   "depends_on": []
+  },
+  {
+   "id": "HALSYN03",
+   "title": "Halyk Bank has signed agreement about syndicated loan for $150m, 25.07.2003",
+   "publisher": "Народный банк / KASE",
+   "published": "2003-07-25",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/information/news/show/146155/",
+   "locator": "подписано 16.07.2003, организаторы, агент, участники и ставка",
+   "depends_on": []
   }
  ],
  "upstream": {
@@ -5547,6 +5735,31 @@
    "source": "USGS01ELL",
    "depends_on": "ELL01",
    "basis": "USGS прямо ссылается на отчёт Ellmies, не независимый от него источник"
+  },
+  {
+   "source": "IMF98PF",
+   "depends_on": "IMF98",
+   "basis": "тот же отчёт МВФ, другие страницы и PDF-копия"
+  },
+  {
+   "source": "BUD94EXEC",
+   "depends_on": "BUD94SAV",
+   "basis": "постановление реализует бюджетный закон"
+  },
+  {
+   "source": "BUD97EXEC",
+   "depends_on": "BUD97SAV",
+   "basis": "постановление реализует бюджетный закон"
+  },
+  {
+   "source": "BUD97SAV",
+   "depends_on": "COMP96AGE",
+   "basis": "ассигнования на исполнение указа"
+  },
+  {
+   "source": "NBK00FWD",
+   "depends_on": "NBK99FWD",
+   "basis": "разъяснение исполнения тех же правил"
   }
  ]
 }
