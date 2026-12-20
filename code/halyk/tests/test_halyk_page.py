@@ -80,7 +80,7 @@ class TestDashboard(unittest.TestCase):
         self.assertEqual(d["compensation"]["issue_kzt_thousand"], 12500000)
         self.assertEqual({h["id"] for h in d["hypotheses"]}, {"H-DORMANT", "H-COMP", "H-PREDEBT", "H-PENSION-AGENT", "H-GSEC-TAX", "H-FX-HEDGE", "H-TRADE-FUND", "H-NPF-FOUNDERS", "H-OIL-PROJECT", "H-OIL-NOTES", "H-POST-RESTRUCT", "H-OIL-BONDS", "H-NPC", "H-CARD-INFRA", "H-POST-REFINANCE", "H-NPC-STAKE", "H-NPC-COMPETITION", "H-DIANETLINE", "H-TELECOM", "H-VENTURE-JV", "H-ALMATY-VC", "H-ABG-TELECOM", "H-CAREER-NET", "H-KTC-PRIV", "H-KTC-VISOR", "H-KTC-CONTRACT", "H-KTC-HALYK-CREDIT", "H-NPF-SELF-HOLD", "H-NPF-COMMISSION", "H-NPF-2009-JUMP"})
         self.assertEqual(len(d["prepriv"]["links"]), 13)
-        self.assertEqual(len(d["counterparties"]["links"]), 224)
+        self.assertEqual(len(d["counterparties"]["links"]), 234)
         self.assertTrue(all(x["source"] in {s["id"] for s in self.data["sources"]} for x in d["counterparties"]["links"]))
         portfolio=d["counterparties"]["npf_portfolio"]
         self.assertEqual(portfolio["jump_2009"]["delta"],100334636)
@@ -97,7 +97,7 @@ class TestDashboard(unittest.TestCase):
     def test_step60_origin_perimeter(self):
         e=self.data["origins"]["early_capital"]
         c=e["consortium_perimeter"]
-        self.assertEqual(len(self.data["origins"]["hypotheses"]), 26)
+        self.assertEqual(len(self.data["origins"]["hypotheses"]), 29)
         self.assertIsNone(c["bid_payment_source"])
         self.assertIsNone(c["rakhimzhan"]["bidder_bin"])
         a=e["nelson"]["shareholder_advance"]
@@ -123,6 +123,21 @@ class TestDashboard(unittest.TestCase):
         self.assertEqual(m["caspian"]["holdings"][-1]["pct"],5.9)
         self.assertIsNone(m["caspian"]["halyk_payment"])
         self.assertIn("Семейный и банковский контур",render())
+
+    def test_step63_dostar(self):
+        x=self.data["origins"]["early_capital"]["dostar"]
+        h=x["hanwha"]
+        self.assertEqual(h["capital_usd"],625000)
+        self.assertEqual(h["foreign_recorded_usd"]+h["dostar_nominal_usd"],625000)
+        self.assertIsNone(h["dostar_paid_usd"])
+        self.assertIsNone(h["actual_privatization"])
+        self.assertIsNone(x["registry"]["same_as_1995_partner"])
+        self.assertEqual(x["bank"]["pct"],7.94)
+        self.assertFalse(x["bank"]["reconciled"])
+        self.assertFalse(x["market"]["contract_verified"])
+        self.assertIsNone(x["pharma"]["price"])
+        self.assertIn("dostarTrace",render())
+        self.assertTrue(set(x["source_ids"]) <= {s["id"] for s in self.data["sources"]})
 
     def test_origins_are_not_cash(self):
         self.assertEqual(self.data["contributed_m"], 263.697)

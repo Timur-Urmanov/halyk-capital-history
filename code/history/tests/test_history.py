@@ -641,3 +641,18 @@ def test_step62_family_caspian_and_exact_credit():
     assert c["holdings"][-1]["basis"]!="уставный капитал"
     assert "H-TSKHAI-CASPIAN" in {h["id"] for h in o["hypotheses"]}
     assert len(r.links)==13 and not any(x["source"] in r.sources for x in L("financing_claims"))
+
+def test_step63_dostar_early_archives():
+    import archive_round63 as r
+    o=L("almex_origin_map"); x=o["early_capital"]["dostar"]; h=x["hanwha"]
+    assert h["capital_usd"]==625000==h["foreign_recorded_usd"]+h["dostar_nominal_usd"]
+    assert h["foreign_approval_usd"]==375000 and h["dostar_nominal_usd"]==250000
+    assert all(h[k] is None for k in ("dostar_paid_usd","payment_form","local_partner_bin","actual_privatization","actual_opening","halyk_funding"))
+    assert x["registry"]["same_as_1995_partner"] is None
+    assert x["bank"]["pct"]==7.94 and x["bank"]["press_pct"]==72 and not x["bank"]["reconciled"]
+    assert x["bank"]["price"] is None and x["bank"]["actual_payment"] is None
+    assert not x["market"]["contract_verified"] and x["market"]["price"] is None
+    assert x["pharma"]["sold_pct"]+x["pharma"]["retained_pct"]==100 and x["pharma"]["founding_capital"] is None
+    assert {"H-DOSTAR-HANWHA","H-DOSTAR-MARKETS","H-DOSTAR-PHARMA"} <= {h["id"] for h in o["hypotheses"]}
+    assert len(r.links)==10 and sum(x[-1] for x in r.links)==1
+    assert not any(f["source"] in r.sources for f in L("financing_claims"))
