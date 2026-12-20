@@ -5986,6 +5986,392 @@
    "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2013_cons_rus.pdf#page=20",
    "locator": "прим. 2, ассоциированная компания, решение 1/2013, аннулирование выпуска А4528",
    "depends_on": []
+  },
+  {
+   "id": "KTPHIST",
+   "title": "История Казтелепорта",
+   "publisher": "Казтелепорт",
+   "published": "б.д.",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kazteleport.kz/about/",
+   "locator": "ретроспектива компании, не документы СП",
+   "depends_on": []
+  },
+  {
+   "id": "KTP2023",
+   "title": "Отчёт об устойчивом развитии Казтелепорта",
+   "publisher": "Казтелепорт",
+   "published": "2023",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kazteleport.kz/upload/iblock/1fa/wn0adxmm0c81hpv2d2pxt4msucquaxt8.pdf#page=2",
+   "locator": "с. 2, решение СД, регистрация, капитал",
+   "depends_on": []
+  },
+  {
+   "id": "KTP2000",
+   "title": "Обзор аудированной отчётности Халык 2000",
+   "publisher": "Arthur Andersen / KASE",
+   "published": "2001-08-03",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/information/news/show/96781/",
+   "locator": "доли в дочерних компаниях 1999/2000",
+   "depends_on": []
+  },
+  {
+   "id": "KTP2004",
+   "title": "Меморандум Халык 2004",
+   "publisher": "Халык / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/emitters/HSBK/hsbkf7b5_2004.pdf#page=8",
+   "locator": "Казтелепорт, услуги, прибыль 2003",
+   "depends_on": [
+    "HALNPC05"
+   ]
+  },
+  {
+   "id": "HPENIF05",
+   "title": "Создание венчурных фондов",
+   "publisher": "Халык / KASE",
+   "published": "2005-11-14",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/information/news/show/183345/",
+   "locator": "заявленный капитал и управление",
+   "depends_on": []
+  },
+  {
+   "id": "BCCNIF06",
+   "title": "Center Capital",
+   "publisher": "БЦК / KASE",
+   "published": "2006-02-07",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/information/news/show/187591/",
+   "locator": "аналоги с НИФ, зарубежные фонды",
+   "depends_on": []
+  },
+  {
+   "id": "HPEEXIT07",
+   "title": "Holding(s) in Company",
+   "publisher": "Халык / UK RNS",
+   "published": "2007-02-07",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.lse.co.uk/rns/HSBK/holdings-in-company-sf3xcj5k88rlqif.html",
+   "locator": "решение СД 09.01.2007, баланс и выход",
+   "depends_on": []
+  },
+  {
+   "id": "AVC07NIF",
+   "title": "Переименование венчурного фонда",
+   "publisher": "Kazakhstan Today / НИФ",
+   "published": "2007-02-20",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.kt.kz/rus/ekonomika/kazahstanskij_venchurnij_fond_halyk_private_equity_pereimenovan_v_svjazi_so_smenoj_investora_1153409426.html",
+   "locator": "новый партнёр НИФ, пресс-служба",
+   "depends_on": []
+  },
+  {
+   "id": "WBAVC14",
+   "title": "Fostering Productive Innovation, PAD1047",
+   "publisher": "World Bank",
+   "published": "2014-12-01",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://documents1.worldbank.org/curated/en/410881468039550416/pdf/PAD10470PAD0P1010Box385386B00OUO090.pdf#page=95",
+   "locator": "табл. 7, данные профильного агентства",
+   "depends_on": []
+  },
+  {
+   "id": "KTCMEM04",
+   "title": "Инвестиционный меморандум KazTransCom 2004",
+   "publisher": "KazTransCom / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12",
+   "locator": "табл. 3–4, должности",
+   "depends_on": [
+    "KTCPROS04"
+   ]
+  },
+  {
+   "id": "KMGPRO04",
+   "title": "Проспект КазМунайГаз 2004",
+   "publisher": "КМГ / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KMGZ/kmgzf9_2004.pdf#page=9",
+   "locator": "состав руководства",
+   "depends_on": []
+  },
+  {
+   "id": "KZAPBIO10",
+   "title": "Offering circular Kazatomprom 2010",
+   "publisher": "Казатомпром / KASE",
+   "published": "2010",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/emitters/KZAP/kzapf9e1_2010_eng.pdf#page=122",
+   "locator": "биография Кулибаева",
+   "depends_on": []
+  },
+  {
+   "id": "KMGAPPT04",
+   "title": "Кадровые назначения в КМГ",
+   "publisher": "КМГ / Номад",
+   "published": "2004-01-07",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://nomad.su/?a=19-200401070012",
+   "locator": "пересказ кадрового сообщения от 05.01.2004",
+   "depends_on": []
+  },
+  {
+   "id": "LYAKH02",
+   "title": "Публикация о Newtech",
+   "publisher": "А. Ляхов",
+   "published": "2002-06-10",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://lyakhov.kz/pancakes/02/020610.shtml",
+   "locator": "свидетельство участника по поисковому фрагменту",
+   "depends_on": []
+  },
+  {
+   "id": "LYAKH08",
+   "title": "Воспоминания о Arna-Sprint",
+   "publisher": "А. Ляхов",
+   "published": "2008",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://lyakhov.kz/editorial/08/e0812.shtml",
+   "locator": "тот же автор, поисковый фрагмент",
+   "depends_on": [
+    "LYAKH02"
+   ]
+  },
+  {
+   "id": "NSRCKTC06",
+   "title": "Connectivity Providers Database, KazTransCom",
+   "publisher": "NSRC",
+   "published": "2006-04-18",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://nsrc.org/db/lookup/provider.php?fromISO=KZ&id=45",
+   "locator": "технический справочник, контакт не должность",
+   "depends_on": []
+  },
+  {
+   "id": "RDKMGBIO10",
+   "title": "Меморандум РД КМГ",
+   "publisher": "РД КМГ / KASE",
+   "published": "2010",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/RDGZ/rdgzf71cp_2010.pdf#page=28",
+   "locator": "состав руководства",
+   "depends_on": []
+  },
+  {
+   "id": "KTCREG07",
+   "title": "Протокол ОСА KazTransCom",
+   "publisher": "KazTransCom / KASE",
+   "published": "2007-07-03",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZTC/kztc_resh_030707.pdf#page=1",
+   "locator": "реестр на 20.06.2007, доверенности",
+   "depends_on": []
+  },
+  {
+   "id": "KTCREG07J",
+   "title": "Перепечатка реестра акционеров KASE",
+   "publisher": "Параграф / KASE",
+   "published": "2007-01",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://prg.kz/m/amp/document/30086402/2/?standalone=false",
+   "locator": "реестр на 01.01.2007, первичный документ не получен",
+   "depends_on": []
+  },
+  {
+   "id": "KTCMEM09",
+   "title": "Инвестиционный меморандум KazTransCom 2009",
+   "publisher": "KazTransCom / KASE",
+   "published": "2009-06-21",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf",
+   "locator": "история, приватизация, реестр, аффилированные сделки",
+   "depends_on": [
+    "KTCPROS09"
+   ]
+  },
+  {
+   "id": "KTCPROS04",
+   "title": "Проспект эмиссии KazTransCom",
+   "publisher": "KazTransCom / KASE",
+   "published": "2004",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZTC/kztcf9_2004.pdf",
+   "locator": "доли и контракты",
+   "depends_on": []
+  },
+  {
+   "id": "KTCPROS09",
+   "title": "Проспект облигаций KazTransCom",
+   "publisher": "KazTransCom / KASE",
+   "published": "2009",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/emitters/KZTC/kztcf9b2_2009.pdf",
+   "locator": "биография Абдрахманова",
+   "depends_on": []
+  },
+  {
+   "id": "KTCREG16",
+   "title": "Протокол ОСА KazTransCom",
+   "publisher": "KazTransCom / KASE",
+   "published": "2016-03-24",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZTC/kztc_minutes_general_meeting_240316.pdf#page=1",
+   "locator": "доля Абдрахманова",
+   "depends_on": []
+  },
+  {
+   "id": "KTCAR20",
+   "title": "Годовой отчёт KazTransCom 2020",
+   "publisher": "KazTransCom / KASE",
+   "published": "2021",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/emitters/KZTC/kztcp_2020_rus.pdf#page=25",
+   "locator": "состав до/после сделки 2021",
+   "depends_on": []
+  },
+  {
+   "id": "KTCGOV18",
+   "title": "ПП РК №653, отчуждение стратегического объекта",
+   "publisher": "Правительство РК",
+   "published": "2018",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://adilet.zan.kz/rus/docs/P1800000653",
+   "locator": "разрешение, поисковый фрагмент",
+   "depends_on": []
+  },
+  {
+   "id": "KTCREL20",
+   "title": "Список аффилированных лиц за 4 квартал 2020",
+   "publisher": "KazTransCom / KASE",
+   "published": "2020-12-31",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZTC/kztcaf_4_2020.pdf#page=3",
+   "locator": "доля AMUN",
+   "depends_on": [
+    "KTCFIN18"
+   ]
+  },
+  {
+   "id": "KCELL12P",
+   "title": "Kcell IPO prospectus, acquisitions and investments",
+   "publisher": "Kcell",
+   "published": "2012",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://static.kcell.kz/files/new_investors/Kcell_JSC_Prospectus_en.pdf#page=69",
+   "locator": "с. 57, договоры SPA и финансирования",
+   "depends_on": []
+  },
+  {
+   "id": "KCELL13Q",
+   "title": "Kcell interim financial statements, 6m 2013",
+   "publisher": "Kcell",
+   "published": "2013",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://static.kcell.kz/files/investors_reports/Investors_year_reports/Interim_Financial_Statements_6m%202013.pdf#page=19",
+   "locator": "закрытие 14.01.2013",
+   "depends_on": []
+  },
+  {
+   "id": "KTCFIN13",
+   "title": "Аудированная отчётность KazTransCom 2013",
+   "publisher": "KazTransCom / KASE",
+   "published": "2014",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZTC/kztcf6_2013_cons_rus.pdf#page=10",
+   "locator": "совместный контроль 2012, переход",
+   "depends_on": []
+  },
+  {
+   "id": "KTCFIN14",
+   "title": "Audited financial statements KazTransCom 2014",
+   "publisher": "KazTransCom / KASE",
+   "published": "2015",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZTC/kztcf6_2014_cons_eng.pdf#page=10",
+   "locator": "закрытие и раскрытие о владельцах Lovou",
+   "depends_on": [
+    "KTCFIN13"
+   ]
+  },
+  {
+   "id": "KTCFIN18",
+   "title": "Audited financial statements KazTransCom 2018",
+   "publisher": "KazTransCom / KASE",
+   "published": "2019",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/KZTC/kztcf6_2018_cons_eng.pdf#page=15",
+   "locator": "родитель и участники Родник",
+   "depends_on": []
+  },
+  {
+   "id": "TELIA18",
+   "title": "Annual and Sustainability Report 2018",
+   "publisher": "Telia Company",
+   "published": "2019",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.teliacompany.com/assets/u5c1v3pt22v8/5SivgcEgnmWhZgPshUQBmw/4961ed2e5212f9b7a502fecb244e573a/Telia_Company_____Annual_and_Sustainability_Report_2018.pdf#page=177",
+   "locator": "раздел Rodnik and KazTransCom; не соседний Ucell",
+   "depends_on": []
+  },
+  {
+   "id": "FFE21KTC",
+   "title": "Bad Connection, Corruption in Kazakh Telecoms",
+   "publisher": "Freedom for Eurasia, Vienna",
+   "published": "2021",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://freedomforeurasia.org/wp-content/uploads/2023/06/Bad-Connection-Corruption-in-Kazakhtelecoms-0.pdf",
+   "locator": "с. 71–73; утверждения авторов, не установленное владение",
+   "depends_on": []
+  },
+  {
+   "id": "ICIJ24VIS",
+   "title": "Caspian Cabals",
+   "publisher": "ICIJ",
+   "published": "2024",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.icij.org/investigations/caspian-cabals/timur-kulibayev-nazarbayev-kazakhstan-oil-riches/",
+   "locator": "позиция представителей Кулибаева об отсутствии владения/контроля Visor",
+   "depends_on": []
   }
  ],
  "upstream": {
@@ -6294,6 +6680,36 @@
    "source": "NPCZER08",
    "depends_on": "NPCSAM07",
    "basis": "последующая реорганизация и передача государственного пакета"
+  },
+  {
+   "source": "LYAKH08",
+   "depends_on": "LYAKH02",
+   "basis": "тот же свидетель, не независимое подтверждение"
+  },
+  {
+   "source": "KTCMEM04",
+   "depends_on": "KTCPROS04",
+   "basis": "один эмитент, близкие документы"
+  },
+  {
+   "source": "KTCMEM09",
+   "depends_on": "KTCPROS09",
+   "basis": "один эмитент, близкие документы"
+  },
+  {
+   "source": "KTCFIN14",
+   "depends_on": "KTCFIN13",
+   "basis": "один эмитент, повторяемое раскрытие"
+  },
+  {
+   "source": "KTCREL20",
+   "depends_on": "KTCFIN18",
+   "basis": "один эмитент, последовательное раскрытие"
+  },
+  {
+   "source": "KTP2004",
+   "depends_on": "HALNPC05",
+   "basis": "один эмитент, разные периоды"
   }
  ]
 }

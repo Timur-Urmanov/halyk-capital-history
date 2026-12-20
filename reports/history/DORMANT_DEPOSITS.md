@@ -95,7 +95,7 @@
 | 2000-12-31 | Австрийский банк (название не раскрыто) | Народный банк | РЕПО $7,665 млн — обязательство | остаток обязательства | [Народный банк / Companies House (FC022506)](https://find-and-update.company-information.service.gov.uk/company/FC022506/filing-history/MTIyNTA2OTUzYWRpcXprY3g/document) |
 | 2003-07-16 | Deutsche Bank / Raiffeisen (организаторы синдиката) | Народный банк | Синдикация $150 млн | подписанный договор | [Народный банк / KASE](https://kase.kz/en/information/news/show/146155/) |
 
-## Непрямые связи по документам контрагентов (1997–2007)
+## Непрямые связи по документам контрагентов и карьерные сети
 
 Доли КазТрансОйла в собственном капитале НПФ (не пенсионные активы):
 
@@ -108,7 +108,7 @@
 
 Отчётные даты различаются; причины изменений не установлены. Равные доли по Reuters в 1999 г. не являются выпиской о регистрации.
 
-### НПФ, проектное финансирование, платёжная и почтовая инфраструктура
+### НПФ, финансирование, инфраструктура, венчурные и карьерные сети
 
 | Дата | Откуда | Куда | Запись | Тип | Источник |
 |---|---|---|---|---|---|
@@ -170,8 +170,51 @@
 | 2008-07-03 | Холдинг Самғау | Холдинг Зерде | 66,85% НПЦ в перечне передачи | реорганизация, постановление | [Правительство РК](https://adilet.zan.kz/rus/docs/P080000668_) |
 | 2012-12-31 | Народный банк | Национальный процессинговый центр | 25,14%; активы НПЦ 11 млн ₸ | доля и баланс | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2013_cons_rus.pdf#page=20) |
 | 2013-09-13 | Национальный процессинговый центр | Ликвидация НПЦ | Аннулирование выпуска А4528 | добровольная ликвидация | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2013_cons_rus.pdf#page=20) |
+| 1994 | DianetLine | Казтелепорт | Историческая инфраструктура СП | ретроспективная история | [Казтелепорт](https://kazteleport.kz/about/) |
+| 1999-09-13 | Народный банк | Казтелепорт | Учреждение, 1,32 млн ₸ | решение СД | [Казтелепорт](https://kazteleport.kz/upload/iblock/1fa/wn0adxmm0c81hpv2d2pxt4msucquaxt8.pdf#page=2) |
+| 2000 | Народный банк | Казтелепорт | 100% (0% в 1999) | отчётная доля | [Arthur Andersen / KASE](https://kase.kz/ru/information/news/show/96781/) |
+| 2005-10-31 | Народный банк | Halyk Private Equity | 24,7 млн ₸ | первоначальный взнос | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2005.pdf#page=9) |
+| 2005-11-14 | Национальный инновационный фонд | Halyk Private Equity | 2,6 млрд ₸ заявлено, 49% | заявленная доля и капитал | [Халык / KASE](https://kase.kz/ru/information/news/show/183345/) |
+| 2005-12-31 | Народный банк | Halyk Private Equity | 49,9%; капитал фонда 49,3 млн ₸ | доля и баланс | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf#page=111) |
+| 2005-12-31 | Kaspy Stroi Service Aktau Ltd | Halyk Private Equity | 1,1% | доля в проспекте | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf#page=111) |
+| 2006-02-07 | Национальный инновационный фонд | Center Capital | 2,7 млрд ₸ заявлено | сопоставимый фонд | [БЦК / KASE](https://kase.kz/en/information/news/show/187591/) |
+| 2007-02-07 | Народный банк | Halyk Private Equity | Продажа 49,9%, цена неизвестна | выбытие пакета | [Халык / UK RNS](https://www.lse.co.uk/rns/HSBK/holdings-in-company-sf3xcj5k88rlqif.html) |
+| 2007-02-20 | Halyk Private Equity | Almaty Venture Capital | Переименование | преемственность наименования | [Kazakhstan Today / НИФ](https://www.kt.kz/rus/ekonomika/kazahstanskij_venchurnij_fond_halyk_private_equity_pereimenovan_v_svjazi_so_smenoj_investora_1153409426.html) |
+| 2007-02-20 | Алматы Бизнес Групп | Almaty Venture Capital | Новый партнёр НИФ | сообщение о замене инвестора | [Kazakhstan Today / НИФ](https://www.kt.kz/rus/ekonomika/kazahstanskij_venchurnij_fond_halyk_private_equity_pereimenovan_v_svjazi_so_smenoj_investora_1153409426.html) |
+| 2014 | Almaty Venture Capital | Проект стройматериалов | 1 проект, $14 млн капитал фонда | таблица ВБ | [World Bank](https://documents1.worldbank.org/curated/en/410881468039550416/pdf/PAD10470PAD0P1010Box385386B00OUO090.pdf#page=95) |
+| 2007-06-20 | Алматы Бизнес Групп | KazTransCom | 7,8% голосующих | акционер | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztc_resh_030707.pdf#page=1) |
+| 2007-06-20 | Родник Инк | KazTransCom | 72,7% голосующих | акционер | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztc_resh_030707.pdf#page=1) |
+| 1997 | Сейтжагипар Артыгалин | Newtech | Участник создания (свидетель) | сообщение, не реестр | [А. Ляхов](https://lyakhov.kz/pancakes/02/020610.shtml) |
+| 1999-03 | Тимур Кулибаев | КазТрансОйл | Президент | должность | [Казатомпром / KASE](https://old.kase.kz/files/emitters/KZAP/kzapf9e1_2010_eng.pdf#page=122) |
+| 2000-05 | Мурат Абдрахманов | КазТрансОйл | Исполнительный директор | должность | [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12) |
+| 2002 | Тимур Кулибаев | КазМунайГаз | Первый вице-президент | должность | [КМГ / KASE](https://kase.kz/files/emitters/KMGZ/kmgzf9_2004.pdf#page=9) |
+| 2003-04-21 | Мурат Абдрахманов | КазМунайГаз | Руководитель ИТ | должность | [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12) |
+| 2003-03 | Сейтжагипар Артыгалин | KazTransCom | Первый заместитель гендиректора | кадровое сообщение | [КМГ / Номад](https://nomad.su/?a=19-200401070012) |
+| 2004-01-05 | Сейтжагипар Артыгалин | КазМунайГаз | Директор ИТ после Абдрахманова | кадровое сообщение | [КМГ / Номад](https://nomad.su/?a=19-200401070012) |
+| 2004-01-05 | Мурат Абдрахманов | KazTransCom | Генеральный директор | должность | [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12) |
+| 2005-03 | Мурат Абдрахманов | КазМунайГаз | Исполнительный директор | должность | [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf9b2_2009.pdf) |
+| 2008-06 | Мурат Абдрахманов | KazTransCom | Председатель совета директоров | должность | [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf9b2_2009.pdf) |
+| 2010 | Сейтжагипар Артыгалин | РД КазМунайГаз | Управляющий директор ИТ | должность | [РД КМГ / KASE](https://kase.kz/files/emitters/RDGZ/rdgzf71cp_2010.pdf#page=28) |
+| 2001-06-07 | Байланыс | KazTransCom | Присоединение | передача имущества | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf) |
+| 2004 | КазМунайГаз | KazTransCom | 47,20% | отчётная доля | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf9_2004.pdf) |
+| 2004 | Родник Инк | KazTransCom | 47,25% | отчётная доля | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf9_2004.pdf) |
+| 2004-07-26 | КазМунайГаз | KazTransCom | Договор связи и обслуживания | договор, цена неизвестна | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf9_2004.pdf) |
+| 2004–2006 | КазМунайГаз | KazTransCom | Реализация госпакета, покупатель неизвестен | сообщение о торгах | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf) |
+| 2008-09-03 | KazTransCom | Родник Инк | 300 млн ₸, 15% | договор займа | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf) |
+| 2009-04-01 | Родник Инк | KazTransCom | 79,92% | отчётная доля | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf) |
+| 2012-10-13 | Sonera Holding | Родник Инк | 25%, $20 млн до корректировки | SPA, план | [Kcell](https://static.kcell.kz/files/new_investors/Kcell_JSC_Prospectus_en.pdf#page=69) |
+| 2012-10-13 | Lovou B.V. | Родник Инк | 25%, $20 млн до корректировки | SPA, план | [Kcell](https://static.kcell.kz/files/new_investors/Kcell_JSC_Prospectus_en.pdf#page=69) |
+| 2012-08-13 | Sonera Holding | Lovou B.V. | Финансирование покупки 25% | кредитное соглашение | [Kcell](https://static.kcell.kz/files/new_investors/Kcell_JSC_Prospectus_en.pdf#page=69) |
+| 2013-01-19 | Sonera Holding | Родник Инк | 25% | отчётное вступление | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2014_cons_eng.pdf#page=10) |
+| 2013-01-19 | Lovou B.V. | Родник Инк | 25% | отчётное вступление | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2014_cons_eng.pdf#page=10) |
+| 2016-03-24 | Мурат Абдрахманов | KazTransCom | 9,99% голосующих | акционер | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztc_minutes_general_meeting_240316.pdf#page=1) |
+| 2018 | Lovou B.V. | AMUN SERVICES DMCC | 25% Родник | разрешение, не закрытие | [Правительство РК](https://adilet.zan.kz/rus/docs/P1800000653) |
+| 2018-11-05 | Telia Company | AMUN SERVICES DMCC | Передача участия в Родник | закрытие по отчёту Telia | [Telia Company](https://www.teliacompany.com/assets/u5c1v3pt22v8/5SivgcEgnmWhZgPshUQBmw/4961ed2e5212f9b7a502fecb244e573a/Telia_Company_____Annual_and_Sustainability_Report_2018.pdf#page=177) |
+| 2018-12-31 | AMUN SERVICES DMCC | Родник Инк | 50% | отчётная доля | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2018_cons_eng.pdf#page=15) |
+| 2018-12-31 | Almaty Engineering Company | Родник Инк | 50% | отчётная доля | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2018_cons_eng.pdf#page=15) |
+| 2021-01-08 | Jysan Ventures | KazTransCom | Новый акционер | выкуп по отчёту | [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcp_2020_rus.pdf#page=25) |
 
-Связи подтверждают отдельные операции и роли. Ни залог, ни пенсионные активы, ни целевой кредит, ни перечисление в капитал контрагента не доказывают источник средств покупателей банка.
+Связи подтверждают отдельные операции и роли. Ни залог, ни пенсионные активы, ни целевой кредит, ни перечисление в капитал контрагента не доказывают источник средств покупателей банка. Телекоммуникационные и кадровые связи добавлены как самостоятельные типы; не доказывают причинность назначений или принадлежность Халыку. Заявленный капитал и paid-in не смешивать.
 
 План экономии Халык: 100 000 тыс. ₸ в год и 300 офисов ([Народный банк / KASE](https://kase.kz/en/information/news/show/124911/)). Не факт исполнения. Управление 07.01.2000–10.05.2001 ([Правительство РК](https://old.adilet.zan.kz/rus/docs/P060000210_)); агентские услуги продолжались. В 2003 Халык заплатил Казпочте 496 млн ₸ комиссии ([Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e1_eng_2004.pdf)).
 Отдельно: ИБР предоставил финансирование Казпочте $9 млн из проекта $14,35 млн ([Исламский банк развития](https://idb-40.org/assets/2014/7/10/pdf/531afdd3-34ce-4606-838f-913e249b5b90.pdf)); соглашение 02.09.2003 с госгарантией ([Правительство РК](https://old.adilet.zan.kz/rus/docs/P060000210_)).
@@ -429,4 +472,108 @@
 Не утверждается умышленное блокирование НПЦ Халыком либо получение банком средств НПЦ; убыток НПЦ не равен прибыли конкурентов.
 
 Источники: [Всемирный банк](https://documents1.worldbank.org/curated/en/554271468089690542/pdf/452290WP0Box3410securities01PUBLIC1.pdf#page=24); [Народный банк / ИРБИС / KASE](https://kase.kz/files/weekly_reports/ru/2002/nbfr04040410.pdf#page=7); [НБК](https://nationalbank.kz/file/download/1104#page=101); [НБК](https://nationalbank.kz/file/download/1106#page=84); [Параграф / позиция АФК](https://prg.kz/m/amp/document/31383220/); [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2013_cons_rus.pdf#page=20).
+
+### H-DIANETLINE
+Происхождение телекоммуникационных активов Казтелепорта из совместного предприятия требует проверки правопреемства и оплаты.
+
+**Статус:** Подтверждено учреждение и ретроспективное указание на СП; передаточные документы не получены..
+
+**Подтвердит:** Реестры СП, канадские документы, оценка, передаточный акт, баланс 1994–2000.
+
+**Опровергнет или ограничит:** Самостоятельное формирование активов или рыночная приобретённая инфраструктура.
+
+Не утверждается безвозмездная передача или государственная принадлежность СП.
+
+Источники: [Казтелепорт](https://kazteleport.kz/about/); [Казтелепорт](https://kazteleport.kz/upload/iblock/1fa/wn0adxmm0c81hpv2d2pxt4msucquaxt8.pdf#page=2); [Arthur Andersen / KASE](https://kase.kz/ru/information/news/show/96781/); [Халык / KASE](https://old.kase.kz/files/emitters/HSBK/hsbkf7b5_2004.pdf#page=8).
+
+### H-TELECOM
+Проверить экономический эффект владения отдельным телеком-оператором для Народного банка по обслуживанию собственной инфраструктуры.
+
+**Статус:** Учреждение, контроль и услуги документированы; тарифы, трансфертные цены и источники финансирования не установлены..
+
+**Подтвердит:** Договоры связи, займы, отчётность, сопоставимые предложения независимых операторов и поступления от третьих лиц.
+
+**Опровергнет или ограничит:** Рыночные условия, самостоятельная эффективность оператора, отсутствие преимущества.
+
+Не утверждается получение государственных активов либо вывод средств банка.
+
+Источники: [Казтелепорт](https://kazteleport.kz/upload/iblock/1fa/wn0adxmm0c81hpv2d2pxt4msucquaxt8.pdf#page=2); [Arthur Andersen / KASE](https://kase.kz/ru/information/news/show/96781/); [Халык / KASE](https://old.kase.kz/files/emitters/HSBK/hsbkf7b5_2004.pdf#page=8).
+
+### H-VENTURE-JV
+Совместное частно-государственное финансирование Halyk Private Equity могло создавать доступ к инвестициям.
+
+**Статус:** Участие установлено; фактический баланс 2007 лишь 50 млн ₸; банк вышел; сходные фонды ослабляют версию особой преференции..
+
+**Подтвердит:** Реестр и оплаченные взносы, сопоставление условий НИФ, документы выхода и инвестиций.
+
+**Опровергнет или ограничит:** Сопоставимое рыночное финансирование в рамках общей программы, отсутствие преимуществ.
+
+Не считать заявленный капитал бюджетным перечислением или доходом Халык.
+
+Источники: [Халык / KASE](https://kase.kz/ru/information/news/show/183345/); [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2005.pdf#page=9); [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf#page=111); [Народный банк](https://halykbank.kz/s3/media/O%20banke/Investoram/Ot4ety/2006%20-%202.pdf#page=11); [БЦК / KASE](https://kase.kz/en/information/news/show/187591/); [Халык / UK RNS](https://www.lse.co.uk/rns/HSBK/holdings-in-company-sf3xcj5k88rlqif.html).
+
+### H-ALMATY-VC
+Проверить возможную преемственность частного контроля после выхода Халык из фонда.
+
+**Статус:** Подтверждены смена партнёра, переименование и дальнейшая работа фонда; связь нового партнёра с банком не установлена..
+
+**Подтвердит:** Исторические собственники ABG, договор и цена, реестр, оплаченный капитал.
+
+**Опровергнет или ограничит:** Независимый покупатель и рыночный переход.
+
+Не утверждается сохранение контроля банком.
+
+Источники: [Халык / UK RNS](https://www.lse.co.uk/rns/HSBK/holdings-in-company-sf3xcj5k88rlqif.html); [Kazakhstan Today / НИФ](https://www.kt.kz/rus/ekonomika/kazahstanskij_venchurnij_fond_halyk_private_equity_pereimenovan_v_svjazi_so_smenoj_investora_1153409426.html); [World Bank](https://documents1.worldbank.org/curated/en/410881468039550416/pdf/PAD10470PAD0P1010Box385386B00OUO090.pdf#page=95).
+
+### H-ABG-TELECOM
+Сопоставить сеть нового партнёра венчурного фонда с телекоммуникационными активами.
+
+**Статус:** ABG и Родник — акционеры KazTransCom, общий представитель в июне 2007; связь с Казтелепортом не найдена..
+
+**Подтвердит:** Реестры на 2006–2007, проекты фонда, договоры с банком, правопреемство.
+
+**Опровергнет или ограничит:** Независимое владение, отраслевое совпадение.
+
+Общий представитель не означает общего бенефициара; ABG не AEC.
+
+Источники: [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztc_resh_030707.pdf#page=1); [Параграф / KASE](https://prg.kz/m/amp/document/30086402/2/?standalone=false); [Kazakhstan Today / НИФ](https://www.kt.kz/rus/ekonomika/kazahstanskij_venchurnij_fond_halyk_private_equity_pereimenovan_v_svjazi_so_smenoj_investora_1153409426.html); [World Bank](https://documents1.worldbank.org/curated/en/410881468039550416/pdf/PAD10470PAD0P1010Box385386B00OUO090.pdf#page=95).
+
+### H-CAREER-NET
+Профессиональная сеть Кулибаев — Мурат Абдрахманов — Артыгалин могла влиять на доступ к руководящим постам.
+
+**Статус:** Документированы пересечения в КТО/КМГ и встречные кадровые переходы 05.01.2004; личное покровительство не доказано..
+
+**Подтвердит:** Приказы, полномочия, конкурсы, рекомендации, ранние места работы, сравнение с другими кандидатами.
+
+**Опровергнет или ограничит:** Назначения по компетенции и опыту без вмешательства сети.
+
+Не утверждается, что Кулибаев назначил Артыгалина; не объединять Анвара и Мурата Абдрахмановых.
+
+Источники: [Казатомпром / KASE](https://old.kase.kz/files/emitters/KZAP/kzapf9e1_2010_eng.pdf#page=122); [КМГ / KASE](https://kase.kz/files/emitters/KMGZ/kmgzf9_2004.pdf#page=9); [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12); [КМГ / Номад](https://nomad.su/?a=19-200401070012); [А. Ляхов](https://lyakhov.kz/pancakes/02/020610.shtml); [А. Ляхов](https://lyakhov.kz/editorial/08/e0812.shtml); [РД КМГ / KASE](https://kase.kz/files/emitters/RDGZ/rdgzf71cp_2010.pdf#page=28).
+
+### H-KTC-PRIV
+Проверить переход от управления государственным телеком-активом к частному владению и условия продажи.
+
+**Статус:** КМГ 47,20% в 2004, реализация по программе 2004–2006, Абдрахманов 9,99% голосующих в 2016; покупатель и цена госпакета не найдены..
+
+**Подтвердит:** Протоколы аукциона, реестры, оценки, финансирование, договоры и цены услуг до и после продажи.
+
+**Опровергнет или ограничит:** Рыночная продажа независимому покупателю и самостоятельное приобретение пакета менеджером позже.
+
+Не утверждается приобретение госдоли Абдрахмановым или Кулибаевым, не считать заём 2008 финансированием покупки.
+
+Источники: [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf9_2004.pdf); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztc_minutes_general_meeting_240316.pdf#page=1); [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcp_2020_rus.pdf#page=25).
+
+### H-KTC-VISOR
+Проверить происхождение и конечный контроль пакетов Родник, приобретённых Visor/Sonera, и последующий выход.
+
+**Статус:** SPA, корпоративные права и финансирование Lovou документированы; связь Visor с Кулибаевым оспаривается. Выход Telia 2018 с убытком; цена не раскрыта..
+
+**Подтвердит:** Документы реестров Нидерландов и ОАЭ, обеспечительный пакет, договора расчётов и урегулирования, сопоставление всех утверждений.
+
+**Опровергнет или ограничит:** Независимые контролирующие лица и рыночное финансирование; отсутствие связи с Кулибаевым.
+
+Не выводить ребро владения Кулибаев–Visor; не приписывать лицам нарушение без доказательств.
+
+Источники: [Kcell](https://static.kcell.kz/files/new_investors/Kcell_JSC_Prospectus_en.pdf#page=69); [Kcell](https://static.kcell.kz/files/investors_reports/Investors_year_reports/Interim_Financial_Statements_6m%202013.pdf#page=19); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2014_cons_eng.pdf#page=10); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2018_cons_eng.pdf#page=15); [Правительство РК](https://adilet.zan.kz/rus/docs/P1800000653); [Telia Company](https://www.teliacompany.com/assets/u5c1v3pt22v8/5SivgcEgnmWhZgPshUQBmw/4961ed2e5212f9b7a502fecb244e573a/Telia_Company_____Annual_and_Sustainability_Report_2018.pdf#page=177); [Freedom for Eurasia, Vienna](https://freedomforeurasia.org/wp-content/uploads/2023/06/Bad-Connection-Corruption-in-Kazakhtelecoms-0.pdf); [ICIJ](https://www.icij.org/investigations/caspian-cabals/timur-kulibayev-nazarbayev-kazakhstan-oil-riches/).
 

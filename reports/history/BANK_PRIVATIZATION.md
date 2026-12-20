@@ -22,6 +22,7 @@
 | Народный банк | 1993-09-29 | снимок долей |  | Сбербанк — предшественник Халык | — | — | [Всемирный банк](https://documents1.worldbank.org/curated/en/788901707771087380/pdf/Kazakhstan-The-Banking-Sector-at-a-Crossroads-A-Blueprint-for-Reform.pdf) |
 | Народный банк | 1994 | снимок долей |  | Народный банк (состояние) | — | — | [Kapital.kz](https://kapital.kz/finance/119273/istoriya-sozdaniya-halyk-bank-chast-1-karty-den-gi-revol-ver.html) |
 | Народный банк | 1994 | снимок долей | Республиканский бюджет | Народный банк | — | — | [Правительство РК / Әділет](https://adilet.zan.kz/rus/docs/P940000959_) |
+| Народный банк | 1994 | снимок долей | DianetLine | Казтелепорт | — | — | [Казтелепорт](https://kazteleport.kz/about/) |
 | Народный банк | 1994-07-14 | снимок долей | Республиканский бюджет | Народный банк | — | — | [Верховный Совет РК / Әділет](https://adilet.kz/ru/laws/1994-ekb-104337/) |
 | Народный банк | 1995 | снимок долей |  | Государственный Пенсионный фонд | — | — | [МВФ](https://www.imf.org/-/media/websites/imf/imported-full-text-pdf/external/pubs/ft/scr/1998/_cr9884.pdf#page=81) |
 | Народный банк | 1995-02-15 | объявленное намерение | Национальный банк | Народный (Сберегательный) банк (план) | — | — | [zakon.uchet.kz](https://zakon.uchet.kz/rus/docs/K950002044_) |
@@ -33,6 +34,8 @@
 | Народный банк | 1996-12-31 | снимок долей | Республиканский бюджет | Народный банк | — | — | [Республика Казахстан / Әділет](https://www.adilet.zan.kz/rus/docs/Z960000059_) |
 | Народный банк | 1997 | снимок долей | Народный банк | Государственный Пенсионный фонд | — | — | [Правительство РК / ЭКБ НПА](https://zan.gov.kz/api/documents/82191/rus/download/pdf) |
 | Народный банк | 1997 | снимок долей |  | Народный банк | — | — | [К. Масимов / архив публикаций](https://www.massimov.kz/publications/pbl_6.07.98.html) |
+| Народный банк | 1997 | снимок долей | Arna-Sprint | Newtech | — | — | [А. Ляхов](https://lyakhov.kz/pancakes/02/020610.shtml) |
+| Народный банк | 1997 | снимок долей | Arna-Sprint | Newtech | — | — | [А. Ляхов](https://lyakhov.kz/editorial/08/e0812.shtml) |
 | Народный банк | 1997-06-06 | объявленное намерение | Государство | покупатели на бирже (не названы) | 10 | — | [Әділет](https://adilet.zan.kz/rus/docs/P970000936_) |
 | Народный банк | 1997-06-27 | объявленное намерение | Правительство | Народный банк (план приватизации) | — | — | [Всемирный банк](https://documents1.worldbank.org/curated/en/891381468272046760/text/multi-page.txt) |
 | Народный банк | 1997-07-03 | объявленное намерение | Государство | этапы приватизации банка | — | — | [Правительство РК / zakon.uchet.kz](https://zakon.uchet.kz/rus/docs/P970001051_) |
@@ -48,8 +51,10 @@
 | Народный банк | 1998-07-06 | объявленное намерение | Государство | этапы приватизации банка | — | — | [Правительство РК / «Континент»](https://continent-online.com/Document/?doc_id=1009957) |
 | Народный банк | 1998-07-10 | объявленное намерение | Государство | тендер среди отечественных инвесторов | — | — | [Правительство РК / zakon.uchet.kz](https://zakon.uchet.kz/rus/docs/P980000559_) |
 | Народный банк | 1999 | допэмиссия |  | закрытое размещение, покупатели не названы | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf) |
+| Народный банк | 1999-03 | снимок долей | Тимур Кулибаев | КазТрансОйл | — | — | [Казатомпром / KASE](https://old.kase.kz/files/emitters/KZAP/kzapf9e1_2010_eng.pdf#page=122) |
 | Народный банк | 1999-04-05 | снимок долей | НБК | Банки второго уровня / вкладчики | — | — | [НБК / Параграф](https://prg.kz/m/amp/document/1012992/) |
 | Народный банк | 1999-08-13 | снимок долей |  | государство 80%; вкладчики 10%; ТОО «Дельта» 10% | — | — | [KASE (перепечатка Reuters)](https://kase.kz/ru/news/show/83765) |
+| Народный банк | 1999-09-13 | снимок долей | Народный банк | Казтелепорт | — | — | [Казтелепорт](https://kazteleport.kz/upload/iblock/1fa/wn0adxmm0c81hpv2d2pxt4msucquaxt8.pdf#page=2) |
 | Народный банк | 1999-09-16 | снимок долей |  | государство 80%; частные вкладчики-акционеры 10%; «Дельта» 10% | — | — | [KASE (перепечатка Reuters)](https://kase.kz/ru/news/show/84267) |
 | Народный банк | 1999-09-16 | объявленное намерение | Государство | покупатели не названы | — | — | [KASE (перепечатка Reuters)](https://kase.kz/ru/news/show/84267) |
 | Народный банк | 1999-10 | снимок долей |  |  | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf) |
@@ -73,6 +78,7 @@
 | Народный банк | 2000-01-07 | снимок долей | НБК | Банки второго уровня / вкладчики | — | — | [НБК / KASE](https://kase.kz/ru/information/news/show/86212/) |
 | Народный банк | 2000-01-25 | снимок долей |  | Правительство 50,00%; ТОО «Дельта» 24,99%; ТОО «Корпорация «Азия Инвест» 16,68%; остальные держатели (менее 5% каждый) — 8,32% (расчёт) | — | — | [KASE](https://kase.kz/files/emitters/HSBK/hsbkb1_list.pdf) |
 | Народный банк | 2000-03-27 | снимок долей | ЕБРР | Народный банк | — | — | [ЕБРР](https://www.ebrd.com/downloads/about/policies/2004-11-16%2C_Strategy_for_Kazakhstan-_English_web.pdf#page=57) |
+| Народный банк | 2000-05 | снимок долей | Мурат Абдрахманов | КазТрансОйл | — | — | [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12) |
 | Народный банк | 2000-06-21 | снимок долей |  | государство 50% + 1 акция; «Дельта» 24,99%; консорциум «Азия-Инвест» 16,68%; вкладчики банка 5,33%; юридические лица 2,99% | — | — | [KASE](https://kase.kz/en/news/show/124325) |
 | Народный банк | 2000-06-21 | снимок долей | Народный банк | Казпочта | — | — | [Народный банк / KASE](https://kase.kz/en/information/news/show/124911/) |
 | Народный банк | 2000-11 | допэмиссия |  | покупатели не названы | — | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
@@ -84,6 +90,7 @@
 | Народный банк | 2000-12 | снимок долей | Национальный банк | Национальный процессинговый центр | — | — | [Всемирный банк](https://documents1.worldbank.org/curated/en/554271468089690542/pdf/452290WP0Box3410securities01PUBLIC1.pdf#page=24) |
 | Народный банк | 2000-12-31 | снимок долей |  | Дельта; Азия-Инвест; номинальный держатель | — | — | [Народный банк / Companies House (FC022506)](https://find-and-update.company-information.service.gov.uk/company/FC022506/filing-history/MTIyNTA2OTUzYWRpcXprY3g/document) |
 | Народный банк | 2000-12-31 | снимок долей | НБК; неназванный австрийский банк | Народный банк | — | — | [Народный банк / Companies House (FC022506)](https://find-and-update.company-information.service.gov.uk/company/FC022506/filing-history/MTIyNTA2OTUzYWRpcXprY3g/document) |
+| Народный банк | 2000-12-31 | снимок долей | Народный банк | Казтелепорт | — | — | [Arthur Andersen / KASE](https://kase.kz/ru/information/news/show/96781/) |
 | Народный банк | 2001 | объявленное намерение | Государство | заявители: Казкоммерцбанк; консорциум «Казахстанский инвестор» (Темирбанк, Банк ЦентрКредит и др.) | — | — | [Караван](https://www.caravan.kz/?p=168496) |
 | Народный банк | 2001 | снимок долей |  |  | — | — | [Lenta.ru / Wikisource](https://ru.wikisource.org/wiki/Лентапедия/Кулибаев,_Тимур) |
 | Народный банк | 2001 | снимок долей | Народный банк | Казпочта | — | — | [Правительство РК](https://old.adilet.zan.kz/rus/docs/P030000268_) |
@@ -91,6 +98,7 @@
 | Народный банк | 2001-05-10 | снимок долей | Народный банк | Казпочта | — | — | [Правительство РК](https://old.adilet.zan.kz/rus/docs/P060000210_) |
 | Народный банк | 2001-05-30 | снимок долей | Народный банк; Казкоммерц Секьюритиз | КазТрансОйл | — | — | [КазТрансОйл / ИРБИС / KASE](https://kase.kz/ru/information/news/show/95706/) |
 | Народный банк | 2001-06 | объявленное намерение |  | тендер на 33% плюс одну акцию | — | — | [Караван / Kz-today](https://www.caravan.kz/?p=167014) |
+| Народный банк | 2001-06-07 | снимок долей | Байланыс | KazTransCom | — | — | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf) |
 | Народный банк | 2001-06-29 | объявленное намерение |  | Казкоммерцбанк; консорциум «Казахстанский инвестор» | — | — | [Караван](https://www.caravan.kz/?p=167135) |
 | Народный банк | 2001-06-29 | снимок долей | Коммерческие банки; негосударственные НПФ; прочие | КазТрансОйл | — | — | [ИРБИС / KASE; информация Казкоммерц Секьюритиз](https://old.kase.kz/files/weekly_reports/en/2001/nbfr11151121.pdf#page=10) |
 | Народный банк | 2001-07 | снимок долей |  | Народный банк: применимый стандарт (проверка H-DORMANT) | — | — | [IAS 39 IGC / IAS Plus](https://iasplus.com/content/d53b56f3-b87c-4b2e-be72-fbd9b1bf44e0#page=47) |
@@ -116,6 +124,7 @@
 | Народный банк | 2002 | снимок долей | АТФБанк | Национальный процессинговый центр | — | — | [АТФБанк / KASE](https://kase.kz/files/emitters/ATFB/atfbf5_2002.pdf#page=10) |
 | Народный банк | 2002 | снимок долей | Республиканский бюджет | Казпочта | — | — | [Правительство РК](https://insecure.zan.kz/rus/docs/P020000122_) |
 | Народный банк | 2002 | снимок долей | Народный банк | Казпочта | — | — | [Правительство РК](https://old.adilet.zan.kz/rus/docs/P030000268_) |
+| Народный банк | 2002 | снимок долей | Тимур Кулибаев | КазМунайГаз | — | — | [КМГ / KASE](https://kase.kz/files/emitters/KMGZ/kmgzf9_2004.pdf#page=9) |
 | Народный банк | 2002-01 | снимок долей |  | Дельта 15,94%; Корпорация «Азия-Инвест» 13,28%; Фирма Алмэкс 9,96%; Агыс ЛТД (Астана) 9,50%; Карат-24 6,92%; DAKOT 6,92% | 62,52 | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf) |
 | Народный банк | 2002-01-01 | снимок долей |  | «Дельта» 15,94%; «Азия-Инвест» 13,28%; «Фирма Алмэкс» 9,96%; «Агыс ЛТД» 9,50%; «Карат-24» 6,92%; DAKOT 6,92% | 62,52 | — | [Народный банк / KASE](https://KASE.KZ/files/emitters/HSBK/hsbkf9p6_2002.pdf) |
 | Народный банк | 2002-01-01 | снимок долей |  | номинальные держатели 47,54%; физические лица 2,64% | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf) |
@@ -142,12 +151,15 @@
 | Народный банк | 2003 | снимок долей | Народный банк | держатели привилегированных акций | — | — | [Народный банк / Ernst & Young / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2003e.pdf) |
 | Народный банк | 2003 | снимок долей | Исламский банк развития; Правительство РК | Казпочта | — | — | [Исламский банк развития](https://idb-40.org/assets/2014/7/10/pdf/531afdd3-34ce-4606-838f-913e249b5b90.pdf) |
 | Народный банк | 2003 | снимок долей | Народный банк | Казпочта | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e1_eng_2004.pdf) |
+| Народный банк | 2003 | снимок долей | Казтелепорт | Народный банк | — | — | [Халык / KASE](https://old.kase.kz/files/emitters/HSBK/hsbkf7b5_2004.pdf#page=8) |
 | Народный банк | 2003-01 | допэмиссия |  | покупатели не названы | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2003.pdf) |
 | Народный банк | 2003-03 | снимок долей |  | одна связанная сторона (не названа) | — | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
+| Народный банк | 2003-03 | снимок долей | Сейтжагипар Артыгалин | KazTransCom | — | — | [КМГ / Номад](https://nomad.su/?a=19-200401070012) |
 | Народный банк | 2003-03-01 | снимок долей | Министерство финансов РК | Народный банк — финансовый агент | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkpq1_2003.pdf#page=9) |
 | Народный банк | 2003-03-18 | снимок долей | Казпочта | Народный банк | — | — | [Правительство РК](https://old.adilet.zan.kz/rus/docs/P030000268_) |
 | Народный банк | 2003-04-01 | снимок долей |  | «Алмэкс» 43,93%; «Азия-Инвест» 9,77%; «Дельта» 9,71%; АТФБанк 7,73%; «Агыс ЛТД» 6,99%; Dakot 5,09%; «Карат 24» 5,09% | — | — | [KASE](https://kase.kz/files/emitters/HSBK/hsbkb3_list.pdf) |
 | Народный банк | 2003-04-01 | снимок долей |  |  | — | — | [KASE](https://kase.kz/ru/news/show/109173/) |
+| Народный банк | 2003-04-21 | снимок долей | Мурат Абдрахманов | КазМунайГаз | — | — | [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12) |
 | Народный банк | 2003-04-29 | допэмиссия |  | Фирма Алмэкс | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf7b4_2004.pdf) |
 | Народный банк | 2003-04-29 | допэмиссия | Народный банк | ТОО «Фирма «АЛМЭКС» | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf7b4_2004.pdf) |
 | Народный банк | 2003-04-29 | снимок долей |  | простые акции — дивиденды за 2002 год | — | — | [Народный банк](https://halykbank.kz/storage/app/media/Investers%20ang/1.pdf#page=1) |
@@ -164,6 +176,10 @@
 | Народный банк | 2004 | снимок долей | КазСтройСервис; КазТрансОйл | Народный банк | — | — | [КазТрансОйл / KASE](https://kase.kz/files/emitters/KZTO/kztof6_2004e.pdf) |
 | Народный банк | 2004 | снимок долей | Национальный процессинговый центр | Казпочта | — | — | [НБК](https://nationalbank.kz/file/download/1089) |
 | Народный банк | 2004 | снимок долей | Национальный банк | Национальный процессинговый центр | — | — | [НБК](https://nationalbank.kz/file/download/1088#page=53) |
+| Народный банк | 2004 | снимок долей | КазМунайГаз | KazTransCom | — | — | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf9_2004.pdf) |
+| Народный банк | 2004 | снимок долей | КазМунайГаз | KazTransCom | — | — | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf) |
+| Народный банк | 2004-01-05 | снимок долей | Сейтжагипар Артыгалин | КазМунайГаз | — | — | [КМГ / Номад](https://nomad.su/?a=19-200401070012) |
+| Народный банк | 2004-01-05 | снимок долей | Мурат Абдрахманов | KazTransCom | — | — | [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12) |
 | Народный банк | 2004-04-01 | снимок долей |  | Фирма Алмэкс 32,77% (43,71% голосующих); НПФ Народного банка 18,96%; Азия-Инвест 7,29%; Дельта 7,24%; Агыс 5,21% | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf7b4_2004.pdf) |
 | Народный банк | 2004-04-01 | снимок долей |  | «Алмэкс» 32,77%; НПФ банка 18,96%; «Азия-Инвест» 7,29%; «Дельта» 7,24%; «Агыс» 5,21% (доли оплаченного капитала) | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf7b4_2004.pdf) |
 | Народный банк | 2004-04-01 | снимок долей |  |  | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf7b4_2004.pdf) |
@@ -212,22 +228,29 @@
 | Народный банк | 2005-01-01 | снимок долей |  |  | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf_2004.pdf) |
 | Народный банк | 2005-01-01 | снимок долей | Народный банк | Национальный процессинговый центр | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2004.pdf#page=9) |
 | Народный банк | 2005-01-21 | снимок долей |  |  | — | — | [WikiLeaks (PlusD)](https://wikileaks.org/plusd/cables/05ALMATY215_a.html) |
+| Народный банк | 2005-03 | снимок долей | Мурат Абдрахманов | КазМунайГаз | — | — | [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf9b2_2009.pdf) |
 | Народный банк | 2005-06-28 | снимок долей |  |  | — | — | [WikiLeaks (PlusD)](https://wikileaks.org/plusd/cables/05ALMATY2407_a.html) |
 | Народный банк | 2005-07-11 | снимок долей |  |  | — | — | [WikiLeaks (PlusD)](https://wikileaks.org/plusd/cables/05ALMATY2637_a.html) |
 | Народный банк | 2005-10-10 | снимок долей | Народный банк | Национальный процессинговый центр | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2005.pdf#page=9) |
 | Народный банк | 2005-10-31 | снимок долей |  |  | — | — | [WikiLeaks (PlusD)](https://wikileaks.org/plusd/cables/05ALMATY3912_a.html) |
+| Народный банк | 2005-10-31 | снимок долей | Народный банк | Halyk Private Equity | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2005.pdf#page=9) |
+| Народный банк | 2005-11-14 | снимок долей | Национальный инновационный фонд | Halyk Private Equity | — | — | [Халык / KASE](https://kase.kz/ru/information/news/show/183345/) |
 | Народный банк | 2005-12 | снимок долей | Казпочта | KazCard | — | — | [НБК](https://nationalbank.kz/file/download/1104#page=41) |
 | Народный банк | 2005-12-31 | снимок долей | Народный банк | Национальный процессинговый центр | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf#page=111) |
 | Народный банк | 2005-12-31 | снимок долей | Национальный банк | Национальный процессинговый центр | — | — | [НБК](https://nationalbank.kz/file/download/1104#page=101) |
+| Народный банк | 2005-12-31 | снимок долей | Народный банк | Halyk Private Equity | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf#page=111) |
 | Народный банк | 2006 | снимок долей |  |  | — | — | [SEC EDGAR](https://www.sec.gov/Archives/edgar/data/0000924805/000103883806000540/k033106.htm) |
 | Народный банк | 2006 | снимок долей | Народный банк | Процессинг Халыка | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e3_2007e.pdf#page=115) |
 | Народный банк | 2006 | снимок долей | Национальный процессинговый центр | Финансовый результат НПЦ | — | — | [НБК](https://nationalbank.kz/file/download/1106#page=84) |
 | Народный банк | 2006-01-01 | снимок долей |  | АО «Холдинговая группа «АЛМЭКС» 73,83% оплаченного капитала / 82,03% голосующих акций | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf4_2006.pdf) |
 | Народный банк | 2006-01-01 | снимок долей |  |  | — | — | [KASE](https://kase.kz/en/information/news/show/189509/) |
 | Народный банк | 2006-01-01 | снимок долей |  |  | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf4_2006.pdf) |
+| Народный банк | 2006-02-07 | снимок долей | Национальный инновационный фонд | Center Capital | — | — | [БЦК / KASE](https://kase.kz/en/information/news/show/187591/) |
 | Народный банк | 2006-03 | снимок долей |  | Холдинговая группа «Алмекс» | 82,13 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 2006-03-31 | снимок долей |  | Т. Кулибаев с семьёй — бенефициары 100% «Алмэкса» (по заявлению эмитента) | — | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
+| Народный банк | 2006-04-18 | снимок долей | Сейтжагипар Артыгалин | KazTransCom | — | — | [NSRC](https://nsrc.org/db/lookup/provider.php?fromISO=KZ&id=45) |
 | Народный банк | 2006-09-30 | снимок долей | Народный банк | Национальный процессинговый центр | — | — | [Народный банк](https://halykbank.kz/s3/media/O%20banke/Investoram/Ot4ety/2006%20-%202.pdf#page=11) |
+| Народный банк | 2006-09-30 | снимок долей | Народный банк | Halyk Private Equity | — | — | [Народный банк](https://halykbank.kz/s3/media/O%20banke/Investoram/Ot4ety/2006%20-%202.pdf#page=11) |
 | Народный банк | 2006-12 | покупка доли | Холдинговая группа «Алмекс» | держатели депозитарных расписок | 20 | — | [bne IntelliNews](https://www.intellinews.com/kazakhstan-joins-ipo-wave-sweeping-eastern-europe-500013415/?archive=bne) |
 | Народный банк | 2006-12-14 | покупка доли | Холдинговая группа «Алмэкс» | покупатели депозитарных расписок в Лондоне | — | 748 | [Народный банк / KASE](https://kase.kz/en/news/show/1013590) |
 | Народный банк | 2006-12-31 | снимок долей | БТА | Национальный процессинговый центр | — | — | [БТА / KASE](https://kase.kz/files/emitters/BTAS/btasf5_2006.pdf#page=83) |
@@ -235,9 +258,14 @@
 | Народный банк | 2007 | снимок долей | Народный банк | Процессинг Халыка | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e4_2009e.pdf#page=130) |
 | Народный банк | 2007 | снимок долей | Народный банк | Национальный процессинговый центр | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf4_2007_03.pdf#page=21) |
 | Народный банк | 2007 | снимок долей | Народный банк | Национальный процессинговый центр | — | — | [Народный банк / KASE](https://old.kase.kz/files/emitters/HSBK/hsbkf7b12_2007.pdf#page=9) |
+| Народный банк | 2007-01-01 | снимок долей | Алматы Бизнес Групп | KazTransCom | — | — | [Параграф / KASE](https://prg.kz/m/amp/document/30086402/2/?standalone=false) |
+| Народный банк | 2007-02-07 | снимок долей | Народный банк | Halyk Private Equity | — | — | [Халык / UK RNS](https://www.lse.co.uk/rns/HSBK/holdings-in-company-sf3xcj5k88rlqif.html) |
+| Народный банк | 2007-02-20 | снимок долей | Алматы Бизнес Групп | Almaty Venture Capital | — | — | [Kazakhstan Today / НИФ](https://www.kt.kz/rus/ekonomika/kazahstanskij_venchurnij_fond_halyk_private_equity_pereimenovan_v_svjazi_so_smenoj_investora_1153409426.html) |
 | Народный банк | 2007-05-10 | снимок долей | Правительство РК | Холдинг Самғау | — | — | [Правительство РК](https://insecure.zan.kz/kaz/docs/P070000375_/compare) |
+| Народный банк | 2007-06-20 | снимок долей | Алматы Бизнес Групп | KazTransCom | — | — | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztc_resh_030707.pdf#page=1) |
 | Народный банк | 2007-10 | снимок долей | Национальный банк | Комитет госимущества и приватизации | — | — | [НБК](https://nationalbank.kz/file/download/1077#page=40) |
 | Народный банк | 2008-07-03 | снимок долей | Холдинг Самғау | Холдинг Зерде | — | — | [Правительство РК](https://adilet.zan.kz/rus/docs/P080000668_) |
+| Народный банк | 2008-09-03 | снимок долей | KazTransCom | Родник Инк | — | — | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf) |
 | Народный банк | 2009-01-01 | снимок долей |  | «Алмэкс» 62,09%; НПФ Народного банка 5,24% (доли всех размещённых акций) | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2008_cons.pdf) |
 | Народный банк | 2009-01-05 | снимок долей | КазТрансОйл | Народный банк | — | — | [КазТрансОйл / KASE](https://old.kase.kz/files/emitters/KZTO/kztof7_2012_e.pdf#page=138) |
 | Народный банк | 2009-01-15 | соглашение о вложениях | Самрук-Казына | Народный банк | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2008_cons.pdf) |
@@ -245,9 +273,11 @@
 | Народный банк | 2009-03-27 | допэмиссия |  | Самрук-Казына | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6m9_2009_cons_e.pdf) |
 | Народный банк | 2009-03-27 | допэмиссия | Народный банк | Самрук-Казына | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2008_cons.pdf) |
 | Народный банк | 2009-04 | снимок долей |  |  | — | — | [WikiLeaks](https://wikileakskz.wordpress.com/category/unclassifiedfor-official-use-only/page/9/) |
+| Народный банк | 2009-04-01 | снимок долей | Родник Инк | KazTransCom | — | — | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf) |
 | Народный банк | 2009-06-05 | снимок долей |  | Холдинговая группа «Алмэкс» | 54,1 | — | [Народный банк / KASE](https://kase.kz/en/news/show/1075774) |
 | Народный банк | 2009-07-21 | объявленное намерение | Национальный фонд | программы «Самрук-Казыны» | — | — | [KASE / ИРБИС](https://kase.kz/en/news/show/1079191) |
 | Народный банк | 2009-12-23 | снимок долей | Счётный комитет | Национальный процессинговый центр | — | — | [Казинформ / Счётный комитет](https://www.inform.kz/ru/schetnyy-komitet-vyyavil-neeffektivnoe-ispol-zovanie-byudzhetnyh-sredstv-v-ao-nacional-nyy-infokommunikacionnyy-holding-zerde_a2222314) |
+| Народный банк | 2010 | снимок долей | Сейтжагипар Артыгалин | РД КазМунайГаз | — | — | [РД КМГ / KASE](https://kase.kz/files/emitters/RDGZ/rdgzf71cp_2010.pdf#page=28) |
 | Народный банк | 2010-06-18 | соглашение о вложениях | Народный банк | Самрук-Казына | — | — | [Народный банк / Лондонская биржа (RNS)](https://www.lse.co.uk/rns/early-return-of-the-deposit-to-samruk-kazyna-xedc95f1uhg2x2u.html) |
 | Народный банк | 2011 | снимок долей |  |  | — | — | [LSE RNS](https://www.rns-pdf.londonstockexchange.com/rns/6650D_1-2013-4-30.pdf) |
 | Народный банк | 2011-03 | покупка доли | Самрук-Казына | Народный банк (собственные акции) и «Алмэкс» | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2011_cons2_e.pdf) |
@@ -266,15 +296,29 @@
 | Народный банк | 2012-06-29 | соглашение о вложениях | «Алмэкс» | Народный банк | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbk_reliz_290612.pdf) |
 | Народный банк | 2012-07 | покупка доли | Самрук-Казына | Народный банк (собственные привилегированные акции) | — | — | [Народный банк / KASE](https://kase.kz/en/news/show/1169871/) |
 | Народный банк | 2012-07-05 | покупка доли | Самрук-Казына | Народный банк | — | — | [Народный банк / Лондонская биржа (RNS)](https://www.lse.co.uk/rns/HSBK/buy-back-of-preferred-shares-from-samruk-kazyna-utkeb9x78od3abn.html) |
+| Народный банк | 2012-08-13 | снимок долей | Sonera Holding | Lovou B.V. | — | — | [Kcell](https://static.kcell.kz/files/new_investors/Kcell_JSC_Prospectus_en.pdf#page=69) |
 | Народный банк | 2012-09-30 | снимок долей |  | собственные акции банка | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6m9_2012_cons_eng.pdf) |
+| Народный банк | 2012-10-13 | снимок долей | Sonera Holding; Lovou B.V. | Родник Инк | — | — | [Kcell](https://static.kcell.kz/files/new_investors/Kcell_JSC_Prospectus_en.pdf#page=69) |
 | Народный банк | 2012-12-06 | соглашение о вложениях |  | совет директоров | — | — | [Народный банк / KASE](https://KASE.KZ/files/emitters/HSBK/hsbkp_2012_rus.pdf) |
 | Народный банк | 2012-12-12 | снимок долей |  |  | — | — | [KASE](https://kase.kz/en/shares/show/HSBK/) |
 | Народный банк | 2012-12-31 | снимок долей | Народный банк | Национальный процессинговый центр | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2013_cons_rus.pdf#page=20) |
+| Народный банк | 2012-12-31 | снимок долей | Налибаев А.З.; Сагдиева Р.М. | Родник Инк | — | — | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2013_cons_rus.pdf#page=10) |
 | Народный банк | 2013 | снимок долей |  | держатели привилегированных акций | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2013_cons_eng.pdf) |
+| Народный банк | 2013-01-14 | снимок долей | Sonera Holding | Родник Инк | — | — | [Kcell](https://static.kcell.kz/files/investors_reports/Investors_year_reports/Interim_Financial_Statements_6m%202013.pdf#page=19) |
+| Народный банк | 2013-01-19 | снимок долей | Sonera Holding; Lovou B.V. | Родник Инк | — | — | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2014_cons_eng.pdf#page=10) |
 | Народный банк | 2013-05-06 | снимок долей | Ассоциация финансистов Казахстана | Национальный процессинговый центр | — | — | [Параграф / позиция АФК](https://prg.kz/m/amp/document/31383220/) |
 | Народный банк | 2013-09-13 | снимок долей | Национальный процессинговый центр | Ликвидация НПЦ | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6_2013_cons_rus.pdf#page=20) |
 | Народный банк | 2014-04-28 | покупка доли | Самрук-Казына | Народный банк (собственные привилегированные акции) | — | — | [Народный банк / KASE](https://KASE.KZ/files/emitters/HSBK/hsbkf6m6_2014_cons_eng.pdf) |
+| Народный банк | 2014-12-01 | снимок долей | Алматы Бизнес Групп | Almaty Venture Capital | — | — | [World Bank](https://documents1.worldbank.org/curated/en/410881468039550416/pdf/PAD10470PAD0P1010Box385386B00OUO090.pdf#page=95) |
 | Народный банк | 2015-06-09 | покупка доли | держатели привилегированных акций | Народный банк | — | — | [Народный банк / Лондонская биржа](https://www.lse.co.uk/rns/HSBK/dgap-regulatory-jsc-halyk-bank-buy-back-of-preferred-shares-by-jsc-halyk-bank-a2tq0k6d4lwyx75.html) |
+| Народный банк | 2016-03-24 | снимок долей | Мурат Абдрахманов | KazTransCom | — | — | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztc_minutes_general_meeting_240316.pdf#page=1) |
+| Народный банк | 2018 | снимок долей | Lovou B.V. | AMUN SERVICES DMCC | — | — | [Правительство РК](https://adilet.zan.kz/rus/docs/P1800000653) |
+| Народный банк | 2018-11-05 | снимок долей | Telia Company | AMUN SERVICES DMCC | — | — | [Telia Company](https://www.teliacompany.com/assets/u5c1v3pt22v8/5SivgcEgnmWhZgPshUQBmw/4961ed2e5212f9b7a502fecb244e573a/Telia_Company_____Annual_and_Sustainability_Report_2018.pdf#page=177) |
+| Народный банк | 2018-12-31 | снимок долей | Almaty Engineering Company; AMUN SERVICES DMCC | Родник Инк | — | — | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2018_cons_eng.pdf#page=15) |
+| Народный банк | 2020-12-31 | снимок долей | AMUN SERVICES DMCC | Родник Инк | — | — | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcaf_4_2020.pdf#page=3) |
+| Народный банк | 2021 | снимок долей | Freedom for Eurasia | Visor / Кулибаев | — | — | [Freedom for Eurasia, Vienna](https://freedomforeurasia.org/wp-content/uploads/2023/06/Bad-Connection-Corruption-in-Kazakhtelecoms-0.pdf) |
+| Народный банк | 2021-01-08 | снимок долей | Jysan Ventures | KazTransCom | — | — | [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcp_2020_rus.pdf#page=25) |
+| Народный банк | 2024 | снимок долей | Представители Кулибаева | Visor | — | — | [ICIJ](https://www.icij.org/investigations/caspian-cabals/timur-kulibayev-nazarbayev-kazakhstan-oil-riches/) |
 | Казкоммерцбанк | 1990-07-12 | создание |  | «Медеу банк» | — | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127911/) |
 | Казкоммерцбанк | 1991-10-21 | создание | «Медеу банк» | Казкоммерцбанк | — | — | [KASE / ИРБИС, по материалам банка](https://kase.kz/en/information/news/show/127911/) |
 | Казкоммерцбанк | 1994 | покупка контроля |  | высшее руководство банка | — | — | [Казкоммерцбанк / KASE](https://kase.kz/files/emitters/NL_KKGB/kkgbe5_1e.pdf) |

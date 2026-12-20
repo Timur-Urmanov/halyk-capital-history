@@ -482,7 +482,7 @@ def test_step51_counterparties():
 
 def test_step52_payment_infrastructure():
     c=L("dormant_hypotheses")["counterparties"]; a,b=c["npc"]["stakes"]
-    assert len(c["links"])==58 and len([x for x in c["links"] if x["group"]=="npc"])==26
+    assert len([x for x in c["links"] if x["group"] in {"npc","npf","post","oil"}])==58 and len([x for x in c["links"] if x["group"]=="npc"])==26
     assert b["capital_kzt_thousand"]-a["capital_kzt_thousand"]==500000
     assert a["shares"]==b["shares"]==27650 and a["investment_kzt_thousand"]==b["investment_kzt_thousand"]==138250
     assert round(100*a["investment_kzt_thousand"]/a["capital_kzt_thousand"],2)==a["halyk_pct"]
@@ -499,3 +499,17 @@ def test_step53_npc_lifecycle():
     assert p["seller"] is None
     assert len(c["later"])==3 and c["losses"][-1]["loss_m"]==80.4
     assert {"H-NPC-STAKE","H-NPC-COMPETITION"} <= {h["id"] for h in L("hypothesis_register")}
+
+def test_step54_telecom_venture_and_career_networks():
+    d=L("dormant_hypotheses"); c=d["counterparties"]; h={x["id"]:x for x in d["hypotheses"]}
+    assert {"H-DIANETLINE", "H-TELECOM","H-VENTURE-JV","H-ALMATY-VC","H-ABG-TELECOM","H-CAREER-NET","H-KTC-PRIV","H-KTC-VISOR"} <= set(h)
+    assert len(c["links"])==101
+    for g,n in {"career":11,"telecom":23,"venture":9}.items():
+        assert len([x for x in c["links"] if x["group"]==g])==n
+    assert not any("Кулибаев" in x["origin"] and "Visor" in x["destination"] for x in c["links"])
+    assert any(x["date"]=="2004-01-05" and "Артыгалин" in x["origin"] and x["destination"]=="КазМунайГаз" for x in c["links"])
+    assert any(x["date"]=="2004-01-05" and "Абдрахманов" in x["origin"] and x["destination"]=="KazTransCom" for x in c["links"])
+    import archive_round54 as a54
+    assert not any(f["source"] in a54.sources for f in L("financing_claims"))
+    assert round(50/2600*100,2)==1.92
+    assert "без" in h["H-KTC-VISOR"]["not_claimed"] or "Не выводить" in h["H-KTC-VISOR"]["not_claimed"]

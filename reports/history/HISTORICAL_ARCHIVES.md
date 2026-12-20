@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 534, утверждений: 744.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 568, утверждений: 788.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -16,7 +16,7 @@
 
 ## Как прочитаны все утверждения
 - Текст оригинала: 101.
-- Автоматическая выписка: 378.
+- Автоматическая выписка: 422.
 - Выдержка в поиске: 265.
 
 ## Источники
@@ -556,6 +556,40 @@
 | `KAZNPC09` | [Счётный комитет: результаты проверки Зерде](https://www.inform.kz/ru/schetnyy-komitet-vyyavil-neeffektivnoe-ispol-zovanie-byudzhetnyh-sredstv-v-ao-nacional-nyy-infokommunikacionnyy-holding-zerde_a2222314) | Казинформ / Счётный комитет | 2009-12-23 | пресса | автоматическая выписка |
 | `AFKNPC13` | [Нацбанк vs АФК: Единый процессинг](https://prg.kz/m/amp/document/31383220/) | Параграф / позиция АФК | 2013-05-06 | пресса | автоматическая выписка |
 | `HALNPC13` | [Консолидированная отчётность Халык 2013](https://kase.kz/files/emitters/HSBK/hsbkf6_2013_cons_rus.pdf#page=20) | Народный банк / KASE | 2014 | первичный документ | автоматическая выписка |
+| `KTPHIST` | [История Казтелепорта](https://kazteleport.kz/about/) | Казтелепорт | б.д. | пресса | автоматическая выписка |
+| `KTP2023` | [Отчёт об устойчивом развитии Казтелепорта](https://kazteleport.kz/upload/iblock/1fa/wn0adxmm0c81hpv2d2pxt4msucquaxt8.pdf#page=2) | Казтелепорт | 2023 | первичный документ | автоматическая выписка |
+| `KTP2000` | [Обзор аудированной отчётности Халык 2000](https://kase.kz/ru/information/news/show/96781/) | Arthur Andersen / KASE | 2001-08-03 | первичный документ | автоматическая выписка |
+| `KTP2004` | [Меморандум Халык 2004](https://old.kase.kz/files/emitters/HSBK/hsbkf7b5_2004.pdf#page=8) | Халык / KASE | 2004 | первичный документ | автоматическая выписка |
+| `HPENIF05` | [Создание венчурных фондов](https://kase.kz/ru/information/news/show/183345/) | Халык / KASE | 2005-11-14 | первичный документ | автоматическая выписка |
+| `BCCNIF06` | [Center Capital](https://kase.kz/en/information/news/show/187591/) | БЦК / KASE | 2006-02-07 | первичный документ | автоматическая выписка |
+| `HPEEXIT07` | [Holding(s) in Company](https://www.lse.co.uk/rns/HSBK/holdings-in-company-sf3xcj5k88rlqif.html) | Халык / UK RNS | 2007-02-07 | первичный документ | автоматическая выписка |
+| `AVC07NIF` | [Переименование венчурного фонда](https://www.kt.kz/rus/ekonomika/kazahstanskij_venchurnij_fond_halyk_private_equity_pereimenovan_v_svjazi_so_smenoj_investora_1153409426.html) | Kazakhstan Today / НИФ | 2007-02-20 | пресса | автоматическая выписка |
+| `WBAVC14` | [Fostering Productive Innovation, PAD1047](https://documents1.worldbank.org/curated/en/410881468039550416/pdf/PAD10470PAD0P1010Box385386B00OUO090.pdf#page=95) | World Bank | 2014-12-01 | обзор госоргана или международной организации | автоматическая выписка |
+| `KTCMEM04` | [Инвестиционный меморандум KazTransCom 2004](https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12) | KazTransCom / KASE | 2004 | первичный документ | автоматическая выписка |
+| `KMGPRO04` | [Проспект КазМунайГаз 2004](https://kase.kz/files/emitters/KMGZ/kmgzf9_2004.pdf#page=9) | КМГ / KASE | 2004 | первичный документ | автоматическая выписка |
+| `KZAPBIO10` | [Offering circular Kazatomprom 2010](https://old.kase.kz/files/emitters/KZAP/kzapf9e1_2010_eng.pdf#page=122) | Казатомпром / KASE | 2010 | первичный документ | автоматическая выписка |
+| `KMGAPPT04` | [Кадровые назначения в КМГ](https://nomad.su/?a=19-200401070012) | КМГ / Номад | 2004-01-07 | пресса | автоматическая выписка |
+| `LYAKH02` | [Публикация о Newtech](https://lyakhov.kz/pancakes/02/020610.shtml) | А. Ляхов | 2002-06-10 | пресса | автоматическая выписка |
+| `LYAKH08` | [Воспоминания о Arna-Sprint](https://lyakhov.kz/editorial/08/e0812.shtml) | А. Ляхов | 2008 | пресса | автоматическая выписка |
+| `NSRCKTC06` | [Connectivity Providers Database, KazTransCom](https://nsrc.org/db/lookup/provider.php?fromISO=KZ&id=45) | NSRC | 2006-04-18 | пресса | автоматическая выписка |
+| `RDKMGBIO10` | [Меморандум РД КМГ](https://kase.kz/files/emitters/RDGZ/rdgzf71cp_2010.pdf#page=28) | РД КМГ / KASE | 2010 | первичный документ | автоматическая выписка |
+| `KTCREG07` | [Протокол ОСА KazTransCom](https://kase.kz/files/emitters/KZTC/kztc_resh_030707.pdf#page=1) | KazTransCom / KASE | 2007-07-03 | первичный документ | автоматическая выписка |
+| `KTCREG07J` | [Перепечатка реестра акционеров KASE](https://prg.kz/m/amp/document/30086402/2/?standalone=false) | Параграф / KASE | 2007-01 | пресса | автоматическая выписка |
+| `KTCMEM09` | [Инвестиционный меморандум KazTransCom 2009](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf) | KazTransCom / KASE | 2009-06-21 | первичный документ | автоматическая выписка |
+| `KTCPROS04` | [Проспект эмиссии KazTransCom](https://kase.kz/files/emitters/KZTC/kztcf9_2004.pdf) | KazTransCom / KASE | 2004 | первичный документ | автоматическая выписка |
+| `KTCPROS09` | [Проспект облигаций KazTransCom](https://old.kase.kz/files/emitters/KZTC/kztcf9b2_2009.pdf) | KazTransCom / KASE | 2009 | первичный документ | автоматическая выписка |
+| `KTCREG16` | [Протокол ОСА KazTransCom](https://kase.kz/files/emitters/KZTC/kztc_minutes_general_meeting_240316.pdf#page=1) | KazTransCom / KASE | 2016-03-24 | первичный документ | автоматическая выписка |
+| `KTCAR20` | [Годовой отчёт KazTransCom 2020](https://old.kase.kz/files/emitters/KZTC/kztcp_2020_rus.pdf#page=25) | KazTransCom / KASE | 2021 | первичный документ | автоматическая выписка |
+| `KTCGOV18` | [ПП РК №653, отчуждение стратегического объекта](https://adilet.zan.kz/rus/docs/P1800000653) | Правительство РК | 2018 | обзор госоргана или международной организации | автоматическая выписка |
+| `KTCREL20` | [Список аффилированных лиц за 4 квартал 2020](https://kase.kz/files/emitters/KZTC/kztcaf_4_2020.pdf#page=3) | KazTransCom / KASE | 2020-12-31 | первичный документ | автоматическая выписка |
+| `KCELL12P` | [Kcell IPO prospectus, acquisitions and investments](https://static.kcell.kz/files/new_investors/Kcell_JSC_Prospectus_en.pdf#page=69) | Kcell | 2012 | первичный документ | автоматическая выписка |
+| `KCELL13Q` | [Kcell interim financial statements, 6m 2013](https://static.kcell.kz/files/investors_reports/Investors_year_reports/Interim_Financial_Statements_6m%202013.pdf#page=19) | Kcell | 2013 | первичный документ | автоматическая выписка |
+| `KTCFIN13` | [Аудированная отчётность KazTransCom 2013](https://kase.kz/files/emitters/KZTC/kztcf6_2013_cons_rus.pdf#page=10) | KazTransCom / KASE | 2014 | первичный документ | автоматическая выписка |
+| `KTCFIN14` | [Audited financial statements KazTransCom 2014](https://kase.kz/files/emitters/KZTC/kztcf6_2014_cons_eng.pdf#page=10) | KazTransCom / KASE | 2015 | первичный документ | автоматическая выписка |
+| `KTCFIN18` | [Audited financial statements KazTransCom 2018](https://kase.kz/files/emitters/KZTC/kztcf6_2018_cons_eng.pdf#page=15) | KazTransCom / KASE | 2019 | первичный документ | автоматическая выписка |
+| `TELIA18` | [Annual and Sustainability Report 2018](https://www.teliacompany.com/assets/u5c1v3pt22v8/5SivgcEgnmWhZgPshUQBmw/4961ed2e5212f9b7a502fecb244e573a/Telia_Company_____Annual_and_Sustainability_Report_2018.pdf#page=177) | Telia Company | 2019 | первичный документ | автоматическая выписка |
+| `FFE21KTC` | [Bad Connection, Corruption in Kazakh Telecoms](https://freedomforeurasia.org/wp-content/uploads/2023/06/Bad-Connection-Corruption-in-Kazakhtelecoms-0.pdf) | Freedom for Eurasia, Vienna | 2021 | пресса | автоматическая выписка |
+| `ICIJ24VIS` | [Caspian Cabals](https://www.icij.org/investigations/caspian-cabals/timur-kulibayev-nazarbayev-kazakhstan-oil-riches/) | ICIJ | 2024 | пресса | автоматическая выписка |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
@@ -618,5 +652,11 @@
 | `NBKNPC05R` | `NBKNPC05` | русская версия того же годового отчёта |
 | `HALNPC06P` | `HAL06` | тот же проспект Халык 2006 |
 | `NPCZER08` | `NPCSAM07` | последующая реорганизация и передача государственного пакета |
+| `LYAKH08` | `LYAKH02` | тот же свидетель, не независимое подтверждение |
+| `KTCMEM04` | `KTCPROS04` | один эмитент, близкие документы |
+| `KTCMEM09` | `KTCPROS09` | один эмитент, близкие документы |
+| `KTCFIN14` | `KTCFIN13` | один эмитент, повторяемое раскрытие |
+| `KTCREL20` | `KTCFIN18` | один эмитент, последовательное раскрытие |
+| `KTP2004` | `HALNPC05` | один эмитент, разные периоды |
 
 Хотя бы два независимых источника есть у 47 объектов из 65.

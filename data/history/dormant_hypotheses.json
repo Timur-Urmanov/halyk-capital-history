@@ -261,6 +261,125 @@
     "AFKNPC13",
     "HALNPC13"
    ]
+  },
+  {
+   "id": "H-DIANETLINE",
+   "text": "Происхождение телекоммуникационных активов Казтелепорта из совместного предприятия требует проверки правопреемства и оплаты.",
+   "status": "Подтверждено учреждение и ретроспективное указание на СП; передаточные документы не получены.",
+   "confirm": "Реестры СП, канадские документы, оценка, передаточный акт, баланс 1994–2000.",
+   "refute": "Самостоятельное формирование активов или рыночная приобретённая инфраструктура.",
+   "not_claimed": "Не утверждается безвозмездная передача или государственная принадлежность СП.",
+   "sources": [
+    "KTPHIST",
+    "KTP2023",
+    "KTP2000",
+    "KTP2004"
+   ]
+  },
+  {
+   "id": "H-TELECOM",
+   "text": "Проверить экономический эффект владения отдельным телеком-оператором для Народного банка по обслуживанию собственной инфраструктуры.",
+   "status": "Учреждение, контроль и услуги документированы; тарифы, трансфертные цены и источники финансирования не установлены.",
+   "confirm": "Договоры связи, займы, отчётность, сопоставимые предложения независимых операторов и поступления от третьих лиц.",
+   "refute": "Рыночные условия, самостоятельная эффективность оператора, отсутствие преимущества.",
+   "not_claimed": "Не утверждается получение государственных активов либо вывод средств банка.",
+   "sources": [
+    "KTP2023",
+    "KTP2000",
+    "KTP2004"
+   ]
+  },
+  {
+   "id": "H-VENTURE-JV",
+   "text": "Совместное частно-государственное финансирование Halyk Private Equity могло создавать доступ к инвестициям.",
+   "status": "Участие установлено; фактический баланс 2007 лишь 50 млн ₸; банк вышел; сходные фонды ослабляют версию особой преференции.",
+   "confirm": "Реестр и оплаченные взносы, сопоставление условий НИФ, документы выхода и инвестиций.",
+   "refute": "Сопоставимое рыночное финансирование в рамках общей программы, отсутствие преимуществ.",
+   "not_claimed": "Не считать заявленный капитал бюджетным перечислением или доходом Халык.",
+   "sources": [
+    "HPENIF05",
+    "HALNPC05",
+    "HALNPC06P",
+    "HALNPC06Q",
+    "BCCNIF06",
+    "HPEEXIT07"
+   ]
+  },
+  {
+   "id": "H-ALMATY-VC",
+   "text": "Проверить возможную преемственность частного контроля после выхода Халык из фонда.",
+   "status": "Подтверждены смена партнёра, переименование и дальнейшая работа фонда; связь нового партнёра с банком не установлена.",
+   "confirm": "Исторические собственники ABG, договор и цена, реестр, оплаченный капитал.",
+   "refute": "Независимый покупатель и рыночный переход.",
+   "not_claimed": "Не утверждается сохранение контроля банком.",
+   "sources": [
+    "HPEEXIT07",
+    "AVC07NIF",
+    "WBAVC14"
+   ]
+  },
+  {
+   "id": "H-ABG-TELECOM",
+   "text": "Сопоставить сеть нового партнёра венчурного фонда с телекоммуникационными активами.",
+   "status": "ABG и Родник — акционеры KazTransCom, общий представитель в июне 2007; связь с Казтелепортом не найдена.",
+   "confirm": "Реестры на 2006–2007, проекты фонда, договоры с банком, правопреемство.",
+   "refute": "Независимое владение, отраслевое совпадение.",
+   "not_claimed": "Общий представитель не означает общего бенефициара; ABG не AEC.",
+   "sources": [
+    "KTCREG07",
+    "KTCREG07J",
+    "AVC07NIF",
+    "WBAVC14"
+   ]
+  },
+  {
+   "id": "H-CAREER-NET",
+   "text": "Профессиональная сеть Кулибаев — Мурат Абдрахманов — Артыгалин могла влиять на доступ к руководящим постам.",
+   "status": "Документированы пересечения в КТО/КМГ и встречные кадровые переходы 05.01.2004; личное покровительство не доказано.",
+   "confirm": "Приказы, полномочия, конкурсы, рекомендации, ранние места работы, сравнение с другими кандидатами.",
+   "refute": "Назначения по компетенции и опыту без вмешательства сети.",
+   "not_claimed": "Не утверждается, что Кулибаев назначил Артыгалина; не объединять Анвара и Мурата Абдрахмановых.",
+   "sources": [
+    "KZAPBIO10",
+    "KMGPRO04",
+    "KTCMEM04",
+    "KMGAPPT04",
+    "LYAKH02",
+    "LYAKH08",
+    "RDKMGBIO10"
+   ]
+  },
+  {
+   "id": "H-KTC-PRIV",
+   "text": "Проверить переход от управления государственным телеком-активом к частному владению и условия продажи.",
+   "status": "КМГ 47,20% в 2004, реализация по программе 2004–2006, Абдрахманов 9,99% голосующих в 2016; покупатель и цена госпакета не найдены.",
+   "confirm": "Протоколы аукциона, реестры, оценки, финансирование, договоры и цены услуг до и после продажи.",
+   "refute": "Рыночная продажа независимому покупателю и самостоятельное приобретение пакета менеджером позже.",
+   "not_claimed": "Не утверждается приобретение госдоли Абдрахмановым или Кулибаевым, не считать заём 2008 финансированием покупки.",
+   "sources": [
+    "KTCPROS04",
+    "KTCMEM09",
+    "KTCREG16",
+    "KTCAR20"
+   ]
+  },
+  {
+   "id": "H-KTC-VISOR",
+   "text": "Проверить происхождение и конечный контроль пакетов Родник, приобретённых Visor/Sonera, и последующий выход.",
+   "status": "SPA, корпоративные права и финансирование Lovou документированы; связь Visor с Кулибаевым оспаривается. Выход Telia 2018 с убытком; цена не раскрыта.",
+   "confirm": "Документы реестров Нидерландов и ОАЭ, обеспечительный пакет, договора расчётов и урегулирования, сопоставление всех утверждений.",
+   "refute": "Независимые контролирующие лица и рыночное финансирование; отсутствие связи с Кулибаевым.",
+   "not_claimed": "Не выводить ребро владения Кулибаев–Visor; не приписывать лицам нарушение без доказательств.",
+   "sources": [
+    "KCELL12P",
+    "KCELL13Q",
+    "KTCFIN14",
+    "KTCFIN18",
+    "KTCGOV18",
+    "TELIA18",
+    "FFE21KTC",
+    "ICIJ24VIS"
+   ]
   }
  ],
  "prepriv": {
@@ -1046,6 +1165,436 @@
     "kind": "добровольная ликвидация",
     "source": "HALNPC13",
     "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "1994",
+    "origin": "DianetLine",
+    "destination": "Казтелепорт",
+    "label": "Историческая инфраструктура СП",
+    "kind": "ретроспективная история",
+    "source": "KTPHIST",
+    "planned": true
+   },
+   {
+    "group": "telecom",
+    "date": "1999-09-13",
+    "origin": "Народный банк",
+    "destination": "Казтелепорт",
+    "label": "Учреждение, 1,32 млн ₸",
+    "kind": "решение СД",
+    "source": "KTP2023",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2000",
+    "origin": "Народный банк",
+    "destination": "Казтелепорт",
+    "label": "100% (0% в 1999)",
+    "kind": "отчётная доля",
+    "source": "KTP2000",
+    "planned": false
+   },
+   {
+    "group": "venture",
+    "date": "2005-10-31",
+    "origin": "Народный банк",
+    "destination": "Halyk Private Equity",
+    "label": "24,7 млн ₸",
+    "kind": "первоначальный взнос",
+    "source": "HALNPC05",
+    "planned": false
+   },
+   {
+    "group": "venture",
+    "date": "2005-11-14",
+    "origin": "Национальный инновационный фонд",
+    "destination": "Halyk Private Equity",
+    "label": "2,6 млрд ₸ заявлено, 49%",
+    "kind": "заявленная доля и капитал",
+    "source": "HPENIF05",
+    "planned": true
+   },
+   {
+    "group": "venture",
+    "date": "2005-12-31",
+    "origin": "Народный банк",
+    "destination": "Halyk Private Equity",
+    "label": "49,9%; капитал фонда 49,3 млн ₸",
+    "kind": "доля и баланс",
+    "source": "HALNPC06P",
+    "planned": false
+   },
+   {
+    "group": "venture",
+    "date": "2005-12-31",
+    "origin": "Kaspy Stroi Service Aktau Ltd",
+    "destination": "Halyk Private Equity",
+    "label": "1,1%",
+    "kind": "доля в проспекте",
+    "source": "HALNPC06P",
+    "planned": false
+   },
+   {
+    "group": "venture",
+    "date": "2006-02-07",
+    "origin": "Национальный инновационный фонд",
+    "destination": "Center Capital",
+    "label": "2,7 млрд ₸ заявлено",
+    "kind": "сопоставимый фонд",
+    "source": "BCCNIF06",
+    "planned": true
+   },
+   {
+    "group": "venture",
+    "date": "2007-02-07",
+    "origin": "Народный банк",
+    "destination": "Halyk Private Equity",
+    "label": "Продажа 49,9%, цена неизвестна",
+    "kind": "выбытие пакета",
+    "source": "HPEEXIT07",
+    "planned": false
+   },
+   {
+    "group": "venture",
+    "date": "2007-02-20",
+    "origin": "Halyk Private Equity",
+    "destination": "Almaty Venture Capital",
+    "label": "Переименование",
+    "kind": "преемственность наименования",
+    "source": "AVC07NIF",
+    "planned": false
+   },
+   {
+    "group": "venture",
+    "date": "2007-02-20",
+    "origin": "Алматы Бизнес Групп",
+    "destination": "Almaty Venture Capital",
+    "label": "Новый партнёр НИФ",
+    "kind": "сообщение о замене инвестора",
+    "source": "AVC07NIF",
+    "planned": false
+   },
+   {
+    "group": "venture",
+    "date": "2014",
+    "origin": "Almaty Venture Capital",
+    "destination": "Проект стройматериалов",
+    "label": "1 проект, $14 млн капитал фонда",
+    "kind": "таблица ВБ",
+    "source": "WBAVC14",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2007-06-20",
+    "origin": "Алматы Бизнес Групп",
+    "destination": "KazTransCom",
+    "label": "7,8% голосующих",
+    "kind": "акционер",
+    "source": "KTCREG07",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2007-06-20",
+    "origin": "Родник Инк",
+    "destination": "KazTransCom",
+    "label": "72,7% голосующих",
+    "kind": "акционер",
+    "source": "KTCREG07",
+    "planned": false
+   },
+   {
+    "group": "career",
+    "date": "1997",
+    "origin": "Сейтжагипар Артыгалин",
+    "destination": "Newtech",
+    "label": "Участник создания (свидетель)",
+    "kind": "сообщение, не реестр",
+    "source": "LYAKH02",
+    "planned": true
+   },
+   {
+    "group": "career",
+    "date": "1999-03",
+    "origin": "Тимур Кулибаев",
+    "destination": "КазТрансОйл",
+    "label": "Президент",
+    "kind": "должность",
+    "source": "KZAPBIO10",
+    "planned": false
+   },
+   {
+    "group": "career",
+    "date": "2000-05",
+    "origin": "Мурат Абдрахманов",
+    "destination": "КазТрансОйл",
+    "label": "Исполнительный директор",
+    "kind": "должность",
+    "source": "KTCMEM04",
+    "planned": false
+   },
+   {
+    "group": "career",
+    "date": "2002",
+    "origin": "Тимур Кулибаев",
+    "destination": "КазМунайГаз",
+    "label": "Первый вице-президент",
+    "kind": "должность",
+    "source": "KMGPRO04",
+    "planned": false
+   },
+   {
+    "group": "career",
+    "date": "2003-04-21",
+    "origin": "Мурат Абдрахманов",
+    "destination": "КазМунайГаз",
+    "label": "Руководитель ИТ",
+    "kind": "должность",
+    "source": "KTCMEM04",
+    "planned": false
+   },
+   {
+    "group": "career",
+    "date": "2003-03",
+    "origin": "Сейтжагипар Артыгалин",
+    "destination": "KazTransCom",
+    "label": "Первый заместитель гендиректора",
+    "kind": "кадровое сообщение",
+    "source": "KMGAPPT04",
+    "planned": false
+   },
+   {
+    "group": "career",
+    "date": "2004-01-05",
+    "origin": "Сейтжагипар Артыгалин",
+    "destination": "КазМунайГаз",
+    "label": "Директор ИТ после Абдрахманова",
+    "kind": "кадровое сообщение",
+    "source": "KMGAPPT04",
+    "planned": false
+   },
+   {
+    "group": "career",
+    "date": "2004-01-05",
+    "origin": "Мурат Абдрахманов",
+    "destination": "KazTransCom",
+    "label": "Генеральный директор",
+    "kind": "должность",
+    "source": "KTCMEM04",
+    "planned": false
+   },
+   {
+    "group": "career",
+    "date": "2005-03",
+    "origin": "Мурат Абдрахманов",
+    "destination": "КазМунайГаз",
+    "label": "Исполнительный директор",
+    "kind": "должность",
+    "source": "KTCPROS09",
+    "planned": false
+   },
+   {
+    "group": "career",
+    "date": "2008-06",
+    "origin": "Мурат Абдрахманов",
+    "destination": "KazTransCom",
+    "label": "Председатель совета директоров",
+    "kind": "должность",
+    "source": "KTCPROS09",
+    "planned": false
+   },
+   {
+    "group": "career",
+    "date": "2010",
+    "origin": "Сейтжагипар Артыгалин",
+    "destination": "РД КазМунайГаз",
+    "label": "Управляющий директор ИТ",
+    "kind": "должность",
+    "source": "RDKMGBIO10",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2001-06-07",
+    "origin": "Байланыс",
+    "destination": "KazTransCom",
+    "label": "Присоединение",
+    "kind": "передача имущества",
+    "source": "KTCMEM09",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2004",
+    "origin": "КазМунайГаз",
+    "destination": "KazTransCom",
+    "label": "47,20%",
+    "kind": "отчётная доля",
+    "source": "KTCPROS04",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2004",
+    "origin": "Родник Инк",
+    "destination": "KazTransCom",
+    "label": "47,25%",
+    "kind": "отчётная доля",
+    "source": "KTCPROS04",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2004-07-26",
+    "origin": "КазМунайГаз",
+    "destination": "KazTransCom",
+    "label": "Договор связи и обслуживания",
+    "kind": "договор, цена неизвестна",
+    "source": "KTCPROS04",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2004–2006",
+    "origin": "КазМунайГаз",
+    "destination": "KazTransCom",
+    "label": "Реализация госпакета, покупатель неизвестен",
+    "kind": "сообщение о торгах",
+    "source": "KTCMEM09",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2008-09-03",
+    "origin": "KazTransCom",
+    "destination": "Родник Инк",
+    "label": "300 млн ₸, 15%",
+    "kind": "договор займа",
+    "source": "KTCMEM09",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2009-04-01",
+    "origin": "Родник Инк",
+    "destination": "KazTransCom",
+    "label": "79,92%",
+    "kind": "отчётная доля",
+    "source": "KTCMEM09",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2012-10-13",
+    "origin": "Sonera Holding",
+    "destination": "Родник Инк",
+    "label": "25%, $20 млн до корректировки",
+    "kind": "SPA, план",
+    "source": "KCELL12P",
+    "planned": true
+   },
+   {
+    "group": "telecom",
+    "date": "2012-10-13",
+    "origin": "Lovou B.V.",
+    "destination": "Родник Инк",
+    "label": "25%, $20 млн до корректировки",
+    "kind": "SPA, план",
+    "source": "KCELL12P",
+    "planned": true
+   },
+   {
+    "group": "telecom",
+    "date": "2012-08-13",
+    "origin": "Sonera Holding",
+    "destination": "Lovou B.V.",
+    "label": "Финансирование покупки 25%",
+    "kind": "кредитное соглашение",
+    "source": "KCELL12P",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2013-01-19",
+    "origin": "Sonera Holding",
+    "destination": "Родник Инк",
+    "label": "25%",
+    "kind": "отчётное вступление",
+    "source": "KTCFIN14",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2013-01-19",
+    "origin": "Lovou B.V.",
+    "destination": "Родник Инк",
+    "label": "25%",
+    "kind": "отчётное вступление",
+    "source": "KTCFIN14",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2016-03-24",
+    "origin": "Мурат Абдрахманов",
+    "destination": "KazTransCom",
+    "label": "9,99% голосующих",
+    "kind": "акционер",
+    "source": "KTCREG16",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2018",
+    "origin": "Lovou B.V.",
+    "destination": "AMUN SERVICES DMCC",
+    "label": "25% Родник",
+    "kind": "разрешение, не закрытие",
+    "source": "KTCGOV18",
+    "planned": true
+   },
+   {
+    "group": "telecom",
+    "date": "2018-11-05",
+    "origin": "Telia Company",
+    "destination": "AMUN SERVICES DMCC",
+    "label": "Передача участия в Родник",
+    "kind": "закрытие по отчёту Telia",
+    "source": "TELIA18",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2018-12-31",
+    "origin": "AMUN SERVICES DMCC",
+    "destination": "Родник Инк",
+    "label": "50%",
+    "kind": "отчётная доля",
+    "source": "KTCFIN18",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2018-12-31",
+    "origin": "Almaty Engineering Company",
+    "destination": "Родник Инк",
+    "label": "50%",
+    "kind": "отчётная доля",
+    "source": "KTCFIN18",
+    "planned": false
+   },
+   {
+    "group": "telecom",
+    "date": "2021-01-08",
+    "origin": "Jysan Ventures",
+    "destination": "KazTransCom",
+    "label": "Новый акционер",
+    "kind": "выкуп по отчёту",
+    "source": "KTCAR20",
+    "planned": false
    }
   ],
   "npf_stakes": [
@@ -1111,7 +1660,7 @@
    "yield_pct": 10.29,
    "source": "KTOB01BUY"
   },
-  "note": "Связи подтверждают отдельные операции и роли. Ни залог, ни пенсионные активы, ни целевой кредит, ни перечисление в капитал контрагента не доказывают источник средств покупателей банка.",
+  "note": "Связи подтверждают отдельные операции и роли. Ни залог, ни пенсионные активы, ни целевой кредит, ни перечисление в капитал контрагента не доказывают источник средств покупателей банка. Телекоммуникационные и кадровые связи добавлены как самостоятельные типы; не доказывают причинность назначений или принадлежность Халыку. Заявленный капитал и paid-in не смешивать.",
   "npc": {
    "stakes": [
     {
