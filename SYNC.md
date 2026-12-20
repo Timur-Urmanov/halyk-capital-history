@@ -16,12 +16,14 @@ python code/history/build.py
 python code/history/report.py
 python scripts/build_halyk_page.py
 python -m pytest -q code/history/tests code/halyk/tests
+node code/halyk/tests/dashboard_smoke.cjs
+python scripts/check_docs.py
 python scripts/verify_snapshot.py
 git diff --stat
 ```
 
-The importer reads Git blobs from the chosen commit, not the upstream working tree; preserves paths; records the exact upstream commit, Git blob IDs and sizes; and refuses to overwrite locally modified imported files. Review the diff, commit and push normally. The importer itself never pushes, tags, releases or deploys Pages. After a reviewed commit reaches main, Pages can deploy the tested docs directory. If the historical module acquires new external dependencies, update the explicit allowlist after reviewing them.
+The importer reads Git blobs from the chosen commit, not the upstream working tree; preserves paths; records the exact upstream commit, Git blob IDs and sizes; and refuses to overwrite locally modified imported files. Review the diff, commit and push normally. The importer itself never pushes, tags, releases or deploys Pages. After a reviewed commit reaches public main, CI deploys the tested docs directory to [GitHub Pages](https://timur-urmanov.github.io/halyk-capital-history/). If the historical module acquires new external dependencies, update the explicit allowlist after reviewing them.
 
 The snapshot intentionally excludes the upstream Git history, v7/v8 research branches, ranking datasets other than the minimal referenced dependencies, procurement data, and unrelated workflows. Imported historical reports and data include comparative material because the historical generator uses a shared registry.
 
-The standalone dashboard is generated from the snapshot, but its template and generator are maintained independently here. Review the numerical tests and regenerate `docs/index.html` on every import.
+The standalone dashboard is generated from the snapshot, but its template and generator are maintained independently here. Review the numerical tests and regenerate `docs/index.html` on every import. Update the dated snapshot counts and exact upstream link in both README files, and add any new reports to [REPORTS.md](REPORTS.md). Check the Pages deployment and open both live dashboards after successful CI. The inherited licensing notices and research reports remain byte-identical to the selected upstream snapshot.

@@ -1,0 +1,54 @@
+# Каталог отчётов / Report index
+
+[Русская главная](README.ru.md) · [English home](README.md) · [Дашборд банка / Halyk dashboard](https://timur-urmanov.github.io/halyk-capital-history/) · [Исторический граф / Historical explorer](https://timur-urmanov.github.io/halyk-capital-history/history/)
+
+Все материалы ниже являются предварительным исследованием, открытым для независимой проверки. The reports are preliminary research and include unresolved questions and conditional hypotheses. Russian documents contain the primary detailed tables; English companion reports or summaries are linked where available.
+
+## Народный банк и «Алмэкс» / Halyk Bank and Almex
+
+- [История капитала и отношения с государством, 1991–2015](reports/history/HALYK_CAPITAL_HISTORY.md) · [EN](reports/history/HALYK_CAPITAL_HISTORY_EN.md).
+- [Приватизация и цепочка собственников, 1993–2006](reports/history/HALYK_PRIVATIZATION.md).
+- [Что есть и чего не хватает для графа собственности](reports/history/HALYK_GRAPH_GAPS.md).
+- [Приобретение контроля в 2004 году](reports/history/ALMEX_2004_RECONSTRUCTION.md) · [EN](reports/history/ALMEX_2004_RECONSTRUCTION_EN.md).
+- [Реконструкция денежных потоков «Алмэкса», 2004](reports/history/ALMEX_CASH_2004.md).
+- [«Алмэкс» в 2001–2007 годах: отчётность](reports/history/ALMEX_EARLY.md).
+- [Первоначальный капитал «Алмэкса», 1992–2002](reports/history/ALMEX_ORIGINS.md) · [EN](reports/history/ALMEX_ORIGINS_EN.md).
+- [Карта доказательств: капитал к 2002 году](reports/history/ALMEX_ORIGIN_MAP.md).
+
+## Источники, доказательства и ограничения / Sources and limitations
+
+- [Зарубежные архивы: каталог источников](reports/history/HISTORICAL_ARCHIVES.md).
+- [Зарубежные источники: семейства, правила и результаты](reports/history/FOREIGN_SOURCE_FAMILIES.md) · [EN](reports/history/FOREIGN_SOURCE_FAMILIES_EN.md).
+- [Документы, доступные только через поисковый индекс](reports/history/SEARCH_INDEX_SOURCES.md).
+- [Пробелы и недоступные документы](reports/history/ARCHIVE_GAPS.md).
+- [Что меняют зарубежные источники в версиях 7 и 8 исходного проекта](reports/history/COMPARISON_WITH_V8.md).
+- [Открытая очередь независимой проверки](AUDIT.md) (документация публикации).
+
+## Банки, финансирование и приватизация / Comparative banking, finance and privatization
+
+- [Приватизация 1991–2012 годов по зарубежным документам](reports/history/PRIVATIZATION_1991_2012.md).
+- [Банковская система Казахстана, 1991–2012](reports/history/BANKING_HISTORY_1991_2012.md).
+- [Приватизация банков](reports/history/BANK_PRIVATIZATION.md).
+- [Банки и промышленные активы](reports/history/BANKS_AND_INDUSTRIAL_ASSETS.md).
+- [ТуранАлем: аудит господдержки и продажи](reports/history/BTA_RECAPITALIZATION_AUDIT.md).
+- [Казкоммерцбанк, 1990–2012](reports/history/KAZKOMMERTSBANK_HISTORICAL.md).
+- [Государственная поддержка, 1991–2012](reports/history/STATE_SUPPORT_HISTORICAL.md).
+- [Иностранный капитал, 1991–2012](reports/history/FOREIGN_CAPITAL_FLOWS.md).
+- [Чем платили за активы](reports/history/CAPITAL_FINANCING.md).
+- [Откуда взялись первые капиталы](reports/history/CAPITAL_ORIGINS_HISTORICAL.md).
+- [Модели первоначального накопления](reports/history/ACCUMULATION_MODELS.md).
+- [Реинвестирование: от первого актива к группе](reports/history/CAPITAL_REINVESTMENT.md).
+- [Залоги и формы контроля](reports/history/COLLATERAL_AND_CONTROL.md).
+- [Информационное преимущество](reports/history/INFORMATION_ASYMMETRY.md).
+
+## Проверка сравнительных гипотез / Comparative hypothesis tests
+
+These studies concern the historical privatization environment; they do not establish that any mechanism financed Halyk's acquisition.
+
+- [Купонная приватизация, 1993–1996](reports/history/COUPON_PRIVATIZATION.md) · [EN](reports/history/COUPON_PRIVATIZATION_EN.md).
+- [H-AVISO: фиктивные авизо и первоначальная ликвидность](reports/history/AVISO.md) · [EN](reports/history/AVISO_EN.md).
+- [H-DEVAL и H-MGMT: стоимость предприятий и ротация управленцев](reports/history/DEVAL_MGMT.md) · [EN](reports/history/DEVAL_MGMT_EN.md).
+- [H-SUGAR: первоначальное накопление в сахарной отрасли](reports/history/SUGAR.md) · [EN](reports/history/SUGAR_EN.md).
+- [H-RESTRUCT: отделение активов от долгов](reports/history/RESTRUCT.md) · [EN](reports/history/RESTRUCT_EN.md).
+
+[Унаследованный указатель исходного модуля / Upstream module index](reports/history/README.md). Его состав и тексты отчётов сохранены без локального редактирования; [манифест](UPSTREAM_SNAPSHOT.json) фиксирует исходный коммит и хеши. Follow [SYNC.md](SYNC.md) for corrections and subsequent imports.

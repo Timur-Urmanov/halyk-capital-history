@@ -1,6 +1,10 @@
-# Pre-publication audit / Перед публикацией
+# Open verification queue / Открытая очередь проверки
 
-This is a review queue, not a finding of misconduct or a replacement for the source reports. Imported files are kept verbatim so that corrections can be made upstream and independently reproduced.
+The initial research snapshot was published on 20 December 2026. [Public dashboard](https://timur-urmanov.github.io/halyk-capital-history/) · [Historical explorer](https://timur-urmanov.github.io/halyk-capital-history/history/).
+
+This is an ongoing review queue, not a finding of misconduct or a replacement for the source reports. Successful CI verifies reproducibility, not interpretation or legal conclusions. Imported files are kept verbatim so that corrections can be made upstream and independently reproduced.
+
+Опубликованный снимок остаётся предварительным. Приведённые ниже вопросы требуют документальной и независимой проверки; воспроизводимость расчётов не заменяет её.
 
 ## Open verification tasks
 
@@ -10,7 +14,7 @@ This is a review queue, not a finding of misconduct or a replacement for the sou
 - Check the regulatory requirements in force at each transaction date; holding-company status alone does not resolve subsequent approvals.
 - Review hypothesis tables for logically correct confirmation and falsification conditions, and distinguish a consortium's payment from each participant's contribution.
 - Identify missing source documents, including early shareholder registers, standalone financial statements and the origin and terms of any relevant financing. Absence from accessible excerpts does not prove absence from the underlying records.
-- Review the broader comparative snapshot for third-party rights, personal data, source access limitations, and relevance before changing visibility.
+- Review the broader comparative snapshot for third-party rights, personal data, source access limitations, and relevance in every subsequent public update.
 - Seek external expert review, particularly on the accounting reconstruction, before describing results as established.
 
-No release tag, GitHub Pages deployment or public visibility change is implied by importing a snapshot. Complete the CI and document outstanding limitations before release.
+The repository and Pages are public. No formal release tag or independent review is implied by publication. On every new snapshot, complete CI, verify provenance, update public documentation, and preserve unresolved limitations. Report corrections via [CONTRIBUTING.md](CONTRIBUTING.md).

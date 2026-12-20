@@ -1,41 +1,60 @@
 # Halyk Capital History
 
-**Privatization, Capital Accumulation and Corporate Control in Kazakhstan: The Case of Halyk Bank, 1991–2013**
+**Privatization, ownership, accumulation of capital and state support: the case of Halyk Bank, Kazakhstan.**
 
-Independent research by Timur Urmanov. [Русская версия](README.ru.md).
+Independent research by Timur Urmanov · [Русская версия](README.ru.md)
 
-**Status: preliminary research snapshot. No independent peer review or formal release yet.**
+[![Historical snapshot CI](https://github.com/Timur-Urmanov/halyk-capital-history/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Timur-Urmanov/halyk-capital-history/actions/workflows/ci.yml)
 
-This study reconstructs the privatization of Kazakhstan's former state savings bank, the evolution of ownership and voting control, potential sources of acquisition financing, the 2004 capital transactions, and state support and subsequent share repurchases in 2009–2013. It asks how formerly public assets became concentrated in private hands and what can be established using surviving documentary evidence.
+**[Open the interactive Halyk Bank dashboard](https://timur-urmanov.github.io/halyk-capital-history/)** · [Historical ownership and financing explorer](https://timur-urmanov.github.io/halyk-capital-history/history/)
 
-## Interactive dashboard
+Public preliminary research, open to independent review. The core study covers 1991–2013; follow-up transactions in 2014–2015 are included where needed to complete the ownership and state-support chronology. No formal release or independent peer review has been completed.
 
-[Halyk Capital History dashboard](docs/index.html) — ownership snapshots, interactive relationship graph, comparative hypothesis register, 2004 transaction volumes/prices and conditional funding reconstruction, retained earnings, public support, and searchable evidence. Download the HTML and open locally, or download the `halyk-dashboard` artifact from a successful [CI run](https://github.com/Timur-Urmanov/halyk-capital-history/actions). Runs offline without external scripts. For the deployed edition (once Pages is enabled), open the [public dashboard](https://timur-urmanov.github.io/halyk-capital-history/).
+## Research question
 
-## Read the study
+How did ownership of Kazakhstan's former state savings bank change, how was control acquired and financed, and what can surviving documents establish about capital accumulation, state support and subsequent repurchases? The study separates documentary claims, calculations, counterfactual scenarios and open hypotheses. It does not establish misconduct.
+
+## Published snapshot
+
+Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/0f2bcc0cbcbb76f35fd8535120e55b563a1993fa). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
+
+The Halyk dashboard presents ownership snapshots and a directed graph of transactions, the 2004 exchange and issuance reconstruction, origins of capital, public support and its repayment, and a searchable evidence register. The historical explorer covers the wider comparative context: banks, industrial assets, privatization, financing, control and hypotheses.
+
+Snapshot coverage (20 December 2026; counts refer to the research register, not unique independently verified facts):
+
+| Coverage | Halyk / Almex dashboard | Shared historical module |
+| --- | ---: | ---: |
+| Claims | 209 | 645 |
+| Source records | 156 | 461 |
+| Conflicts between source records | 32 | 87 |
+| Historical assets / objects | — | 65 |
+
+These columns overlap; do not add them together. The Halyk ownership graph contains 14 dated snapshots and 25 transaction or related-operation records. These are not all completed transfers of ownership.
+
+## Read the research
 
 | Topic | Report |
 | --- | --- |
-| Main narrative / evidence | [Halyk capital history (EN)](reports/history/HALYK_CAPITAL_HISTORY_EN.md) · [RU](reports/history/HALYK_CAPITAL_HISTORY.md) |
-| Privatization, shareholders and dated ownership snapshots | [Privatization and ownership (RU)](reports/history/HALYK_PRIVATIZATION.md) · [Graph gaps (RU)](reports/history/HALYK_GRAPH_GAPS.md) |
+| Core study | [English](reports/history/HALYK_CAPITAL_HISTORY_EN.md) · [Russian, full tables](reports/history/HALYK_CAPITAL_HISTORY.md) |
+| Privatization, shareholders and dated ownership | [Privatization and ownership (RU)](reports/history/HALYK_PRIVATIZATION.md) · [Graph gaps (RU)](reports/history/HALYK_GRAPH_GAPS.md) |
 | Acquisition of control in 2004 | [Reconstruction (EN)](reports/history/ALMEX_2004_RECONSTRUCTION_EN.md) · [RU](reports/history/ALMEX_2004_RECONSTRUCTION.md) |
 | Cash flows and accounting reconciliation | [2004 cash flows (RU)](reports/history/ALMEX_CASH_2004.md) |
-| Origins of Almex's capital | [Origins (EN)](reports/history/ALMEX_ORIGINS_EN.md) · [RU](reports/history/ALMEX_ORIGINS.md) · [Evidence map (RU)](reports/history/ALMEX_ORIGIN_MAP.md) |
-| Documentary access and foreign archival sources | [Source catalogue (RU)](reports/history/HISTORICAL_ARCHIVES.md) · [Foreign source families (EN)](reports/history/FOREIGN_SOURCE_FAMILIES_EN.md) · [Search index policy (RU)](reports/history/SEARCH_INDEX_SOURCES.md) |
+| Initial capital | [Origins (EN)](reports/history/ALMEX_ORIGINS_EN.md) · [RU](reports/history/ALMEX_ORIGINS.md) · [Evidence map (RU)](reports/history/ALMEX_ORIGIN_MAP.md) |
+| Sources and gaps | [Source catalogue (RU)](reports/history/HISTORICAL_ARCHIVES.md) · [Foreign source families (EN)](reports/history/FOREIGN_SOURCE_FAMILIES_EN.md) · [Search-index policy (RU)](reports/history/SEARCH_INDEX_SOURCES.md) · [Archive gaps (RU)](reports/history/ARCHIVE_GAPS.md) |
 
-The historical module also contains comparative banking, industrial privatization and coupon privatization material. Those files are included as reproducibility dependencies and comparative context, not as separate conclusions about Halyk Bank.
+**[Full report index](REPORTS.md)** includes the comparative studies (coupon privatization, avizo, enterprise valuation, management rotation, sugar and restructuring). They are not additional findings about Halyk Bank.
 
 ## Evidence and limitations
 
-- Direct ownership, beneficial control, nominee holdings, collateral and related-party relationships are distinct concepts; they must not be added together.
-- Records and numerical reconciliations are separated from hypotheses. Matching aggregate transaction volumes do not alone establish counterparties or ultimate funding sources.
-- Some potentially material primary documents can currently be read only in fragments from the search index. Their original PDFs have not been visually verified. A missing record is not proof of a missing transaction or wrongdoing.
-- The provenance of early capital, the parties to several transactions, financing sources and accounting treatments remain open questions.
-- The reports are the upstream authors' preliminary reconstruction, not findings of a court or an independent accounting audit. See [audit queue](AUDIT.md) before citing conclusions.
+- Direct ownership, beneficial control, nominee holdings, collateral and related-party relationships are distinct and must not be added together.
+- Matching transaction volumes do not identify the counterparties or ultimate origin of financing. The September 2004 funding scenario is conditional, not an established cash flow.
+- Some documents are available only as search-index fragments. Their original PDFs have not been visually verified. A missing record is not evidence of nonexistence or wrongdoing.
+- Early capital origins, the parties to several transactions, sources of financing, accounting classifications and approvals remain open questions.
+- Reproducible calculations, passing tests and a public dashboard do not constitute an independent accounting or legal audit. See [open verification tasks](AUDIT.md).
 
-## Reproduce
+## Reproduce locally
 
-Python 3.13 and pytest (see the upstream-pinned version in `requirements.txt`):
+Python 3.13 and Node.js (for the dashboard smoke test); the Python test dependency used by CI is pytest 9.1.1.
 
 ```sh
 python -m pip install pytest==9.1.1
@@ -44,22 +63,22 @@ python code/history/build.py
 python code/history/report.py
 python scripts/build_halyk_page.py
 python -m pytest -q code/history/tests code/halyk/tests
+node code/halyk/tests/dashboard_smoke.cjs
+python scripts/check_docs.py
 python scripts/verify_snapshot.py
+git diff --exit-code
 ```
 
-Open `docs/history/index.html` locally for the inherited interactive historical graph. It includes comparative assets and is not a Halyk-only visualization. The Pages deployment includes both dashboards.
+Open [docs/index.html](docs/index.html) and [docs/history/index.html](docs/history/index.html) locally, or download the `halyk-dashboard` artifact from [GitHub Actions](https://github.com/Timur-Urmanov/halyk-capital-history/actions). GitHub Pages deploys both static dashboards only after successful CI on public `main`.
 
-## Repository structure and updates
+## Repository and citation
 
-- `reports/history/`: reports in Russian and English.
-- `data/history/`: machine-readable claims, ownership, financing, source provenance and unresolved questions.
-- `code/halyk/`: dashboard template and tests; `scripts/build_halyk_page.py` derives the page from the pinned research data.
-- `code/history/`: upstream calculation and report generation code and tests.
-- `data/elite/`: the minimal upstream reference inputs required for the historical generator, tests and licensing.
-- `UPSTREAM_SNAPSHOT.json`: exact originating commit and Git blob identities.
+- [reports/history/](reports/history/): imported research reports (Russian and English).
+- [data/history/](data/history/): structured claims, ownership, financing, sources and unresolved questions.
+- [code/history/](code/history/): upstream generators and tests; [code/halyk/](code/halyk/): standalone dashboard and its tests.
+- [UPSTREAM_SNAPSHOT.json](UPSTREAM_SNAPSHOT.json): source commit, file hashes and sizes.
+- [SYNC.md](SYNC.md): one-way import workflow. Imported files are corrected upstream, not independently rewritten here.
 
-The research continues in [kazakhstan-elite-network, research/privatization-archives](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/research/privatization-archives). This repository receives one-way, reviewable snapshots. See [SYNC.md](SYNC.md). The imported files should be corrected upstream and then re-exported, not independently rewritten here.
+Cite Timur Urmanov, *Halyk Capital History*, the relevant report, the exact upstream commit from the manifest and the publication repository commit consulted. See [CITATION.cff](CITATION.cff).
 
-## Licensing and citation
-
-Code: MIT. Original datasets, reports and visualizations: CC BY 4.0; third-party material is excluded. Inherited [license notice](LICENSE-DATA.md) and [third-party notice](THIRD_PARTY.md) describe the upstream project's scope; not every listed upstream material is included here. Cite the exact source commit in `UPSTREAM_SNAPSHOT.json` and the relevant report. See [CONTRIBUTING.md](CONTRIBUTING.md) for corrections.
+Code: MIT ([LICENSE](LICENSE)). Original dataset, reports and visualizations: CC BY 4.0 ([LICENSE-DATA.md](LICENSE-DATA.md)). Third-party rights are excluded. The inherited [THIRD_PARTY.md](THIRD_PARTY.md) and license notice describe the entire upstream project, including materials outside this snapshot; the manifest defines the actual imported scope. [Corrections and independent review](CONTRIBUTING.md).

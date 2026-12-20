@@ -21,6 +21,8 @@ jobs:
       - run: python code/history/build.py && python code/history/report.py
       - run: python scripts/build_halyk_page.py
       - run: node code/halyk/tests/dashboard_smoke.cjs
+      - name: Check publication documentation
+        run: python scripts/check_docs.py
       - run: python scripts/verify_snapshot.py
       - run: git diff --exit-code
       - uses: actions/upload-artifact@v4

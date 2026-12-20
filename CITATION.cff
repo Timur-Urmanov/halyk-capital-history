@@ -1,10 +1,12 @@
 cff-version: 1.2.0
-message: "Please cite the exact upstream snapshot commit and relevant report."
-title: "Privatization, Capital Accumulation and Corporate Control in Kazakhstan: The Case of Halyk Bank, 1991–2013"
+message: "Please cite the relevant report, exact upstream snapshot commit (UPSTREAM_SNAPSHOT.json), and publication repository commit consulted."
+title: "Halyk Capital History: Privatization, Ownership, Capital Accumulation and State Support in Kazakhstan"
 authors:
   - family-names: "Urmanov"
     given-names: "Timur"
 repository-code: "https://github.com/Timur-Urmanov/halyk-capital-history"
+url: "https://timur-urmanov.github.io/halyk-capital-history/"
+abstract: "Preliminary independent research and reproducible dashboards on Halyk Bank, primarily 1991–2013 with follow-up transactions to 2015; distinguishes documentary evidence, calculations and open hypotheses."
 type: software
 keywords:
   - Kazakhstan
