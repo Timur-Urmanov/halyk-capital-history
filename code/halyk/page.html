@@ -59,7 +59,7 @@
 <div class="scroll"><table class="table"><thead><tr><th>Дата</th><th>Участники / связь</th><th>Тип</th><th>Источник</th></tr></thead><tbody id="preprivEdges"></tbody></table></div>
 <h3 style="margin-top:26px">Непрямые связи: инфраструктура, венчурные фонды и карьерные сети</h3>
 <div class="grid12" style="margin-top:14px"><div><h4>От долевого НПФ к контролю Халыка</h4><div id="counterNpf"></div><p class="chart-caption">Проценты от размещённых акций НПФ. Активы клиентов и капитал фонда разделены.</p></div><div><h4>Казпочта и реструктуризация</h4><div id="counterPost"></div><p class="chart-caption">Прогноз банка отделён от раскрытых остатков кредита, взноса государства и финансирования ИБР.</p></div></div>
-<div id="npfCapitalDetails" class="callout" style="margin-top:16px"></div><div id="counterOil" class="callout" style="margin-top:16px"></div>
+<div id="npfCapitalDetails" class="callout" style="margin-top:16px"></div><div id="npfPortfolio" class="callout" style="margin-top:16px"></div><div id="counterOil" class="callout" style="margin-top:16px"></div>
 <h4 style="margin-top:20px">Связи по документам контрагентов</h4>
 <div class="grid12"><div><h4>Капитал НПЦ и доли акционеров</h4><div id="counterNpc"></div></div><div><h4>Доходы собственных карточных услуг Халыка</h4><div id="counterCards"></div></div></div><div class="controls"><label for="counterFilter">Направление</label><select id="counterFilter"><option value="all">Все связи</option><option value="npf">НПФ и владение</option><option value="oil">Нефтяная инфраструктура</option><option value="post">Казпочта</option><option value="npc">НПЦ (отдельное АО)</option><option value="card">Собственный процессинг Халыка</option><option value="venture">Венчурные фонды</option><option value="telecom">Телекоммуникации и владение</option><option value="career">Карьерные связи</option></select></div>
 <div class="relation-scroll"><div id="counterGraph"></div></div><div id="counterDetail" class="callout" aria-live="polite"></div>
@@ -191,6 +191,26 @@ function counterparties(){
   const q=z.purchase_2003;
   add("npfCapitalDetails",E("strong",null,"2003: приобретение контроля и обратная связь"),E("p",null,fmt(q.new_shares)+" новых акций + "+fmt(q.kegoc_shares)+" акций KEGOC = "+fmt(q.total_acquired)+" акций; совокупная денежная оплата "+fmt(q.total_cash_kzt_thousand/1000,3)+" млн ₸. Расчётный остаток "+fmt(q.conditional_residual_kzt_thousand/1000,3)+" млн ₸ не является подтверждённой ценой продажи KEGOC."),sources(q.source_ids),E("p",null,"В 2012 НПФ держал "+pct(z.own_parent_shares.pct)+" акций Халык за счёт пенсионных активов клиентов, а банк — 95,5981% акций НПФ. Не собственные активы фонда и не доказательство финансирования приватизации."),sourceButton(z.own_parent_shares.source),E("strong",null,"Комиссии пенсионного бизнеса в консолидации группы, млн ₸"),...z.group_commissions.map(x=>bar(String(x.year),x.amount_kzt_m,Math.max(...z.group_commissions.map(y=>y.amount_kzt_m)),fmt(x.amount_kzt_m)+" млн ₸","teal")),sources(["HAL14NPF","HAL15NPF"]),E("p","small","Активы клиентов переданы в ЕНПФ 26.03.2014. Комиссии не равны чистой прибыли и дивидендам. КТО получил дивидендный доход 194 + 80 млн ₸ в 2013–2014; остаточная доля отчуждена 20.08.2014, покупатель и цена неизвестны."),sourceButton("KTO14NPFE"));
  } else add("counterNpf",...c.npf_stakes.map(x=>bar(shortDate(x.date),x.pct,Math.max(...c.npf_stakes.map(y=>y.pct)),pct(x.pct),"teal")),sources(c.npf_stakes.map(x=>x.source)));
+ const portfolio=c.npf_portfolio;
+ if(portfolio){
+  const q=portfolio.primary_2002,j=portfolio.jump_2009,m=portfolio.market;
+  const table=E("table","table"), head=table.createTHead().insertRow();
+  for(const t of ["Дата / держатель","Всего акций","Простые","Привилегированные","Доля всех","Доля привил.","База","Источник"])head.append(E("th",null,t));
+  const body=table.createTBody(),num=v=>v==null?"—":fmt(v),ratio=v=>v==null?"—":pct(v);
+  for(const r of portfolio.snapshots){
+   let tr=body.insertRow(),cell=td(tr,shortDate(r.date));cell.append(E("div","small",r.holder));
+   td(tr,num(r.total));td(tr,num(r.common));td(tr,num(r.preferred));td(tr,ratio(r.total_pct));td(tr,ratio(r.preferred_pct));td(tr,r.basis);td(tr).append(sourceButton(r.source));
+  }
+  const wrap=E("div","scroll");wrap.append(table);
+  add("npfPortfolio",E("h4",null,"Акции Халык под управлением НПФ: 2002–2014"),E("p",null,portfolio.note),
+   E("p",null,"2002: "+fmt(q.shares)+" привилегированных акций, "+fmt(q.nominal_total_kzt/1e9,2)+" млрд ₸ номинала. Цена и источник оплаты неизвестны."),sources(q.source_ids),
+   E("p",null,"Январь–май 2009: +"+fmt(j.delta)+" акций. Контрагенты и механизм прироста не установлены."),sourceButton(j.source),
+   E("strong",null,"Доля привилегированных акций в обращении, 2010–2013 (одинаковое число акций НПФ)"),
+   ...portfolio.snapshots.filter(r=>r.date>="2010-12-31"&&r.date<="2013-12-31").map(r=>bar(r.date.slice(0,4),r.preferred_pct,100,pct(r.preferred_pct)+" · "+fmt(r.preferred)+" акций","teal")),
+   E("p","small","Дробление простых 1:10 14.12.2012. При неизменном числе привилегированных акций их доля выросла в результате сокращения количества находящихся в обращении."),sources(["HALAR12","HALAR13NPF"]),wrap,
+   E("p",null,"01.08.2012: "+fmt(m.assets_kzt_bn)+" млрд ₸ пенсионных активов ("+pct(m.market_pct)+" рынка), "+fmt(m.clients_m,1)+" млн вкладчиков; собственный капитал "+fmt(m.equity_kzt_bn,1)+" млрд ₸."),sourceButton(m.source),
+   E("p","small","МВФ, 2004: рекомендация ограничивать self-investment; не исторический норматив РК. Доли класса акций не сравнивать с лимитом доли портфеля."),sourceButton("IMF04NPF"));
+ }
  add("counterPost",E("strong",null,fmt(p.office_reduction_plan)+" офисов / "+fmt(p.savings_plan_kzt_thousand/1000)+" млн ₸ в год — прогноз"),sourceButton(p.plan_source),E("p",null,"Кредит Халык: остаток "+fmt(p.credit_balance_kzt_thousand/1000,3)+" млн ₸ под "+pct(p.credit_rate_pct)+"; погашен "+shortDate(p.repayment_date)+". Взнос государства в Казпочту — "+fmt(p.equity_injection_kzt_thousand/1000,3)+" млн ₸."),sourceButton(p.credit_source),E("p",null,"Финансирование ИБР: $"+p.idb_usd_m+" млн для самой Казпочты, проект $"+p.idb_project_total_usd_m+" млн."),sourceButton(p.idb_source));
  const npc=c.npc;
  add("counterNpc",...npc.stakes.map(x=>{const b=E("div","detail-card");b.append(E("strong",null,shortDate(x.date)+" · "+fmt(x.capital_kzt_thousand/1000,2)+" млн ₸ капитал"),bar("Халык",x.halyk_pct,100,pct(x.halyk_pct),"teal"),bar("НБК",x.nbk_pct,100,pct(x.nbk_pct),"gray"),E("p","small",fmt(x.shares)+" акций Халык / "+fmt(x.investment_kzt_thousand/1000,2)+" млн ₸"),sources(x.sources));return b}),E("p","small",npc.note),...npc.later.map(x=>{let b=E("div","detail-card");b.append(E("strong",null,x.date),E("p",null,x.text),sources(x.sources));return b}),E("p","small","Убыток НПЦ по годовым отчётам НБК (млн ₸):"),...npc.losses.map(x=>bar(String(x.year),x.loss_m,Math.max(...npc.losses.map(y=>y.loss_m)),fmt(x.loss_m,1)+" млн ₸","gray")),sources(npc.losses.map(x=>x.source)));

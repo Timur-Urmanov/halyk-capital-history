@@ -483,7 +483,7 @@ def test_step51_counterparties():
 def test_step52_payment_infrastructure():
     c=L("dormant_hypotheses")["counterparties"]; a,b=c["npc"]["stakes"]
     import archive_round56 as a56
-    assert len([x for x in c["links"] if x["group"] in {"npc","npf","post","oil"} and x["source"] not in a56.sources])==58 and len([x for x in c["links"] if x["group"]=="npc"])==26
+    assert len([x for x in c["links"][:124] if x["group"] in {"npc","npf","post","oil"} and x["source"] not in a56.sources])==58 and len([x for x in c["links"] if x["group"]=="npc"])==26
     assert b["capital_kzt_thousand"]-a["capital_kzt_thousand"]==500000
     assert a["shares"]==b["shares"]==27650 and a["investment_kzt_thousand"]==b["investment_kzt_thousand"]==138250
     assert round(100*a["investment_kzt_thousand"]/a["capital_kzt_thousand"],2)==a["halyk_pct"]
@@ -505,7 +505,7 @@ def test_step54_telecom_venture_and_career_networks():
     d=L("dormant_hypotheses"); c=d["counterparties"]; h={x["id"]:x for x in d["hypotheses"]}
     assert {"H-DIANETLINE", "H-TELECOM","H-VENTURE-JV","H-ALMATY-VC","H-ABG-TELECOM","H-CAREER-NET","H-KTC-PRIV","H-KTC-VISOR"} <= set(h)
     import archive_round55 as a55, archive_round56 as a56
-    old_links=[x for x in c["links"] if x["source"] not in a55.sources and x["source"] not in a56.sources]
+    old_links=[x for x in c["links"][:124] if x["source"] not in a55.sources and x["source"] not in a56.sources]
     assert len(old_links)==101
     for g,n in {"career":11,"telecom":23,"venture":9}.items():
         assert len([x for x in old_links if x["group"]==g])==n
@@ -525,7 +525,7 @@ def test_step55_ktc_sale_and_halyk_credit():
     assert k["exact_transaction_price"] is None and k["exact_transaction_share_count"] is None
     assert p["drawn_kzt_thousand"]==1200000 and p["ending_balance_kzt_thousand"]==0
     assert p["repayment_date"]<p["due_date"] and p["acquisition_financing"] is None
-    assert len(c["links"])==124
+    assert len(c["links"])==131
     assert {"H-KTC-CONTRACT","H-KTC-HALYK-CREDIT"}<={h["id"] for h in d["hypotheses"]}
     assert not any(x["source"]=="KZTCDEC05" and x["is_ownership"] for x in L("historical_claims"))
 
@@ -545,3 +545,17 @@ def test_step56_npf_capital_and_asset_separation():
     assert sum(r["amount"] for r in z["kto_dividends_kzt_m"])==274
     assert z["group_commissions"][-1]["amount_kzt_m"]==0
     assert {"H-NPF-SELF-HOLD","H-NPF-COMMISSION"}<={h["id"] for h in d["hypotheses"]}
+
+def test_step57_npf_portfolio():
+    d=L("dormant_hypotheses"); p=d["counterparties"]["npf_portfolio"]
+    r={x["date"]:x for x in p["snapshots"]}
+    assert all(x["common"]+x["preferred"]==x["total"] for x in r.values() if x["common"] is not None)
+    assert p["primary_2002"]["payment_kzt"] is None and p["primary_2002"]["source_of_funds"] is None
+    assert round(100*r["2003-01-01"]["preferred"]/r["2003-01-01"]["preferred_outstanding"],2)==72.97
+    assert p["jump_2009"]["end"]-p["jump_2009"]["start"]==100334636 and p["jump_2009"]["price"] is None
+    assert r["2010-12-31"]["common"]*10==r["2012-12-31"]["common"]==r["2013-12-31"]["common"]
+    assert len({r[date]["preferred"] for date in ("2010-12-31","2011-12-31","2012-12-31","2013-12-31")})==1
+    assert r["2012-12-31"]["preferred_outstanding"]<r["2011-12-31"]["preferred_outstanding"]
+    assert r["2014-12-31"]["holder"]=="ЕНПФ"
+    assert "H-NPF-2009-JUMP" in {h["id"] for h in d["hypotheses"]}
+    assert all(x["source"] in SRC for x in r.values())

@@ -6627,6 +6627,76 @@
    "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2006/01/local-capital-markets-for-environmental-infrastructure_g1gh6089/9789264035966-en.pdf#page=127",
    "locator": "Box 8, право двух пенсионных фондов самостоятельно управлять активами",
    "depends_on": []
+  },
+  {
+   "id": "HALAR06NPF",
+   "title": "Отчёт Народного банка за 2006 год для KASE",
+   "publisher": "Народный банк / KASE",
+   "published": "2007",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkp_2006.pdf#page=7",
+   "locator": "таблица изменений акционеров, 01.01.2006 и 01.01.2007",
+   "depends_on": []
+  },
+  {
+   "id": "HALMEM09NPF",
+   "title": "Инвестиционный меморандум Халык, выпуски облигаций 4–6",
+   "publisher": "Народный банк / KASE",
+   "published": "2009",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf7b15_16_17_2009.pdf#page=22",
+   "locator": "акционеры 01.01.2008, 01.01.2009, 01.06.2009",
+   "depends_on": []
+  },
+  {
+   "id": "HALAR13NPF",
+   "title": "Годовой отчёт Халык 2013",
+   "publisher": "Народный банк / KASE",
+   "published": "2014",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkp_2013_rus.pdf#page=6",
+   "locator": "с. 6 и примечание 1: акционеры 2011–2013, собственность клиентов",
+   "depends_on": [
+    "HALAR12"
+   ]
+  },
+  {
+   "id": "HALAR14UAPF",
+   "title": "Annual report Halyk Bank 2014",
+   "publisher": "Народный банк",
+   "published": "2015",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://halykbank.kz/storage/app/media/Investers%20ang/anual%20reports/2014.pdf#page=6",
+   "locator": "акционеры на 31.12.2014, ЕНПФ",
+   "depends_on": [
+    "HAL14NPF"
+   ]
+  },
+  {
+   "id": "IMF04NPF",
+   "title": "Kazakhstan FSAP: Investment Opportunities for Pension Funds, 04/337",
+   "publisher": "МВФ",
+   "published": "2004",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.imf.org/-/media/websites/imf/imported-full-text-pdf/external/pubs/ft/scr/2004/_cr04337.pdf#page=20",
+   "locator": "Appendix II: рекомендация лимитировать self-investment; не норматив РК",
+   "depends_on": []
+  },
+  {
+   "id": "KASE02PEN",
+   "title": "По данным Нацбанка сумма чистых пенсионных активов на начало октября 2002",
+   "publisher": "KASE / ИРБИС",
+   "published": "2002-10",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kase.kz/ru/information/news/show/105061/",
+   "locator": "поисковая выдержка: влияние размещения Халык на общий портфель НПФ; не названы конкретные покупатели",
+   "depends_on": []
   }
  ],
  "upstream": {
@@ -6995,6 +7065,16 @@
    "source": "HAL15NPF",
    "depends_on": "HAL14NPF",
    "basis": "повтор сравнительных показателей 2013–2014"
+  },
+  {
+   "source": "HALAR13NPF",
+   "depends_on": "HALAR12",
+   "basis": "повтор сравнительных данных 2011–2012"
+  },
+  {
+   "source": "HALAR14UAPF",
+   "depends_on": "HAL14NPF",
+   "basis": "тот же годовой отчёт банка на другом хосте"
   }
  ]
 }

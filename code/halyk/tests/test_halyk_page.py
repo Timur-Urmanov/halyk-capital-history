@@ -78,10 +78,14 @@ class TestDashboard(unittest.TestCase):
         self.assertEqual(d["profit_2002"]["pretax_excluding_writeback"], -1524890)
         self.assertEqual(d["total_repaid_kzt_thousand"], 629874)
         self.assertEqual(d["compensation"]["issue_kzt_thousand"], 12500000)
-        self.assertEqual({h["id"] for h in d["hypotheses"]}, {"H-DORMANT", "H-COMP", "H-PREDEBT", "H-PENSION-AGENT", "H-GSEC-TAX", "H-FX-HEDGE", "H-TRADE-FUND", "H-NPF-FOUNDERS", "H-OIL-PROJECT", "H-OIL-NOTES", "H-POST-RESTRUCT", "H-OIL-BONDS", "H-NPC", "H-CARD-INFRA", "H-POST-REFINANCE", "H-NPC-STAKE", "H-NPC-COMPETITION", "H-DIANETLINE", "H-TELECOM", "H-VENTURE-JV", "H-ALMATY-VC", "H-ABG-TELECOM", "H-CAREER-NET", "H-KTC-PRIV", "H-KTC-VISOR", "H-KTC-CONTRACT", "H-KTC-HALYK-CREDIT", "H-NPF-SELF-HOLD", "H-NPF-COMMISSION"})
+        self.assertEqual({h["id"] for h in d["hypotheses"]}, {"H-DORMANT", "H-COMP", "H-PREDEBT", "H-PENSION-AGENT", "H-GSEC-TAX", "H-FX-HEDGE", "H-TRADE-FUND", "H-NPF-FOUNDERS", "H-OIL-PROJECT", "H-OIL-NOTES", "H-POST-RESTRUCT", "H-OIL-BONDS", "H-NPC", "H-CARD-INFRA", "H-POST-REFINANCE", "H-NPC-STAKE", "H-NPC-COMPETITION", "H-DIANETLINE", "H-TELECOM", "H-VENTURE-JV", "H-ALMATY-VC", "H-ABG-TELECOM", "H-CAREER-NET", "H-KTC-PRIV", "H-KTC-VISOR", "H-KTC-CONTRACT", "H-KTC-HALYK-CREDIT", "H-NPF-SELF-HOLD", "H-NPF-COMMISSION", "H-NPF-2009-JUMP"})
         self.assertEqual(len(d["prepriv"]["links"]), 13)
-        self.assertEqual(len(d["counterparties"]["links"]), 124)
+        self.assertEqual(len(d["counterparties"]["links"]), 131)
         self.assertTrue(all(x["source"] in {s["id"] for s in self.data["sources"]} for x in d["counterparties"]["links"]))
+        portfolio=d["counterparties"]["npf_portfolio"]
+        self.assertEqual(portfolio["jump_2009"]["delta"],100334636)
+        self.assertIsNone(portfolio["primary_2002"]["source_of_funds"])
+        self.assertEqual(portfolio["snapshots"][-1]["holder"],"ЕНПФ")
         npc=d["counterparties"]["npc"]
         self.assertEqual([x["shares"] for x in npc["stakes"]],[27650,27650])
         self.assertEqual([x["capital_kzt_thousand"] for x in npc["stakes"]],[728250,1228250])
