@@ -764,7 +764,7 @@ def test_step70_revision_matrix_queue_and_leads():
     st={h["id"]:h["status"] for h in reg}
     # отсутствие документов не закрывает гипотезу; заглушек статуса не осталось
     assert st["H-1990"].startswith("открыта") and not any(s=="см. купонный слой" or "не проверяема" in s for s in st.values())
-    new={x["id"] for x in M if x["new_in_run"]}; assert {"H-ISSUE5-BLOCK-2002","H-NPF-2009-PREEMPT","H-TEMIR-ASTANA-SHELL","H-ALTYN-ALMA-SURVIVAL"}<=new<=set(st)
+    new={x["id"] for x in M if x["new_in_run"]}; assert {"H-ISSUE5-BLOCK-2002","H-NPF-2009-PREEMPT","H-TEMIR-ASTANA-BLOCK","H-ALTYN-ALMA-SURVIVAL"}<=new<=set(st)
     for x in M:
         if x["new_in_run"]:
             e=x["extended"]; assert all(e.get(k) for k in ("observation","period","actors","confirm","refute","limits")) and 1<=e["priority"]<=5, x["id"]
@@ -817,10 +817,13 @@ def test_step72_third_pass():
     assert "не документирована" in st["H-PONDS-LATE-ENTRY"] and "исключён" not in st["H-ISSUE5-BLOCK-2002"]
     # номинальное держание не равно собственности; сценарий помечен как сценарий
     assert "номинальное держание" in st["H-HALYK-CASPIAN-REGISTER"] and "не установлен" in st["H-HALYK-CASPIAN-REGISTER"]
-    assert "противоречие" in st["H-ATF-NOMINEE"] and st["H-TARA-ALMEX-2001"].startswith("опровергнута в строгой форме")
-    assert "сценарий" in st["H-2009-FLIP"]
+    assert "противоречие" in st["H-ATF-NOMINEE"] and "не опровергнута" in st["H-TARA-ALMEX-2001"] and "не подтверждается" in st["H-CONSORTIUM-NET"]
+    # аудит шага 72: совпадение чисел — не тождество пакетов; слух не переносится даже в слой указателей
+    assert "не прослежено" in st["H-HALYK-CASPIAN-REGISTER"] and "независимой рыночной цены нет" in st["H-ISSUE5-STATE-WAIVER"]
+    assert "rumored" not in json.dumps(L("unverified_leads"),ensure_ascii=False) and "H-TEMIR-ASTANA-SHELL" not in st
+    assert "сценарий" in st["H-2009-RESALE"]
     h={x["id"]:x for x in L("hypothesis_register")}
-    assert "не утверждение о нарушении" in json.dumps(h["H-2009-FLIP"],ensure_ascii=False)
+    assert "не утверждение о нарушении" in json.dumps(h["H-2009-RESALE"],ensure_ascii=False)
     assert "H-ATF-ISSUE7-697" not in st and {"H-AKB-1999","H-RP-LATE-2001","H-ANSDELL-30","H-KZIS-NPF-TRANSFER"}<=set(st)
     C=json.dumps(L("historical_claims"),ensure_ascii=False)
     assert "на 26.06.02 согласно имеющимся на KASE документам" in C and "20.10.2009 размещено 65 259 845" in C

@@ -16,7 +16,7 @@ How did ownership of Kazakhstan's former state savings bank change, how was cont
 
 ## Published snapshot
 
-Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/dca21d10ad64d23ce721909c3662eae5171f9de4). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
+Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/9f711447537719a9ec5e59bb73220e45060d2e0c). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
 
 The Halyk dashboard presents ownership snapshots and a directed graph of transactions, the 2004 exchange and issuance reconstruction, origins of capital, public support and its repayment, dormant Soviet-era deposits and state compensation, pre-privatization public debt, pension agency, government securities, FX hedges and foreign trade finance, and a searchable evidence register. The historical explorer covers the wider comparative context: banks, industrial assets, privatization, financing, control and hypotheses.
 
@@ -26,7 +26,7 @@ Snapshot coverage (21 December 2026; counts refer to the research register, not 
 | --- | ---: | ---: |
 | Claims | 961 | 1430 |
 | Source records | 662 | 983 |
-| Conflicts between source records | 90 | 150 |
+| Conflicts between source records | 92 | 152 |
 | Historical assets / objects | — | 65 |
 
 These columns overlap; do not add them together. The Halyk ownership graph contains 16 dated snapshots and 25 transaction or related-operation records. These are not all completed transfers of ownership.

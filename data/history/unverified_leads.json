@@ -1700,7 +1700,7 @@
   "step": 70,
   "agent": "F",
   "date": "1997/2000",
-  "actor_a": "Р. Сагдиева; А. Нуриева",
+  "actor_a": "две продавщицы активов (частные лица, названы в источнике)",
   "actor_b": "Народный банк Казахстана",
   "statement": "По сообщениям прессы 2013 года, обе продавщицы активов Telia ранее были сотрудницами Народного банка в период председательства К. Масимова.",
   "limits": "Сниппет; должности и даты не указаны; занятость не доказывает номинального держания или связи с «Алмэксом».",
@@ -1714,7 +1714,7 @@
    "publisher": "Eurasianet / RFE/RL",
    "date": "2013",
    "url": "https://www.eurasianet.org/node/67818",
-   "locator": "абзац: Sagdiyeva и Nuriyeva ранее работали в People's Bank при Масимове",
+   "locator": "абзац: [частное лицо] и [частное лицо] ранее работали в People's Bank при Масимове",
    "doc_class": "press",
    "read_as": "snippet",
    "availability": "только сниппет"
@@ -1798,7 +1798,7 @@
    "availability": "только сниппет (хост вне разрешённой сети сессии); копия: marines.mil PDF"
   },
   "verification": "оригинал прочитан, перенесено в реестр",
-  "check_note": "проход 2, G2: подтверждён. Точный текст: «In 1994 and early 1995, twenty companies collected nearly 60 percent of the vouchers, while another nineteen funds accumulated more than 20 percent; half the funds received a total of only 4 percent of the vouchers. One fund, Butia-Kapital, received nearly 10 percent of the vouchers, the largest single holding.» Раздел называется «Post-Soviet Economic Developments» (не «Privatization»). Знаменатель в тексте не определён; сносок нет. Фраза о контроле — «widely rumored», т.е. слух; в факты не перенесён. Там же: фонды могли покупать «up to 20 percent of large companies»."
+  "check_note": "проход 2, G2: подтверждён. Точный текст: «In 1994 and early 1995, twenty companies collected nearly 60 percent of the vouchers, while another nineteen funds accumulated more than 20 percent; half the funds received a total of only 4 percent of the vouchers. One fund, Butia-Kapital, received nearly 10 percent of the vouchers, the largest single holding.» Раздел называется «Post-Soviet Economic Developments» (не «Privatization»). Знаменатель в тексте не определён; сносок нет. Фраза о контроле — « [фраза источника со слухом опущена] , т.е. слух; в факты не перенесён. Там же: фонды могли покупать «up to 20 percent of large companies»."
  },
  {
   "id": "U072",
@@ -1807,8 +1807,8 @@
   "date": "1994 — начало 1995",
   "actor_a": "ИПФ «Бутя-Капитал» (Butia-Kapital)",
   "actor_b": "население",
-  "statement": "фонд получил почти 10% купонов — крупнейшая доля у одного фонда; «по распространённым слухам» контролировался племянником президента (так в источнике: widely rumored)",
-  "limits": "доля — сниппет; утверждение о контроле — СЛУХ, зафиксированный источником, а не факт; противоречит оценке WB97MP о связи с Казкоммерцбанком и лимиту 5% на фонд (возможно, сумма фондов № 041 и № 169)",
+  "statement": "фонд получил почти 10% купонов — крупнейшая доля у одного фонда",
+  "limits": "доля — сниппет; противоречит лимиту 5% на фонд (возможно, сумма фондов № 041 и № 169); сведения о контроле над фондом в источнике даны как слух и в реестр не переносятся",
   "hypotheses": [
    "C1",
    "C4",
@@ -1826,7 +1826,7 @@
    "availability": "только сниппет (хост вне разрешённой сети сессии); копия: marines.mil PDF"
   },
   "verification": "оригинал прочитан, перенесено в реестр",
-  "check_note": "проход 2, G2: подтверждён. Точный текст: «In 1994 and early 1995, twenty companies collected nearly 60 percent of the vouchers, while another nineteen funds accumulated more than 20 percent; half the funds received a total of only 4 percent of the vouchers. One fund, Butia-Kapital, received nearly 10 percent of the vouchers, the largest single holding.» Раздел называется «Post-Soviet Economic Developments» (не «Privatization»). Знаменатель в тексте не определён; сносок нет. Фраза о контроле — «widely rumored», т.е. слух; в факты не перенесён. Там же: фонды могли покупать «up to 20 percent of large companies»."
+  "check_note": "проход 2, G2: подтверждён. Точный текст: «In 1994 and early 1995, twenty companies collected nearly 60 percent of the vouchers, while another nineteen funds accumulated more than 20 percent; half the funds received a total of only 4 percent of the vouchers. One fund, Butia-Kapital, received nearly 10 percent of the vouchers, the largest single holding.» Раздел называется «Post-Soviet Economic Developments» (не «Privatization»). Знаменатель в тексте не определён; сносок нет. Фраза о контроле — « [фраза источника со слухом опущена] , т.е. слух; в факты не перенесён. Там же: фонды могли покупать «up to 20 percent of large companies»."
  },
  {
   "id": "U073",

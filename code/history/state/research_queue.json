@@ -62,7 +62,7 @@
  {
   "id": "T007",
   "task": "Прочитать оригиналы nomad.su/?a=4-200206100007 и ?a=4-200206120009 и проспект tebnf9e1_2010.pdf: состав «группы компаний Астана-Холдинга» в Темирбанке, упоминания Достар-Капитал/Кобда",
-  "why": "решает H-TEMIR-DOSTAR-NOMINEE vs H-TEMIR-ASTANA-SHELL",
+  "why": "решает H-TEMIR-DOSTAR-NOMINEE vs H-TEMIR-ASTANA-BLOCK",
   "priority": 1,
   "hypotheses": [],
   "status": "открыта",
@@ -501,7 +501,7 @@
  },
  {
   "id": "T051",
-  "task": "Проверить биографии Р. Сагдиевой и А. Нуриевой (должности в Народном банке 1997–2000)",
+  "task": "Проверить биографии [частное лицо] и [частное лицо] (должности в Народном банке 1997–2000)",
   "why": "новый указатель на сеть бывших сотрудников банка в телеком-сделках 2012",
   "priority": 4,
   "hypotheses": [],
@@ -1212,7 +1212,7 @@
  {
   "id": "T122",
   "task": "Регданные ТОО «Достар-Капитал» (Алматы, существовало в 2000–2003) и ТОО «Кобда», «Техномаркет», «КФК Медсервис Плюс»",
-  "why": "решает H-TEMIR-ASTANA-SHELL",
+  "why": "решает H-TEMIR-ASTANA-BLOCK",
   "priority": 2,
   "hypotheses": [],
   "status": "открыта",
@@ -1302,7 +1302,7 @@
  {
   "id": "T131",
   "task": "Найти подписчиков октябрьского размещения и стороны сделок 30.10.2009 (отчёт об итогах размещения, отчётность Алмэкса 2009, RNS)",
-  "why": "решает H-2009-FLIP",
+  "why": "решает H-2009-RESALE",
   "priority": 1,
   "hypotheses": [],
   "status": "открыта",
@@ -1538,5 +1538,88 @@
   "status": "открыта",
   "added_pass": 3,
   "agent": "P3_6"
+ },
+ {
+  "id": "T155",
+  "task": "Решить о слиянии гипотез-дубликатов, предложенном аудитом: H-ATF-EXIT-2002 → H-ATF; H-HANWHA-DOSTAR-GELIOS → H-DOSTAR-HANWHA; H-PONDS-FOREIGN-PARTNER → H-PONDS-LATE-ENTRY; H-AGROMASH-BANK-FUNDED → H-AGROMASH-ASSET-REHAB; H-ALMEX-AI-ADDRESS → H-AI; H-NPF-2009-SWAP → H-NPF-SELF-HOLD; H-EII-HALYK-BOARD → H-NELSON-EII-TRACE; H-CAIH-KKB-FUNDS → H-NELSON-ADVANCE; H-GUARDLINE-COMPASS → H-XENA-SPARTI; H-AI-HOLDER → H-AI; H-ALMEX-DEFERRED → H-FOREIGN-PAIR; H-NPF-PREF-2002 → H-NPF-SELF-HOLD; H-KTC-SPLIT → H-KTC-PRIV; H-KZIS-2001-PRICE → H-KZIS; H-KIPROS-1992 → H-KIPROS-2001; H-TEMIR-ASTANA-BLOCK → H-TEMIR-DOSTAR-NOMINEE; H-PONDS-LATE-ENTRY → H-DOSTAR-PONDS; H-KUAT-CASPIAN-RE → H-KUAT-CREDIT; H-NPF-2009-PREEMPT → H-NPF-2009-JUMP; H-FX-RETAIL-SHARE → H-FX-HEDGE; H-LOVOU-CHAIN → H-KTC-VISOR; H-IPF-EXIT → C1",
+  "why": "аудит шага 72: дубли и составные формулировки среди 36 новых гипотез; слияние не выполнено, чтобы не терять историю идентификаторов",
+  "priority": 2,
+  "hypotheses": [
+   "H-ATF-EXIT-2002",
+   "H-HANWHA-DOSTAR-GELIOS",
+   "H-PONDS-FOREIGN-PARTNER",
+   "H-AGROMASH-BANK-FUNDED",
+   "H-ALMEX-AI-ADDRESS",
+   "H-NPF-2009-SWAP",
+   "H-EII-HALYK-BOARD",
+   "H-CAIH-KKB-FUNDS",
+   "H-GUARDLINE-COMPASS",
+   "H-AI-HOLDER",
+   "H-ALMEX-DEFERRED",
+   "H-NPF-PREF-2002",
+   "H-KTC-SPLIT",
+   "H-KZIS-2001-PRICE",
+   "H-KIPROS-1992",
+   "H-TEMIR-ASTANA-BLOCK",
+   "H-PONDS-LATE-ENTRY",
+   "H-KUAT-CASPIAN-RE",
+   "H-NPF-2009-PREEMPT",
+   "H-FX-RETAIL-SHARE",
+   "H-LOVOU-CHAIN",
+   "H-IPF-EXIT"
+  ],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "H3"
+ },
+ {
+  "id": "T156",
+  "task": "Выписка реестра Народного банка на 01.07.2002 / 01.10.2002: решает, чей блок 17 854 903.",
+  "why": "аудит H3",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "H3"
+ },
+ {
+  "id": "T157",
+  "task": "Записать в conflicts: дата VII эмиссии (09.2002 по аудиту ↔ 26.11–11.12.2002 по KASE); столбец 2002 в таблице «без КМГ» отчётности 2004.",
+  "why": "аудит H3",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "H3"
+ },
+ {
+  "id": "T158",
+  "task": "Слить дубли: кластер НПФ-2009 (JUMP, PREEMPT, SWAP, PLACEMENT-PRICE, FLIP), пруды (3 записи), KUAT (2), Темирбанк (2), H-AI (+ADDRESS, +HOLDER), H-XENA-SPARTI (+GUARDLINE), H-KZIS (+2001-PRICE), H-ATF (+EXIT-2002).",
+  "why": "аудит H3",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "H3"
+ },
+ {
+  "id": "T159",
+  "task": "Независимая оценка цены 120 ₸ (11.2000): балансовая стоимость акции, цена 141 ₸ четвёртой эмиссии.",
+  "why": "аудит H3",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "H3"
+ },
+ {
+  "id": "T160",
+  "task": "Сверить скан отчётности EU Guardline и рёбра Реабилитационного банка.",
+  "why": "аудит H3",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "H3"
  }
 ]
