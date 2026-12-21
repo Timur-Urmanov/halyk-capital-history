@@ -80,7 +80,7 @@ class TestDashboard(unittest.TestCase):
         self.assertEqual(d["compensation"]["issue_kzt_thousand"], 12500000)
         self.assertEqual({h["id"] for h in d["hypotheses"]}, {"H-DORMANT", "H-COMP", "H-PREDEBT", "H-PENSION-AGENT", "H-GSEC-TAX", "H-FX-HEDGE", "H-TRADE-FUND", "H-NPF-FOUNDERS", "H-OIL-PROJECT", "H-OIL-NOTES", "H-POST-RESTRUCT", "H-OIL-BONDS", "H-NPC", "H-CARD-INFRA", "H-POST-REFINANCE", "H-NPC-STAKE", "H-NPC-COMPETITION", "H-DIANETLINE", "H-TELECOM", "H-VENTURE-JV", "H-ALMATY-VC", "H-ABG-TELECOM", "H-CAREER-NET", "H-KTC-PRIV", "H-KTC-VISOR", "H-KTC-CONTRACT", "H-KTC-HALYK-CREDIT", "H-NPF-SELF-HOLD", "H-NPF-COMMISSION", "H-NPF-2009-JUMP"})
         self.assertEqual(len(d["prepriv"]["links"]), 13)
-        self.assertEqual(len(d["counterparties"]["links"]), 252)
+        self.assertEqual(len(d["counterparties"]["links"]), 261)
         self.assertTrue(all(x["source"] in {s["id"] for s in self.data["sources"]} for x in d["counterparties"]["links"]))
         portfolio=d["counterparties"]["npf_portfolio"]
         self.assertEqual(portfolio["jump_2009"]["delta"],100334636)
@@ -97,7 +97,7 @@ class TestDashboard(unittest.TestCase):
     def test_step60_origin_perimeter(self):
         e=self.data["origins"]["early_capital"]
         c=e["consortium_perimeter"]
-        self.assertEqual(len(self.data["origins"]["hypotheses"]), 31)
+        self.assertEqual(len(self.data["origins"]["hypotheses"]), 32)
         self.assertIsNone(c["bid_payment_source"])
         self.assertIsNone(c["rakhimzhan"]["bidder_bin"])
         a=e["nelson"]["shareholder_advance"]
@@ -163,6 +163,17 @@ class TestDashboard(unittest.TestCase):
         self.assertIsNone(x["ponds"]["privatization_date"])
         self.assertIsNone(x["ponds"]["water_title"])
         self.assertIn("Интервью сентября 2000",render())
+
+    def test_step65_seven_rivers_dates(self):
+        x=self.data["origins"]["early_capital"]["dostar"]["seven_rivers"]
+        self.assertEqual(x["dostar_s_registration"],"1998-04-02")
+        self.assertEqual(x["subscription_pct"],50)
+        self.assertEqual(x["full_control"],"2013-06-28")
+        self.assertEqual(x["voting_shares_decision"],801415)
+        self.assertEqual([s["securities_transfer"] for s in x["sales"]],["2013-06-28","2013-06-10"])
+        self.assertIsNone(x["buyer_funds"])
+        self.assertTrue(all(s["price"] is None for s in x["sales"]))
+        self.assertIn("Hanwha — Seven Rivers Capital — Freedom Finance",render())
 
 if __name__ == "__main__":
     unittest.main()

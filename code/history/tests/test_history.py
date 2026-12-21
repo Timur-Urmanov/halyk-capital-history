@@ -670,3 +670,16 @@ def test_step64_contacts_market_and_pond_provenance():
     assert {"H-DOSTAR-SOCIAL-CAPITAL","H-DOSTAR-PONDS"} <= {h["id"] for h in o["hypotheses"]}
     assert len(r.links)==18 and sum(x[-1] for x in r.links)==1
     assert not any(f["source"] in r.sources or f["source"]=="ARIRANGTSK" for f in L("financing_claims"))
+
+def test_step65_seven_rivers_sellers():
+    import archive_round65 as r
+    x=L("almex_origin_map")["early_capital"]["dostar"]["seven_rivers"]
+    assert x["dostar_s_registration"]=="1998-04-02" and x["dostar_s_bin"] is None
+    assert x["announced_krw"]==1240000000 and x["actual_subscription_payment"] is None
+    assert x["caspian_shares"]==155000 and x["caspian_pct"]==50 and x["yuri_to_caspian_date"] is None
+    assert [s["contract"] for s in x["sales"]]==["2013-04-29","2013-04-30"]
+    assert {s["securities_transfer"] for s in x["sales"]}=={"2013-06-10","2013-06-28"}
+    assert all(s["price"] is None and s["shares"] is None for s in x["sales"])
+    assert x["full_control"]=="2013-06-28" and x["voting_shares_decision"]==801415 and x["later_shares_2016"]==2000000
+    assert x["buyer_funds"] is None and x["halyk_funding"] is None
+    assert not any(f["source"] in r.sources for f in L("financing_claims"))

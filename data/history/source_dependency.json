@@ -7726,6 +7726,131 @@
    "url": "https://kz.kursiv.media/2025-05-06/mtww-chai/",
    "locator": "сообщение о доле Якова Цхая в Первомайских прудах и совместном владении торговыми активами",
    "depends_on": []
+  },
+  {
+   "id": "FFIN18SRC",
+   "title": "Проспект выпуска акций АО Фридом Финанс",
+   "publisher": "Эмитент / KASE",
+   "published": "2018",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/emitters/FFIN/ffin_shares_issue_081118_1.pdf#page=40",
+   "locator": "список аффилированных лиц: Компания Достар S, 02.04.1998, рег. №17939-1910-ТОО, дата аффилированности 01.11.2006",
+   "depends_on": []
+  },
+  {
+   "id": "HAN07SRC",
+   "title": "Hanwha Securities выходит на рынок ценных бумаг Казахстана",
+   "publisher": "Hanwha Securities",
+   "published": "2007-06-08",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://www.hanwhawm.com/main/bbs/indexView.cmd?cc_gubun=all&mode=center&nn_id=48739&num=1936&pageVal=1061&vc_bid=notice",
+   "locator": "06.06.2007: договор о подписке на новые акции 50% SRC; деловые связи и опыт партнёра; не вторичная продажа",
+   "depends_on": []
+  },
+  {
+   "id": "HAN07KRW",
+   "title": "Hanwha Securities создаёт СП в Казахстане",
+   "publisher": "Hankyung",
+   "published": "2007-06-07",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.hankyung.com/article/2007060774056",
+   "locator": "по объявлению Hanwha общий размер вклада 1,24 млрд KRW; не проверенный платёж",
+   "depends_on": [
+    "HAN07SRC"
+   ]
+  },
+  {
+   "id": "SRC07KASE",
+   "title": "Hanwha Securities стала акционером Seven Rivers Capital",
+   "publisher": "Интерфакс-Казахстан / KASE",
+   "published": "2007-06-07",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/1025029/",
+   "locator": "сообщение председателя правления: Hanwha 50%, Юрий Цхай 50%; заявленные доли",
+   "depends_on": []
+  },
+  {
+   "id": "LOGC08SRC",
+   "title": "Заключение листинговой комиссии по облигациям Логиком второго выпуска",
+   "publisher": "KASE",
+   "published": "2008-12-19",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/LOGC/logcb2_list.pdf#page=7",
+   "locator": "стр. 7: Caspian Group держит 155 000 простых акций Seven Rivers Capital, 50%",
+   "depends_on": []
+  },
+  {
+   "id": "SRC12TRADE",
+   "title": "Казахстанская компания купила акции на Корейской фондовой бирже на сумму 2 млрд долларов",
+   "publisher": "Казинформ / Параграф",
+   "published": "2012-06-28",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://prg.kz/Document/?doc_id=31215366",
+   "locator": "заявление зампреда SRC о клиентской покупке корейских бумаг в 2011; получатель не назван",
+   "depends_on": []
+  },
+  {
+   "id": "FFIN16MEM",
+   "title": "Меморандум АО Фридом Финанс",
+   "publisher": "Эмитент / KASE",
+   "published": "2016",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/FFIN/ffinf7_2016.pdf#page=23",
+   "locator": "стр. 10, 23: два договора апреля 2013, даты расчёта по ценным бумагам, 100% покупателю; 2016 2 млн акций",
+   "depends_on": []
+  },
+  {
+   "id": "SRC13DEC",
+   "title": "Решение №28 единственного акционера Seven Rivers Capital",
+   "publisher": "Эмитент / KASE",
+   "published": "2013-08-26",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/SEVEN/seven_m_resh_260813.PDF#page=1",
+   "locator": "стр. 1–2: 801 415 голосующих простых акций, единственный акционер ООО ИК Фридом Финанс; подпись Турлова",
+   "depends_on": []
+  },
+  {
+   "id": "SRC13REN",
+   "title": "Изменено наименование АО Seven Rivers Capital",
+   "publisher": "KASE по справке о перерегистрации",
+   "published": "2013-09-17",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/1201549/",
+   "locator": "перерегистрация 09.09.2013",
+   "depends_on": [
+    "SRC13DEC"
+   ]
+  },
+  {
+   "id": "FFIN15FS",
+   "title": "Финансовая отчётность Фридом Финанс за 2015 год",
+   "publisher": "Эмитент / KASE",
+   "published": "2016-04-25",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/SEVEN/sevenf6_2015_rus_2.pdf#page=12",
+   "locator": "примечание 1: регистрация 01.11.2006, лицензии 21.03.2007, решение №28, Турлов владел 100% материнской компании с 25.11.2010",
+   "depends_on": []
+  },
+  {
+   "id": "FFIN17SEC",
+   "title": "Form 10-K BMB Munai",
+   "publisher": "SEC EDGAR / эмитент",
+   "published": "2017",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/924805/000165495417006033/bmbm_10k.htm",
+   "locator": "Freedom RU acquired Freedom KZ from unrelated parties 2013; описывает корейский контроль до покупки, продавцов не называет",
+   "depends_on": []
   }
  ],
  "upstream": {
@@ -8184,6 +8309,16 @@
    "source": "KD2000IDX",
    "depends_on": "ARIRANGTSK",
    "basis": "индекс и текст одного выпуска"
+  },
+  {
+   "source": "HAN07KRW",
+   "depends_on": "HAN07SRC",
+   "basis": "пресса передаёт сообщение Hanwha; сумма вклада есть только в публикации прессы"
+  },
+  {
+   "source": "SRC13REN",
+   "depends_on": "SRC13DEC",
+   "basis": "разные акты одной операции переименования, не независимые покупки"
   }
  ]
 }

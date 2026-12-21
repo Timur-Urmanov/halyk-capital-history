@@ -258,7 +258,18 @@
    "POND20",
    "PONDREG13",
    "POND24",
-   "POND25"
+   "POND25",
+   "FFIN18SRC",
+   "HAN07SRC",
+   "HAN07KRW",
+   "SRC07KASE",
+   "LOGC08SRC",
+   "SRC12TRADE",
+   "FFIN16MEM",
+   "SRC13DEC",
+   "SRC13REN",
+   "FFIN15FS",
+   "FFIN17SEC"
   ],
   "limitation": "Ни один из новых документов не устанавливает счёт, плательщика и источник денег на покупку госпакета Халык. Доли на дату раскрытия и регистрационные даты компаний различны; активы и обязательства являются остатками, не денежными потоками.",
   "nelson": {
@@ -900,7 +911,18 @@
     "POND20",
     "PONDREG13",
     "POND24",
-    "POND25"
+    "POND25",
+    "FFIN18SRC",
+    "HAN07SRC",
+    "HAN07KRW",
+    "SRC07KASE",
+    "LOGC08SRC",
+    "SRC12TRADE",
+    "FFIN16MEM",
+    "SRC13DEC",
+    "SRC13REN",
+    "FFIN15FS",
+    "FFIN17SEC"
    ],
    "network_2000": {
     "interview_date": "2000-09",
@@ -947,6 +969,65 @@
      "PONDREG13",
      "POND24",
      "POND25"
+    ]
+   },
+   "seven_rivers": {
+    "dostar_s_registration": "1998-04-02",
+    "dostar_s_registry": "17939-1910-ТОО",
+    "dostar_s_bin": null,
+    "dostar_s_affiliation": "2006-11-01",
+    "registered": "2006-11-01",
+    "licences": "2007-03-21",
+    "subscription_date": "2007-06-06",
+    "subscription_pct": 50,
+    "announced_krw": 1240000000,
+    "actual_subscription_payment": null,
+    "other_announced_holder": "Цхай Юрий Андреевич",
+    "other_announced_pct": 50,
+    "caspian_snapshot": "2008-12-19",
+    "caspian_shares": 155000,
+    "caspian_pct": 50,
+    "yuri_to_caspian_date": null,
+    "client_trade_reported_usd": 2000000000,
+    "client_trade_profit": null,
+    "buyer": "ООО ИК Фридом Финанс (РФ)",
+    "buyer_owner": "Тимур Турлов",
+    "buyer_owner_since": "2010-11-25",
+    "sales": [
+     {
+      "seller": "Hanwha Investment & Securities",
+      "contract": "2013-04-29",
+      "securities_transfer": "2013-06-28",
+      "shares": null,
+      "price": null
+     },
+     {
+      "seller": "Caspian Group",
+      "contract": "2013-04-30",
+      "securities_transfer": "2013-06-10",
+      "shares": null,
+      "price": null
+     }
+    ],
+    "full_control": "2013-06-28",
+    "decision": "2013-08-26",
+    "voting_shares_decision": 801415,
+    "rename": "2013-09-09",
+    "later_shares_2016": 2000000,
+    "buyer_funds": null,
+    "halyk_funding": null,
+    "source_ids": [
+     "FFIN18SRC",
+     "HAN07SRC",
+     "HAN07KRW",
+     "SRC07KASE",
+     "LOGC08SRC",
+     "SRC12TRADE",
+     "FFIN16MEM",
+     "SRC13DEC",
+     "SRC13REN",
+     "FFIN15FS",
+     "FFIN17SEC"
     ]
    }
   }
@@ -1326,6 +1407,25 @@
     "POND24",
     "POND25"
    ]
+  },
+  {
+   "id": "H-DOSTAR-SEVEN-RIVERS",
+   "text": "Hanwha–Цхай–Caspian Group–Freedom: преемственность брокерского бизнеса",
+   "status": "два продавца, договоры и переходы акций документированы; цены открыты",
+   "basis": "Корейское сообщение о подписке в 2007 (50%, вклад 1,24 млрд KRW объявлен); Caspian Group 155 тыс. акций / 50% на декабрь 2008. Договоры Hanwha и Caspian Group с ООО ИК Фридом Финанс 29–30.04.2013, переходы 10 и 28 июня, итог 100%. Не установлены цены, точные пакеты 2013, оплата и источник покупки. Это поздняя ветка — не финансирование аукциона Халыка 2001.",
+   "sources": [
+    "FFIN18SRC",
+    "HAN07SRC",
+    "HAN07KRW",
+    "SRC07KASE",
+    "LOGC08SRC",
+    "SRC12TRADE",
+    "FFIN16MEM",
+    "SRC13DEC",
+    "SRC13REN",
+    "FFIN15FS",
+    "FFIN17SEC"
+   ]
   }
  ],
  "requests": [
@@ -1514,6 +1614,12 @@
    "where": "архив Илийского района, областной архив, земельный кадастр, водный фонд",
    "shows": "решения об отчуждении, правоустанавливающие документы на землю, дамбу и эксплуатацию, цена, преемственность",
    "tests": "H-DOSTAR-PONDS"
+  },
+  {
+   "document": "Реестры Seven Rivers Capital 2006–2013, соглашение 2007 и два договора 2013, Достар S №17939-1910-ТОО",
+   "where": "KASE, архив Hanwha, DART, реестр юрлиц",
+   "shows": "суммы оплаты, доли и изменение числа акций, источник капитала, момент перехода Юрий → Caspian Group и прежние активы Достар S",
+   "tests": "H-DOSTAR-SEVEN-RIVERS"
   }
  ],
  "note": "Иностранные архивы: швейцарский реестр — первичный документ по Reson Holding AG; депеши WikiLeaks по Казахстану покрывают в основном 2003–2010 годы и о 1990-х почти ничего не дают; утечка Deutsche Bank — только указатель. Портал финансового регулятора (opi.dfo.kz) при открытии карточек перенаправляет на вход; доступ не обходился."
