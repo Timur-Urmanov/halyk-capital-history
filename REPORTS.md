@@ -46,6 +46,15 @@
 - [Залоги и формы контроля](reports/history/COLLATERAL_AND_CONTROL.md).
 - [Информационное преимущество](reports/history/INFORMATION_ASYMMETRY.md).
 
+## Ревизия гипотез и состояние исследования / Hypothesis revision and research state
+
+Generated from `code/history/state`; hypotheses are open questions, and unverified leads are not evidence.
+
+- [Матрица ревизии гипотез](reports/history/HYPOTHESIS_REVISION.md).
+- [Очередь исследования и журнал проходов](reports/history/RESEARCH_QUEUE.md).
+- [Таблицы источников и использования средств](reports/history/SOURCE_USE_TABLES.md).
+- [Непроверенные указатели (оригинал не прочитан)](reports/history/UNVERIFIED_LEADS.md).
+
 ## Проверка сравнительных гипотез / Comparative hypothesis tests
 
 These studies concern the historical privatization environment; they do not establish that any mechanism financed Halyk's acquisition.

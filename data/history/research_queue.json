@@ -1,0 +1,1542 @@
+[
+ {
+  "id": "T001",
+  "task": "Прочитать atfbf7_2001.pdf, atfb_list02.pdf, atfbp_list.pdf (KASE): учредители 1995, изменение 1997, эмиссии и цены",
+  "why": "решающий документ для H-ATF",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "A"
+ },
+ {
+  "id": "T002",
+  "task": "Прочитать полностью almxf9b1_2006.pdf (история, реорганизации, займы) и kzisf5_2003.pdf/kzisf5_2002 (консорциум «Бирлік», дата и цена приватизации 2001, перестраховочные статьи)",
+  "why": "H-1990, H-ALTYN-ALMA-SURVIVAL, H-KZIS-2001-PRICE, H-NPF-BIRLIK, H-FOREIGN-PAIR",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "A"
+ },
+ {
+  "id": "T003",
+  "task": "Найти акт правительства/Комитета госимущества о продаже 100% Казахинстраха в 2001 и сообщения прессы о тендере (цена, участники)",
+  "why": "новое использование средств Алмэкса в год аукциона",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "A"
+ },
+ {
+  "id": "T004",
+  "task": "Справка юстиции по ТОО «Кипрос» (БИН 921240000165) и по «Алтын-Алма»: первичная регистрация, участники, реорганизации",
+  "why": "H-KIPROS-1992, H-KIPROS-2001, H-ALTYN-ALMA-SURVIVAL",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "A"
+ },
+ {
+  "id": "T005",
+  "task": "Проверить первичные биографии Боранбаева (раскрытия КазРосГаз/KASE), Кузембаева, Мырзахметова на формулировку и регданные «Алтын-Алма»",
+  "why": "тождество юрлица 1997–1999",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "A"
+ },
+ {
+  "id": "T006",
+  "task": "VimpelCom 20-F 2004: продавцы KaR-Tel",
+  "why": "закрыть оговорку H-KARTEL",
+  "priority": 4,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "A"
+ },
+ {
+  "id": "T007",
+  "task": "Прочитать оригиналы nomad.su/?a=4-200206100007 и ?a=4-200206120009 и проспект tebnf9e1_2010.pdf: состав «группы компаний Астана-Холдинга» в Темирбанке, упоминания Достар-Капитал/Кобда",
+  "why": "решает H-TEMIR-DOSTAR-NOMINEE vs H-TEMIR-ASTANA-SHELL",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "B1"
+ },
+ {
+  "id": "T008",
+  "task": "Прочитать sedaily.com/NewsView/1HNZQH5EGW и arirang.ru/news/2003/news4.htm полностью",
+  "why": "перевести SED96HD и ARIR03TSK из сниппета в оригинал; дата статьи, число купленных АЗС",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "B1"
+ },
+ {
+  "id": "T009",
+  "task": "Листинговое заключение и новости KASE по CSBN 2002–2003 (собственники в номинальном держании; два физлица 7,12% и 5,x% на 01.10.2003) и меморандум csbnf7b7_2008.pdf",
+  "why": "депонент Халыка; полный состав консорциума 2001",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "B1"
+ },
+ {
+  "id": "T010",
+  "task": "KvK: Floodgate Holding B.V. (Delft) — номер, директора, jaarrekening 2001–2003",
+  "why": "проверка H-CASPIAN-FLOODGATE без опоры на прессу",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "B1"
+ },
+ {
+  "id": "T011",
+  "task": "DART: Hanwha Energy 사업보고서 1996–1998 (зарубежные вложения) и Hanwha Investment & Securities 2013 (выбытие Seven Rivers Capital)",
+  "why": "форма участия в СП, судьба СП, цена 2013",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "B1"
+ },
+ {
+  "id": "T012",
+  "task": "Постановления Правления Нацбанка РК 2002 о согласии на приобретение статуса крупного участника Банка Каспийский",
+  "why": "официальный перечень покупателей",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "B1"
+ },
+ {
+  "id": "T013",
+  "task": "G. Kim 2009 (Int. Area Studies Review 12(1)); IDE-JETRO VRF 445; KOTRA digital-file dc466031",
+  "why": "независимые академические/государственные описания Достара 1990-х",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "B1"
+ },
+ {
+  "id": "T014",
+  "task": "Сверить конфликт: председатель СД Каспийского 2001–2004 (Игорь Ким vs Юрий Цхай) по проспектам 2002–2004",
+  "why": "роль Сибакадембанка в консорциуме",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "B1"
+ },
+ {
+  "id": "T015",
+  "task": "Открыть оригиналы time.kz/…/13679 и prg.kz doc 30148989 о KUAT; найти БИН и участников ТОО Caspian real estate Ltd.",
+  "why": "единственное направление с реальным шансом изменить статус (H-KUAT-CREDIT, H-KUAT-CASPIAN-RE)",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "B2"
+ },
+ {
+  "id": "T016",
+  "task": "Получить решение СМЭС Алматы 15.11.2011 (налоговое управление Медеуского района против Д-Маркет/Достар Сауда)",
+  "why": "единственный известный документ со ссылкой на договор 17.07.2000",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "B2"
+ },
+ {
+  "id": "T017",
+  "task": "DART: Hanseo Pharm / Celltrion Pharm — раскрытия о казахстанском СП (доля, взнос, дата)",
+  "why": "независимый первичный источник долей в Глобал Фарм",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "B2"
+ },
+ {
+  "id": "T018",
+  "task": "Проверить оригинал Forbes (Iconic Towers): кому приписано ТОО Первомайские пруды",
+  "why": "снять конфликт Яков/Юрий",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "B2"
+ },
+ {
+  "id": "T019",
+  "task": "Архивные запросы: Госархив Алматы (Центральный рынок 1993–2000), Госкорпорация (история прав на берег прудов), Госархив Костанайской области (торги КДЗ 2003)",
+  "why": "открытые источники исчерпаны по всем трём ценам входа",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "B2"
+ },
+ {
+  "id": "T020",
+  "task": "Оригинал Orda.kz о Зелёном базаре: дата, доли Mercury Properties/Достар-Инвест",
+  "why": "перевести факт из сниппета в прочитанный",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "B2"
+ },
+ {
+  "id": "T021",
+  "task": "Прочитать полные тексты P010000464_, P010001315_, P000001630_ и найти постановление от 10.11.1999 (adilet) — условия продажи, требования к участникам, порядок оплаты",
+  "why": "первичные акты по всем трём сделкам; проверка H-ISSUE5-STATE-WAIVER",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "C"
+ },
+ {
+  "id": "T022",
+  "task": "Обзоры KASE за 2002 год (все недели) — выписать крупные блоки HSBK и сверить с 12 457 117; обзоры 20–26.09.2001 и 11–17.10.2001",
+  "why": "проверка H-ISSUE5-BLOCK-2002",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "C"
+ },
+ {
+  "id": "T023",
+  "task": "Отчётность ММГ за 2001 (kase.kz/files/emitters/MMGZ) — инвестиции, дебиторка, движение денег IV кв. 2001",
+  "why": "единственный доступный первичный след платежа консорциума (H-MMG-CASH)",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "C"
+ },
+ {
+  "id": "T024",
+  "task": "Визуальная сверка списка акционеров на 01.01.2002 в hsbkf9p6_2002.pdf и hsbkp_2002.pdf: Tara-Invest, номинальные держатели, число акций «Алмэкса»",
+  "why": "проверка H-TARA-ALMEX-2001",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "C"
+ },
+ {
+  "id": "T025",
+  "task": "Аудированная отчётность ККБ 2000–2002 и меморандумы Kazkommerts International: кредиты под залог акций банков, реструктуризации, крупнейшие заёмщики",
+  "why": "судьба залога 32%",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "C"
+ },
+ {
+  "id": "T026",
+  "task": "Отчётность АТФ 2001–2002: доход от консультирования ММГ, кредиты покупателям, пакет 0,41%→7,43%→3,67%",
+  "why": "роль АТФ: консультант/кредитор/принципал",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "C"
+ },
+ {
+  "id": "T027",
+  "task": "SEDAR: Nelson Gold 2000 (Korinth), оригинал WSJ 10.10.2000",
+  "why": "H-KORINTH-2000 не проверялась в этом прогоне",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "C"
+ },
+ {
+  "id": "T028",
+  "task": "IMF/WB/EBRD документы 1998–2002 о приватизации Народного банка (условия, советники, оценка)",
+  "why": "задача (5) не выполнена из-за лимита",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "C"
+ },
+ {
+  "id": "T029",
+  "task": "Регистрационные дела: Дельта, Корпорация Азия-Инвест, DAKOT, Карат-24, Агыс ЛТД, Tara-Invest, Рахимжан (три БИН)",
+  "why": "бенефициары и идентичность участников",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "C"
+ },
+ {
+  "id": "T030",
+  "task": "Открыть сеть сессии для первичных хостов и прочитать: отчётность HSBK 2009 (Share capital, Related parties), отчёт об итогах размещения 2009, отчётность NBPF 2009 — проверить H-NPF-2009-PREEMPT",
+  "why": "Единственная гипотеза направления D с конкретным расчётным следом и высокой вероятностью получения документа; затрагивает использование пенсионных активов в рекапитализации",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "D"
+ },
+ {
+  "id": "T031",
+  "task": "Сравнить МСФО-отчётность 1999 Халыка, ККБ и БТА: требование к НБК по форварду, курсовые разницы по вкладам физлиц; годовой отчёт НБК 1999",
+  "why": "Количественный ответ на вопрос об уникальности H-FX-HEDGE / H-FX-RETAIL-SHARE",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "D"
+ },
+ {
+  "id": "T032",
+  "task": "Разложить прирост капитала 2002: списание 3,7 млрд ₸ против эмиссии префов 1,65 млрд ₸ (подписчик — НПФ) и резерва по условным обязательствам",
+  "why": "Закрывает подпункты 3–4 H-DORMANT; показывает, что капитал 2002 опирался на два нерыночных источника (списание + пенсионные активы)",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "D"
+ },
+ {
+  "id": "T033",
+  "task": "Найти исполнение бюджета 1997 (3,3 млрд ₸) и изменения бюджета от 27.11.1997",
+  "why": "H-COMP/H-PREDEBT: назначение ≠ исполнение",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "D"
+ },
+ {
+  "id": "T034",
+  "task": "Прочитать ст. 34 Указа №2235 и налоговые сверки ККБ/БТА 1998–2000",
+  "why": "H-GSEC-TAX: общая норма или преимущество",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "D"
+ },
+ {
+  "id": "T035",
+  "task": "Сеть/персонал/операционные расходы Халыка 1999–2003 против комиссии Казпочте",
+  "why": "H-POST-RESTRUCT: знак чистого эффекта",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "D"
+ },
+ {
+  "id": "T036",
+  "task": "IMF LOI 22.11.1999 и Selected Issues 03.2000; WB SP 0104 — извлечь абзацы о Halyk, пенсионных выплатах, почтово-сберегательной системе",
+  "why": "H-PENSION-AGENT, H-POST-RESTRUCT, H-PREDEBT",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "D"
+ },
+ {
+  "id": "T037",
+  "task": "Скачать с kase.kz/files/emitters/MMGZ годовую отчётность ММГ за 2001 (баланс, ОДДС, прим. об инвестициях) и новости MMGZ 11.2001–01.2002",
+  "why": "единственный документ, способный показать приобретение и выбытие акций HSBK на балансе ММГ и долю ММГ в консорциуме (H-MMG-CASH)",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "E"
+ },
+ {
+  "id": "T038",
+  "task": "SEDAR+: Nelson Gold/Nelson Resources — material change reports 2000, FS+MD&A 2000–2002, AIF 2003–2004, directors' circular 2005",
+  "why": "Korinth, аванс акционеров $13,7 млн, связанные стороны, кредиты Халыка/ККБ (H-KORINTH-2000, H-NELSON-ADVANCE, H-NELSON-HSBK)",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "E"
+ },
+ {
+  "id": "T039",
+  "task": "Прочитать оригиналы: Trustnet RNS 13.08.2004; KASE news 160821; Mining Journal/Northern Miner 2000; Panorama 2002 №31; Globe and Mail 10.2005",
+  "why": "перевести 10 сниппет-фактов в read_as=original",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "E"
+ },
+ {
+  "id": "T040",
+  "task": "Проспекты HSBK (hsbkf9p4–p6, 2000–2002): раздел об акционерах ≥5% — финансовые показатели Дельты и Азия-Инвест",
+  "why": "единственный реалистичный путь к обороту/активам Дельты (H-OIL, H-DELTA)",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "E"
+ },
+ {
+  "id": "T041",
+  "task": "Companies House OC308407 accounts; LBR (Oilex/Xena); KvK (Sparti)",
+  "why": "H-XENA-SPARTI — не исследовалась в этом прогоне",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "E"
+ },
+ {
+  "id": "T042",
+  "task": "Реестр Кюрасао: Central Asian Industrial Investments N.V. vs Holdings N.V.",
+  "why": "снять конфликт имён",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "E"
+ },
+ {
+  "id": "T043",
+  "task": "EDGAR FTS: «Halyk» в 10-K Chaparral, Transmeridian, Caspian Services, BMB",
+  "why": "задача (4) не выполнена из-за блокировки",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "E"
+ },
+ {
+  "id": "T044",
+  "task": "Разрешить в сетевых настройках сессии: find-and-update.company-information.service.gov.uk, kvk.nl, opencorporates.com, memorialc.public.lu, zefix.ch, e-periodica.ch, web.archive.org, kase.kz, halykbank.com, freedomforeurasia.org, kiar.center, offshoreleaks.icij.org, bailii.org",
+  "why": "Направление F целиком зависит от реестровых первичных документов; в этом проходе доступен был только WebSearch (сниппеты)",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "F"
+ },
+ {
+  "id": "T045",
+  "task": "KvK: uittreksel, historie и jaarrekeningen Sparti Investments B.V. (34150886) за 2000–2005",
+  "why": "единственный документ, способный изменить статус H-SPARTI",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "F"
+ },
+ {
+  "id": "T046",
+  "task": "KvK: Lovou B.V., Panorpa Holding B.V. (33173162), Visor Growth Fund B.V., SEA Telecom Investments B.V. — директора, акционеры, даты",
+  "why": "проверить цепочку-указатель и конфликт 60% / <10% / 100%",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "F"
+ },
+ {
+  "id": "T047",
+  "task": "Прочитать Freedom for Eurasia «Bad Connection» (2023), раздел о Lovou, и выписать ссылки на первичные документы",
+  "why": "вторичный источник со ссылками на реестры; зарегистрировать как указатель",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "F"
+ },
+ {
+  "id": "T048",
+  "task": "Сверить написание «Cormoto B.V.» по оригиналу KASE (27.09.2000) и проспектам АТФБ 2001–2003; затем KvK-поиск",
+  "why": "без регномера зарубежная часть H-ATF непроверяема",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "F"
+ },
+ {
+  "id": "T049",
+  "task": "Выписать из SHAB (e-periodica) имена членов совета и ликвидатора Reson Holding AG и проверить их иные мандаты (Glencore-связанные?)",
+  "why": "мост к бенефициару через профессиональных директоров",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "F"
+ },
+ {
+  "id": "T050",
+  "task": "Companies House officer search по Кулибаеву (09.1966), Утемуратову (11.1957), Цхаю, Сапарбаеву за 1995–2005",
+  "why": "в этом проходе не выполнимо",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "F"
+ },
+ {
+  "id": "T051",
+  "task": "Проверить биографии Р. Сагдиевой и А. Нуриевой (должности в Народном банке 1997–2000)",
+  "why": "новый указатель на сеть бывших сотрудников банка в телеком-сделках 2012",
+  "priority": 4,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "F"
+ },
+ {
+  "id": "T052",
+  "task": "Прочитать полные тексты: LOC96, CENTR04BUT, NOMAD03PIK, NV08PIK, NV08OBM, RESP20SUG, ZAKON07SC, RAEXKANT, WB24186 — и перевести факты из «сниппет» в «оригинал»",
+  "why": "все новые факты направления G имеют read_as=snippet из-за блокировки загрузки",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "G"
+ },
+ {
+  "id": "T053",
+  "task": "Запросить дату первичной регистрации и правопредшественника АО «АИФРИ „Южный“» и «АИФРИ „Алматы“» в открытых реестрах",
+  "why": "закрывает C5 одним документом",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "G"
+ },
+ {
+  "id": "T054",
+  "task": "Перечитать KANTLIST03 и отчёты «Канта» (включая 2007 г.) на раздел истории акционеров 1993–2001",
+  "why": "проверка H-SUGAR и новой H-SUGAR-COUPON; документ уже в проекте",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "G"
+ },
+ {
+  "id": "T055",
+  "task": "Проверить по PKZ04 (Hurricane AIF), проспекту Казахмыса 2005 и отчётам CNPC-АМГ, у кого выкуплены миноритарные пакеты — были ли продавцами ИПФ",
+  "why": "проверка H-IPF-EXIT и C1/C4",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "G"
+ },
+ {
+  "id": "T056",
+  "task": "Собрать серию официальных ответов Комгосимущества гражданам (online.zakon.kz) с номерами ИПФ и правопреемниками — частичная реконструкция реестра фондов",
+  "why": "единственный открытый первичный след реестра 169 фондов",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "G"
+ },
+ {
+  "id": "T057",
+  "task": "В accumulation_hypotheses: перевести O12 из contradicts(H2) в отдельный класс «пробел»; переформулировать H6 в проверяемую матрицу",
+  "why": "O12 — опровержение на отсутствии документов; H6 нефальсифицируема",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "G"
+ },
+ {
+  "id": "T058",
+  "task": "В coupon_privatization.json добавить поле status каждой гипотезе C1–C7 (в code/history-модуле купонного слоя) и убрать заглушку «см. купонный слой» из реестра",
+  "why": "в слое статусов фактически нет",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "G"
+ },
+ {
+  "id": "T059",
+  "task": "Повторить 4 невыполненных запроса (скупка купонов; авизо — казахстанские официальные сведения; ARA; «Бутя» 2004)",
+  "why": "лимит поиска исчерпан; C2 и H-AVISO остались без целевого поиска",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "G"
+ },
+ {
+  "id": "T060",
+  "task": "Составить по перечню P656 (21 предприятие) таблицу исходов: постановления 1996–1999 о продаже/ликвидации, покупатель, цена",
+  "why": "переводит H-RESTRUCT из кейсовой в измеримую",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "G"
+ },
+ {
+  "id": "T061",
+  "task": "Открыть оригинал hsbkf7b5_2004.pdf и установить, к какой компании относится «1,32 млн ₸, 1999» (Азия-Инвест или Казтелепорт); по результату переписать H-AI, claim H538/H541 и шаг 34",
+  "why": "на этой цифре держится «≈1 050 уставных капиталов»",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "H"
+ },
+ {
+  "id": "T062",
+  "task": "Пересчитать target.unexplained_min: ввести вторую границу 4 382 901 тыс. ₸ (все ≈30,88 млн акций ≥ номинала) и зарегистрировать допущение о цене вторичных покупок",
+  "why": "текущая граница занижена на 1,79 млрд ₸",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "H"
+ },
+ {
+  "id": "T063",
+  "task": "Собрать реестровые срезы HSBK на 01.10.2001, 01.12.2001, 01.01.2002, 01.04.2002 (сообщения KASE о выписках) и сверить H-ALMEX-2001-PACK",
+  "why": "устанавливает, был ли Алмэкс конечным покупателем госпакета",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "H"
+ },
+ {
+  "id": "T064",
+  "task": "Расшифровать кредиты связанным сторонам на 31.12.2002 по трём версиям (6 546 / 14 774 / 15 175) и 2003",
+  "why": "H-RP-LOANS-2002; X61/X62",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "H"
+ },
+ {
+  "id": "T065",
+  "task": "Отчётность Казкоммерцбанка за 2000–2001 и проспект еврооблигаций 2001: кредиты под залог акций Народного банка",
+  "why": "H-KKB-PLEDGE-2000; опровергает/подтверждает O12",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "H"
+ },
+ {
+  "id": "T066",
+  "task": "Зарегистрировать в source_conflicts.json два новых противоречия (1,32 млн ₸; 337 vs 340 ₸) и закрыть X40 арифметикой",
+  "why": "целостность реестра противоречий",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "H"
+ },
+ {
+  "id": "T067",
+  "task": "Присвоить явные статусы C1–C7 в hypothesis_register (сейчас «см. купонный слой»)",
+  "why": "семь гипотез без статуса",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "H"
+ },
+ {
+  "id": "T068",
+  "task": "VimpelCom 20-F 2004: продавцы КаР-Тела; сверить с участниками Telecom Invest",
+  "why": "H-KARTEL для 2004",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "H"
+ },
+ {
+  "id": "T069",
+  "task": "KvK: Sparti Investments B.V. и Cormoto B.V. — годовые счета 2000–2004",
+  "why": "H-SPARTI, H-ATF; платно, но дёшево",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "H"
+ },
+ {
+  "id": "T070",
+  "task": "Протокол торгов KASE 26.04.2002 по привилегированным HSBKp",
+  "why": "X60 / H-NPF-PREF-2002",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "H"
+ },
+ {
+  "id": "T071",
+  "task": "Перевести O12 в «пробел данных», понизить O05, снять двойной счёт O01/O02, вывести H6 из сравнения моделей",
+  "why": "методические дефекты ACCUMULATION_MODELS",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "H"
+ },
+ {
+  "id": "T072",
+  "task": "Повторить сверку 12 ключевых ссылок после разрешения доменов kase.kz, vedomosti.ru, find-and-update.company-information.service.gov.uk",
+  "why": "в этой сессии оригиналы не открывались",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 1,
+  "agent": "H"
+ },
+ {
+  "id": "T073",
+  "task": "Найти постановление от 10.11.1999 и информационное сообщение об аукционе 2001 («Казахстанская правда»)",
+  "why": "условия оплаты и требования к участникам",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "C2"
+ },
+ {
+  "id": "T074",
+  "task": "Регистрационные дела и адреса: Азербаева, 58 («Алмэкс», «Азия-Инвест»); Tara-Invest",
+  "why": "H-ALMEX-AI-ADDRESS, H-TARA-ALMEX-2001",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "C2"
+ },
+ {
+  "id": "T075",
+  "task": "Отчёт об итогах размещения пятой эмиссии (НКЦБ, 12.2000–01.2001) и выписки Центрального депозитария: пять компаний ≤5%",
+  "why": "ключевое звено H-ISSUE5-BLOCK-2002; открытые источники исчерпаны",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "C2"
+ },
+ {
+  "id": "T076",
+  "task": "Рекомендации Arthur Andersen 1999 и список 17 приглашённых на закрытый тендер",
+  "why": "условия продажи 16,7% делегированы советнику (№ 1680)",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "C2"
+ },
+ {
+  "id": "T077",
+  "task": "Разобрать скачанные обзоры KASE 20–26.09.2001 и 11–17.10.2001; найти недели 13–26.12.2001 и 12–25.12.2002",
+  "why": "закрыть пробелы по биржевому обороту",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "C2"
+ },
+ {
+  "id": "T078",
+  "task": "Купить KvK uittreksel+historie+jaarrekeningen: Sparti 34150886; Lovou 27276766 (вкл. jaarrekening 2014, подана 02.09.2015, с. 6 — долг перед Telia); Panorpa 33173162; Visor Growth Fund 50351494",
+  "why": "единственный способ закрыть H-SPARTI (до 2004) и промежуточные звенья H-LOVOU-CHAIN",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "F2"
+ },
+ {
+  "id": "T079",
+  "task": "Реестр Кюрасао: Oilex B.V. № 89743 (учр. 17.05.2002) — участники/директора 2002–2009",
+  "why": "установить, владел ли А. Тику Oilex на 02.01.2006",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "F2"
+ },
+ {
+  "id": "T080",
+  "task": "Отчётность ТОО/АО «Алмэкс» 2005–2012 на KASE: упоминание Sparti, EU Guardline, фонда Compass",
+  "why": "проверить H-GUARDLINE-COMPASS и статус Sparti после 2004",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "F2"
+ },
+ {
+  "id": "T081",
+  "task": "Реестр ПИФ РК: ЗПИФРИ «Compass Global Investments» — дата регистрации правил, пайщики, объект инвестирования; акционеры УК Compass 2005–2013",
+  "why": "куда в итоге пошли USD 0,5 млн",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "F2"
+ },
+ {
+  "id": "T082",
+  "task": "SHAB-страницы Reson Holding AG (список в failed_searches) — выписать органы 1994–2006",
+  "why": "мост к бенефициару через директоров; в этом проходе сервер e-periodica отдавал 500",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "F2"
+ },
+ {
+  "id": "T083",
+  "task": "Jonquil Group Ltd (BVI 1572490) — ICIJ Offshore Leaks",
+  "why": "кто принял позицию Sparti в 2013",
+  "priority": 4,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "F2"
+ },
+ {
+  "id": "T084",
+  "task": "SEDAR+ вручную: Nelson Gold/Nelson Resources — FS 2000–2002 (advances from shareholders), material change reports 2000, early warning reports EII/CAIH/Cott/Center Finance 10.2005, circular 28.10.2005",
+  "why": "закрывает H-NELSON-ADVANCE, H-NELSON-CAII-STAGE, H-EII-HALYK-BOARD, состав EII и Center Finance",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "E2"
+ },
+ {
+  "id": "T085",
+  "task": "Годовые отчёты HSBK 2003–2005: состав СД (Абуов), связанные стороны",
+  "why": "проверка H-EII-HALYK-BOARD без временной утечки",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "E2"
+ },
+ {
+  "id": "T086",
+  "task": "ЗПИФРИ «Compass Global Investments» / АО «УК „Compass“»: правила фонда, отчёты, пайщики (KASE, АФН)",
+  "why": "экономическое содержание H-XENA-SPARTI",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "E2"
+ },
+ {
+  "id": "T087",
+  "task": "RCS Luxembourg B150797 (Xena) и реестр Кюрасао (Oilex N.V., CAIH, Missmira Investments N.V.)",
+  "why": "бенефициары и даты переименований",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "E2"
+ },
+ {
+  "id": "T088",
+  "task": "Center Finance Ltd.: юрисдикция и владельцы",
+  "why": "четвёртый продавец Nelson (~68,3 млн акций, ≈$150 млн — расчёт)",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "E2"
+ },
+ {
+  "id": "T089",
+  "task": "KASE weekly 1–7 июня 2000 на русском (nbfr на /ru/) и новости ИРБИС 05–09.06.2000 о результатах подписки KZOLb",
+  "why": "распределение первичной подписки по группам и роль Халыка",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "E2"
+ },
+ {
+  "id": "T090",
+  "task": "Купить/получить исторические выписки: ТОО Caspian Real Estate Ltd (БИН 040140001563) и ТОО «Первомайские пруды» (БИН 131240004800)",
+  "why": "закрывают H-KUAT-CASPIAN-RE и H-PONDS-LATE-ENTRY одним документом каждая",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "B2_2"
+ },
+ {
+  "id": "T091",
+  "task": "Архив KASE по Банку Каспийский (CSBN) 2003–2005: списки аффилированных лиц, инвестиции в Агромашхолдинг, кредиты связанным сторонам (KUAT, Агромашхолдинг)",
+  "why": "проверка H-AGROMASH-BANK-FUNDED и канала участия в KUAT",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "B2_2"
+ },
+ {
+  "id": "T092",
+  "task": "DART: 한서제약 증권신고서 2004 и 사업보고서 — доля и стоимость вложения в Global Pharm",
+  "why": "первичные доли СП",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "B2_2"
+ },
+ {
+  "id": "T093",
+  "task": "Проверить АО «Достар Маркет» (оператор Зелёного базара около 2004 г. по сниппету Caravan) — БИН, дата регистрации, место в цепочке Достар Сауда → Д-Маркет → Достар-Коммерц",
+  "why": "возможное пропущенное звено операторов",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "B2_2"
+ },
+ {
+  "id": "T094",
+  "task": "Корейская пресса через Naver (curl работает): 도스타, 최유리 1996–2001 — товары и контрагенты ранней торговли",
+  "why": "единственный открытый массив по 1990-м",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "B2_2"
+ },
+ {
+  "id": "T095",
+  "task": "Происхождение 2,79% акций Народного банка у Я. Цхая (Forbes, октябрь 2020)",
+  "why": "прямо относится к теме исследования; форма и дата приобретения неизвестны",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "B2_2"
+ },
+ {
+  "id": "T096",
+  "task": "Получить вне сессии (Wayback) kase.kz/files/emitters/KANT/kant_list.pdf и kantp_2002–2007.pdf; либо проспекты 4-й и 5-й эмиссий «Канта»",
+  "why": "решает H-SUGAR-COUPON против H-SUGAR-DILUTION",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "G2"
+ },
+ {
+  "id": "T097",
+  "task": "Справка о регистрации АО «АИФРИ „Южный“» и «АИФРИ „Алматы“» (egov/kgd; перечни дочерних организаций в отчётах группы)",
+  "why": "закрывает C5",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "G2"
+ },
+ {
+  "id": "T098",
+  "task": "Материалы временной комиссии мажилиса по ИПФ (2001) и парламентских слушаний",
+  "why": "единственный найденный агрегат о судьбе 1707 предприятий; может содержать реестр фондов и правопреемников",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "G2"
+ },
+ {
+  "id": "T099",
+  "task": "Перечень 46 предприятий Rehabilitation Trust (SAR проекта P008508, отчёты советников); дочитать 7 изменяющих актов к № 656",
+  "why": "поимённые исходы для H-RESTRUCT",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "G2"
+ },
+ {
+  "id": "T100",
+  "task": "CASE Studies & Analyses № 85 (1996) и IMF SCR 96/22 — количественные данные о купонных аукционах и обороте купонов",
+  "why": "C2, C1",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "G2"
+ },
+ {
+  "id": "T101",
+  "task": "Исправить в материалах прохода 1: «2,5 млн акций» и убыток 415,7 млн ₸ — источник NOMAD03PIK (не CENTR04BUT); эпизод «Фосфор/Шымкентфосфор» — без источника; ZAK17AMG — не подтверждение; P950000871 — постановление КМ, не указ",
+  "why": "ошибки атрибуции",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "G2"
+ },
+ {
+  "id": "T102",
+  "task": "Получить копии almxf6_2004e.pdf / almxf6_2005e.pdf / almxf9b1_2006.pdf (Wayback или KASE) и сверить 7 196 878, 5 901 842, 3 058 266, 1 957 198",
+  "why": "вся линия TARGET стоит на невоспроизводимом источнике",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "H2"
+ },
+ {
+  "id": "T103",
+  "task": "Установить цену покупки 5,4 млн акций (12.2001) и 12,46 млн акций (2002): сделки HSBK на KASE и внебиржевые за 2002 (недельные обзоры KASE 2002, таблицы «сделки с акциями»)",
+  "why": "определяет себестоимость C и границу 4,4–5,8 млрд ₸",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "H2"
+ },
+ {
+  "id": "T104",
+  "task": "Раздел о крупнейших заёмщиках и связанных лицах в hsbkb3_list.pdf и квартальных отчётах банка 2003 (уже скачаны hsbkb3_list, hsbkpq1_2003)",
+  "why": "H-RP-KMG-2002",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "H2"
+ },
+ {
+  "id": "T105",
+  "task": "Отчётность АТФ 1999–2000 и листинговое заключение AMB 2000: инвестиции/кредиты, связанные с тендером 1999",
+  "why": "H-AI-HOLDER",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "H2"
+ },
+ {
+  "id": "T106",
+  "task": "Исправить в репозитории: шаг 34 (1,32 млн), число акций 30 877 737, статусы X40/X60/X92, read_as для сканов",
+  "why": "ошибки атрибуции",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "H2"
+ },
+ {
+  "id": "T107",
+  "task": "Получить отчёты об итогах размещения акций HSBK на 04.06.2009 и 04.12.2009 и отчётность НПФ Народного банка за 2009 (архив, регулятор)",
+  "why": "Единственное недостающее звено H-NPF-2009-PREEMPT, H-NPF-2009-SWAP, H-2009-PLACEMENT-PRICE",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "D2"
+ },
+ {
+  "id": "T108",
+  "task": "Найти суммы форвардных расчётов НБК по ККБ, БТА и системе (Статбюллетень НБК 2000, проспекты ККБ)",
+  "why": "H-FX-RETAIL-SHARE не проверяема без них",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "D2"
+ },
+ {
+  "id": "T109",
+  "task": "Собрать возвраты по списанным счетам за 2003–2005 из отчётности 2004–2005",
+  "why": "Чистый эффект H-DORMANT",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "D2"
+ },
+ {
+  "id": "T110",
+  "task": "Оценить расходы сети на пенсионные выплаты 1998–2000",
+  "why": "Валовые комиссии 1,2–1,3 млрд ₸ найдены, маржа нет",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "D2"
+ },
+ {
+  "id": "T111",
+  "task": "Проверить H-ALMEX-KKB-35: оригинал протокола ГОСА ККБ 30.03.2001, постановления Нацбанка 2001 о статусе холдинга, offering circular Kazkommerts International 2001–2002 (через web.archive.org)",
+  "why": "первичный след связи «Алмекс»–ККБ–Народный банк за полгода до аукциона",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "C3"
+ },
+ {
+  "id": "T112",
+  "task": "Комбинированная отчётность группы CAP за 2001 (E&Y) и неконсолидированный баланс ММГ на 31.12.2001: строки инвестиций, авансов, ОДДС",
+  "why": "единственный закрытый период для H-MMG-CASH",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "C3"
+ },
+ {
+  "id": "T113",
+  "task": "Постановление Правления Нацбанка от 02.09.2002 № 337 — список участников ТОО «Фирма АЛМЭКС», получивших статус",
+  "why": "первичная идентификация бенефициаров",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "C3"
+ },
+ {
+  "id": "T114",
+  "task": "Восстановить через Wayback каталоги kase.kz/files/emitters/KKGB, NL_KKGB, ATFB (имена файлов известны)",
+  "why": "аудит ККБ 2001–2003 и меморандумы — судьба залога 32%",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "C3"
+ },
+ {
+  "id": "T115",
+  "task": "Ansdell Development Ltd (Тортола) — 30% ММГ на 01.07.2002: реестр БВО, упоминания",
+  "why": "структура собственности главного участника консорциума",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "C3"
+ },
+ {
+  "id": "T116",
+  "task": "Скачать через Wayback (снимки подтверждены API archive.org): ATFB/atfbf7_2001.pdf (20171104095505), KZIS/kzisf8_2004.pdf (20160527193024), kzisf5_2003.pdf, kzis_list.pdf, kzisf_2002.pdf, ALMX/almxf9b1_2006.pdf",
+  "why": "оригиналы для H-NPF-BIRLIK, H-KZIS-2001-PRICE, H-FOREIGN-PAIR, H-ATF, H-ALTYN-ALMA-SURVIVAL; нужен доступ к web.archive.org",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "A2"
+ },
+ {
+  "id": "T117",
+  "task": "Выписки реестра Народного банка 2002 (01.04, 01.07, 01.10) и проспект 7-й эмиссии: кто стоял за номиналом АТФБанка (25,16%) и цена размещения",
+  "why": "H-ATF-NOMINEE, H-ACC",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "A2"
+ },
+ {
+  "id": "T118",
+  "task": "KvK Cormoto B.V.; Handelsregister Zug Reson Holding AG; реестр по ОАО «Финтрейд», ОАО «Мырзакент», ТОО «ATERA capital»",
+  "why": "бенефициары АТФ 2000–2002",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "A2"
+ },
+ {
+  "id": "T119",
+  "task": "Пресса 24–26.10.2001 о торгах по Казахинстраху; постановление НБРК № 337 от 02.09.2002 (участники Алмэкса)",
+  "why": "цена и состав",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "A2"
+ },
+ {
+  "id": "T120",
+  "task": "OCR сканов hsbkf5_2001.pdf и hsbkf6_2001.pdf (kase.kz, 200 OK, без текстового слоя)",
+  "why": "инвестиции НПФ/банка в 2001, связанные стороны",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "A2"
+ },
+ {
+  "id": "T121",
+  "task": "Установить участников ТОО «Аякс», ОАО «Лизинговый центр-Астана», ОАО «Казахстанская топливная компания», ТОО «ATG», ТОО «OIL SERVICES», ТОО «Консалтинговое бюро» на 12.2001–2002 (постановления Нацбанка о согласии, проспект 7-й эмиссии csbnf9_190803.pdf в Wayback)",
+  "why": "декабрьская сделка 2001 была покупкой компаний-держателей; без этого доля Цхаев/АКК и Сибакадембанка неопределима",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "B1_2"
+ },
+ {
+  "id": "T122",
+  "task": "Регданные ТОО «Достар-Капитал» (Алматы, существовало в 2000–2003) и ТОО «Кобда», «Техномаркет», «КФК Медсервис Плюс»",
+  "why": "решает H-TEMIR-ASTANA-SHELL",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "B1_2"
+ },
+ {
+  "id": "T123",
+  "task": "KvK-выписка Floodgate Holding B.V. (Delft)",
+  "why": "тождество с акционером Васильковского золота",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "B1_2"
+ },
+ {
+  "id": "T124",
+  "task": "Клиент Халыка-номинала по 754 000 акций CSBN (IV кв. 2002) и WEST-ASIA FINANCIAL LTD (юрисдикция, 334 739 акций)",
+  "why": "покупатели остатка 6-й эмиссии",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "B1_2"
+ },
+ {
+  "id": "T125",
+  "task": "Открыть через Wayback tebnf9e1_2010.pdf, csbnf7b7_2008.pdf, csbnf5_2002.pdf",
+  "why": "оригиналы недоступны в сеансе",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 2,
+  "agent": "B1_2"
+ },
+ {
+  "id": "T126",
+  "task": "Довыгрузить ленту KASE за 11.2002–12.2003 (помесячно, без search) и прочитать 104287, 104421, 101602 (листинг привилегированных акций 6-й и 7-й эмиссий — там должны быть реестры на 04.2002 и 09.2002)",
+  "why": "единственный шанс увидеть состав держателей между 01.01.2002 и 31.01.2003",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_1"
+ },
+ {
+  "id": "T127",
+  "task": "old.adilet.zan.kz: постановление Правления НБК № 337 от 02.09.2002 и постановления 2001 года о согласии на статус банковского холдинга ККБ",
+  "why": "названы ли участники «Алмэкса»; было ли выдано согласие «Алмекс» по ККБ",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_1"
+ },
+ {
+  "id": "T128",
+  "task": "Состав участников ОАО «ЦАИК» на 2001 год (KKGB проспекты евронот 2001–2002)",
+  "why": "35% «Алмекс» ≈ доля ЦАИК 35,81%",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_1"
+ },
+ {
+  "id": "T129",
+  "task": "Отчётность АТФБанка за 2002–2003: вложение в акции Народного банка (7 199 811) и его выбытие",
+  "why": "H-ATF-ISSUE7-697",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_1"
+ },
+ {
+  "id": "T130",
+  "task": "Отчёт об итогах размещения 7-й эмиссии HSBK (цена размещения простых акций)",
+  "why": "сумма, уплаченная «Алмэксом» за ≈13,0 млн акций",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_1"
+ },
+ {
+  "id": "T131",
+  "task": "Найти подписчиков октябрьского размещения и стороны сделок 30.10.2009 (отчёт об итогах размещения, отчётность Алмэкса 2009, RNS)",
+  "why": "решает H-2009-FLIP",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_2"
+ },
+ {
+  "id": "T132",
+  "task": "Прочитать нормы АФН 2009 о лимитах пенсионных активов на аффилированных эмитентов и порог 10% крупного участника банка",
+  "why": "объяснение продажи 23,5 млн привилегированных",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_2"
+ },
+ {
+  "id": "T133",
+  "task": "Установить, какая дочерняя организация купила 23,5 млн HSBKp (отчётность Halyk Finance, Казахинстрах, Halyk Life за 2009)",
+  "why": "стороны сделки 29.10.2009",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_2"
+ },
+ {
+  "id": "T134",
+  "task": "Источник 12,06 млн простых у НПФ в I кв. 2009 (обзоры KASE январь–февраль 2009)",
+  "why": "H-NPF-2009-JUMP",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_2"
+ },
+ {
+  "id": "T135",
+  "task": "H-NPF-PREF-2002: покупатель 26.04.2002",
+  "why": "не проверено в этом проходе",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_2"
+ },
+ {
+  "id": "T136",
+  "task": "Дочитать hsbkf5_2001.pdf, с. 9–39 (скачан в dl/P3_3; с. 3–8 прочитаны, расшифровки нет)",
+  "why": "проверка H-RP-LATE-2001",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_3"
+ },
+ {
+  "id": "T137",
+  "task": "Установить, существовало ли в 1999 ОАО «Алматинский коммерческий банк» (список банков Нацбанка) и кто его акционеры",
+  "why": "H-AKB-1999, H-AI-HOLDER",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_3"
+ },
+ {
+  "id": "T138",
+  "task": "Постановление № 1680 от 10.11.1999 и возможное постановление о заключении договора; отчёт об исполнении бюджета 1999",
+  "why": "плательщик и дата платежа",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_3"
+ },
+ {
+  "id": "T139",
+  "task": "old.adilet.zan.kz / zakon.uchet.kz: «Дельта», «Азия-Инвест», «Латур Альянс Банк»; Access Industries и Комирбанк 1999",
+  "why": "H-OIL, H-AI",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_3"
+ },
+ {
+  "id": "T140",
+  "task": "Кипрос: списки аффилированных лиц HSBK/ALMS/MERK разных лет — поле «дата и номер госрегистрации»; сопоставить 9212 / 13.10.1994 / 16.09.1998 (вероятно: первичная регистрация / учёт в статрегистре / перерегистрация)",
+  "why": "H-KIPROS-1992, H-KIPROS-2001 — не выполнено из-за лимита",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_4"
+ },
+ {
+  "id": "T141",
+  "task": "Проспект третьего выпуска акций «Казахинстраха» 2003 и отчётность НПФ Народного банка 2001–2002",
+  "why": "H-KZIS-NPF-TRANSFER, H-NPF-BIRLIK, цена 2001",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_4"
+ },
+ {
+  "id": "T142",
+  "task": "Алтын-Тараз; «Кто есть кто в Казахстане» по концерну «Алтын-Алма»",
+  "why": "не выполнено из-за лимита",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_4"
+ },
+ {
+  "id": "T143",
+  "task": "Стороны прямых сделок CHFM 07 и 12.03.2003 и собственник 68,02% в номинальном держании VISOR",
+  "why": "H-CHFM-PERIMETER",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_4"
+ },
+ {
+  "id": "T144",
+  "task": "Найти депонента пакета 754 000: портфели НПФ/КУПА на 01.08.2002–01.06.2003; еженедельные обзоры KASE nbfr07110717 (2002) и nbfr05290604 (2003)",
+  "why": "закрывает H-HALYK-CASPIAN-REGISTER",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_5"
+ },
+ {
+  "id": "T145",
+  "task": "Отчёт об итогах размещения 6-й эмиссии и примечания к отчётности банка 2002 (связанные стороны, выбытие ТОО «Консалтинговое бюро»/«Ойл Сервис»)",
+  "why": "H-CASPIAN-SELFHELD, H-CASPIAN-TWO-PRICE",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_5"
+ },
+ {
+  "id": "T146",
+  "task": "Hanwha Dostar: Naver News 1995–1999, DART 1999–2000",
+  "why": "не выполнено",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_5"
+ },
+ {
+  "id": "T147",
+  "task": "Mercury (MERK) кредиты/залоги и ранняя история; Достар Маркет в old.adilet",
+  "why": "не выполнено",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_5"
+ },
+ {
+  "id": "T148",
+  "task": "Агромашхолдинг: учредительные документы 2003 и состав акционеров (Минюст/депозитарий фин. отчётности)",
+  "why": "51% у банка не подтверждён",
+  "priority": 2,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_5"
+ },
+ {
+  "id": "T149",
+  "task": "Выписка реестра Народного банка на 07.06.2002 и 26.06.2002 (документы KASE, на которые ссылаются сообщения 105652/105697); постановление Нацбанка № 337 от 02.09.2002",
+  "why": "решающее звено: когда и у кого Алмэкс получил 25,16%",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_6"
+ },
+ {
+  "id": "T150",
+  "task": "Регистрационные данные ТОО DAKOT, «КАРАТ 24», «Агыс/Аргыс LTD», Tara-Invest (old.adilet, stat.gov.kz, госзакупки) — не выполнено",
+  "why": "единственный путь к учредителям",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_6"
+ },
+ {
+  "id": "T151",
+  "task": "Аудированная отчётность АТФБанка 2002–2003: пакет 7,27% Халыка (покупка, продавец, продажа до 01.01.2004)",
+  "why": "проверка H-ATF-HALYK-CROSS и маршрута акций DAKOT/Карат-24",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_6"
+ },
+ {
+  "id": "T152",
+  "task": "SEDAR+ вручную: Nelson Gold circular 2000, FS 2001–2002, early warning reports 10.2005 (EII, Cott, CAIH, Center Finance)",
+  "why": "аванс $13,7 млн, Korinth, владельцы EII",
+  "priority": 1,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_6"
+ },
+ {
+  "id": "T153",
+  "task": "Сообщения о продаже 30% госпакета ММГ (2001–2002) и Ansdell Development",
+  "why": "H-ANSDELL-30",
+  "priority": 3,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_6"
+ },
+ {
+  "id": "T154",
+  "task": "H-OIL-NOTES / H-OIL-PROJECT — не исследованы в этом проходе",
+  "why": "лимит",
+  "priority": 4,
+  "hypotheses": [],
+  "status": "открыта",
+  "added_pass": 3,
+  "agent": "P3_6"
+ }
+]

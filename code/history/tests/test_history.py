@@ -272,7 +272,10 @@ def test_step33_delta_and_careers():
     assert any("H-OIL" in (c["note"] or "") for c in L("historical_claims"))
 
 def test_step34_asia_invest_ratio():
-    assert round(1387283180 / 1320000) == 1051
+    # шаг 71: 1,32 млн ₸ оказались капиталом Казтелепорта; расчётный признак ≈1 050 снят, исходные записи сохранены с пометкой
+    q = [c for c in L("historical_claims") if "1,32 млн" in (c["note"] or "") and c["source"] in ("HSBK04M7", "KASE991222T")]
+    assert len(q) == 2 and all("шагом 71" in c["note"] for c in q)
+    assert "снят" in next(h for h in L("almex_origin_map")["hypotheses"] if h["id"] == "H-AI")["status"]
     assert any(c["source"] == "DFOAI" and "НЕ подтверждено" in c["note"] for c in L("historical_claims"))
 
 def test_origin_map():
@@ -750,3 +753,76 @@ def test_step69_temir_nominee():
     assert "H-TEMIR-DOSTAR-NOMINEE" in {h["id"] for h in o["hypotheses"]}
     assert len(r.sources)==8 and len(r.links)==7
     assert not any(f["source"] in r.sources for f in L("financing_claims"))
+def test_step70_revision_matrix_queue_and_leads():
+    import research_state as RSN
+    reg=L("hypothesis_register"); M=L("hypothesis_revision_matrix"); models=L("accumulation_hypotheses")["hypotheses"]
+    # каждая гипотеза реестра и каждая модель — ровно одна карточка ревизии
+    assert [x["id"] for x in M]==[h["id"] for h in reg]+[h["id"] for h in models] and len({x["id"] for x in M})==len(M)>=86
+    for x in M:
+        assert x["confirm_if"] and x["refute_if"] and x["alternatives"] and x["decisive_documents"] and x["recommended_status"].startswith(("оставить","изменить")), x["id"]
+        assert x["premature_closure"].startswith(("нет","да")), x["id"]
+    st={h["id"]:h["status"] for h in reg}
+    # отсутствие документов не закрывает гипотезу; заглушек статуса не осталось
+    assert st["H-1990"].startswith("открыта") and not any(s=="см. купонный слой" or "не проверяема" in s for s in st.values())
+    new={x["id"] for x in M if x["new_in_run"]}; assert {"H-ISSUE5-BLOCK-2002","H-NPF-2009-PREEMPT","H-TEMIR-ASTANA-SHELL","H-ALTYN-ALMA-SURVIVAL"}<=new<=set(st)
+    for x in M:
+        if x["new_in_run"]:
+            e=x["extended"]; assert all(e.get(k) for k in ("observation","period","actors","confirm","refute","limits")) and 1<=e["priority"]<=5, x["id"]
+    # указатели не попадают в реестр утверждений и не подменяют источники
+    U=L("unverified_leads"); S={s["id"] for s in L("source_dependency")["sources"]}
+    assert U and all(u["limits"] and u["source"]["url"].startswith("http") for u in U)
+    SD={s["id"]:s for s in L("source_dependency")["sources"]}
+    # ключ указателя либо новый, либо тот же уже учтённый документ (тот же адрес); прочитанным оригиналом указатель не становится
+    for u in U:
+        k=u["source"]["key"]
+        if u["verification"]=="оригинал не прочитан" and k in SD: assert SD[k]["url"]==u["source"]["url"], u["id"]
+    Q=L("research_queue"); assert any(t["status"]=="открыта" for t in Q) and len({t["id"] for t in Q})==len(Q)
+    P=L("research_progress"); assert P["passes"][0]["pass"]==1 and {s["state"] for s in P["failed_searches"]}<={"url_unavailable","no_result","document_absent","access_blocked"}
+    for t in L("source_use_tables"): assert all(r["edge_status"] in RSN.EDGE_STATUS for r in t["rows"])
+def test_step71_verified_originals():
+    import archive_round71 as r
+    a=r.applied; S={s["id"]:s for s in L("source_dependency")["sources"]}
+    assert len(a["sources"])>=150 and a["claims"]>=250
+    # в реестр шага 71 попали только прочитанные документы, не поисковые выдержки
+    assert all(S[k]["read_as"] in (ORIG,EXTR) for k in a["sources"])
+    st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    assert "снят" in st["H-AI"] and st["H-DOSTAR-PONDS"].startswith("не подтверждена") and "не подтверждается" in st["H-MMG-CASH"]
+    assert "Казкоммерцбанка" in st["H-NELSON-HSBK"] and st["H-GSEC-TAX"].startswith("индивидуальной налоговой льготы нет")
+    assert {"H-ALMEX-KKB-35","H-ATF-NOMINEE","H-2009-PLACEMENT-PRICE","H-AI-HOLDER","H-SUGAR-DILUTION"}<=set(st)
+    # способность платить не равна платежу; номинальное держание не равно собственности
+    o={h["id"]:h for h in L("almex_origin_map")["hypotheses"]}
+    assert "конечный плательщик не установлен" in o["H-MMG-CASH"]["status"]
+    # строгий минимум не заменён сценарием
+    assert L("almex_origin_map")["target"]["unexplained_min_kzt_thousand"]==2597098
+    blob=json.dumps(L("historical_claims"),ensure_ascii=False)
+    for bad in ("Alshinba","Алшинбаев","Гутова"): assert bad not in blob, bad
+    U=L("unverified_leads"); assert sum(u["verification"]!="оригинал не прочитан" for u in U)>=40
+    P=L("research_progress"); assert [p["pass"] for p in P["passes"]][:2]==[1,2] and len(P["rounds"])>=2
+    X=[x for x in L("source_conflicts") if "цена продажи госпакета 20.11.2001" in x["field"]]; assert X and "6,09" in " ".join(X[0]["values"])
+
+
+def test_step72_third_pass():
+    import archive_round72 as r
+    a=r.applied; S={s["id"]:s for s in L("source_dependency")["sources"]}
+    assert len(a["sources"])>=50 and a["claims"]>=75
+    assert all(S[k]["read_as"] in (ORIG,EXTR) for k in a["sources"])
+    # один документ — один ключ: адрес API и адрес страницы KASE не порождают дубликат источника
+    ids=[re.search(r"kase\.kz/(?:api/news|ru/information/news/show)/(\d+)",s["url"]) for s in S.values()]
+    ids=[m.group(1) for m in ids if m]; new=[re.search(r"news/(\d+)",S[k]["url"]) for k in a["sources"]]
+    for m in new:
+        if m: assert ids.count(m.group(1))==1, m.group(1)
+    st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    # исправления аудита шага 71: совпадение чисел и самоописание не выдаются за установленный факт
+    assert "расчёт по совпадению" in st["H-NPF-2009-JUMP"] and "самоописание" in st["H-KUAT-CREDIT"]
+    assert "не документирована" in st["H-PONDS-LATE-ENTRY"] and "исключён" not in st["H-ISSUE5-BLOCK-2002"]
+    # номинальное держание не равно собственности; сценарий помечен как сценарий
+    assert "номинальное держание" in st["H-HALYK-CASPIAN-REGISTER"] and "не установлен" in st["H-HALYK-CASPIAN-REGISTER"]
+    assert "противоречие" in st["H-ATF-NOMINEE"] and st["H-TARA-ALMEX-2001"].startswith("опровергнута в строгой форме")
+    assert "сценарий" in st["H-2009-FLIP"]
+    h={x["id"]:x for x in L("hypothesis_register")}
+    assert "не утверждение о нарушении" in json.dumps(h["H-2009-FLIP"],ensure_ascii=False)
+    assert "H-ATF-ISSUE7-697" not in st and {"H-AKB-1999","H-RP-LATE-2001","H-ANSDELL-30","H-KZIS-NPF-TRANSFER"}<=set(st)
+    C=json.dumps(L("historical_claims"),ensure_ascii=False)
+    assert "на 26.06.02 согласно имеющимся на KASE документам" in C and "20.10.2009 размещено 65 259 845" in C
+    assert L("almex_origin_map")["target"]["unexplained_min_kzt_thousand"]==2597098
+    P=L("research_progress"); assert [p["pass"] for p in P["passes"]]==[1,2,3] and len(P["rounds"])==3
