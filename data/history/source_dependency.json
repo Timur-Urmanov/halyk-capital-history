@@ -8038,6 +8038,157 @@
    "url": "https://kase.kz/files/emitters/LOGC/logc_decision_sole_shareholder_230614.pdf#page=4",
    "locator": "KS8 Holding B.V., Нидерланды, рег. №24425318; исполнительный орган Diorite N.V., не бенефициар",
    "depends_on": []
+  },
+  {
+   "id": "CSBN02LUK",
+   "title": "Сообщение о продаже доли ЛУКОЙЛ в Каспийском",
+   "publisher": "Банк Каспийский / ИРБИС / KASE",
+   "published": "2002-01-15",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/information/news/show/99701/",
+   "locator": "декабрь 2001, консорциум; реестр на 01.04.2001",
+   "depends_on": [
+    "CSBN02IRB"
+   ]
+  },
+  {
+   "id": "CSBN02DEC",
+   "title": "Выписка реестра Каспийского на 28.12.2002",
+   "publisher": "Банк Каспийский / KASE",
+   "published": "2003-01-31",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/information/news/show/107077/",
+   "locator": "акционер ИЛИ номинальный держатель; Халык 754000/11,91%, Достар Алматы 392208/6,20%",
+   "depends_on": []
+  },
+  {
+   "id": "CSBN03OCT",
+   "title": "Акционеры Каспийского с 5% на 01.10.2003",
+   "publisher": "Банк Каспийский / KASE",
+   "published": "2003-10-30",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/information/news/show/113420/",
+   "locator": "Халык не назван; Достар Алматы 5,11%; два физлица не названы",
+   "depends_on": []
+  },
+  {
+   "id": "CSBN02EXP",
+   "title": "Пояснительная записка Каспийского за 2002",
+   "publisher": "Банк Каспийский / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/emitters/CSBN/csbnf5_2002.pdf",
+   "locator": "6-я эмиссия 1 569 000; номинал 329 490 тыс. ₸, реализация 682 461 тыс. ₸, премия 352 971 тыс. ₸",
+   "depends_on": []
+  },
+  {
+   "id": "CSBN02AUD",
+   "title": "Аудированная консолидированная отчётность Каспийского 2002",
+   "publisher": "Банк Каспийский / KASE",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/emitters/CSBN/csbnf6_2002.pdf#page=25",
+   "locator": "прим. 17, число обыкновенных и привилегированных акций",
+   "depends_on": [
+    "CSBN02EXP"
+   ]
+  },
+  {
+   "id": "CSBN03TR",
+   "title": "Неделя фондового рынка 29.05–04.06.2003",
+   "publisher": "ИРБИС / KASE",
+   "published": "2003-06-04",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/weekly_reports/ru/2003/nbfr05290604.pdf#page=3",
+   "locator": "754637 простых акций, оборот $3496,2 тыс.; контрагенты не названы",
+   "depends_on": []
+  },
+  {
+   "id": "HAL03EXP",
+   "title": "Пояснительная записка Халыка за 2003",
+   "publisher": "Народный банк / KASE",
+   "published": "2004-03-31",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.kase.kz/files/emitters/HSBK/hsbkf5_2003.pdf#page=22",
+   "locator": "портфель корп. ЦБ на 01.01.2004, облигации Каспийского 288440 тыс. ₸ номинал",
+   "depends_on": []
+  },
+  {
+   "id": "HAL03RUS",
+   "title": "Консолидированная отчётность Народного банка за 2003 (рус.)",
+   "publisher": "Народный банк / Ernst & Young / KASE",
+   "published": "2004-02-09",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/HSBK/hsbkf6_2003.pdf#page=17",
+   "locator": "тот же аудит HAL03; в прим. 6 и 8 акции Каспийского не выделены; возможное номинальное держание не доказано",
+   "depends_on": [
+    "HAL03"
+   ]
+  },
+  {
+   "id": "HAL03PSB",
+   "title": "Синдикат казахстанских банков для Промсвязьбанка",
+   "publisher": "Народный банк / KASE",
+   "published": "2003-10-15",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/en/information/news/show/148007/",
+   "locator": "сделка на $13 млн, резервный аккредитив; организатор Халык, Каспийский среди участников",
+   "depends_on": []
+  },
+  {
+   "id": "GP12OPIS",
+   "title": "Опись тендерной заявки СП Глобал Фарм",
+   "publisher": "СК-Фармация / СП Глобал Фарм",
+   "published": "2012-09-25",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.sk-pharmacy.kz/upload/iblock/d8f/OPIS_94ebfoztrktt%201.pdf#page=124",
+   "locator": "опись (не сами приложения), РНН, лицензии, собрания, договор доверительного управления, устав, учёт и аудит",
+   "depends_on": [
+    "GPREG"
+   ]
+  },
+  {
+   "id": "GPREG",
+   "title": "Реестр поставщика Абди Ибрахим Глобал Фарм",
+   "publisher": "Госзакупки РК",
+   "published": "2020-07-27",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://old.goszakup.gov.kz/ru/registry/show_supplier/59644",
+   "locator": "БИН 000940002952, РНН 600300113214 совпадает с описью 2012; дата регистрации на портале не дата учреждения",
+   "depends_on": []
+  },
+  {
+   "id": "GPREGDATE",
+   "title": "Карточка Абди Ибрахим Глобал Фарм",
+   "publisher": "Kompra",
+   "published": "2026-09-02",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kompra.kz/organization/000940002952",
+   "locator": "агрегатор приводит первичную регистрацию 25.09.2000; оригинал свидетельства не получен",
+   "depends_on": []
+  },
+  {
+   "id": "HAN04GP",
+   "title": "Hanseo Pharmaceuticals: подготовка к листингу KOSDAQ",
+   "publisher": "Pharm21 (Корея)",
+   "published": "2004-06",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.pharm21.com/news/articleView.html?idxno=40238",
+   "locator": "сообщение о создании СП в Казахстане в мае 2001, отдельно от даты учреждения местного юрлица",
+   "depends_on": []
   }
  ],
  "upstream": {
@@ -8506,6 +8657,26 @@
    "source": "SRC13REN",
    "depends_on": "SRC13DEC",
    "basis": "разные акты одной операции переименования, не независимые покупки"
+  },
+  {
+   "source": "CSBN02AUD",
+   "depends_on": "CSBN02EXP",
+   "basis": "отчётность одного эмитента за 2002, разные формы"
+  },
+  {
+   "source": "CSBN02LUK",
+   "depends_on": "CSBN02IRB",
+   "basis": "сообщения эмитента об одном переходе контроля; не независимое подтверждение расчётов"
+  },
+  {
+   "source": "HAL03RUS",
+   "depends_on": "HAL03",
+   "basis": "одна аудированная отчётность, разные языковые версии"
+  },
+  {
+   "source": "GP12OPIS",
+   "depends_on": "GPREG",
+   "basis": "тот же РНН и БИН; опись и карточка поставщика не являются оригиналом учредительного договора"
   }
  ]
 }

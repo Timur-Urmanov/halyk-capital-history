@@ -286,7 +286,20 @@
    "LOGC13TR",
    "LOGC13NEWS",
    "LOGC13FS",
-   "LOGC14DEC"
+   "LOGC14DEC",
+   "CSBN02LUK",
+   "CSBN02DEC",
+   "CSBN03OCT",
+   "CSBN02EXP",
+   "CSBN02AUD",
+   "CSBN03TR",
+   "HAL03EXP",
+   "HAL03RUS",
+   "HAL03PSB",
+   "GP12OPIS",
+   "GPREG",
+   "GPREGDATE",
+   "HAN04GP"
   ],
   "limitation": "Ни один из новых документов не устанавливает счёт, плательщика и источник денег на покупку госпакета Халык. Доли на дату раскрытия и регистрационные даты компаний различны; активы и обязательства являются остатками, не денежными потоками.",
   "nelson": {
@@ -724,7 +737,132 @@
      "press_date": "2003-07-06",
      "direct_pct": 2e-05,
      "direct_date": "2003-08",
-     "reconciled": false
+     "reconciled": false,
+     "register_trace": {
+      "sale_period": "2001-12",
+      "lukoil_approx_pct": 70,
+      "consortium": [
+       "Казахмыс",
+       "Сибакадембанк",
+       "неназванные казахстанские компании"
+      ],
+      "sale_price": null,
+      "consortium_payments": null,
+      "april_2001_holders": [
+       [
+        "Петрокоммерц Казахстан",
+        20.9
+       ],
+       [
+        "Лизинговый Центр-Астана",
+        20.6
+       ],
+       [
+        "Казахстанская Топливная Компания",
+        17.7
+       ],
+       [
+        "Аякс",
+        17.5
+       ]
+      ],
+      "register_date": "2002-12-28",
+      "registered_holders": [
+       [
+        "Казахстанская Топливная Компания",
+        1031647,
+        42393,
+        16.96
+       ],
+       [
+        "Народный банк",
+        754000,
+        0,
+        11.91
+       ],
+       [
+        "Лизинговый Центр-Астана",
+        561724,
+        1329,
+        8.89
+       ],
+       [
+        "Floodgate Holding B.V.",
+        445139,
+        0,
+        7.03
+       ],
+       [
+        "неназванное физлицо",
+        392209,
+        0,
+        6.2
+       ],
+       [
+        "Достар Холдинг (Алматы)",
+        392208,
+        0,
+        6.2
+       ],
+       [
+        "Аякс",
+        390000,
+        0,
+        6.16
+       ],
+       [
+        "West-Asia Financial Ltd",
+        334739,
+        0,
+        5.29
+       ]
+      ],
+      "holder_role": "акционер или номинальный держатель",
+      "halyk_shares": 754000,
+      "halyk_pct": 11.91,
+      "halyk_beneficial": null,
+      "halyk_acquisition_date": null,
+      "halyk_purchase_price": null,
+      "issued_common_2002": 6216000,
+      "issued_preferred_2002": 115000,
+      "issued_common_2001": 4647000,
+      "issued_preferred_2001": 115000,
+      "new_shares": 1569000,
+      "issue_nominal_kzt": 329490000,
+      "issue_realization_kzt": 682461000,
+      "issue_premium_kzt": 352971000,
+      "issue_subscriber_payments": null,
+      "trade_from": "2003-05-29",
+      "trade_to": "2003-06-04",
+      "trade_volume_shares": 754637,
+      "trade_turnover_usd": 3496200,
+      "trade_last_price_kzt": 697,
+      "trade_counterparties": null,
+      "trade_is_halyk_sale": null,
+      "oct_date": "2003-10-01",
+      "halyk_listed_ge5_oct": false,
+      "halyk_oct_pct": null,
+      "dostar_almaty_pct_oct": 5.11,
+      "halyk_bonds_date": "2004-01-01",
+      "halyk_bonds_nominal_kzt": 288440000,
+      "halyk_bonds_price": null,
+      "halyk_bonds_acquisition_date": null,
+      "syndicate_date": "2003-10",
+      "syndicate_usd": 13000000,
+      "syndicate_participant_amounts": null,
+      "auction_funding": null,
+      "source_ids": [
+       "CSBN02LUK",
+       "CSBN02DEC",
+       "CSBN03OCT",
+       "CSBN02EXP",
+       "CSBN02AUD",
+       "CSBN03TR",
+       "HAL03EXP",
+       "HAL03RUS",
+       "HAL03PSB"
+      ]
+     }
     }
    }
   },
@@ -824,7 +962,132 @@
     "press_date": "2003-07-06",
     "direct_pct": 2e-05,
     "direct_date": "2003-08",
-    "reconciled": false
+    "reconciled": false,
+    "register_trace": {
+     "sale_period": "2001-12",
+     "lukoil_approx_pct": 70,
+     "consortium": [
+      "Казахмыс",
+      "Сибакадембанк",
+      "неназванные казахстанские компании"
+     ],
+     "sale_price": null,
+     "consortium_payments": null,
+     "april_2001_holders": [
+      [
+       "Петрокоммерц Казахстан",
+       20.9
+      ],
+      [
+       "Лизинговый Центр-Астана",
+       20.6
+      ],
+      [
+       "Казахстанская Топливная Компания",
+       17.7
+      ],
+      [
+       "Аякс",
+       17.5
+      ]
+     ],
+     "register_date": "2002-12-28",
+     "registered_holders": [
+      [
+       "Казахстанская Топливная Компания",
+       1031647,
+       42393,
+       16.96
+      ],
+      [
+       "Народный банк",
+       754000,
+       0,
+       11.91
+      ],
+      [
+       "Лизинговый Центр-Астана",
+       561724,
+       1329,
+       8.89
+      ],
+      [
+       "Floodgate Holding B.V.",
+       445139,
+       0,
+       7.03
+      ],
+      [
+       "неназванное физлицо",
+       392209,
+       0,
+       6.2
+      ],
+      [
+       "Достар Холдинг (Алматы)",
+       392208,
+       0,
+       6.2
+      ],
+      [
+       "Аякс",
+       390000,
+       0,
+       6.16
+      ],
+      [
+       "West-Asia Financial Ltd",
+       334739,
+       0,
+       5.29
+      ]
+     ],
+     "holder_role": "акционер или номинальный держатель",
+     "halyk_shares": 754000,
+     "halyk_pct": 11.91,
+     "halyk_beneficial": null,
+     "halyk_acquisition_date": null,
+     "halyk_purchase_price": null,
+     "issued_common_2002": 6216000,
+     "issued_preferred_2002": 115000,
+     "issued_common_2001": 4647000,
+     "issued_preferred_2001": 115000,
+     "new_shares": 1569000,
+     "issue_nominal_kzt": 329490000,
+     "issue_realization_kzt": 682461000,
+     "issue_premium_kzt": 352971000,
+     "issue_subscriber_payments": null,
+     "trade_from": "2003-05-29",
+     "trade_to": "2003-06-04",
+     "trade_volume_shares": 754637,
+     "trade_turnover_usd": 3496200,
+     "trade_last_price_kzt": 697,
+     "trade_counterparties": null,
+     "trade_is_halyk_sale": null,
+     "oct_date": "2003-10-01",
+     "halyk_listed_ge5_oct": false,
+     "halyk_oct_pct": null,
+     "dostar_almaty_pct_oct": 5.11,
+     "halyk_bonds_date": "2004-01-01",
+     "halyk_bonds_nominal_kzt": 288440000,
+     "halyk_bonds_price": null,
+     "halyk_bonds_acquisition_date": null,
+     "syndicate_date": "2003-10",
+     "syndicate_usd": 13000000,
+     "syndicate_participant_amounts": null,
+     "auction_funding": null,
+     "source_ids": [
+      "CSBN02LUK",
+      "CSBN02DEC",
+      "CSBN03OCT",
+      "CSBN02EXP",
+      "CSBN02AUD",
+      "CSBN03TR",
+      "HAL03EXP",
+      "HAL03RUS",
+      "HAL03PSB"
+     ]
+    }
    },
    "market": {
     "contract": "DS-011/07",
@@ -898,8 +1161,82 @@
     "price": null,
     "source_ids": [
      "LANC12PH",
-     "TSKBIOPRG"
-    ]
+     "TSKBIOPRG",
+     "GP12OPIS",
+     "GPREG",
+     "GPREGDATE",
+     "HAN04GP"
+    ],
+    "bin": "000940002952",
+    "rnn": "600300113214",
+    "reported_registration": "2000-09-25",
+    "foreign_jv_reported": "2001-05",
+    "tax_certificate": "2001-06-25",
+    "license_date": "2001-10-17",
+    "license_number": "ИПОР64602009Р",
+    "wholesale_date": "2002-08-12",
+    "registry_number": "35421-1910-ТОО (ИУ)",
+    "reregistered": "2011-12-23",
+    "trust_date": "2007-09-17",
+    "trust_founder": "Цхай Юрий Андреевич",
+    "trust_manager": "Цой Л.А.",
+    "trust_object": null,
+    "trust_terms": null,
+    "participants_2008": [
+     [
+      "Достар Холдинг",
+      "Швалов С."
+     ],
+     [
+      "Самал-Фарм",
+      "Мендигарин А."
+     ],
+     [
+      "Вендел Сервис",
+      "Дуйсенова Ж."
+     ],
+     [
+      "HAN SEO PHARM",
+      "Нам Т.Н."
+     ]
+    ],
+    "participants_2011": [
+     [
+      "Самал Фарм",
+      "Шойбеков М.Н."
+     ],
+     [
+      "Цхай Юрий Андреевич",
+      "Цой Л.А."
+     ],
+     [
+      "Достар Холдинг",
+      "Лим А.Н."
+     ],
+     [
+      "Вендел Сервис",
+      "Дуйсенова Ж.С."
+     ],
+     [
+      "Аптокс",
+      "Дуйсенова Ж.С."
+     ],
+     [
+      "Celltrion Pharm",
+      "Нам Т.Н."
+     ]
+    ],
+    "change_date": "2011-12-09",
+    "participants_dec2011": [
+     "AlmaPharm Invest",
+     "Вендел Сервис"
+    ],
+    "shvalov_identity": null,
+    "participant_pct": null,
+    "original_charter_obtained": false,
+    "audit_date": "2012-05-28",
+    "audit_obtained": false,
+    "halyk_funding": null
    },
    "source_ids": [
     "KIEP95D",
@@ -961,7 +1298,20 @@
     "LOGC13TR",
     "LOGC13NEWS",
     "LOGC13FS",
-    "LOGC14DEC"
+    "LOGC14DEC",
+    "CSBN02LUK",
+    "CSBN02DEC",
+    "CSBN03OCT",
+    "CSBN02EXP",
+    "CSBN02AUD",
+    "CSBN03TR",
+    "HAL03EXP",
+    "HAL03RUS",
+    "HAL03PSB",
+    "GP12OPIS",
+    "GPREG",
+    "GPREGDATE",
+    "HAN04GP"
    ],
    "network_2000": {
     "interview_date": "2000-09",
@@ -1509,13 +1859,15 @@
   {
    "id": "H-DOSTAR-PHARMA",
    "text": "Фармацевтический и производственный контур Достара",
-   "status": "поздний совместный актив документирован; ранние расчёты открыты",
-   "basis": "Global Pharm основан 2000, производство 2002, в 2012 продано 60% Abdi Ibrahim и 40% сохранено AlmaPharm Invest, связанной с Lancaster и Достар Холдинг. Учредители 2000, капитал и цена 2012 не раскрыты. Проверить мельницы, электронику и винзаводы отдельно; поздние доли не доказывают раннего владения.",
+   "status": "лицензии и состав участников по описи 2012; доли и взносы открыты",
+   "basis": "Global Pharm основан 2000, производство 2002, в 2012 продано 60% Abdi Ibrahim и 40% сохранено AlmaPharm Invest, связанной с Lancaster и Достар Холдинг. Учредители 2000, капитал и цена 2012 не раскрыты. Проверить мельницы, электронику и винзаводы отдельно; поздние доли не доказывают раннего владения. Опись заявки 25.09.2012 даёт РНН, лицензию 17.10.2001, договор доверительного управления 17.09.2007, протокол 09.10.2008, устав 27.08.2011 и смену участников 09.12.2011. Получить сами документы, ранний учредительный договор и аудит 2011; не считать представителя собственником.",
    "sources": [
     "LANC12PH",
     "TSKBIOPRG",
-    "MK03TSK",
-    "FORBTSK"
+    "GP12OPIS",
+    "GPREG",
+    "GPREGDATE",
+    "HAN04GP"
    ]
   },
   {
@@ -1597,6 +1949,23 @@
     "LOGC13NEWS",
     "LOGC13FS",
     "LOGC14DEC"
+   ]
+  },
+  {
+   "id": "H-HALYK-CASPIAN-REGISTER",
+   "text": "Халык и Каспийский: собственность или номинальное держание",
+   "status": "срез 28.12.2002 установлен, бенефициар и сделка открыты",
+   "basis": "754000/11,91% в графе собственник или номинальный держатель. 29.05–04.06.2003 оборот 754637 акций ($3,4962 млн), 01.10.2003 Халык не назван среди ≥5%. Совпадение оборота не доказывает продавца, а примечания 6/8 аудита Халыка не раскрывают эти акции отдельно. Подтверждён облигационный портфель 288,44 млн ₸ номинала на 01.01.2004. Запросить лицевые счета, книгу сделок, номинальное держание и платежи. Ни одно событие не устанавливает финансирование аукциона 2001.",
+   "sources": [
+    "CSBN02LUK",
+    "CSBN02DEC",
+    "CSBN03OCT",
+    "CSBN02EXP",
+    "CSBN02AUD",
+    "CSBN03TR",
+    "HAL03EXP",
+    "HAL03RUS",
+    "HAL03PSB"
    ]
   }
  ],
@@ -1816,6 +2185,18 @@
    "where": "Судебный архив Алматы",
    "shows": "номер дела, заверенная копия решения и приложений, договор DS-011/07 от 17.07.2000, цена, продавец",
    "tests": "H-DOSTAR-MARKETS"
+  },
+  {
+   "document": "Каспийский: продажа доли ЛУКОЙЛ декабрь 2001, 6-я эмиссия, лицевой счёт Халыка 28.12.2002, оборот 29.05–04.06.2003",
+   "where": "KASE, регистратор, архивы ЛУКОЙЛ, Казахмыс, Халык, Каспийский",
+   "shows": "договоры, имена бенефициаров, субсчета, подписчики, оплата, журнал торгов и расчёты, отдельно покупка облигаций",
+   "tests": "H-HALYK-CASPIAN-REGISTER"
+  },
+  {
+   "document": "СП Глобал Фарм: заявка 25.09.2012, №35421-1910-ТОО (ИУ), лицензия ИПОР64602009Р",
+   "where": "СК-Фармация, архив юстиции, архив компании, корейский Hanseo/Celltrion",
+   "shows": "первичное учреждение, доли/взносы, договор доверительного управления (с.189–198), устав (145–178), аудит (79–136), цены смены участников",
+   "tests": "H-DOSTAR-PHARMA"
   }
  ],
  "note": "Иностранные архивы: швейцарский реестр — первичный документ по Reson Holding AG; депеши WikiLeaks по Казахстану покрывают в основном 2003–2010 годы и о 1990-х почти ничего не дают; утечка Deutsche Bank — только указатель. Портал финансового регулятора (opi.dfo.kz) при открытии карточек перенаправляет на вход; доступ не обходился."

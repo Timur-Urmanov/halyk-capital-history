@@ -699,3 +699,21 @@ def test_step66_ponds_lg_logycom_distinct_rights_and_sales():
     assert all(c[k] is None for k in ("second_payment","exit_paid_kzt","buyer_ubo","halyk_funding"))
     assert len(r.links)==13 and len(r.sources)==17
     assert not any(f["source"] in r.sources for f in L("financing_claims"))
+
+def test_step67_nominee_and_pharma_document_inventory():
+    import archive_round67 as r
+    o=L("almex_origin_map"); x=o["early_capital"]["dostar"]; b=x["bank"]["register_trace"]; p=x["pharma"]
+    assert b["halyk_shares"]==754000 and b["halyk_pct"]==11.91
+    assert round(100*b["halyk_shares"]/(b["issued_common_2002"]+b["issued_preferred_2002"]),2)==b["halyk_pct"]
+    assert b["issued_common_2002"]-b["issued_common_2001"]==b["new_shares"]==1569000
+    assert b["issue_nominal_kzt"]+b["issue_premium_kzt"]==b["issue_realization_kzt"]==682461000
+    assert b["trade_volume_shares"]-b["halyk_shares"]==637 and not b["halyk_listed_ge5_oct"]
+    assert b["halyk_bonds_nominal_kzt"]==288440000 and b["syndicate_usd"]==13000000
+    assert all(b[k] is None for k in ("halyk_beneficial","halyk_acquisition_date","halyk_purchase_price","trade_is_halyk_sale","trade_counterparties","issue_subscriber_payments","halyk_oct_pct","halyk_bonds_price","syndicate_participant_amounts","auction_funding"))
+    assert p["bin"]=="000940002952" and p["rnn"]=="600300113214" and p["license_date"]=="2001-10-17"
+    assert p["trust_date"]=="2007-09-17" and len(p["participants_2008"])==4 and len(p["participants_2011"])==6
+    assert all(p[k] is None for k in ("trust_object","trust_terms","shvalov_identity","participant_pct","founding_capital","price","halyk_funding"))
+    assert not p["audit_obtained"] and not p["original_charter_obtained"]
+    assert "H-HALYK-CASPIAN-REGISTER" in {h["id"] for h in o["hypotheses"]}
+    assert all(s in SRC for s in r.sources) and len(r.links)==20
+    assert not any(f["source"] in r.sources for f in L("financing_claims"))

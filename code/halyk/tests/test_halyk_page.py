@@ -80,7 +80,7 @@ class TestDashboard(unittest.TestCase):
         self.assertEqual(d["compensation"]["issue_kzt_thousand"], 12500000)
         self.assertEqual({h["id"] for h in d["hypotheses"]}, {"H-DORMANT", "H-COMP", "H-PREDEBT", "H-PENSION-AGENT", "H-GSEC-TAX", "H-FX-HEDGE", "H-TRADE-FUND", "H-NPF-FOUNDERS", "H-OIL-PROJECT", "H-OIL-NOTES", "H-POST-RESTRUCT", "H-OIL-BONDS", "H-NPC", "H-CARD-INFRA", "H-POST-REFINANCE", "H-NPC-STAKE", "H-NPC-COMPETITION", "H-DIANETLINE", "H-TELECOM", "H-VENTURE-JV", "H-ALMATY-VC", "H-ABG-TELECOM", "H-CAREER-NET", "H-KTC-PRIV", "H-KTC-VISOR", "H-KTC-CONTRACT", "H-KTC-HALYK-CREDIT", "H-NPF-SELF-HOLD", "H-NPF-COMMISSION", "H-NPF-2009-JUMP"})
         self.assertEqual(len(d["prepriv"]["links"]), 13)
-        self.assertEqual(len(d["counterparties"]["links"]), 274)
+        self.assertEqual(len(d["counterparties"]["links"]), 294)
         self.assertTrue(all(x["source"] in {s["id"] for s in self.data["sources"]} for x in d["counterparties"]["links"]))
         portfolio=d["counterparties"]["npf_portfolio"]
         self.assertEqual(portfolio["jump_2009"]["delta"],100334636)
@@ -97,7 +97,7 @@ class TestDashboard(unittest.TestCase):
     def test_step60_origin_perimeter(self):
         e=self.data["origins"]["early_capital"]
         c=e["consortium_perimeter"]
-        self.assertEqual(len(self.data["origins"]["hypotheses"]), 34)
+        self.assertEqual(len(self.data["origins"]["hypotheses"]), 35)
         self.assertIsNone(c["bid_payment_source"])
         self.assertIsNone(c["rakhimzhan"]["bidder_bin"])
         a=e["nelson"]["shareholder_advance"]
@@ -185,6 +185,21 @@ class TestDashboard(unittest.TestCase):
         self.assertEqual(x["logycom"]["buyer"],"KS8 Holding B.V.")
         self.assertIsNone(x["logycom"]["exit_paid_kzt"])
         self.assertIn("Логиком · вход Caspian Group",render())
+
+    def test_step67_nominee_and_pharma_inventory(self):
+        x=self.data["origins"]["early_capital"]["dostar"]
+        b=x["bank"]["register_trace"]; p=x["pharma"]
+        self.assertEqual(b["halyk_shares"],754000)
+        self.assertEqual(b["trade_volume_shares"]-b["halyk_shares"],637)
+        self.assertIsNone(b["halyk_beneficial"])
+        self.assertIsNone(b["trade_is_halyk_sale"])
+        self.assertIsNone(b["auction_funding"])
+        self.assertEqual(b["halyk_bonds_nominal_kzt"],288440000)
+        self.assertEqual(p["license_date"],"2001-10-17")
+        self.assertIsNone(p["trust_object"])
+        self.assertIsNone(p["shvalov_identity"])
+        self.assertIn("акционер или номинальный держатель",render())
+        self.assertIn("Опись тендерной заявки",render())
 
 if __name__ == "__main__":
     unittest.main()
