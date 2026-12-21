@@ -80,7 +80,7 @@ class TestDashboard(unittest.TestCase):
         self.assertEqual(d["compensation"]["issue_kzt_thousand"], 12500000)
         self.assertEqual({h["id"] for h in d["hypotheses"]}, {"H-DORMANT", "H-COMP", "H-PREDEBT", "H-PENSION-AGENT", "H-GSEC-TAX", "H-FX-HEDGE", "H-TRADE-FUND", "H-NPF-FOUNDERS", "H-OIL-PROJECT", "H-OIL-NOTES", "H-POST-RESTRUCT", "H-OIL-BONDS", "H-NPC", "H-CARD-INFRA", "H-POST-REFINANCE", "H-NPC-STAKE", "H-NPC-COMPETITION", "H-DIANETLINE", "H-TELECOM", "H-VENTURE-JV", "H-ALMATY-VC", "H-ABG-TELECOM", "H-CAREER-NET", "H-KTC-PRIV", "H-KTC-VISOR", "H-KTC-CONTRACT", "H-KTC-HALYK-CREDIT", "H-NPF-SELF-HOLD", "H-NPF-COMMISSION", "H-NPF-2009-JUMP"})
         self.assertEqual(len(d["prepriv"]["links"]), 13)
-        self.assertEqual(len(d["counterparties"]["links"]), 234)
+        self.assertEqual(len(d["counterparties"]["links"]), 252)
         self.assertTrue(all(x["source"] in {s["id"] for s in self.data["sources"]} for x in d["counterparties"]["links"]))
         portfolio=d["counterparties"]["npf_portfolio"]
         self.assertEqual(portfolio["jump_2009"]["delta"],100334636)
@@ -97,7 +97,7 @@ class TestDashboard(unittest.TestCase):
     def test_step60_origin_perimeter(self):
         e=self.data["origins"]["early_capital"]
         c=e["consortium_perimeter"]
-        self.assertEqual(len(self.data["origins"]["hypotheses"]), 29)
+        self.assertEqual(len(self.data["origins"]["hypotheses"]), 31)
         self.assertIsNone(c["bid_payment_source"])
         self.assertIsNone(c["rakhimzhan"]["bidder_bin"])
         a=e["nelson"]["shareholder_advance"]
@@ -149,6 +149,20 @@ class TestDashboard(unittest.TestCase):
         self.assertIsNone(e["mmg"]["actual_contribution"])
         self.assertTrue(set(e["source_ids"]) <= {s["id"] for s in self.data["sources"]})
 
+
+
+    def test_step64_dostar_contacts_and_assets(self):
+        x=self.data["origins"]["early_capital"]["dostar"]
+        self.assertEqual(x["network_2000"]["onion_tonnes"],1000)
+        self.assertEqual(x["network_2000"]["karatal_agreements_usd"],1500000)
+        self.assertIsNone(x["network_2000"]["actual_disbursement"])
+        self.assertEqual(x["market"]["registration_to_candidate_days"],81)
+        self.assertNotEqual(x["market"]["bin"],x["market"]["later_bin"])
+        self.assertIsNone(x["market"]["fresh_market_shares"])
+        self.assertEqual(x["ponds"]["fishery_list"],"2012-04-02")
+        self.assertIsNone(x["ponds"]["privatization_date"])
+        self.assertIsNone(x["ponds"]["water_title"])
+        self.assertIn("Интервью сентября 2000",render())
 
 if __name__ == "__main__":
     unittest.main()

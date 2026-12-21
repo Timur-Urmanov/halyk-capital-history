@@ -656,3 +656,17 @@ def test_step63_dostar_early_archives():
     assert {"H-DOSTAR-HANWHA","H-DOSTAR-MARKETS","H-DOSTAR-PHARMA"} <= {h["id"] for h in o["hypotheses"]}
     assert len(r.links)==10 and sum(x[-1] for x in r.links)==1
     assert not any(f["source"] in r.sources for f in L("financing_claims"))
+
+def test_step64_contacts_market_and_pond_provenance():
+    import archive_round64 as r
+    o=L("almex_origin_map"); x=o["early_capital"]["dostar"]; n=x["network_2000"]; m=x["market"]; p=x["ponds"]
+    assert n["interview_date"]=="2000-09" and n["onion_tonnes"]==1000 and n["karatal_agreements_usd"]==1500000
+    assert all(n[k] is None for k in ("onion_profit","onion_payee","actual_disbursement","bank_contribution","appointment_causality","halyk_funding"))
+    assert x["registry"]["official_date"]=="1995-01-05" and x["registry"]["same_as_1995_partner"] is None
+    assert m["registration_to_candidate_days"]==81 and m["bin"]!=m["later_bin"]
+    assert not m["contract_verified"] and all(m[k] is None for k in ("price","seller","transfer_date","transfer_price"))
+    assert p["creation_year"]==1960 and p["beach_count"]==4 and p["registration_date"]=="2013-12-06"
+    assert all(p[k] is None for k in ("earlier_operator","privatization_date","seller","price","land_title","water_title","dam_title"))
+    assert {"H-DOSTAR-SOCIAL-CAPITAL","H-DOSTAR-PONDS"} <= {h["id"] for h in o["hypotheses"]}
+    assert len(r.links)==18 and sum(x[-1] for x in r.links)==1
+    assert not any(f["source"] in r.sources or f["source"]=="ARIRANGTSK" for f in L("financing_claims"))

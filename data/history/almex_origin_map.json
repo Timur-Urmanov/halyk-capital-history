@@ -240,7 +240,25 @@
    "DSCOURTLEAD",
    "DSREG",
    "LANC12PH",
-   "FORBTSK"
+   "FORBTSK",
+   "KD2000IDX",
+   "DOSTAROFF",
+   "AKKHIST",
+   "RKIM21",
+   "RKIM12",
+   "DSREG20",
+   "DSKOMPRA",
+   "DSLEGAL23",
+   "DMKT10",
+   "MARKETS11",
+   "DCREG12",
+   "MARKET26",
+   "POND09",
+   "MARKET20",
+   "POND20",
+   "PONDREG13",
+   "POND24",
+   "POND25"
   ],
   "limitation": "Ни один из новых документов не устанавливает счёт, плательщика и источник денег на покупку госпакета Халык. Доли на дату раскрытия и регистрационные даты компаний различны; активы и обязательства являются остатками, не денежными потоками.",
   "nelson": {
@@ -721,8 +739,11 @@
     "same_as_1995_partner": null,
     "sources": [
      "DOSTARREG",
-     "DOSTARKOM"
-    ]
+     "DOSTARKOM",
+     "DOSTAROFF"
+    ],
+    "official_date": "1995-01-05",
+    "official_source": "DOSTAROFF"
    },
    "trade": {
     "return_year": 1992,
@@ -742,7 +763,8 @@
      "ARIRANGTSK",
      "TSKBIOPRG",
      "FORBTSK"
-    ]
+    ],
+    "interview_date": "2000-09"
    },
    "bank": {
     "as_of": "2002-06-05",
@@ -787,7 +809,45 @@
     "contract_verified": false,
     "seller": null,
     "price": null,
-    "privatization": null
+    "privatization": null,
+    "registration_date": "2000-04-27",
+    "registration_source": "DSREG20",
+    "registration_to_candidate_days": 81,
+    "renamed": "Алатау Сауда",
+    "rename_date": null,
+    "hearing": "2011-11-15",
+    "leased_area_ha_lead": 3.1458,
+    "operator_2010": "Д-Маркет",
+    "reported_markets_2011": [
+     "Зелёный базар",
+     "Алатау"
+    ],
+    "later_company": "Достар-Коммерц",
+    "later_bin": "120640006728",
+    "later_registration": "2012-06-11",
+    "transfer_date": null,
+    "transfer_price": null,
+    "source_ids": [
+     "DSCOURTLEAD",
+     "DSREG",
+     "DSREG20",
+     "DSKOMPRA",
+     "DSLEGAL23",
+     "DMKT10",
+     "MARKETS11",
+     "DCREG12",
+     "MARKET20",
+     "MARKET26"
+    ],
+    "fresh_market_registration": "2020-03",
+    "fresh_market_beneficiaries": [
+     "Цхай Яков Андреевич",
+     "Динара Кулибаева",
+     "Тимур Кулибаев",
+     "Александр Ли (отчество не установлено)"
+    ],
+    "fresh_market_shares": null,
+    "renovation_reported_kzt": 2500000000
    },
    "pharma": {
     "founded": "2000",
@@ -822,8 +882,73 @@
     "DSCOURTLEAD",
     "DSREG",
     "LANC12PH",
-    "FORBTSK"
-   ]
+    "FORBTSK",
+    "KD2000IDX",
+    "DOSTAROFF",
+    "AKKHIST",
+    "RKIM21",
+    "RKIM12",
+    "DSREG20",
+    "DSKOMPRA",
+    "DSLEGAL23",
+    "DMKT10",
+    "MARKETS11",
+    "DCREG12",
+    "MARKET26",
+    "POND09",
+    "MARKET20",
+    "POND20",
+    "PONDREG13",
+    "POND24",
+    "POND25"
+   ],
+   "network_2000": {
+    "interview_date": "2000-09",
+    "business_center_year": 1995,
+    "association_election": "1995-12-12",
+    "onion_year": 1999,
+    "onion_tonnes": 1000,
+    "onion_profit": null,
+    "onion_payee": null,
+    "karatal_agreements_usd": 1500000,
+    "actual_disbursement": null,
+    "bank_contribution": null,
+    "appointment_causality": null,
+    "halyk_funding": null,
+    "source_ids": [
+     "ARIRANGTSK",
+     "KD2000IDX",
+     "AKKHIST",
+     "RKIM21",
+     "RKIM12",
+     "DOSTAROFF"
+    ]
+   },
+   "ponds": {
+    "historical_name": "Приютское водохранилище / Первомайка",
+    "creation_year": 1960,
+    "fishery_list": "2012-04-02",
+    "fishery_order": "2009-12-22",
+    "operator": "Первомайские пруды",
+    "bin": "131240004800",
+    "registration_date": "2013-12-06",
+    "beach_designation": "2024-04-29",
+    "beach_count": 4,
+    "earlier_operator": null,
+    "privatization_date": null,
+    "seller": null,
+    "price": null,
+    "land_title": null,
+    "water_title": null,
+    "dam_title": null,
+    "source_ids": [
+     "POND09",
+     "POND20",
+     "PONDREG13",
+     "POND24",
+     "POND25"
+    ]
+   }
   }
  },
  "hypotheses": [
@@ -1148,11 +1273,19 @@
   {
    "id": "H-DOSTAR-MARKETS",
    "text": "Ранние торговые активы: Зелёный базар и Достар Сауда",
-   "status": "непроверенная архивная зацепка",
-   "basis": "Поисковая выдержка ссылается на договор DS-011/07 от 17.07.2000; подлинник, титул, продавец, цена и денежные расчёты неизвестны. Карточка госзакупок идентифицирует Достар Сауда, но не историческое владение или механизм получения имущества.",
+   "status": "операторы и последовательность юрлиц установлены; договор не проверен",
+   "basis": "Поисковая выдержка ссылается на договор DS-011/07 от 17.07.2000; подлинник, титул, продавец, цена и денежные расчёты неизвестны. Карточка госзакупок идентифицирует Достар Сауда, но не историческое владение или механизм получения имущества. В 2000 зарегистрирован Достар Сауда (ныне Алатау Сауда), в 2011 назван по двум рынкам, в 2012 зарегистрирован отдельный Достар-Коммерц, ответивший как владелец в 2026. Цепочка титулов и цены неизвестны.",
    "sources": [
     "DSCOURTLEAD",
-    "DSREG"
+    "DSREG",
+    "DSREG20",
+    "DSKOMPRA",
+    "DSLEGAL23",
+    "DMKT10",
+    "MARKETS11",
+    "DCREG12",
+    "MARKET20",
+    "MARKET26"
    ]
   },
   {
@@ -1165,6 +1298,33 @@
     "TSKBIOPRG",
     "MK03TSK",
     "FORBTSK"
+   ]
+  },
+  {
+   "id": "H-DOSTAR-SOCIAL-CAPITAL",
+   "text": "Социальный капитал Достара: строительство, торговля и региональные инициативы",
+   "status": "описан участником в интервью 2000; экономический эффект не измерен",
+   "basis": "Знакомые строители в 1995, обращение к премьер-министру и мэру Москвы по 1000 т лука в 1999, объявленные соглашения $1,5 млн в 2000. Не доказаны финансовые льготы, действительные платежи, причинность назначений или вклад в приобретение Халыка.",
+   "sources": [
+    "ARIRANGTSK",
+    "KD2000IDX",
+    "AKKHIST",
+    "RKIM21",
+    "RKIM12",
+    "DOSTAROFF"
+   ]
+  },
+  {
+   "id": "H-DOSTAR-PONDS",
+   "text": "Первомайские пруды: отчуждение раннего сельскохозяйственного актива",
+   "status": "водоём и поздний оператор идентифицированы; сделка не найдена",
+   "basis": "Научное описание относит создание к 1960 и приватизацию большей части территории ко времени исследования 2020. Современное ТОО зарегистрировано в 2013, в 2024 закреплены четыре пляжа. Требуется историческая цепочка прав на землю, гидросооружение и эксплуатацию отдельно; цена и продавец неизвестны.",
+   "sources": [
+    "POND09",
+    "POND20",
+    "PONDREG13",
+    "POND24",
+    "POND25"
    ]
   }
  ],
@@ -1342,6 +1502,18 @@
    "where": "реестр юрлиц, Lancaster, Han Seo Pharm, отраслевые архивы",
    "shows": "учредители, капитал, стоимость, денежные потоки; без ретроекции текущих долей",
    "tests": "H-DOSTAR-PHARMA"
+  },
+  {
+   "document": "Архив АКК, переписка о поставках лука 1999 и соглашения по Караталу 2000",
+   "where": "АКК, архив акимата, архив мэрии Москвы, банк Каспийский",
+   "shows": "контрагенты, условия, счета, фактические платежи; отделить ассоциацию от Достара",
+   "tests": "H-DOSTAR-SOCIAL-CAPITAL"
+  },
+  {
+   "document": "Приютское водохранилище (Первомайка): акты 1992–2013",
+   "where": "архив Илийского района, областной архив, земельный кадастр, водный фонд",
+   "shows": "решения об отчуждении, правоустанавливающие документы на землю, дамбу и эксплуатацию, цена, преемственность",
+   "tests": "H-DOSTAR-PONDS"
   }
  ],
  "note": "Иностранные архивы: швейцарский реестр — первичный документ по Reson Holding AG; депеши WikiLeaks по Казахстану покрывают в основном 2003–2010 годы и о 1990-х почти ничего не дают; утечка Deutsche Bank — только указатель. Портал финансового регулятора (opi.dfo.kz) при открытии карточек перенаправляет на вход; доступ не обходился."

@@ -7426,13 +7426,13 @@
   },
   {
    "id": "ARIRANGTSK",
-   "title": "Мы обрели здесь родину — интервью Юрия Цхая",
-   "publisher": "Корейский архив Arirang",
-   "published": "дата не установлена",
-   "doc_class": "пресса",
-   "read_as": "выдержка в поиске",
+   "title": "Мы обрели здесь родину — интервью Юрия Цхая Надежде Гарифуллиной",
+   "publisher": "Корейская диаспора, №15 / Arirang",
+   "published": "2000-09",
+   "doc_class": "свидетельство участника",
+   "read_as": "текст оригинала",
    "url": "https://www.arirang.ru/archive/kd/15/10.htm",
-   "locator": "индексированная выдержка: возврат в 1992, роль знакомств, мелькомбинат, сотрудничество с LG; оригинальная страница недоступна",
+   "locator": "полный текст; дата по индексу KD2000IDX; свидетельство участника, не финансовая отчётность",
    "depends_on": []
   },
   {
@@ -7523,6 +7523,208 @@
    "read_as": "автоматическая выписка",
    "url": "https://forbes.kz/ranking/object/804",
    "locator": "профили 2021–2023: винзаводы Жетiсу, Иссык, 36,36% Бахус в 2023 через Достар-Инвест; не историческая ведомость",
+   "depends_on": []
+  },
+  {
+   "id": "KD2000IDX",
+   "title": "Архив газеты «Корейская диаспора», №15",
+   "publisher": "Arirang",
+   "published": "2000-09",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.arirang.ru/archive/kd/content_kd.htm",
+   "locator": "индекс выпуска: сентябрь 2000",
+   "depends_on": [
+    "ARIRANGTSK"
+   ]
+  },
+  {
+   "id": "DOSTAROFF",
+   "title": "План проверок пожарной безопасности, строка 3300",
+   "publisher": "МНЭ РК",
+   "published": "2024-10-30",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://rsp.gov.kz/ru/plan/search?page=330&period=1+%D0%BF%D0%BE%D0%BB%D1%83%D0%B3%D0%BE%D0%B4%D0%B8%D0%B5+2025+%D0%B3%D0%BE%D0%B4%D0%B0&sphere=%D0%B2+%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8+%D0%BF%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%BE%D0%B9+%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+   "locator": "БИН 950140001355, дата регистрации 05.01.1995, объект Бизнес центр ДОСТАР",
+   "depends_on": []
+  },
+  {
+   "id": "AKKHIST",
+   "title": "Этапы развития Ассоциации корейцев Казахстана",
+   "publisher": "Корё Ильбо",
+   "published": "дата не указана",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://koreilbo.com/news/etapy_razvitiya_assotsiatsii_koreytsev_kazakhstana18/",
+   "locator": "12.12.1995 избран Юрий Цхай; институциональная ретроспектива",
+   "depends_on": []
+  },
+  {
+   "id": "RKIM21",
+   "title": "Что значит День благодарности для Казахстана — мнение старейшин",
+   "publisher": "Tengrinews",
+   "published": "2021",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://tengrinews.kz/kazakhstan_news/znachit-den-blagodarnosti-kazahstana-mnenie-stareyshih-430571/amp/",
+   "locator": "по словам Романа Кима, аким Каратальского района 1999–2002",
+   "depends_on": []
+  },
+  {
+   "id": "RKIM12",
+   "title": "Роман Ким — общественная и профессиональная деятельность",
+   "publisher": "Arirang",
+   "published": "2012",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.arirang.ru/news/2012/12004.htm",
+   "locator": "должности в АКК и Caspian Group",
+   "depends_on": []
+  },
+  {
+   "id": "DSREG20",
+   "title": "Алатау Сауда (ранее Достар Сауда), БИН 000440004789",
+   "publisher": "Statsnet",
+   "published": "дата не указана",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://statsnet.co/companies/kz/33585633",
+   "locator": "агрегатор: регистрация 27.04.2000, прежнее название",
+   "depends_on": []
+  },
+  {
+   "id": "DSKOMPRA",
+   "title": "Алатау Сауда, БИН 000440004789",
+   "publisher": "Kompra",
+   "published": "дата не указана",
+   "doc_class": "пресса",
+   "read_as": "выдержка в поиске",
+   "url": "https://kompra.kz/organization/000440004789",
+   "locator": "агрегатор: дата 27.04.2000",
+   "depends_on": [
+    "DSREG20"
+   ]
+  },
+  {
+   "id": "DSLEGAL23",
+   "title": "Объявление Достар Сауда, БИН 000440004789",
+   "publisher": "Юридическая газета",
+   "published": "2023-09-15",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://zangazet.kz/wp-content/uploads/2023/09/yug2023-69.pdf#page=7",
+   "locator": "объявление с прежним названием о снижении УК; сумма не установлена",
+   "depends_on": []
+  },
+  {
+   "id": "DMKT10",
+   "title": "В Алматы горел Зелёный базар",
+   "publisher": "Казинформ по МЧС",
+   "published": "2010-06-23",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.inform.kz/ru/v-almaty-gorel-zelenyy-bazar_a2280702",
+   "locator": "Д-Маркет назван в сообщении об объекте; не реестр прав",
+   "depends_on": []
+  },
+  {
+   "id": "MARKETS11",
+   "title": "Базару — нет!",
+   "publisher": "Время",
+   "published": "2011-04-13",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://time.kz/news/archive/2011/04/13/bazaru---net%21",
+   "locator": "Зелёный базар и Алатау отнесены к Достар Сауда",
+   "depends_on": []
+  },
+  {
+   "id": "DCREG12",
+   "title": "План проверок, строка 2556",
+   "publisher": "МНЭ РК",
+   "published": "дата не указана",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://rsp.gov.kz/ru/plan?page=256",
+   "locator": "Достар-Коммерц, БИН 120640006728; регистрация 11.06.2012",
+   "depends_on": []
+  },
+  {
+   "id": "MARKET26",
+   "title": "Модернизация Зелёного базара в Алматы завершится в 2028 году",
+   "publisher": "Власть",
+   "published": "2026-02-02",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://vlast.kz/novosti/68211-modernizacia-zelenogo-bazara-v-almaty-zaversitsa-v-2028-godu.html",
+   "locator": "ответ Достар-Коммерц; по публичной кадастровой карте два правообладателя; Mercury Properties",
+   "depends_on": []
+  },
+  {
+   "id": "POND09",
+   "title": "Постановление акимата Алматинской области №227 в редакции 2012",
+   "publisher": "Эталонный контрольный банк НПА",
+   "published": "2012-04-02",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://zan.gov.kz/api/documents/50238/rus/download/pdf#page=2",
+   "locator": "приложение в редакции 02.04.2012 №79: Первомайка (Приютское); отменено 02.06.2014",
+   "depends_on": []
+  },
+  {
+   "id": "MARKET20",
+   "title": "Кто владеет Зелёным базаром",
+   "publisher": "Курсив",
+   "published": "2020-11-30",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kz.kursiv.media/2020-11-30/kto-vladeet-zelenym-bazarom/",
+   "locator": "юридические лица и конечные бенефициары; по УПИИ затраты модернизации 2,5 млрд ₸; не сделка приобретения",
+   "depends_on": []
+  },
+  {
+   "id": "POND20",
+   "title": "Рыбохозяйственное исследование водоёмов Алматинской области",
+   "publisher": "Ғылым және білім №2-2 (59)",
+   "published": "2020",
+   "doc_class": "аналитический пересказ",
+   "read_as": "автоматическая выписка",
+   "url": "https://elib.wkatu.edu.kz/wp-content/uploads/2024/01/2-2.pdf#page=120",
+   "locator": "с. 120, Первомайка (Приютское), создание 1960, современное состояние территории",
+   "depends_on": []
+  },
+  {
+   "id": "PONDREG13",
+   "title": "План проверок: Первомайские пруды",
+   "publisher": "МНЭ РК",
+   "published": "дата не указана",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.rsp.gov.kz/ru/plan?page=1654",
+   "locator": "БИН 131240004800, регистрация 06.12.2013",
+   "depends_on": []
+  },
+  {
+   "id": "POND24",
+   "title": "Постановление №159 о местах массового отдыха, туризма и спорта",
+   "publisher": "Акимат Алматинской области / gov.kz",
+   "published": "2024-04-29",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.gov.kz/org/uigur-sumbe/press/news/details/816374",
+   "locator": "пункты 100–103; закрепление пляжей за ТОО Первомайские пруды",
+   "depends_on": []
+  },
+  {
+   "id": "POND25",
+   "title": "На чем заработал миллионы владелец ТРЦ Форум Яков Цхай",
+   "publisher": "Курсив",
+   "published": "2025-05-06",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kz.kursiv.media/2025-05-06/mtww-chai/",
+   "locator": "сообщение о доле Якова Цхая в Первомайских прудах и совместном владении торговыми активами",
    "depends_on": []
   }
  ],
@@ -7972,6 +8174,16 @@
    "source": "DOSTARKOM",
    "depends_on": "DOSTARREG",
    "basis": "агрегаторы одной национальной регистрационной системы; разные даты, не два независимых доказательства"
+  },
+  {
+   "source": "DSKOMPRA",
+   "depends_on": "DSREG20",
+   "basis": "агрегаторы одних регистрационных данных; не независимые выписки"
+  },
+  {
+   "source": "KD2000IDX",
+   "depends_on": "ARIRANGTSK",
+   "basis": "индекс и текст одного выпуска"
   }
  ]
 }
