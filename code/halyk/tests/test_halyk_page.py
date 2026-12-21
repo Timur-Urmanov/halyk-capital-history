@@ -80,7 +80,7 @@ class TestDashboard(unittest.TestCase):
         self.assertEqual(d["compensation"]["issue_kzt_thousand"], 12500000)
         self.assertEqual({h["id"] for h in d["hypotheses"]}, {"H-DORMANT", "H-COMP", "H-PREDEBT", "H-PENSION-AGENT", "H-GSEC-TAX", "H-FX-HEDGE", "H-TRADE-FUND", "H-NPF-FOUNDERS", "H-OIL-PROJECT", "H-OIL-NOTES", "H-POST-RESTRUCT", "H-OIL-BONDS", "H-NPC", "H-CARD-INFRA", "H-POST-REFINANCE", "H-NPC-STAKE", "H-NPC-COMPETITION", "H-DIANETLINE", "H-TELECOM", "H-VENTURE-JV", "H-ALMATY-VC", "H-ABG-TELECOM", "H-CAREER-NET", "H-KTC-PRIV", "H-KTC-VISOR", "H-KTC-CONTRACT", "H-KTC-HALYK-CREDIT", "H-NPF-SELF-HOLD", "H-NPF-COMMISSION", "H-NPF-2009-JUMP"})
         self.assertEqual(len(d["prepriv"]["links"]), 13)
-        self.assertEqual(len(d["counterparties"]["links"]), 308)
+        self.assertEqual(len(d["counterparties"]["links"]), 315)
         self.assertTrue(all(x["source"] in {s["id"] for s in self.data["sources"]} for x in d["counterparties"]["links"]))
         portfolio=d["counterparties"]["npf_portfolio"]
         self.assertEqual(portfolio["jump_2009"]["delta"],100334636)
@@ -97,7 +97,7 @@ class TestDashboard(unittest.TestCase):
     def test_step60_origin_perimeter(self):
         e=self.data["origins"]["early_capital"]
         c=e["consortium_perimeter"]
-        self.assertEqual(len(self.data["origins"]["hypotheses"]), 37)
+        self.assertEqual(len(self.data["origins"]["hypotheses"]), 38)
         self.assertIsNone(c["bid_payment_source"])
         self.assertIsNone(c["rakhimzhan"]["bidder_bin"])
         a=e["nelson"]["shareholder_advance"]
@@ -138,6 +138,18 @@ class TestDashboard(unittest.TestCase):
         self.assertIsNone(x["pharma"]["price"])
         self.assertIn("dostarTrace",render())
         self.assertTrue(set(x["source_ids"]) <= {s["id"] for s in self.data["sources"]})
+
+    def test_step69_nominee_roles(self):
+        o=self.data["origins"]["early_capital"]["dostar"]
+        t=o["temir_register"]; c=o["bank"]["register_trace"]
+        self.assertEqual(t["dostar_shares"],t["march_nominee_shares"])
+        self.assertIsNone(t["dostar_to_halyk_nominee"])
+        self.assertIsNone(t["march_nominee_beneficiary"])
+        self.assertEqual(c["march_halyk_role"],"номинальный держатель")
+        self.assertEqual(c["march_halyk_shares"],754000)
+        self.assertEqual(c["holder_role"],"акционер или номинальный держатель")
+        self.assertTrue(set(t["source_ids"]) <= {s["id"] for s in self.data["sources"]})
+        self.assertIn("Темирбанк · Достар-Капитал и номинальные счета",render())
 
     def test_step68_industrial_assets_and_credit(self):
         d=self.data["origins"]["early_capital"]["dostar"]

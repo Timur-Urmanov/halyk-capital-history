@@ -732,3 +732,21 @@ def test_step68_agromash_rehab_and_kuat_credit():
     assert {"H-AGROMASH-ASSET-REHAB","H-KUAT-CREDIT"} <= {h["id"] for h in o["hypotheses"]}
     assert len(r.links)==14 and sum(t[-1] for t in r.links)==4
     assert not any(f["source"] in r.sources for f in L("financing_claims"))
+
+def test_step69_temir_nominee():
+    import archive_round69 as r
+    o=L("almex_origin_map"); x=o["early_capital"]["dostar"]; t=x["temir_register"]; b=x["bank"]["register_trace"]
+    assert t["dostar_shares"]*t["nominal_per_share_kzt"]==t["dostar_nominal_kzt"]==200000000
+    assert not t["dostar_listed_gt5_2001"] and not t["dostar_listed_gt5_2002"]
+    assert t["turnover_1998_2001_shares"]==31146 < t["dostar_shares"]
+    assert t["jan_nominee_shares"]==t["march_nominee_shares"]==200000
+    assert round(100*t["jan_nominee_shares"]/t["jan_announced_shares"],2)==t["jan_nominee_pct"]==5.41
+    assert round(100*t["march_nominee_shares"]*1000/t["march_paid_kzt"],2)==t["march_nominee_pct"]==7.41
+    assert sum(t["jan_listed_shares"])==2244379 and sum(t["jan_listed_shares"])*1000>t["jan_audit_paid_kzt"]>t["jan_printed_paid_kzt"]
+    assert t["jan_audit_paid_kzt"]+t["issue_2003_shares"]*t["issue_2003_price_kzt"]==t["end_2003_paid_kzt"]
+    assert all(t[k] is None for k in ("dostar_legal_identity","dostar_tsai_affiliation","disposal_price","disposal_counterparty","dostar_to_halyk_nominee","jan_nominee_beneficiary","march_nominee_beneficiary","halyk_auction_funding"))
+    assert b["march_halyk_shares"]==b["halyk_shares"]==754000 and b["march_halyk_role"]=="номинальный держатель" and b["march_halyk_beneficial"] is None
+    assert b["holder_role"]=="акционер или номинальный держатель"
+    assert "H-TEMIR-DOSTAR-NOMINEE" in {h["id"] for h in o["hypotheses"]}
+    assert len(r.sources)==8 and len(r.links)==7
+    assert not any(f["source"] in r.sources for f in L("financing_claims"))
