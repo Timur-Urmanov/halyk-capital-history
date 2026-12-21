@@ -7851,6 +7851,193 @@
    "url": "https://www.sec.gov/Archives/edgar/data/924805/000165495417006033/bmbm_10k.htm",
    "locator": "Freedom RU acquired Freedom KZ from unrelated parties 2013; описывает корейский контроль до покупки, продавцов не называет",
    "depends_on": []
+  },
+  {
+   "id": "POND05NEWS",
+   "title": "Сообщение МЧС о происшествиях на водоёмах",
+   "publisher": "Фабрика новостей / МЧС",
+   "published": "2005-08-16",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.newsfactory.kz/9858.html",
+   "locator": "15.08.2005 назван действовавший Песчаный пляж на Первомайских прудах; оператор неизвестен",
+   "depends_on": []
+  },
+  {
+   "id": "POND17KR",
+   "title": "На Первомайских прудах построят аквапарк международного уровня",
+   "publisher": "Крыша / ответ акимата Илийского района",
+   "published": "2017-05-29",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://krisha.kz/content/news/2017/na-pervomayskih-prudah-postroyat-akvapark-mezhdunarodnogo-urovnya",
+   "locator": "ответ на запрос: госакт на землю у ТОО, доверительное управление берегом, коммунальный водоём; 650 млн ₸ план",
+   "depends_on": []
+  },
+  {
+   "id": "POND17KP",
+   "title": "Загорайте до лучших времен",
+   "publisher": "Казахстанская правда",
+   "published": "2017-09-20",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kazpravda.kz/n/zagorayte-do-luchshih-vremen/",
+   "locator": "отдельный репортаж: земельный отдел не назвал основание приватизации; сообщена перепродажа осенью 2016, 22 га проекта, состав учредителей не поимённо",
+   "depends_on": []
+  },
+  {
+   "id": "POND19AO",
+   "title": "Как Первомайские пруды в Алматы изменились за два года?",
+   "publisher": "Алтынорда",
+   "published": "2019-05-26",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://altyn-orda.kz/kak-pervomajskie-prudy-v-almaty-izmenilis-za-dva-goda/",
+   "locator": "Сергей Чернышев назван инициатором проекта, не установлены доли и источник средств",
+   "depends_on": []
+  },
+  {
+   "id": "LG97ET",
+   "title": "LG создаёт производственно-сбытовую компанию в Казахстане",
+   "publisher": "Electronic Times (Корея)",
+   "published": "1997-10-18",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.etnews.com/199710180074",
+   "locator": "17.10.1997 договор главы LG с первым вице-премьером Есимовым; план $9,2 млн на приобретение объекта и линию",
+   "depends_on": []
+  },
+  {
+   "id": "LG98ET",
+   "title": "LG запускает завод телевизоров в Казахстане",
+   "publisher": "Electronic Times (Корея)",
+   "published": "1998-06-02",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.etnews.com/199806020118",
+   "locator": "открытие 01.06.1998; сообщено $8,7 млн инвестиций с 1997 и мощность 250 тыс. ТВ в год",
+   "depends_on": []
+  },
+  {
+   "id": "LG98AR",
+   "title": "LG Electronics Annual Report 1998",
+   "publisher": "LG Electronics / копия device.report",
+   "published": "1999",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://device.report/m/51c225f779b8296f7dfde486c70240ea432933d07a9d80c6a10148e335fc61c2",
+   "locator": "Other investments in equity: LGEAK 100% на 31.12.1998; копия отчёта",
+   "depends_on": []
+  },
+  {
+   "id": "LG99FS",
+   "title": "LG Electronics non-consolidated financial statements 1999",
+   "publisher": "LG Electronics",
+   "published": "2000",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.lg.com/content/dam/lge/global/ir/03-financial-information/pdf-file/financial-statements/1999/audit-report-1999.pdf#page=20",
+   "locator": "вложения в дочерние и аффилированные: LGEAK 100%, acquisition cost 3746 млн KRW",
+   "depends_on": []
+  },
+  {
+   "id": "LG04AR",
+   "title": "LG Electronics Annual Report 2004",
+   "publisher": "LG Electronics",
+   "published": "2005",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.lge.co.kr/upload/IRMR/Annual_report_2004%5B0%5D.pdf#page=116",
+   "locator": "LGEAK: LGE 100%, капитал $4 млн (USD thousands), established Oct 1997",
+   "depends_on": []
+  },
+  {
+   "id": "LOGC08AR",
+   "title": "Годовой отчёт Логиком 2008, приложение 1",
+   "publisher": "Эмитент / KASE",
+   "published": "2009",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/LOGC/logcp_2008.pdf#page=3",
+   "locator": "05.09.2008 договор: 1 363 640 акций по 660 ₸, 900 002 400 ₸",
+   "depends_on": []
+  },
+  {
+   "id": "LOGC12FS",
+   "title": "Консолидированная отчётность Логиком на 30.09.2012",
+   "publisher": "Эмитент / KASE",
+   "published": "2012",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/LOGC/logcf5q3_2012_cons_rus.pdf#page=11",
+   "locator": "оплата в 2008; продажа 584 023 акций 16.11.2009; реестр на 30.09.2012",
+   "depends_on": []
+  },
+  {
+   "id": "LOGC10OSA",
+   "title": "Протокол общего собрания Логиком 26.05.2010",
+   "publisher": "Эмитент / KASE",
+   "published": "2010-05-26",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/LOGC/logc_osa_260510.pdf#page=1",
+   "locator": "Caspian Group 1 947 663 акции, 92,7784%",
+   "depends_on": []
+  },
+  {
+   "id": "LOGC12MEM",
+   "title": "Инвестиционный меморандум Логиком",
+   "publisher": "Эмитент / KASE",
+   "published": "2012",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/LOGC/logcf7_2012.pdf",
+   "locator": "история капитала, с. 6–7, 21: приобретения 19.04.2011, 30.05.2012, состав акционеров",
+   "depends_on": []
+  },
+  {
+   "id": "LOGC13TR",
+   "title": "Специализированные торги акциями Логиком",
+   "publisher": "KASE",
+   "published": "2013-04-01",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/1187878/",
+   "locator": "два лота 1 709 730 и 389 532; Seven Rivers Capital на торгах как продавец",
+   "depends_on": []
+  },
+  {
+   "id": "LOGC13NEWS",
+   "title": "Логиком продали за 44 миллиона долларов",
+   "publisher": "Tengrinews",
+   "published": "2013-04-03",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://tengrinews.kz/money/logikom-prodali-za-44-milliona-dollarov-231256/",
+   "locator": "сообщена цена 3162,74 ₸ за акцию в обоих лотах и около $44 млн; не выписка расчётов",
+   "depends_on": []
+  },
+  {
+   "id": "LOGC13FS",
+   "title": "Консолидированная финансовая отчётность Логиком за 2013",
+   "publisher": "Эмитент / KASE",
+   "published": "2014-05-15",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/LOGC/logcf6_2013_cons_rus.pdf#page=8",
+   "locator": "11.04.2013 KS8 Holding B.V. приобрела 100% у прежних акционеров",
+   "depends_on": []
+  },
+  {
+   "id": "LOGC14DEC",
+   "title": "Решение единственного акционера Логиком 23.06.2014",
+   "publisher": "Эмитент / KASE",
+   "published": "2014-06-23",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/files/emitters/LOGC/logc_decision_sole_shareholder_230614.pdf#page=4",
+   "locator": "KS8 Holding B.V., Нидерланды, рег. №24425318; исполнительный орган Diorite N.V., не бенефициар",
+   "depends_on": []
   }
  ],
  "upstream": {

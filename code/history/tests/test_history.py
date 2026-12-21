@@ -683,3 +683,19 @@ def test_step65_seven_rivers_sellers():
     assert x["full_control"]=="2013-06-28" and x["voting_shares_decision"]==801415 and x["later_shares_2016"]==2000000
     assert x["buyer_funds"] is None and x["halyk_funding"] is None
     assert not any(f["source"] in r.sources for f in L("financing_claims"))
+
+def test_step66_ponds_lg_logycom_distinct_rights_and_sales():
+    import archive_round66 as r
+    o=L("almex_origin_map"); x=o["early_capital"]["dostar"]; p=x["ponds"]; g=x["lg"]; c=x["logycom"]
+    assert p["reported_resale_period"]=="осень 2016" and p["land_title_reported_date"]=="2017-05-29"
+    assert p["planned_investment_kzt"]==650000000 and all(p[k] is None for k in ("land_act_number","privatization_date","resale_price","trust_agreement","actual_investment","water_title"))
+    assert x["market"]["court_outcome"] is None and not x["market"]["contract_verified"]
+    assert g["lg_pct_1998"]==g["lg_pct_1999"]==g["lg_pct_2004"]==100
+    assert g["planned_usd"]==9200000 and g["reported_investment_usd"]==8700000
+    assert all(g[k] is None for k in ("seller","property_price","dostar_equity","dostar_receipts","halyk_funding"))
+    assert c["entry_shares"]+c["second_shares"]==c["caspian_shares"]==sum(t["shares"] for t in c["exit_sales"])
+    assert c["entry_paid_kzt"]+c["second_contract_kzt"]==c["exit_contract_total_kzt"]==sum(t["contract_kzt"] for t in c["exit_sales"])
+    assert sum(c["register_2012"].values())-sum(c["auction_shares"])==1 and c["buyer_pct"]==100
+    assert all(c[k] is None for k in ("second_payment","exit_paid_kzt","buyer_ubo","halyk_funding"))
+    assert len(r.links)==13 and len(r.sources)==17
+    assert not any(f["source"] in r.sources for f in L("financing_claims"))

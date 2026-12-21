@@ -80,7 +80,7 @@ class TestDashboard(unittest.TestCase):
         self.assertEqual(d["compensation"]["issue_kzt_thousand"], 12500000)
         self.assertEqual({h["id"] for h in d["hypotheses"]}, {"H-DORMANT", "H-COMP", "H-PREDEBT", "H-PENSION-AGENT", "H-GSEC-TAX", "H-FX-HEDGE", "H-TRADE-FUND", "H-NPF-FOUNDERS", "H-OIL-PROJECT", "H-OIL-NOTES", "H-POST-RESTRUCT", "H-OIL-BONDS", "H-NPC", "H-CARD-INFRA", "H-POST-REFINANCE", "H-NPC-STAKE", "H-NPC-COMPETITION", "H-DIANETLINE", "H-TELECOM", "H-VENTURE-JV", "H-ALMATY-VC", "H-ABG-TELECOM", "H-CAREER-NET", "H-KTC-PRIV", "H-KTC-VISOR", "H-KTC-CONTRACT", "H-KTC-HALYK-CREDIT", "H-NPF-SELF-HOLD", "H-NPF-COMMISSION", "H-NPF-2009-JUMP"})
         self.assertEqual(len(d["prepriv"]["links"]), 13)
-        self.assertEqual(len(d["counterparties"]["links"]), 261)
+        self.assertEqual(len(d["counterparties"]["links"]), 274)
         self.assertTrue(all(x["source"] in {s["id"] for s in self.data["sources"]} for x in d["counterparties"]["links"]))
         portfolio=d["counterparties"]["npf_portfolio"]
         self.assertEqual(portfolio["jump_2009"]["delta"],100334636)
@@ -97,7 +97,7 @@ class TestDashboard(unittest.TestCase):
     def test_step60_origin_perimeter(self):
         e=self.data["origins"]["early_capital"]
         c=e["consortium_perimeter"]
-        self.assertEqual(len(self.data["origins"]["hypotheses"]), 32)
+        self.assertEqual(len(self.data["origins"]["hypotheses"]), 34)
         self.assertIsNone(c["bid_payment_source"])
         self.assertIsNone(c["rakhimzhan"]["bidder_bin"])
         a=e["nelson"]["shareholder_advance"]
@@ -174,6 +174,17 @@ class TestDashboard(unittest.TestCase):
         self.assertIsNone(x["buyer_funds"])
         self.assertTrue(all(s["price"] is None for s in x["sales"]))
         self.assertIn("Hanwha — Seven Rivers Capital — Freedom Finance",render())
+
+    def test_step66_dostar_land_and_distinct_capital(self):
+        x=self.data["origins"]["early_capital"]["dostar"]
+        self.assertEqual(x["ponds"]["reported_resale_period"],"осень 2016")
+        self.assertIsNone(x["ponds"]["land_act_number"])
+        self.assertEqual(x["lg"]["lg_pct_1998"],100)
+        self.assertIsNone(x["lg"]["dostar_receipts"])
+        self.assertEqual(x["logycom"]["exit_contract_total_kzt"],1285457580)
+        self.assertEqual(x["logycom"]["buyer"],"KS8 Holding B.V.")
+        self.assertIsNone(x["logycom"]["exit_paid_kzt"])
+        self.assertIn("Логиком · вход Caspian Group",render())
 
 if __name__ == "__main__":
     unittest.main()
