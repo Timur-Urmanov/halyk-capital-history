@@ -16,7 +16,7 @@ How did ownership of Kazakhstan's former state savings bank change, how was cont
 
 ## Published snapshot
 
-Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/7b7fe863492ddb8dbcdc22123740cc00068aad06). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
+Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/a85c8894d7a0a159669f680c706cbd5381e6b15b). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
 
 The Halyk dashboard presents ownership snapshots and a directed graph of transactions, the 2004 exchange and issuance reconstruction, origins of capital, public support and its repayment, dormant Soviet-era deposits and state compensation, pre-privatization public debt, pension agency, government securities, FX hedges and foreign trade finance, and a searchable evidence register. The historical explorer covers the wider comparative context: banks, industrial assets, privatization, financing, control and hypotheses.
 
@@ -24,12 +24,14 @@ Snapshot coverage (21 December 2026; counts refer to the research register, not 
 
 | Coverage | Halyk / Almex dashboard | Shared historical module |
 | --- | ---: | ---: |
-| Claims | 613 | 1056 |
-| Source records | 417 | 727 |
-| Conflicts between source records | 51 | 107 |
+| Claims | 631 | 1074 |
+| Source records | 429 | 739 |
+| Conflicts between source records | 52 | 108 |
 | Historical assets / objects | — | 65 |
 
 These columns overlap; do not add them together. The Halyk ownership graph contains 16 dated snapshots and 25 transaction or related-operation records. These are not all completed transfers of ownership.
+
+Step 68: 12 new sources, 18 claims, 14 typed links (308 total), two capital-origin hypotheses (37 total). The Kostanay plant auction price remains undisclosed; DBK disbursements began in May 2004 under a $20.2m facility. Kuat group credit outstanding was KZT 12.349864bn at end-2004. No proof of personal proceeds or of Halyk auction funding.
 
 ## Read the research
 

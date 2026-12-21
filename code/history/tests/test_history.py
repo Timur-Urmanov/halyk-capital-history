@@ -717,3 +717,18 @@ def test_step67_nominee_and_pharma_document_inventory():
     assert "H-HALYK-CASPIAN-REGISTER" in {h["id"] for h in o["hypotheses"]}
     assert all(s in SRC for s in r.sources) and len(r.links)==20
     assert not any(f["source"] in r.sources for f in L("financing_claims"))
+
+def test_step68_agromash_rehab_and_kuat_credit():
+    import archive_round68 as r
+    o=L("almex_origin_map"); x=o["early_capital"]["dostar"]; a=x["agromash"]; k=x["kuat"]
+    assert a["planned_transmission_kzt"]+a["planned_engine_kzt"]==a["planned_rehab_kzt"]==37432000
+    assert a["auction_date"]=="2003-03-19" and len(a["auction_lots"])==2
+    assert a["dbk_application_usd"]==27000000 and a["dbk_facility_usd"]==20200000
+    assert a["dbk_draw_start"]=="2004-05" and a["dbk_tenor_years"]==15 and a["dbk_stage2_planned_usd"]==10400000
+    assert a["russian_supplier_units"]==28 and a["russian_supplier_contract_kzt"]==200324675
+    assert all(a[i] is None for i in ("rehab_disbursed","auction_price","auction_funder","canonical_share","investment_source","dbk_disbursed","dbk_stage2_disbursed","exit_price","exit_paid","local_subsidiary_transfer","russian_supplier_paid","dostar_receipts","halyk_funding"))
+    assert k["credit_balance_kzt"]==12349864000 and k["project_announced_usd"]==185000000 and k["reported_dostar_revenue_floor_usd"]==1000000000
+    assert all(k[i] is None for i in ("revenue_period","revenue_perimeter","revenue_audited","yuri_share_pct","credit_balance_2003","share_purchase_funding","dostar_receipts","halyk_funding"))
+    assert {"H-AGROMASH-ASSET-REHAB","H-KUAT-CREDIT"} <= {h["id"] for h in o["hypotheses"]}
+    assert len(r.links)==14 and sum(t[-1] for t in r.links)==4
+    assert not any(f["source"] in r.sources for f in L("financing_claims"))
