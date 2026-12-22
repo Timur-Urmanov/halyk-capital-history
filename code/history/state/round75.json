@@ -1,0 +1,4148 @@
+{
+ "step": 75,
+ "title": "Шестой проход: документы SEC и МВФ, владельцы КазСтройСервиса, Medco и Central Asia Petroleum, залог 2000–2001 годов, архивы Кореи, Германии и США",
+ "sources": {
+  "CSIEBRD06": [
+   "EBRD — Balykshi L.L.P., Loan Agreement 21.12.2006 (ex. 10.3 к 10-KSB Caspian Services за год по 30.09.2006)",
+   "SEC EDGAR / Caspian Services Inc.",
+   "2006-12-21",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1093430/000103883807000029/ex103k093006.htm",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Section 1.01, определения «Halyk Bank Mortgage», «Parallel Lender», «Parallel Loan»; Financing Plan; Article IV (условия первой выборки)"
+  ],
+  "CSI10KSB06": [
+   "Caspian Services Inc. Form 10-KSB за год по 30.09.2006",
+   "SEC EDGAR / Caspian Services Inc.",
+   "2007-01-16",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1093430/000103883807000029/k093006.htm",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Note 7 «Development of Marine Base», с. F-15; суммы в тыс. долл."
+  ],
+  "CSIINV07": [
+   "EBRD — Balykshy LLP, Investment Agreement 28.06.2007 (ex. 10.02 к 8-K)",
+   "SEC EDGAR / Caspian Services Inc.",
+   "2007-06-28",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1093430/000103883807000495/ex1002form8k062807.htm",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Section 1.01, определение «HSBK Loan Agreement»; Section 2.01(c), таблица финансирования"
+  ],
+  "CSI10Q0607": [
+   "Caspian Services Inc. Form 10-Q за квартал по 30.06.2007",
+   "SEC EDGAR / Caspian Services Inc.",
+   "2007-08-14",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1093430/000103883807000636/q063007.htm",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Note 2 «Development of Marine Base»; Note 3 (займы); суммы в тыс. долл."
+  ],
+  "BMB10KSB06F": [
+   "BMB Munai Inc. Form 10-KSB за год по 31.03.2006, финансовая отчётность",
+   "SEC EDGAR / BMB Munai Inc.",
+   "2006-06-29",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/924805/000103883806000540/k033106.htm",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Note 7 «Marketable Securities» (таблица, колонка 31.03.2005); тот же документ, что уже внесённый ключ BMB06, другой раздел"
+  ],
+  "TMEXLOAN01": [
+   "Bank Loan Agreement между ОАО «Банк „Каспийский“» и ДОАО «Caspi Neft TME» (ex. 10.10 к SB-2/A Transmeridian)",
+   "SEC EDGAR / Transmeridian Exploration Inc.",
+   "2001-08-23",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1132645/000089155401505660/d27066_ex10-10.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); преамбула; пп. 1.2, 1.5, 4.2.3; приложения — договоры залога и уступки"
+  ],
+  "TMEX10Q01": [
+   "Transmeridian Exploration Inc. Form 10-QSB, подана 26.12.2001",
+   "SEC EDGAR / Transmeridian Exploration Inc.",
+   "2001-12-26",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1132645/000116399601500004/transmed.htm",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Note 2 «Long-Term Debt and Notes», Credit Facility"
+  ],
+  "CHAPKKB02": [
+   "Agreement for Establishing a Credit Line № 250: Kazkommertsbank OJSC — Karakudukmunay (ex. 10.1 к 10-Q Chaparral)",
+   "SEC EDGAR / Chaparral Resources Inc.",
+   "2002-05-06",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/19252/000105050202000687/chap10-1.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); ст. 2.1(a); Appendix 3 (обеспечение); Appendix 4, п. 2"
+  ],
+  "CHAPKKB02A": [
+   "Additional agreement к кредитной линии, 06.06.2002 (ex. 10.3 к 10-Q Chaparral)",
+   "SEC EDGAR / Chaparral Resources Inc.",
+   "2002-06-06",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/19252/000105050202000687/chap10-3.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Appendix 3 в новой редакции, п. 1 (залог денег) и п. 3 (акции)"
+  ],
+  "CHAPKKB02B": [
+   "Accessorial Agreement от 06.05.2002 на $30 млн (ex. 10.4 к 10-Q Chaparral)",
+   "SEC EDGAR / Chaparral Resources Inc.",
+   "2002-05-06",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/19252/000105050202000687/chap10-4.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); пп. 1.1, 1.2, 2.1"
+  ],
+  "CHAPKKB02L": [
+   "Письмо Казкоммерцбанка Каракудукмунаю от 16.08.2002 (ex. 10.7 к 10-Q Chaparral)",
+   "SEC EDGAR / Chaparral Resources Inc.",
+   "2002-08-16",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/19252/000105050202000687/chap10-7.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); текст письма: лимит, ставка, цель, обеспечение, продление срока"
+  ],
+  "CHAP1058": [
+   "Addendum № 4 к контракту на Каракудук (ex. 10.58 к 10-K Chaparral за 2002)",
+   "SEC EDGAR / Chaparral Resources Inc.",
+   "2002-12-11",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/19252/000105050203000272/chapex10-58.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); изменённая ст. 1.5, перечень участников"
+  ],
+  "CHAP10Q0604": [
+   "Chaparral Resources Inc. Form 10-Q за квартал по 30.06.2004",
+   "SEC EDGAR / Chaparral Resources Inc.",
+   "2004-08-13",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/19252/000100009604000404/chap6302004.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Notes 6 и 7 (покупка у CAIH; вексель CAIH; KKM Credit Facility)"
+  ],
+  "CHAP10K05": [
+   "Chaparral Resources Inc. Form 10-K за 2005 год",
+   "SEC EDGAR / Chaparral Resources Inc.",
+   "2006-03-23",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/19252/000105050206000101/chaparral1205.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); раздел о связанных сторонах: LUKOIL/Nelson, KKM Credit Facility"
+  ],
+  "CAIHSPA04": [
+   "Share Purchase Agreement CAIH — NRL Acquisition Corp., 17.05.2004 (приложение к SC 13D/A CAIH)",
+   "SEC EDGAR / CAIH",
+   "2004-05-17",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1173840/000095012704000508/spr.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Recital C; определения «Purchase Price», «CAIH Note Consideration»; ст. 3"
+  ],
+  "NELBMO05": [
+   "BMO Nesbitt Burns, заключение о справедливости для Nelson Resources, 28.10.2005 (приложение к SC 13E3/A)",
+   "SEC EDGAR / Chaparral Resources Inc.",
+   "2005-10-28",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/19252/000095012906006427/h35300a1exv99wc5.htm",
+   "прочитано через WebFetch, прямой запрос отклонён (403); вводная часть: Agreement to Amalgamate, Lock-Up Agreements"
+  ],
+  "HURCIRC03": [
+   "Hurricane Hydrocarbons Ltd., Management Proxy Circular 2003 (ex. 99.5 к 6-K)",
+   "SEC EDGAR / Hurricane Hydrocarbons Ltd.",
+   "2003-04-07",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1013746/000090956703000491/t09425exv99w5.htm",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Principal Shareholders; Interest of Insiders in Material Transactions (таблица погашения Notes)"
+  ],
+  "HURCIRC02": [
+   "Hurricane Hydrocarbons Ltd., Management Proxy Circular (6-K от 27.11.2002)",
+   "SEC EDGAR / Hurricane Hydrocarbons Ltd.",
+   "2002-11-27",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1013746/000104746902005058/a2094836z6-k.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Principal Shareholders; Interest of Insiders in Material Transactions"
+  ],
+  "CAIHPKZ0403": [
+   "Schedule 13D/A: Central Asian Industrial Holdings N.V. в отношении PetroKazakhstan Inc., поправка от 26.03.2004",
+   "SEC EDGAR / CAIH",
+   "2004-03-26",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1173840/000095012704000351/a3885038.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Item 4 и Item 5(a)–(c)"
+  ],
+  "CAIHPKZ0404": [
+   "Schedule 13D/A: Central Asian Industrial Holdings N.V. в отношении PetroKazakhstan Inc., поправка № 13",
+   "SEC EDGAR / CAIH",
+   "2004-04-06",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1173840/000095012704000373/a3901916_sc13da.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Item 4 и Item 5(a)–(c)"
+  ],
+  "CAIHPKZ0408": [
+   "Schedule 13D/A: Central Asian Industrial Holdings N.V. в отношении PetroKazakhstan Inc., поправка от 16.08.2004",
+   "SEC EDGAR / CAIH",
+   "2004-08-16",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1173840/000095012704000796/a4218593_sc13da.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Item 4 и Item 5(a)–(c)"
+  ],
+  "CAIHPKZ0409": [
+   "Schedule 13D/A: Central Asian Industrial Holdings N.V. в отношении PetroKazakhstan Inc., поправка от 15.09.2004",
+   "SEC EDGAR / CAIH",
+   "2004-09-15",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1173840/000095012704000895/a4303463_sc13da.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Item 4 и Item 5(a)–(c)"
+  ],
+  "CAIHPKZ0411": [
+   "Schedule 13D/A: Central Asian Industrial Holdings N.V. в отношении PetroKazakhstan Inc., поправка от 12.11.2004",
+   "SEC EDGAR / CAIH",
+   "2004-11-12",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1173840/000095012704001026/caihnv_sc13da.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Item 4 и Item 5(a)–(c)"
+  ],
+  "CAIHPKZ0411B": [
+   "Schedule 13D/A: Central Asian Industrial Holdings N.V. в отношении PetroKazakhstan Inc., поправка от 30.11.2004",
+   "SEC EDGAR / CAIH",
+   "2004-11-30",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1173840/000095012704001076/amendment_schedule13d.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Item 4 и Item 5(a)–(c)"
+  ],
+  "VIP6K05": [
+   "VimpelCom Form 6-K, 09.02.2005 (промежуточная отчётность за 9 мес. 2004)",
+   "SEC EDGAR / VimpelCom",
+   "2005-02-09",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1023977/000119312505023293/d6k.htm",
+   "прочитано через WebFetch, прямой запрос отклонён (403); MD&A, Acquisitions; Liquidity — Financing activities, таблица долга на 30.09.2004; таблица справедливой стоимости займов; примечание о покупке KaR-Tel"
+  ],
+  "BEKEM13G05": [
+   "Schedule 13G: Central Asian Metals, Inc., The White Hill Trust и М. Абуов в отношении Bekem Metals",
+   "SEC EDGAR",
+   "2005-11-08",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1223550/000114420405034258/v028608_sc13g.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); cover pages, сноски 1–3, Item 4"
+  ],
+  "BEKEM13G09": [
+   "Schedule 13G/A № 1 в отношении Bekem Metals",
+   "SEC EDGAR",
+   "2009-06-04",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/1223550/000114420409030914/v151503_sc13ga.htm",
+   "прочитано через WebFetch, прямой запрос отклонён (403); cover pages, Item 4"
+  ],
+  "AIPC10K99": [
+   "American International Petroleum Corp. Form 10-K за 1999 год",
+   "SEC EDGAR",
+   "2000-04-14",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/799119/0000891554-00-001050.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); Item 1, Kazakhstan: License 953 и License 1551; прочитаны первые 200 тыс. знаков из 366 тыс."
+  ],
+  "CHAP10K01": [
+   "Chaparral Resources Inc. Form 10-K за 2001 год",
+   "SEC EDGAR",
+   "2002-04-15",
+   "PRIM",
+   "EXTR",
+   "https://www.sec.gov/Archives/edgar/data/19252/0001000096-02-000223.txt",
+   "прочитано через WebFetch, прямой запрос отклонён (403); отчётность KKM, Note 10; перечень приложений, ex. 10.32"
+  ],
+  "IMFWP9896D": [
+   "D. S. Hoelscher. Banking System Restructuring in Kazakhstan, WP/98/96",
+   "International Monetary Fund (рабочий документ, мнение автора)",
+   "1998-06",
+   "AN",
+   "ORIG",
+   "https://www.imf.org/external/pubs/ft/wp/wp9896.pdf",
+   "пп. 27–34, 55–64, 68; сн. 5, 9; табл. 1. Файл imf.org получен прямым запросом (ответ 200). Скан: прочитан через распознавание, ключевые страницы сверены глазами. Тот же документ, что IMFWP9896"
+  ],
+  "IMF0029": [
+   "Republic of Kazakhstan: Selected Issues and Statistical Appendix, SCR No. 00/29",
+   "International Monetary Fund (доклад сотрудников)",
+   "2000-03",
+   "PRIM",
+   "ORIG",
+   "https://www.imf.org/external/pubs/ft/scr/2000/cr0029.pdf",
+   "пп. 32–33, 147, 154, 155, 171, 174; врезка 1 (с. 58), врезка 4 (с. 71); рис. 20 и 22 (с. 68, 70); табл. 18, 19, 25 (с. 120). Файл imf.org получен прямым запросом (ответ 200). Скан: прочитан через распознавание, ключевые страницы сверены глазами."
+  ],
+  "IMF0120": [
+   "Republic of Kazakhstan: Selected Issues and Statistical Appendix, CR No. 01/20",
+   "International Monetary Fund (доклад сотрудников)",
+   "2000-11-17 (доклад); 2001 (публикация)",
+   "PRIM",
+   "ORIG",
+   "https://www.imf.org/external/pubs/ft/scr/2001/cr0120.pdf",
+   "врезка 2 (с. 12); табл. 2 (с. 21); пп. 33, 37, 39. Файл imf.org получен прямым запросом (ответ 200). Скан: прочитан через распознавание, ключевые страницы сверены глазами."
+  ],
+  "IMF0263": [
+   "Republic of Kazakhstan: 2001 Article IV Consultation – Staff Report, CR No. 02/63",
+   "International Monetary Fund (доклад сотрудников)",
+   "2002-03",
+   "PRIM",
+   "ORIG",
+   "https://www.imf.org/external/pubs/ft/scr/2002/cr0263.pdf",
+   "п. 12 (с. 15), п. 17 (с. 17), п. 23 (с. 20), п. 30 (с. 23), примечание к бюджетной таблице. Файл imf.org получен прямым запросом (ответ 200). Скан: прочитан через распознавание, ключевые страницы сверены глазами."
+  ],
+  "IMF0264": [
+   "Republic of Kazakhstan: Selected Issues and Statistical Appendix, CR No. 02/64",
+   "International Monetary Fund (доклад сотрудников; глава о финансовом секторе — M. Luecke)",
+   "2002-01-07 (доклад); 2002-03 (публикация)",
+   "PRIM",
+   "ORIG",
+   "https://www.imf.org/external/pubs/ft/scr/2002/cr0264.pdf",
+   "с. 35 (табл. 5), пп. 65–68 (с. 38–39), пп. 74–81 (с. 43–45), табл. 24 (с. 90). Файл imf.org получен прямым запросом (ответ 200). Скан: прочитан через распознавание, ключевые страницы сверены глазами."
+  ],
+  "IMF03210": [
+   "Republic of Kazakhstan: 2003 Article IV Consultation – Staff Report, CR No. 03/210",
+   "International Monetary Fund (доклад сотрудников)",
+   "2003-07",
+   "PRIM",
+   "ORIG",
+   "https://www.imf.org/external/pubs/ft/scr/2003/cr03210.pdf",
+   "прил. III. Файл imf.org получен прямым запросом (ответ 200). Скан: прочитан через распознавание, ключевые страницы сверены глазами."
+  ],
+  "IMF03211": [
+   "Republic of Kazakhstan: Selected Issues and Statistical Appendix, CR No. 03/211",
+   "International Monetary Fund (доклад сотрудников)",
+   "2003-07",
+   "PRIM",
+   "ORIG",
+   "https://www.imf.org/external/pubs/ft/scr/2003/cr03211.pdf",
+   "п. 105 (с. 57); табл. 21a (с. 90), 22a (с. 92), 23a (с. 94). Файл imf.org получен прямым запросом (ответ 200). Скан: прочитан через распознавание, ключевые страницы сверены глазами."
+  ],
+  "IMF04268": [
+   "Republic of Kazakhstan: Financial System Stability Assessment – Update, CR No. 04/268",
+   "International Monetary Fund (доклад сотрудников)",
+   "2004-08",
+   "PRIM",
+   "ORIG",
+   "https://www.imf.org/external/pubs/ft/scr/2004/cr04268.pdf",
+   "пп. 14, 25, 33; табл. 2, прим. 1; приложение ROSC, п. 9. Файл imf.org получен прямым запросом (ответ 200)."
+  ],
+  "IMF04336D": [
+   "Kazakhstan: FSAP Update – Technical Note – Bank Profitability and Competition, CR No. 04/336",
+   "International Monetary Fund и Всемирный банк (записка подготовлена S. Mitra)",
+   "2004-10",
+   "OFF",
+   "ORIG",
+   "https://www.imf.org/external/pubs/ft/scr/2004/cr04336.pdf",
+   "п. 8, с. 8–15; табл. 1 (с. 12), табл. 2. Файл imf.org получен прямым запросом (ответ 200). Тот же документ, что IMF04PROF"
+  ],
+  "IMF04337D": [
+   "Kazakhstan: FSAP Update – Technical Note – Investment Opportunities for Pension Funds, CR No. 04/337",
+   "International Monetary Fund и Всемирный банк (совместная группа)",
+   "2004-10",
+   "OFF",
+   "ORIG",
+   "https://www.imf.org/external/pubs/ft/scr/2004/cr04337.pdf",
+   "прил. II, с. 18. Файл imf.org получен прямым запросом (ответ 200). Тот же документ, что IMF04NPF"
+  ],
+  "IMF04339": [
+   "Republic of Kazakhstan: 2004 Article IV Consultation – Staff Report, CR No. 04/339",
+   "International Monetary Fund (доклад сотрудников)",
+   "2004-10",
+   "PRIM",
+   "ORIG",
+   "https://www.imf.org/external/pubs/ft/scr/2004/cr04339.pdf",
+   "приложение III «Relations with the EBRD», с. 38. Файл imf.org получен прямым запросом (ответ 200)."
+  ],
+  "IMFPR9639": [
+   "IMF Approves Three-Year EFF for Kazakhstan, PR 96/39",
+   "International Monetary Fund",
+   "1996-07-17",
+   "PRIM",
+   "EXTR",
+   "https://www.imf.org/external/np/sec/pr/1996/pr9639.htm",
+   "страница imf.org отдаёт сжатое изложение, а не дословный текст релиза; прямой запрос, ответ 200"
+  ],
+  "KASE98760": [
+   "Казахстан от приватизации за 9 месяцев 2001 года получил более 12,0 млрд тенге",
+   "Reuters на KASE",
+   "2001-11-20",
+   "PRESS",
+   "ORIG",
+   "https://kase.kz/api/news/98760?language=ru",
+   "весь текст"
+  ],
+  "KASE100162": [
+   "В 2002 году планируется приватизировать госпакеты акций 120 акционерных обществ",
+   "Kazakhstan Today на KASE",
+   "2002-02-07",
+   "PRESS",
+   "ORIG",
+   "https://kase.kz/api/news/100162?language=ru",
+   "последние абзацы"
+  ],
+  "KASE98651": [
+   "Дополнительная информация об условиях продажи ГПА ОАО «Корпорация Казахмыс»",
+   "ИРБИС / KASE",
+   "2001-11-14",
+   "PRESS",
+   "ORIG",
+   "https://kase.kz/api/news/98651?language=ru",
+   "абзац о сроках расчётов"
+  ],
+  "SEBIPET07": [
+   "Публичное объявление KazStroyService PLC акционерам индийской инжиниринговой компании (обязательное предложение по правилам SEBI 1997 года)",
+   "Enam Financial Consultants (менеджер) от имени KazStroyService PLC / SEBI",
+   "2007-06-22",
+   "PRIM",
+   "ORIG",
+   "https://www.sebi.gov.in/takeover/petronpa.pdf",
+   "1 лист; п. 1, 2.1; п. 4.1.1–4.1.4 «Information on Acquirer» (низ листа, сверено по изображению); п. 4A «Information on PAC»"
+  ],
+  "SEBIPET08C": [
+   "Дополнение (corrigendum) к публичному объявлению от 22.06.2007: KazStroyService Limited и участники предложения по индийской инжиниринговой компании",
+   "Enam / KazStroyService Limited / SEBI",
+   "2008-06-18",
+   "PRIM",
+   "ORIG",
+   "https://www.sebi.gov.in/sebi_data/commondocs/petronpa1_p.pdf",
+   "1 лист; пункты 8–12 дополнения (новые редакции п. 4.1.1, 4.1.3, 4.1.4, 4.1.6, 4A), средняя колонка, сверено по изображению; дата дополнения — по SEBIPET08P"
+  ],
+  "SEBIPET08P": [
+   "Объявление по итогам предложения акционерам индийской инжиниринговой компании",
+   "Enam Securities / KazStroyService Limited / SEBI",
+   "2008-07-30",
+   "PRIM",
+   "ORIG",
+   "https://www.sebi.gov.in/sebi_data/commondocs/petronpopa_p.pdf",
+   "1 лист; вводный абзац, таблица п. 6 (строки 3–7) и примечание #"
+  ],
+  "SEBIPET11": [
+   "Letter of Offer: KazStroyService Global B.V. — акционерам индийской инжиниринговой компании",
+   "KazStroyService Global B.V. / SEBI",
+   "2011-07",
+   "PRIM",
+   "ORIG",
+   "https://www.sebi.gov.in/takeover/petronlof.pdf",
+   "PDF 7–8 (п. 1.1.2–1.1.5), PDF 10 (п. 2.1.4), PDF 35–36 (п. 2.2.15, 2.3.4), PDF 40 (п. 2.4.3), PDF 43 (п. 2.5.4)"
+  ],
+  "HAL07FSRU": [
+   "Народный банк: аудированная консолидированная отчётность за 2007 год (русский текст)",
+   "Народный банк / KASE",
+   "2008",
+   "PRIM",
+   "ORIG",
+   "https://kase.kz/files/emitters/HSBK/hsbkf6_2007.pdf",
+   "прим. 1 (PDF 14) — контроль; прим. 10 (с. 37–38) — концентрация; прим. 36 (с. 79–81) — связанные стороны"
+  ],
+  "HALPROSP08": [
+   "Народный банк: базовый проспект эмиссии нот от 07.04.2008 (русский текст)",
+   "Народный банк / KASE",
+   "2008-04-07",
+   "PRIM",
+   "ORIG",
+   "https://kase.kz/files/emitters/HSBK/hsbkf9e4_2008.pdf",
+   "с. 32 (факторы риска), с. 181 (АО «Холдинговая группа Алмэкс»), с. 182–184 «Сделки со связанными сторонами»"
+  ],
+  "HALAR07K": [
+   "Народный банк: годовой отчёт эмитента за 2007 год",
+   "Народный банк / KASE",
+   "2008",
+   "PRIM",
+   "ORIG",
+   "https://kase.kz/files/emitters/HSBK/hsbkp_2007.pdf",
+   "раздел 7, с. 14, таблица пруденциальных нормативов, строки к3 и к3.1; размер собственного капитала сверен с квартальным отчётом hsbkpq4_2007.pdf, с. 7"
+  ],
+  "IAS24EU08": [
+   "МСФО (IAS) 24 «Related party disclosures» в редакции 2003 года (приложение к Регламенту ЕС № 1126/2008)",
+   "Европейская комиссия / legislation.gov.uk",
+   "2008-11-29",
+   "AN",
+   "ORIG",
+   "https://www.legislation.gov.uk/eur/2008/1126/pdfs/eur_20081126_adopted_en.pdf",
+   "OJ L 320, с. 146–148: п. 9 (a)–(g), п. 11 (c)(i), п. 17"
+  ],
+  "IAS24EU10": [
+   "МСФО (IAS) 24 «Related Party Disclosures» в редакции 2009 года (приложение к Регламенту ЕС № 632/2010)",
+   "Европейская комиссия / legislation.gov.uk",
+   "2010-07-20",
+   "AN",
+   "ORIG",
+   "https://www.legislation.gov.uk/eur/2010/632/pdfs/eur_20100632_adopted_en.pdf",
+   "OJ L 186, с. 1 (мотив 2), с. 5 (п. 9 (a), (b)(vi)–(vii))"
+  ],
+  "KASE188182": [
+   "Изменения в составе совета директоров АО «НГСК КазСтройСервис»",
+   "KASE",
+   "2006-02-17",
+   "PRIM",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/188182",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE1004233": [
+   "Изменения в составе совета директоров АО «НГСК КазСтройСервис»",
+   "KASE",
+   "2006-07-17",
+   "PRIM",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/1004233",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE1001396": [
+   "Аудированная отчётность АО «НГСК КазСтройСервис» за 2005 год",
+   "KASE",
+   "2006-06-02",
+   "PRIM",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/1001396",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE1052666": [
+   "Решение совета директоров АО «НГСК КазСтройСервис» об увеличении кредитной линии Народного банка",
+   "KASE",
+   "2008-07-23",
+   "PRIM",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/1052666",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE100405": [
+   "В 2001 году ЗАО «Казтрансойл» выплатило в бюджеты 9,567 млрд тенге (Kazakhstan Today)",
+   "KASE (перепечатка агентства)",
+   "2002-02-20",
+   "PRESS",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/100405",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE102047": [
+   "Казахстан начинает строительство нефтепровода Кенкияк — Атырау (Reuters)",
+   "KASE (перепечатка агентства)",
+   "2002-05-22",
+   "PRESS",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/102047",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "MEDCOAR97": [
+   "Medco Energi, Annual Report 1997 (годовой отчёт с отчётностью)",
+   "P.T. Medco Energi (Internasional) Tbk",
+   "1998",
+   "PRIM",
+   "EXTR",
+   "https://www.medcoenergi.com/uploads/rwcis/171/ar1997.pdf",
+   "PDF с. 30 (обзор руководства); PDF с. 66, прим. 15 (отчётность — скан, распознан OCR; ключевые фразы разборчивы)"
+  ],
+  "MEDCOAR98": [
+   "Medco Energi, Annual Report 1998, аудит Hans Tuanakotta & Mustofa",
+   "P.T. Medco Energi (Internasional) Tbk",
+   "1999",
+   "PRIM",
+   "EXTR",
+   "https://www.medcoenergi.com/uploads/areports/174/ar1998.pdf",
+   "PDF с. 41; PDF с. 78, прим. 14"
+  ],
+  "MEDCOAR99": [
+   "Medco Energi, Annual Report 1999",
+   "P.T. Medco Energi (Internasional) Tbk",
+   "2000",
+   "PRIM",
+   "EXTR",
+   "https://www.medcoenergi.com/uploads/areports/173/ar1999.pdf",
+   "PDF с. 74–75, прим. 9; PDF с. 80, прим. 15; PDF с. 94, прим. 37"
+  ],
+  "MEDCOAR00": [
+   "Medco Energi, Annual Report 2000",
+   "P.T. Medco Energi (Internasional) Tbk",
+   "2001",
+   "PRIM",
+   "EXTR",
+   "https://www.medcoenergi.com/uploads/areports/186/ar2000.pdf",
+   "PDF с. 98–100, прим. 10; PDF с. 127–128, прим. 35"
+  ],
+  "MEDCOAR01": [
+   "Medco Energi, Annual Report 2001 (отчётность на 31.12.2001, аудиторский отчёт 24.04.2002)",
+   "P.T. Medco Energi (Internasional) Tbk",
+   "2002-04-24",
+   "PRIM",
+   "EXTR",
+   "https://www.medcoenergi.com/uploads/areports/185/ar2001.pdf",
+   "PDF с. 65 (дата аудита); PDF с. 90–92, прим. 10; PDF с. 117, прим. 33; прим. 23 (капитал)"
+  ],
+  "MEDCOAR02": [
+   "Medco Energi, Annual Report 2002 (отчётность на 31.12.2002)",
+   "P.T. Medco Energi (Internasional) Tbk",
+   "2003",
+   "PRIM",
+   "EXTR",
+   "https://www.medcoenergi.com/uploads/areports/184/ar2002.pdf",
+   "PDF с. 123–124, прим. 11; PDF с. 154, прим. 35"
+  ],
+  "MEDCOAR03": [
+   "Medco Energi, Annual Report 2003",
+   "P.T. Medco Energi (Internasional) Tbk",
+   "2004",
+   "PRIM",
+   "EXTR",
+   "https://www.medcoenergi.com/uploads/areports/182/ar2003.pdf",
+   "PDF с. 152–153, прим. 12; PDF с. 183, прим. 37"
+  ],
+  "JNOC0107": [
+   "Обзор группы Medco, Джакартское бюро // 石油／天然ガス レビュー, 2001/7",
+   "Japan National Oil Corporation (архив JOGMEC)",
+   "2001-07",
+   "AN",
+   "ORIG",
+   "https://journal.jogmec.go.jp/content/300518554.pdf",
+   "с. 104 (PDF 4), табл. 1, строка 8; с. 107–108 (PDF 7–8); с. 109 (PDF 9)"
+  ],
+  "IEACASP98": [
+   "Caspian Oil and Gas: The Supply Potential of Central Asia and Transcaucasia",
+   "International Energy Agency",
+   "1998",
+   "AN",
+   "EXTR",
+   "https://iea.blob.core.windows.net/assets/9b3fa3ac-f492-4dea-b8fb-300c2bb847ed/CaspianOilandGas.pdf",
+   "с. 238 (PDF 227), раздел «Mangistaumunaigaz», сноска 31 (Интерфакс, 04.04.1997)"
+  ],
+  "PANIGORO10": [
+   "Книга об Арифине Панигоро, 5-е изд.",
+   "Medco Foundation",
+   "2010",
+   "AN",
+   "EXTR",
+   "https://www.medcofoundation.org/upload/book/1772166636_72747a6e7d64e713b57e.pdf",
+   "печ. с. 23, 85–86"
+  ],
+  "BTAOC0305": [
+   "TuranAlem Finance B.V., U.S.$225,000,000 7.875% Notes due 2010: Offering Circular (гарант — ОАО «Банк ТуранАлем»)",
+   "TuranAlem Finance B.V. / Luxembourg Stock Exchange",
+   "2003-05-29",
+   "PRIM",
+   "EXTR",
+   "https://www.luxse.com/security/XS0168848801",
+   "с. 71–72 (акционеры, связанные стороны); с. 64 (заёмщики); с. 74 (продажа пакета Народного банка); Annex A, с. A-8 и следующая (PDF 157–158)"
+  ],
+  "KKBOC0304": [
+   "Kazkommerts International B.V., U.S.$350,000,000 8.5 per cent. Notes due 2013: Offering Circular",
+   "Kazkommerts International B.V. / Luxembourg Stock Exchange",
+   "2003-04-14",
+   "PRIM",
+   "EXTR",
+   "https://www.luxse.com/security/XS0167149094",
+   "с. 73; Annex A (PDF 140); F (PDF 116). Тот же текст, что в KKBOC0305, не независим от него"
+  ],
+  "KKBOC0404": [
+   "Kazkommerts International B.V., 7.875% Notes due 2014: Offering Memorandum",
+   "Kazkommerts International B.V. / Luxembourg Stock Exchange",
+   "2004-04-05",
+   "PRIM",
+   "EXTR",
+   "https://www.luxse.com/security/XS0190240324",
+   "печ. с. 75–77 (PDF 82–84); PDF 22–23; F-22 (PDF 141); PDF 143; Annex A (PDF 172)"
+  ],
+  "PKZOC0302": [
+   "Hurricane Finance B.V., U.S.$125,000,000 9.625% Notes due 2010: Offering Circular",
+   "Hurricane Finance B.V. (позднее PetroKazakhstan Finance) / Luxembourg Stock Exchange",
+   "2003-02",
+   "PRIM",
+   "EXTR",
+   "https://www.luxse.com/security/XS0162680382",
+   "печ. с. 90–93 (PDF 99–102); PDF 68. На LuxSE размещён 23.04.2003"
+  ],
+  "DBKBP06": [
+   "Development Bank of Kazakhstan, базовый проспект программы",
+   "АО «Банк Развития Казахстана» / Luxembourg Stock Exchange",
+   "2006-02-28",
+   "PRIM",
+   "EXTR",
+   "https://www.luxse.com/security/XS0248160102",
+   "с. 96 (продажа пакета Народного банка); Annex A, PDF 147"
+  ],
+  "KASE82309": [
+   "Итоги деятельности ОАО «Мангистаумунайгаз» в 1998 году",
+   "KASE / ИРБИС",
+   "1999-05-11",
+   "PRIM",
+   "EXTR",
+   "https://kase.kz/api/news/82309?language=ru",
+   "сообщение целиком: решения ЧОСА 12.01.1999, состав совета и ревизионной комиссии"
+  ],
+  "ICSMWP05": [
+   "ICS Incorporation Ltd v Michael Wilson & Partners Ltd [2005] EWHC 404 (Ch)",
+   "High Court of England and Wales / The National Archives",
+   "2005-03-17",
+   "PRIM",
+   "EXTR",
+   "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2005/404",
+   "пп. 5, 8, 13–19, 120"
+  ],
+  "ICSIDKZ": [
+   "Перечень дел ICSID (публичный API)",
+   "ICSID",
+   "2026-12-22",
+   "PRIM",
+   "EXTR",
+   "https://icsid.worldbank.org/api/all/cases",
+   "все записи с ответчиком Kazakhstan — 16 дел"
+  ],
+  "KASE96785": [
+   "Казкоммерцбанк: аудит за 2000 год",
+   "KASE / ИРБИС",
+   "2001-08-03",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/96785",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE101678": [
+   "Казкоммерцбанк: аудит за 2001 год",
+   "KASE / ИРБИС",
+   "2002-04-30",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/101678",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE99434": [
+   "Казкоммерцбанк: листинговое заключение — ссудный портфель и капитал",
+   "KASE / ИРБИС",
+   "2001-12-28",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/99434",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE99440": [
+   "Казкоммерцбанк: пруденциальные нормативы",
+   "KASE / ИРБИС",
+   "2001-12-28",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/99440",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE94837": [
+   "Казкоммерцбанк: показатели по МСФО",
+   "Reuters (лента KASE)",
+   "2001-04-23",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/94837",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE92296": [
+   "Председатель Нацбанка об объединении Казкоммерцбанка и Народного банка",
+   "Reuters (лента KASE)",
+   "2000-12-06",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/92296",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE96033": [
+   "Казкоммерцбанк о конкурентах за госпакет Народного банка",
+   "Reuters (лента KASE)",
+   "2001-06-27",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/96033",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE98151": [
+   "Председатель совета директоров ККБ о торгах по госпакету Народного банка",
+   "Kazakhstan Today (лента KASE)",
+   "2001-10-17",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/98151",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE95914": [
+   "Второй претендент на госпакет Народного банка",
+   "Reuters (лента KASE)",
+   "2001-06-21",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/95914",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE93947": [
+   "Central Asia Investment и Казахтелеком",
+   "Reuters (лента KASE)",
+   "2001-03-05",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/93947",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE109874": [
+   "Народный банк: протокол годового собрания 29.04.2003",
+   "KASE / ИРБИС",
+   "2003-06-02",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/109874",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE98323": [
+   "Фьючер Кэпитал принят в члены KASE",
+   "KASE / ИРБИС",
+   "2001-10-29",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/98323",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE98780": [
+   "Минфин назвал покупателя 10% Казахмыса",
+   "KASE / ИРБИС",
+   "2001-11-20",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/98780",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE99730": [
+   "Казахмыс: протокол внеочередного собрания 21.12.2001",
+   "KASE / ИРБИС",
+   "2002-01-16",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/99730",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE100422": [
+   "Казахмыс: реестр на 01.01.2002",
+   "KASE / ИРБИС",
+   "2002-02-21",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/100422",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE106363": [
+   "20% госпакета Казахмыса проданы на KASE",
+   "KASE / ИРБИС",
+   "2002-12-27",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/106363",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE106371": [
+   "4,65% госпакета Казахмыса проданы на KASE",
+   "KASE / ИРБИС",
+   "2002-12-27",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/106371",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE106854": [
+   "Казахмыс: решения собрания 14.12.2002",
+   "KASE / ИРБИС",
+   "2003-01-22",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/106854",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE107493": [
+   "Казахмыс: реестр на 01.01.2003",
+   "KASE / ИРБИС",
+   "2003-02-18",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/107493",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE108642": [
+   "Казахмыс: протокол собрания 26.02.2003",
+   "KASE / ИРБИС",
+   "2003-04-08",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/108642",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE154507": [
+   "Акционеры Казахмыса на 08.07.2003 (в сообщении о цинковом заводе)",
+   "Reuters (лента KASE)",
+   "2004-05-11",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/154507",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE111829": [
+   "Казахмыс: аудит за 2002 год",
+   "KASE / ИРБИС",
+   "2003-08-21",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/111829",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE151520": [
+   "Фьючер Кэпитал исключён из членов KASE",
+   "KASE / ИРБИС",
+   "2004-03-11",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/151520",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE107721": [
+   "УКПФ: выписка из реестра на 14.02.2003",
+   "KASE / ИРБИС",
+   "2003-02-27",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/107721",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE154741": [
+   "УКПФ: выкуп собственных акций у ТОО «Дельта»",
+   "KASE / ИРБИС",
+   "2004-05-14",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/154741",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE85891": [
+   "Госпакет Халык банка продан на закрытом тендере",
+   "Reuters (лента KASE)",
+   "1999-12-14",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/85891",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE86458": [
+   "Собрание акционеров Халык-банка 11.02.2000",
+   "Reuters (лента KASE)",
+   "2000-01-21",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/86458",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE89206": [
+   "Народный банк: крупные держатели",
+   "KASE / ИРБИС",
+   "2000-06-21",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/89206",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE88217": [
+   "Комирбанк: итоги 1999 года",
+   "KASE / ИРБИС",
+   "2000-04-25",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/88217",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE92284": [
+   "Комирбанк: 9 месяцев 2000 года",
+   "KASE / ИРБИС",
+   "2000-12-06",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/92284",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE93718": [
+   "Комирбанк: погашение первой эмиссии облигаций",
+   "KASE / ИРБИС",
+   "2001-02-21",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/93718",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE98049": [
+   "Нацбанк ввёл внешнее управление в Комирбанке",
+   "Reuters (лента KASE)",
+   "2001-10-12",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/98049",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE100398": [
+   "Банк развития Казахстана: органы управления",
+   "KASE / ИРБИС",
+   "2002-02-20",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/100398",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE93403": [
+   "Депозиты Госпенсионного фонда в банках",
+   "Reuters (лента KASE)",
+   "2001-02-06",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/93403",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE109924": [
+   "KASE: ведущие операторы рынка акций и облигаций, май 2003",
+   "KASE / ИРБИС",
+   "2003-06-03",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/109924",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE109922": [
+   "KASE: итоги рынка негосударственных бумаг, май 2003",
+   "KASE / ИРБИС",
+   "2003-06-03",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/109922",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASE102951": [
+   "ИРБИС о прямых сделках 11.07.2002",
+   "KASE / ИРБИС",
+   "2002-07-11",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/102951",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "KASEWR0304E": [
+   "KASE: еженедельный обзор 24.04–07.05.2003 (англ.)",
+   "KASE",
+   "2003-05",
+   "AN",
+   "ORIG",
+   "https://kase.kz/files/weekly_reports/en/2003/nbfr04240507.pdf",
+   "таблица рынка акций"
+  ],
+  "HRW2004KZ3": [
+   "Kazakhstan: Political Freedoms in Kazakhstan, раздел 3",
+   "Human Rights Watch",
+   "2004-04",
+   "AN",
+   "ORIG",
+   "https://www.hrw.org/reports/2004/kazakhstan0404/3.htm",
+   "абзацы со сносками 29 и 34"
+  ],
+  "EUROM0207": [
+   "A central Asian transformation",
+   "Euromoney",
+   "2002-07-01",
+   "AN",
+   "ORIG",
+   "https://www.euromoney.com/?p=95679",
+   "абзацы о трёх крупнейших банках"
+  ],
+  "KASE98765": [
+   "Начался аукцион по 33,33% госпакета Народного банка",
+   "Reuters (лента KASE)",
+   "2001-11-20",
+   "AN",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/98765",
+   "полный текст сообщения (русский оригинал)"
+  ],
+  "P66SCT1998": [
+   "Годовой отчёт Samsung C&T за 1998 год с аудиторскими отчётами",
+   "Samsung C&T (삼성물산), система DART",
+   "1999-04-02",
+   "PRIM",
+   "ORIG",
+   "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=19990402000033",
+   "раздел V.3 «타법인출자»; аудиторский отчёт (dcmNo=9162), прим. 7; сводный аудит (dcmNo=11731), прим. 3; отчёт о деятельности (dcmNo=9175)"
+  ],
+  "P66SCT1999": [
+   "Годовой отчёт Samsung C&T за 1999 год, аудиторский отчёт и сводная отчётность группы",
+   "Samsung C&T (삼성물산), система DART",
+   "2000-03-30",
+   "PRIM",
+   "ORIG",
+   "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20000330000799",
+   "аудиторский отчёт (dcmNo=41377); сводный аудит группы Samsung (dcmNo=84430, 31.07.2000)"
+  ],
+  "P66SCT2000": [
+   "Годовой отчёт Samsung C&T за 2000 год",
+   "Samsung C&T (삼성물산), система DART",
+   "2001-03-31",
+   "PRIM",
+   "ORIG",
+   "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20010331000180",
+   "таблица участий в других компаниях; примечание о методе долевого участия"
+  ],
+  "P66SCT2001": [
+   "Годовой отчёт Samsung C&T за 2001 год",
+   "Samsung C&T (삼성물산), система DART",
+   "2002-04-01",
+   "PRIM",
+   "ORIG",
+   "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20020401000634",
+   "раздел X.1, сообщение от 19.10.2001; протоколы совета директоров, № 12 (19.10.2001) и № 14 (16.11.2001); таблица участий"
+  ],
+  "P66SCT2003": [
+   "Годовой отчёт Samsung C&T за 2003 год",
+   "Samsung C&T (삼성물산), система DART",
+   "2004-03-30",
+   "PRIM",
+   "ORIG",
+   "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20040330001940",
+   "таблица участий; список продаж акций за 2003 год"
+  ],
+  "P66SCT2004": [
+   "Годовой отчёт Samsung C&T за 2004 год",
+   "Samsung C&T (삼성물산), система DART",
+   "2005-03-31",
+   "PRIM",
+   "ORIG",
+   "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20050331002245",
+   "протоколы совета директоров № 6 (21.05.2004), № 8 (13.08.2004), № 9 (27.09.2004)"
+  ],
+  "P66WTO3": [
+   "Accession of Kazakstan: Memorandum on the Foreign Trade Regime, WT/ACC/KAZ/3",
+   "ВТО (документ подан Правительством РК)",
+   "1996-09-23",
+   "PRIM",
+   "ORIG",
+   "https://docs.wto.org/dol2fe/Pages/SS/directdoc2.aspx?filename=Q%3a%2fWT%2fACC%2fKAZ3.pdf&Open=True",
+   "PDF с. 14, 15, 136 (с. документа 8, 9, 130)"
+  ],
+  "P66WB15812": [
+   "Implementation Completion Report, Rehabilitation Loan 3649-KZ, Report No. 15812",
+   "Всемирный банк",
+   "1996-06-26",
+   "OFF",
+   "ORIG",
+   "https://documents1.worldbank.org/curated/en/223751468269998051/pdf/multi0page.pdf",
+   "PDF с. 14, п. 11"
+  ],
+  "P66WB12856V1": [
+   "Kazakhstan Economic Report, Report No. 12856, том 1",
+   "Всемирный банк",
+   "1994-07-07",
+   "OFF",
+   "ORIG",
+   "https://documents1.worldbank.org/curated/en/488021468752389404/pdf/multi0page.pdf",
+   "PDF с. 23, п. 31–32; PDF с. 26, п. 45–46 и Box 4"
+  ],
+  "P66WBP6123": [
+   "Memorandum of the President, Rehabilitation Loan, P-6123-KZ (с письмом правительства)",
+   "Всемирный банк",
+   "1993-08-25",
+   "OFF",
+   "ORIG",
+   "https://documents1.worldbank.org/curated/en/614921468041112829/pdf/multi0page.pdf",
+   "PDF с. 14, 30, 36"
+  ],
+  "P66KFWKMU": [
+   "Kasachstan: KMU-Kreditlinie, Schlussprüfung (BMZ 1998 65 114)",
+   "KfW Entwicklungsbank",
+   "2005",
+   "PRIM",
+   "ORIG",
+   "https://www.kfw-entwicklungsbank.de/Evaluierung/Ergebnisse-und-Publikationen/PDF-Dokumente-E-K/Kasachstan_KMU_2005.pdf",
+   "с. 1–2"
+  ],
+  "P66KFWBAU": [
+   "Kasachstan: Baustoffindustrie, Schlussprüfung (BMZ 1995 67 074)",
+   "KfW Entwicklungsbank",
+   "2002",
+   "PRIM",
+   "ORIG",
+   "https://www.kfw-entwicklungsbank.de/Evaluierung/Ergebnisse-und-Publikationen/PDF-Dokumente-E-K/Kasachstan_Baustoffindustrie_2002.pdf",
+   "PDF с. 1–4"
+  ],
+  "P66EMKKB97": [
+   "Kazakhstan – Kazkommertsbank (приложение к журналу)",
+   "Euromoney",
+   "1997-04-01",
+   "PRESS",
+   "ORIG",
+   "https://www.euromoney.com/article/27bjsstsqxhkmh11im3oo/kazakhstan-kazkommertsbank/",
+   "весь текст; похоже на самоописание банка"
+  ],
+  "P66EMACORN": [
+   "Kazakhstan: From little acorns (David Shirreff), приложение «Kazakhstan»",
+   "Euromoney",
+   "1999-04-01",
+   "PRESS",
+   "ORIG",
+   "https://www.euromoney.com/article/27bjsstsqxhkmh14o5o59/kazakhstan-from-little-acorns/",
+   "абзацы о еврооблигациях и о трёх главных банках"
+  ],
+  "P66JANDOSOV": [
+   "Development, Prospects and Challenges of Financial System in Kazakhstan (Ораз Жандосов, первый вице-премьер РК)",
+   "МВФ (материалы семинара)",
+   "1998",
+   "OFF",
+   "ORIG",
+   "https://www.imf.org/external/np/eu2/kyrgyz/pdf/jandosov.pdf",
+   "с. 7–8"
+  ],
+  "P66UNIDO": [
+   "The Central Asian Republics, Volume I (Industrial Development Review Series)",
+   "ЮНИДО / Economist Intelligence Unit",
+   "1996",
+   "AN",
+   "ORIG",
+   "https://downloads.unido.org/ot/48/08/4808407/20001-_21718.PDF",
+   "PDF с. 67, 75"
+  ],
+  "P66JUNISBAI": [
+   "A Tale of Two Kazakhstans (Barbara Junisbai), Europe-Asia Studies",
+   "Europe-Asia Studies (копия IHC UCSB)",
+   "2010",
+   "AN",
+   "ORIG",
+   "https://www.ihc.ucsb.edu/wp-content/uploads/2011/06/Junisbai-EAS-2010-.pdf",
+   "табл. 1, с. 244–246"
+  ],
+  "P66ZAKIROV": [
+   "From market to the state: the politics of state ownership in Russia and Kazakhstan (Bekzod Zakirov), сокращённый текст диссертации",
+   "Университет Токио",
+   "2022",
+   "AN",
+   "ORIG",
+   "https://repository.dl.itc.u-tokyo.ac.jp/record/2011079/files/A39906_summary.pdf",
+   "с. 101–102"
+  ],
+  "P66SCHMITZ": [
+   "Elitenwandel und politische Dynamik in Kasachstan (Andrea Schmitz)",
+   "Stiftung Wissenschaft und Politik, Берлин",
+   "2003-09",
+   "AN",
+   "ORIG",
+   "https://www.ssoar.info/ssoar/bitstream/document/23885/1/ssoar-2003-Schmitz-Elitenwandel_und_politische_dynamik.pdf",
+   "с. 14 и 16–17 издания (PDF с. 15–17)"
+  ],
+  "P66CONWAY": [
+   "The Risk is in the Relationship, Not the Country: Politics and Mining in Kazakhstan (John Edward Conway), диссертация PhD",
+   "University of St Andrews",
+   "2013-04-15",
+   "AN",
+   "ORIG",
+   "https://research-repository.st-andrews.ac.uk/bitstream/10023/4502/3/NedConwayPhDThesis.pdf",
+   "PDF с. 111, 115–116"
+  ],
+  "P66SEOUL95": [
+   "석유부국… 「제2의 쿠웨이트」/나자르바예프의 카자흐스탄공",
+   "Сеул синмун",
+   "1995-04-27",
+   "PRESS",
+   "ORIG",
+   "https://www.seoul.co.kr/news/1995/04/27/19950427005002",
+   "с. 5 газеты, абзац об экономических отношениях"
+  ],
+  "KASE98837": [
+   "Корпорация «Казахмыс» приобрела 10-процентный пакет собственных акций",
+   "Панорама / KASE",
+   "2001-11-23",
+   "PRESS",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/98837",
+   "текст целиком"
+  ],
+  "KASE110903": [
+   "Нацбанк приостановил лицензию ТОО «Фьючер Кэпитал»",
+   "ИРБИС / KASE",
+   "2003-07-11",
+   "PRESS",
+   "ORIG",
+   "https://kase.kz/ru/information/news/show/110903",
+   "текст целиком"
+  ]
+ },
+ "claims": [
+  [
+   "2006-12-21",
+   "АО «Народный банк Казахстана»",
+   "Balykshi L.L.P. / ЕБРР",
+   "CSIEBRD06",
+   "Кредитный договор ЕБРР (до $24 млн) называет Народный банк «Parallel Lender»; в плане финансирования базы на $79,33 млн ему отведено $25,00 млн (31,6%) — крупнейшая строка старшего долга. Заключение договора с Народным банком и готовность его линии к выборке — условия первой выдачи ЕБРР. Ограничение: План и условие, а не выданный кредит. Подписание параллельного кредита на $25 млн не найдено. Гипотезы: H-TRADE-FUND.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2007-01-16",
+   "АО «Народный банк Казахстана»",
+   "Caspian Services Inc.",
+   "CSI10KSB06",
+   "На дату отчёта компания ещё вела с Народным банком переговоры о долговой линии $25 млн («is in negotiations with Halyk savings Bank of Kazakhstan for a debt facility of $25,000», тыс. долл.). Ограничение: Переговоры, не обязательство. Ставка и залог не указаны. Гипотезы: H-TRADE-FUND.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2007-01-11",
+   "АО «Народный банк Казахстана»",
+   "Balykshi LLP",
+   "CSIINV07",
+   "Договор займа между Народным банком и Balykshi датирован 11.01.2007, предельная сумма — до $2 000 000. В плане финансирования той же сделки долг составляют только два транша ЕБРР по $16 млн (всего $32 млн); строки Народного банка на $25 млн уже нет. Ограничение: Дата договора, не выдачи. Причина исчезновения параллельного кредита не названа. Гипотезы: H-TRADE-FUND.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2007-02",
+   "АО «Народный банк Казахстана»",
+   "Balykshi LLP",
+   "CSI10Q0607",
+   "Краткосрочный кредит $2 000 тыс.: 12% годовых, срок — август 2007 года, на строительство морской базы; по Note 3 заём Balykshi от банка на ту же сумму и с теми же условиями «is not collateralized». Ограничение: В Note 3 банк не назван — совпадают сумма, ставка, месяц и срок. Расходится с договором ЕБРР 12.2006, который предусматривал ипотеку участка в пользу Народного банка. Гипотезы: H-TRADE-FUND.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2005-03-31",
+   "BMB Munai Inc.",
+   "АО «Народный банк Казахстана»",
+   "BMB10KSB06F",
+   "На 31.03.2005 BMB Munai держала долговые бумаги Народного банка на $94 871 (наряду с бумагами «Астана-Финанс» и акциями Банка ЦентрКредит); на 31.03.2006 их нет. Ограничение: Мелкое портфельное вложение эмитента; кредита, владения или связи с банком не показывает.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-08-23",
+   "Банк «Каспийский»",
+   "Caspi Neft TME (дочерняя Transmeridian)",
+   "TMEXLOAN01",
+   "Кредитный договор на эквивалент $2,8 млн в тенге с привязкой к доллару, 15% годовых, до августа 2003 года, на Южный Алибек. Обеспечение — оборудование, покупаемое на кредит, и права по экспортному контракту с So Cal Energy. Ставка растёт до 25%, если обороты без согласия банка идут через счёт в «CJSC AMB». Ограничение: Подписанный лимит. Основной текст SB-2/A датирует договор 24.08.2001. Владельцев банка документ не называет. Гипотезы: H-CASPIAN-FLOODGATE, H-TSKHAI-CASPIAN.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-09-30",
+   "Банк «Каспийский»",
+   "Caspi Neft TME",
+   "TMEX10Q01",
+   "В 10-QSB, поданной 26.12.2001, по кредиту Банка «Каспийский» указано: «There have been no borrowings on this loan agreement» — выборки не было. Ограничение: Форма за квартал по 30.09.2001, подписана 19.12.2001; отдельной даты у фразы нет. Последующая выборка или отмена не прослежены. Гипотезы: H-CASPIAN-FLOODGATE.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-05-06",
+   "АО «Казкоммерцбанк»",
+   "ЗАО «Каракудукмунай»",
+   "CHAPKKB02",
+   "Договор кредитной линии на $33 млн ($30 млн невозобновляемая на 3 года и $3 млн револьверная на 4 года; общий срок линии — 5 лет, до 06.05.2007). Обеспечение: деньги на депозите, гарантия Chaparral и акции «Каракудукмуная», принадлежащие «Central Asian Petroleum (Guernsey) Limited»; в Appendix 4 та же компания написана как «Central Asia Petroleum (Guernsey) Limited». Ограничение: Регистрационный номер компании не указан. Народный банк в договоре не упомянут. Гипотезы: H-NELSON-HSBK, H-ANSDELL-30.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-06-06",
+   "ЗАО «Каракудукмунай»",
+   "АО «Казкоммерцбанк»",
+   "CHAPKKB02A",
+   "Новая редакция обеспечения: залог денег на сберегательном счёте в самом Казкоммерцбанке — 2 597 000 000 ₸, срок предоставления до 26.06.2002, а также 100 000 акций и гарантия Chaparral. Ограничение: Обязательство предоставить залог, не доказательство внесения; залогодатель выведен из контекста. В письме банка от 16.08.2002 денежный залог уже не назван. Гипотезы: H-NELSON-HSBK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-05-06",
+   "АО «Казкоммерцбанк»",
+   "ЗАО «Каракудукмунай»",
+   "CHAPKKB02B",
+   "Договор о выдаче $30 млн: срок 06.05.2002–06.05.2005 (три года), 14% годовых, цель — «replenishment of floating assets». Ограничение: Формулировка цели отличается от раскрытой Chaparral (погашение Shell) и от письма банка; график в файле отсутствует. Гипотезы: H-NELSON-HSBK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-08-16",
+   "АО «Казкоммерцбанк»",
+   "ЗАО «Каракудукмунай»",
+   "CHAPKKB02L",
+   "Письмо банка: финансирование до $33 млн одобрено коммерческой дирекцией 02.05.2002; цель — рефинансирование долга перед Central Asian Petroleum (Guernsey); продление срока до пяти лет «resolved positively», условия будут оформлены дополнительным соглашением. Ограничение: Письмо о намерении продлить; само соглашение не прочитано. Договор и так давал общий срок линии 5 лет (до 06.05.2007), но 4 года для револьверной и 3 года для невозобновляемой части; письмо обещает продлить обе части до пяти лет. Гипотезы: H-NELSON-HSBK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-12-11",
+   "Central Asia Petroleum (Guernsey) Ltd.",
+   "ЗАО «Каракудукмунай»",
+   "CHAP1058",
+   "Участники: НК «КазМунайГаз» 40%, «Mangistau Terra International» 10%, «Central Asia Petroleum (Guernsey) Ltd.» 50%. Это дочерняя компания Chaparral (CAP-G), название которой в других документах пишется «Central Asian Petroleum». Ограничение: Снимает только это совпадение имён; о покупателе «Мангистаумунайгаза» документ ничего не говорит. Гипотезы: H-ANSDELL-30.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-03",
+   "CAIH",
+   "Chaparral Resources",
+   "CHAP10Q0604",
+   "Chaparral досрочно вернула $2 млн из $4 млн векселя CAIH в 06.2002 и вновь заняла эти $2 млн в 03.2004; в 05.2004 вексель перешёл к Nelson. На 30.06.2004 долг KKM перед Казкоммерцбанком — $25 млн по невозобновляемой и $5 млн по револьверной части. Ограничение: Не показывает источник денег CAIH. Гипотезы: H-NELSON-HSBK, H-NELSON-ADVANCE.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-05-17",
+   "CAIH",
+   "NRL Acquisition Corp. (Nelson Resources)",
+   "CAIHSPA04",
+   "Цена сделки по Chaparral складывается из $19 850 000 за акции, варрант и права и задолженности по векселю CAIH: $4 000 000 основного долга плюс $61 884 процентов. Сумма равна номиналу векселя Nelson $23 911 884. Ограничение: Оплата передачей векселя Nelson, не деньгами. Погашение векселя не найдено; срок 17.05.2005 — по NEL13D04, в этом договоре он не указан. Гипотезы: H-NELSON-HSBK, H-NELSON-EII-TRACE.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2005-07-01",
+   "ЗАО «Каракудукмунай»",
+   "АО «Казкоммерцбанк»",
+   "CHAP10K05",
+   "Кредит Казкоммерцбанка полностью погашен 01.07.2005. LUKOIL Overseas приобрела 65% Nelson 14.10.2005 и остальные акции 05.12.2005. Ограничение: Погашен за счёт новой линии BNP Paribas / KBC: 30.06.2005 из неё выбрано $32 млн (Liquidity; Note 12). Продавцы Nelson не названы. Гипотезы: H-NELSON-HSBK, H-NELSON-EII-TRACE.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2005-10-28",
+   "LUKOIL Overseas",
+   "Nelson Resources",
+   "NELBMO05",
+   "Заключение BMO называет цену выкупа US$2.1962 за акцию (соглашение об амальгамации 13.10.2005) и 566 393 162 акции, полученные ЛУКОЙЛом от «Supporting Shareholders» по lock-up соглашениям около 30.09.2005. Ограничение: Продавцы не названы. Цена расходится с US$2,19162 в итоговом релизе (NELCLOSE05). Гипотезы: H-NELSON-EII-TRACE.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-08-03",
+   "Hurricane Hydrocarbons",
+   "CAIH",
+   "HURCIRC02",
+   "Специальным дивидендом августа 2001 года CAIH получила 12%-ные Senior Notes номиналом US$54 899 906 и US$15 303 деньгами; 23.02.2001 у неё выкуплены 2 034 547 варрантов серии 5 по $2,90. Ограничение: Долговые бумаги, не деньги. Валюта цены варранта не пояснена. Всё это позже вхождения в Nelson в 2000 году. Гипотезы: H-CAIH-KKB-FUNDS, H-NELSON-ADVANCE.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-02-03",
+   "Hurricane Hydrocarbons",
+   "CAIH",
+   "HURCIRC03",
+   "При погашении всех 12%-ных Senior Notes CAIH получила US$47 185 200 вместе с процентами. В размещении новых облигаций (US$125 млн, 9,625%) Казкоммерцбанк купил бумаг на US$1 млн; циркуляр называет его аффилированным лицом CAIH. Ограничение: Дальнейшее использование денег не раскрыто; к вхождению в Nelson в 2000 году не относится. Гипотезы: H-CAIH-KKB-FUNDS, H-NELSON-ADVANCE.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-03-24",
+   "CAIH",
+   "BMO Nesbitt Burns",
+   "CAIHPKZ0403",
+   "CAIH продала 5 000 000 акций PetroKazakhstan по C$35,50 (договор 17.03, закрытие 24.03.2004). Ограничение: Валовая цена, до расходов; назначение денег не указано. Гипотезы: H-CAIH-KKB-FUNDS.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-04-05",
+   "CAIH",
+   "BMO Nesbitt Burns",
+   "CAIHPKZ0404",
+   "CAIH продала ещё 4 000 000 акций PetroKazakhstan по C$34,25 (договор 30.03, закрытие 05.04.2004); остаётся 6 092 520 бумаг, около 7,8%. Ограничение: Остаток включает 1 653 703 акции, числящиеся за CAIH в пользу Missmira Investments N.V., и опционы. Гипотезы: H-CAIH-KKB-FUNDS.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-07-23",
+   "CAIH",
+   "PetroKazakhstan Inc.",
+   "CAIHPKZ0408",
+   "CAIH предъявила к выкупу 769 932 акции по C$40,00; после этого прямое владение — 3 600 824 акции. РАСЧЁТ: 4 370 756 − 769 932 = 3 600 824, то есть заявка исполнена полностью. Ограничение: Полное исполнение выведено из остатков, прямо не написано. Гипотезы: H-CAIH-KKB-FUNDS.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-09-14",
+   "CAIH",
+   "рынок",
+   "CAIHPKZ0409",
+   "CAIH продала 1 000 000 акций PetroKazakhstan по C$40,10 (сделка 09.09, закрытие 14.09.2004); остаток 4 294 030 бумаг, около 5,6%. Ограничение: Покупатель не назван. Гипотезы: H-CAIH-KKB-FUNDS.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-11-02",
+   "CAIH",
+   "рынок",
+   "CAIHPKZ0411",
+   "2–8 ноября 2004 года CAIH продала 319 600 акций PetroKazakhstan четырьмя сделками по C$44,19–45,20; остаток 3 974 430 бумаг, около 5,2%. Ограничение: Покупатели не названы. Гипотезы: H-CAIH-KKB-FUNDS.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-11-16",
+   "CAIH",
+   "рынок",
+   "CAIHPKZ0411B",
+   "После продажи 158 700 и 269 000 акций 10–11.11.2004 CAIH опустилась ниже 5% PetroKazakhstan (3 546 730 бумаг, около 4,7%). РАСЧЁТ по всем поправкам 2004 года: 11 517 232 акции, валовая сумма около C$418,4 млн; последние 427 700 акций (около C$18,7 млн) точно равны уменьшению пакета, который CAIH держала для Missmira. Ограничение: Сумма — расчёт до комиссий; распределение между CAIH и Missmira по последним сделкам — совпадение чисел. К оплате долей 2000–2002 годов не относится. Гипотезы: H-CAIH-KKB-FUNDS, H-NELSON-EII-TRACE.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-09-03",
+   "VimpelCom Finance B.V.",
+   "KaR-Tel (Limnotex Developments Limited)",
+   "VIP6K05",
+   "VimpelCom купила 100% Limnotex, владевшей KaR-Tel: US$350 млн и около US$2 млн расходов; принят долг около US$75 млн. Продавец в примечании не назван. До ноября 2003 года 60% принадлежали Rumeli Telecom и Telsim; KaR-Tel выкупила эти доли примерно за US$3 100 по судебному решению, бывшие владельцы его оспаривали. Ограничение: Прочитано в пересказе по частям; отсутствие имени продавца проверено только в просмотренных разделах. Гипотезы: H-TELECOM.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-09-30",
+   "KaR-Tel",
+   "Казкоммерцбанк; АТФБанк; Банк ТуранАлем",
+   "VIP6K05",
+   "Долг KaR-Tel: Казкоммерцбанк US$35,0 млн под 13% (договор 08.04.2004), АТФБанк €7,8 млн под 12%, Банк ТуранАлем US$25,8 млн. Кредит Казкоммерцбанка гарантирует Альянс Банк — «an affiliate of a former shareholder of KaR-Tel». Народный банк в прочитанных разделах не упомянут. Ограничение: Бывший акционер не назван. Отсутствие Народного банка — только в прочитанных частях 6-K. К телеком-оператору самого банка не относится. Гипотезы: H-TELECOM.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2005-10-27",
+   "Central Asian Metals, Inc. (БВО)",
+   "Bekem Metals, Inc.",
+   "BEKEM13G05",
+   "Central Asian Metals заключила договор о покупке 15 504 408 акций Bekem Metals (15,5%); с другой компанией того же траста пакет — 16 754 408 акций (16,7%). Учредителем траста назван М. Абуов, в 05.2004 указанный директором Народного банка и Nelson. Ограничение: Форма противоречива: сноска 1 говорит о подписанном договоре, сноска 2 — что акции уже держит компания. Цена и источник денег не раскрыты. Близость к продаже Nelson (14.10.2005) — совпадение по времени, а не прослеженный платёж. Гипотезы: H-NELSON-EII-TRACE, H-EII-HALYK-BOARD.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2009-06-01",
+   "The White Hill Trust",
+   "Bekem Metals, Inc.",
+   "BEKEM13G09",
+   "Пакет траста — 21 483 741 акция, 17,2% из 125 172 011. Ограничение: Учредитель траста ≠ доказанный единственный выгодоприобретатель. Гипотезы: H-NELSON-EII-TRACE.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1997-05-12",
+   "American International Petroleum",
+   "MED Shipping and Trading S.A.",
+   "AIPC10K99",
+   "70% MED Shipping Usturt Petroleum (лицензия 953) куплены по соглашению от 12.05.1997 у либерийской MED Shipping с офисом во Франкфурте. Отдельный актив (100%): лицензия на Шагырлы-Шомышты получена через тендер Госкоминвеста. Казахстанские банки в прочитанной части не названы. Ограничение: Прочитано около 200 тыс. знаков из 366 тыс.; владелец остальных 30% не найден. Гипотезы: H-1990.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-09",
+   "не названный «local Kazakhstan financial institution»",
+   "ЗАО «Каракудукмунай»",
+   "CHAP10K01",
+   "В сентябре 2001 года KKM заняла $1,60 млн у местной финансовой организации и вернула в октябре 2001. Ограничение: Кредитор не назван; относить к Народному или Казкоммерцбанку нельзя. Гипотезы: H-NELSON-HSBK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-11",
+   "Казкоммерцбанк; группа во главе с Мангистаумунайгазом",
+   "Народный банк",
+   "IMF0264",
+   "«…the ongoing struggle for the control of Halyk Savings Bank… The recent auction of the remaining state shares (one third of capital) saw the largest commercial bank, Kazkommertsbank (KKB), vying for control with two consortia… The auction was won by a group led by Mangistaumunaigaz, but as KKB already controls nearly one third of Halyk Bank, the future structure of the bank is not yet clear» (п. 67, с. 39). Ограничение: Глава M. Luecke; основание слова «controls» не названо. В других документах есть только залог акций у ККБ (28% или 32%). Залог не равен контролю. «Группа во главе с ММГ» не говорит, кто платил. Гипотезы: H-ISSUE5-BLOCK-2002, H-HALYK-KKB-MERGER-TRACK, H-MMG-CASH, H-ALMEX-KKB-35.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-01-07",
+   "Сотрудники МВФ",
+   "банковский сектор",
+   "IMF0264",
+   "«Once the new control structure at Halyk Bank evolves, more mergers are likely to follow» — и далее опасение роста монопольной власти (п. 68). Ограничение: Прогноз автора; слияние Народного банка с ККБ прямо не названо. Гипотезы: H-HALYK-KKB-MERGER-TRACK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1998-12",
+   "Банки Казахстана",
+   "Государство",
+   "IMF0264",
+   "Кредит банков правительству (табл. 5, с. 35), млрд ₸: 9,5 (12.1998), 26,4 (12.1999), 54,7 (12.2000), 66,2 (09.2001). По п. 65 ГЦБ обычно превышали десятую часть активов банков, а низкая доходность объясняет часть падения прибыльности. Ограничение: Сектор целиком; доля Народного банка не приведена. Ноты Нацбанка показаны отдельной строкой. Гипотезы: H-GSEC-TAX.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2000",
+   "Правительство Казахстана",
+   "покупатели госимущества",
+   "IMF0264",
+   "Поступления от приватизации (табл. 24, с. 90), млрд ₸: 1998 — 66,7; 1999 — 34,8; 2000 — 22,0; 9 месяцев 2001 — 12,3. Прим. 1: данные включают значительные неденежные операции и зачёты, особенно за 1999 год (около 0,5% ВВП). Ограничение: Продавцы, покупатели и участники зачётов не названы. Относить зачёт к отдельной сделке нельзя. Гипотезы: H-MMG-CASH, C3.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-11",
+   "Правительство Казахстана",
+   "покупатели госпакетов",
+   "IMF0263",
+   "«a remaining minority stake of 15 percent in the savings bank and 15 percent (out of a remaining 35 percent) stake in the copper company were sold in late November» (п. 12, с. 15). Ограничение: 15% противоречит одной трети в докладе 02/64 той же миссии и 33,33% по документам продажи; вероятна ошибка доклада. Гипотезы: H-MMG-CASH.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001",
+   "Правительство Казахстана",
+   "покупатель 5% Тенгизшевройла",
+   "IMF0263",
+   "Прогноз сотрудников МВФ по поступлениям от приватизации за 2001 год включает $450 млн (65,3 млрд ₸) от продажи 5% Тенгизшевройла (примечание к таблице). Ограничение: Название покупателя здесь не переносится. Это прогноз, а не отчёт об исполнении. Гипотезы: H-MMG-CASH.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001",
+   "Финансово-промышленные группы",
+   "банки Казахстана",
+   "IMF0263",
+   "«As ownership structures are frequently not transparent, there is potentially an incentive for commercial banks in conglomerates to take inappropriate risk» (п. 23, с. 20). Доля кредитов, требующих резервов (в докладе — „nonperforming“, определение шире обычного), выросла с 23,3 до 29,5% за 9 месяцев 2001 года. Ограничение: Мнение сотрудников МВФ, не позиция Совета директоров. Группы и банки не названы; речь о возможном стимуле, а не о нарушении. Гипотезы: H-CAPITAL-GAP-2002.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-01-01",
+   "Бюджет Казахстана",
+   "покупатели госимущества",
+   "IMF03211",
+   "Табл. 21a (с. 90), поступления нарастающим итогом, млрд ₸: 2001 — 75 / 77 / 78 / 82; 2002 — 18 / 18 / 19 / 19. Республиканский бюджет (табл. 22a): 75 / 76 / 77 / 81 и 18 / 18 / 18 / 18. РАСЧЁТ: IV квартал 2001 — около 4 млрд ₸ (с округлением 3–5), I квартал 2002 — 18 млрд ₸. Ограничение: Цена госпакета Народного банка 6,09 млрд ₸ больше прироста IV квартала. Возможны зачисление в 2002 году, другая статья или иной момент учёта. Неуплату это не доказывает, плательщика не называет; состав 18 млрд ₸ не раскрыт. Гипотезы: H-MMG-CASH.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003",
+   "ККБ, Банк ТуранАлем, Народный банк",
+   "банковский сектор",
+   "IMF03211",
+   "Три банка вместе занимали около 60% рынка (п. 105, с. 57). Ограничение: Доли по отдельности здесь не приведены. Гипотезы: H-HALYK-KKB-MERGER-TRACK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-01",
+   "Бюджет Казахстана",
+   "покупатели госимущества",
+   "KASE98760",
+   "За 9 месяцев 2001 года от приватизации получено более 12,0 млрд ₸: 11,407 млрд в республиканский бюджет и 642,5 млн в местные; 56,6% — платежи по объектам, проданным в рассрочку по индивидуальным проектам. Ограничение: Reuters по отчёту Агентства по статистике; Тенгизшевройл, судя по сумме, не включён (расчёт по IMF03211 и IMF0263). Гипотезы: H-MMG-CASH.",
+   "PRESSR",
+   "almex"
+  ],
+  [
+   "2001",
+   "Министерство финансов",
+   "покупатели республиканского имущества",
+   "KASE100162",
+   "План поступлений от приватизации республиканских объектов на 2001 год — 31 488 650 тыс. ₸; фактически продано на 29 463 000 тыс. ₸. Ограничение: «Продано на» — цена договоров, не обязательно деньги, поступившие в 2001 году. Перечня сделок нет. Гипотезы: H-MMG-CASH.",
+   "PRESSR",
+   "almex"
+  ],
+  [
+   "2001-11-14",
+   "Комитет госимущества и приватизации",
+   "покупатели акций «Казахмыса»",
+   "KASE98651",
+   "По пакетам «Казахмыса», продаваемым 19 и 20 ноября 2001 года, оплата — в течение двух месяцев со дня сделки; акции переходят только после полной оплаты. Ограничение: Условия относятся к «Казахмысу»; для пакета Народного банка того же дня срок здесь не указан. Гипотезы: H-MMG-CASH.",
+   "PRESSR",
+   "almex"
+  ],
+  [
+   "1999-11-22",
+   "Правительство Казахстана",
+   "Народный банк",
+   "IMFLOI99R",
+   "«The Government of Kazakhstan is committed to the gradual privatization of Halyk Savings Bank, and expects to complete by end-1999 the sale of a further 30 percent of the government's holding, leaving the government with a 50 percent plus one vote ownership stake. Full privatization will await development of a postal bank system» (п. 22). Ограничение: Намерение правительства, не исполнение и не требование МВФ. Гипотезы: H-ISSUE5-STATE-WAIVER, H-HALYK-KKB-MERGER-TRACK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1999-11-22",
+   "Правительство и Нацбанк",
+   "крупнейшие банки",
+   "IMFLOI99R",
+   "Первая группа из 11 банков, включая пять крупнейших, соответствует нормативам и МСФО с конца 1998 года (п. 18); после перехода к плавающему курсу проведены ограниченные проверки трёх крупнейших местных банков (п. 19). Налогообложение курсовых доходов, банковских процентов и прироста капитала «under review» (п. 24). Ограничение: Банки в пунктах не названы; итог проверок не раскрыт. Форвард Нацбанка с Народным банком не упомянут. Гипотезы: H-DEVAL, H-FX-HEDGE, H-GSEC-TAX.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1995",
+   "Реабилитационный банк",
+   "крупнейшие неплатёжеспособные должники",
+   "IMFWP9896D",
+   "«The RB took over the nonperforming loans of 45 of the largest insolvent debtors, most of which were very large mining and metallurgical enterprises… By December 1996, 28 enterprises out of a total of 42 had been either privatized (22) or liquidated (6)» (п. 31). Выручка шла на возврат средств Реабилитационному банку. Ограничение: Мнение автора, не МВФ. Предприятия, покупатели и суммы не названы. Гипотезы: H-RESTRUCT.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1997-01-08",
+   "Нацбанк и правительство",
+   "Банк ТуранАлем",
+   "IMFWP9896D",
+   "«On January 8, 1997, the Turan-Alem Bank (TAB) was established. The NBK rescheduled its loans to the TAB and the government provided US$90 million in new capital» (п. 63). Это единственная названная в документе докапитализация банка государством. Ограничение: Молчание документа не доказывает, что Народный банк поддержки не получал. Гипотезы: H-CAPITAL-GAP-2002.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1996",
+   "Народный банк",
+   "межбанковский рынок",
+   "IMFWP9896D",
+   "Депозиты сосредоточены в Народном банке, «widely perceived as having an implicit government guarantee»; он был главным кредитором межбанковского рынка и после середины 1996 года ушёл с него, чтобы ограничить риск (п. 68). Акционерным обществом стал в 1994 году (сн. 5). Ограничение: «Подразумеваемая гарантия» — восприятие, не правовое обязательство. Гипотезы: H-DORMANT.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1996-10",
+   "Нацбанк",
+   "Крамдс Банк",
+   "IMFWP9896D",
+   "Частный банк, не связанный с бывшими госбанками; Нацбанк отказал в новой ликвидности, лицензия отозвана, банк закрыт. Вкладчики-граждане получили деньги из выручки от активов, другие кредиторы понесли часть потерь (п. 64). Ограничение: Всемирный банк называет сентябрь 1996 года. Возврата банка государству текст не описывает. Гипотезы: H-1990.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1997-03",
+   "Правительство Казахстана",
+   "иностранная фирма",
+   "IMF98PF",
+   "«Among enterprises privatized in 1997, a 60 percent share of Mangistaumunaigaz, one of Kazakhstan's largest oil companies, was sold to a foreign firm in March» (п. 15, с. 10). Ограничение: Покупатель, цена, форма оплаты и зачёты не названы. Гипотезы: H-ANSDELL-30, C3.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1997",
+   "Правительство Казахстана",
+   "покупатели крупных предприятий",
+   "IMF98PF",
+   "«During 1997, the government issued specific criteria regarding the clearing of arrears, ecological liabilities and social assistance commitments with a view to enhancing the privatization efforts» (п. 16). Ограничение: Общая норма; предприятия и списанные суммы не названы. Гипотезы: H-RESTRUCT.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1997",
+   "Местные бюджеты",
+   "налогоплательщики",
+   "IMF98PF",
+   "Доходы бюджета включали неденежные поступления в 1% ВВП от взаимных зачётов на местном уровне; для республиканского бюджета «mutual settlements», позволявшие зачесть налоговый долг против долгов бюджетных организаций, отменены (п. 37, с. 20). Ограничение: Предприятия не названы, Мангистаумунайгаз в этом месте не упомянут. Гипотезы: H-RESTRUCT.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1998-01-31",
+   "Налоговое законодательство",
+   "все плательщики налога на прибыль",
+   "IMF98PF",
+   "«Interest on securities is tax-exempt» (прил. III, с. 104); ставка налога 30%; освобождены также доходы банков от ипотечных и сельскохозяйственных кредитов. Ограничение: Краткий обзор МВФ, а не закон: Указ № 2235 говорит о государственных ценных бумагах. Льготы одному банку нет. Гипотезы: H-GSEC-TAX.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1995",
+   "Народный банк",
+   "Пенсионный фонд",
+   "IMF98PF",
+   "Чистый приток от Сберегательного банка пенсионному фонду: 0,8 (1995), 1,5 (1996), 0,9 млрд ₸ (оценка 1997 по 9 месяцам) (табл. 38, с. 79). Часть платежей банку была процентами. Ограничение: Ставка и остаток долга не указаны; примечание говорит, что рост заимствований занижен. Гипотезы: H-PENSION-AGENT.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1999-04-01",
+   "Народный банк, ККБ, Банк ТуранАлем",
+   "банковский сектор",
+   "IMF0029",
+   "Доли в активах: ККБ 24%, Народный (назван государственным) 20%, ТуранАлем 11% (рис. 22, с. 70). Валютные кредиты в портфеле: ККБ около 80%, Народный около 45%, ТуранАлем около 25%, все банки около 50% (рис. 20, с. 68). Ограничение: Проценты рис. 20 сняты с графика на глаз. Гипотезы: H-DEVAL, H-FX-HEDGE.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1999-01",
+   "Банковский сектор",
+   "заёмщики в валюте",
+   "IMF0029",
+   "Врезка 4 (с. 71): чистая длинная валютная позиция сектора 27 622 млн ₸; выигрыш 12 100 млн ₸ при 115 ₸/$; потери по кредитам 13 100–30 500 млн ₸. Авторы: определённо сказать нельзя, но оценка на данных января 1999 года даёт «an indication that the sector overall will not benefit from the devaluation». Ограничение: Оценка для сектора. Народный банк, защита вкладов и форвард Нацбанка не упомянуты. Гипотезы: H-DEVAL, H-FX-HEDGE.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1995",
+   "Правительство Казахстана",
+   "покупатели госимущества",
+   "IMF0029",
+   "Поступления от приватизации (табл. 25, с. 120), млрд ₸: 7,2 (1995), 31,1 (1996), 54,6 (1997), 75,0 (1998), 21,6 (I кв. 1999). Ограничение: За 1998 год в докладе 02/64 стоит 66,7: определения или пересмотр не объяснены. Гипотезы: C3.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1998",
+   "Крупный банк (не назван)",
+   "аудиторы",
+   "IMF0029",
+   "Пересчёт по МСФО уменьшил капитал одного из крупнейших банков за 1998 год более чем на 10% (п. 154). Надзор часто не знает корпоративную структуру владельцев банков (п. 155). Ограничение: Банк не назван; отождествлять его с Народным нельзя. Гипотезы: H-CAPITAL-GAP-2002.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1999",
+   "Экспортёры нефти",
+   "бюджет Казахстана",
+   "IMF0120",
+   "Оценка сотрудников: занижение экспортной выручки по нефти около $280 млн (1999) и $410 млн (2000) (врезка 2, с. 12). В табл. 2 (с. 21) отмечен ограниченный объём зачётов за два года. Ограничение: Оценка, не установленное нарушение. Компании не названы. Гипотезы: H-MMG-CASH.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-10",
+   "Правительство Казахстана",
+   "Народный банк",
+   "IMF04268",
+   "«Halyk Savings Bank was privatized in October 2001» (п. 14; табл. 2, прим. 1). Ограничение: Документы торгов дают 20.11.2001, доклад 02/63 — конец ноября; октябрь, вероятно, неточен. Гипотезы: H-MMG-CASH.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004",
+   "Финансово-промышленные группы",
+   "надзор и банки",
+   "IMF04268",
+   "Группы с непрозрачной структурой собственности усиливают опасения о связанном кредитовании (п. 25). Раскрытие сведений об аффилированных лицах «effectively used to determine the beneficial owners of almost all significant ownership stakes» (ROSC, п. 9). Ограничение: Мнение сотрудников МВФ, не позиция Совета директоров. Банки не названы. Гипотезы: H-CAPITAL-GAP-2002.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1999",
+   "Народный банк",
+   "три крупнейших банка",
+   "IMF04336D",
+   "Рентабельность активов Народного банка: 0,91; −0,20; 0,06; 1,30; 2,35% за 1999–2003 (табл. 1, с. 12). У трёх крупнейших: 2,95; 1,50; 1,51; 1,71; 1,84%. Чрезвычайный доход, то есть доход прошлых периодов, выявленный в отчётном, — 0,01% операционного в 2002 и 2003 годах (табл. 2). Ограничение: Источники за 1999–2001 (Bankscope) и 2002–2003 (Нацбанк) «may not be fully comparable». Как классифицировано списание неактивных счетов, не сказано. Гипотезы: H-CAPITAL-GAP-2002, H-DORMANT.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004",
+   "Пенсионные фонды",
+   "материнские компании",
+   "IMF04337D",
+   "Вложения фонда в акции материнской компании «should be strictly limited (the recommended maximum being 5–10 percent)» (прил. II, с. 18). Ограничение: Общий принцип; фонды и нарушения не названы. Гипотезы: H-NPF-FOUNDERS.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001",
+   "Пенсионные фонды и их материнские банки",
+   "связанные заёмщики",
+   "IMF0264",
+   "«Many pension funds, together with their parent banks, are part of larger financial and financial-industrial groups» — у связанных компаний может быть соблазн занять у фонда на условиях, неприемлемых для посторонних (п. 76, с. 44). Ограничение: Предупреждение автора главы; фонд не назван. Гипотезы: H-NPF-FOUNDERS.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-06",
+   "ЕБРР",
+   "Казкоммерцбанк",
+   "IMF04339",
+   "ЕБРР купил 15% акций ККБ за $30,6 млн. Ограничение: Продавец или выпуск акций здесь не разобран. Гипотезы: H-ALMEX-KKB-35.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-04",
+   "ЕБРР",
+   "Казкоммерцбанк",
+   "IMF03210",
+   "Доклад ожидал завершения покупки акций ККБ в апреле–мае 2003 года (прил. III). Ограничение: План на дату доклада; факт покупки — в IMF04339. Гипотезы: H-ALMEX-KKB-35.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1995-06-05",
+   "Правительство Казахстана",
+   "Реабилитационный банк",
+   "IMF95PR",
+   "Программа stand-by на SDR 185,6 млн предусматривала запуск Реабилитационного банка около середины 1995 года. Ограничение: Прочитано сжатое изложение; план, не исполнение. Гипотезы: H-RESTRUCT.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1996-07-17",
+   "МВФ",
+   "Правительство Казахстана",
+   "IMFPR9639",
+   "Одобрен трёхлетний кредит EFF на SDR 309,4 млн; среди реформ — финансовый сектор и добровольные частные пенсии. Ограничение: Прочитано сжатое изложение; Народный банк не упомянут. Гипотезы: H-PENSION-AGENT.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1997",
+   "Правительство Казахстана",
+   "покупатели крупных компаний",
+   "IMF98PN",
+   "Малая и средняя приватизация почти завершена; остановка продаж в нефтегазовом секторе в конце 1997 года задержала программу «голубых фишек». Ограничение: Прочитано сжатое изложение; компании не названы. Гипотезы: C3.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2007-06-22",
+   "KazStroyService PLC",
+   "А. Тику; Т. Кулибаев",
+   "SEBIPET07",
+   "В публичном объявлении по индийским правилам поглощений покупатель сообщил о себе: «The issued share capital of the Acquirer is held by KazStroyService Holding Limited (99%) and Mr. Arvind Tiku (1%). The Acquirer, KazStroyService PLC is ultimately owned by two individuals i) Mr Arvind Tiku and ii) Mr. Timur A. Kulibayev». АО «НГСК КазСтройСервис» названо 100% дочерней компанией PLC. Ограничение: Заявление самой компании в официальном раскрытии, не выписка реестра. Доли каждого, дата входа и форма владения не указаны. На период до мая 2007, когда 99% PLC держала Oilex Investments, прямо не распространяется. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2008-06-18",
+   "KazStroyService Holding Limited (БВО)",
+   "А. Тику; Т. Кулибаев",
+   "SEBIPET08C",
+   "Дополнение 2008 года уточнило держателей: KazStroyService Holding Limited, БВО (91,5%), А. Тику (0,5%), Mercury Development Group Ltd. (0,5%), ELQ Investors Limited (5,0%), Credit Suisse (2,5%) — и повторило: «KazStroyService Holding Limited, BVI is ultimately owned by two individuals i) Mr. Arvind Tiku and ii) Mr. Timur A. Kulibayev». АО «НГСК КазСтройСервис» — 100% дочерняя компания KSS Ltd. Ограничение: Доли внутри холдинга не раскрыты. Кто владеет Mercury Development Group, не сказано. На самом листе дата не видна; 18.06.2008 взята из итогового объявления. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2008-03-30",
+   "KazStroyService Limited",
+   "Участники",
+   "CHKSS_363_08",
+   "Подача в Companies House на 30.03.2008 даёт те же пять держателей и те же доли, что дополнение SEBI: 46 120, 250, 250, 2 520 и 1 260 акций из 50 400. Два раскрытия в разных странах совпали полностью. Ограничение: Оба раскрытия исходят от самой компании, поэтому это не независимое подтверждение бенефициаров. В английской подаче конечные владельцы не названы. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2007-12-31",
+   "KazStroyService Holding Limited",
+   "А. Тику; Т. Кулибаев",
+   "CHKSS_AA07",
+   "РАСЧЁТ: у Тику через Serene Universe 45,75% группы, то есть ровно половина пакета холдинга (46 120 / 50 400 = 91,51%; половина — 45,75%). Компания называет только двух конечных владельцев холдинга, значит на Т. Кулибаева приходится другая половина, ≈45,75% группы. Ограничение: Расчёт соединяет отчётность за 2007 год и заявления 22.06.2007 и 18.06.2008. Доля Т. Кулибаева документом не названа; допускается, что иных участников холдинга и привилегированных классов нет. Отчётность за 2007 год (прим. 22) называет конечной материнской компанией Serene Universe Limited (Багамы, 100% у А. Тику), за 2008 год (прим. 21) — Kazstroy Infrastructure BVI; Т. Кулибаев как владелец в обеих не назван. При равных половинах материнской компании быть не должно, расхождение не объяснено. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2007-12-31",
+   "Группа Народного банка",
+   "Т. Кулибаев; Д. Кулибаева",
+   "HAL07FSRU",
+   "Аудированная отчётность банка: Алмэкс владеет 62,09% акций в обращении; «Группа находится под фактическим контролем Тимура Кулибаева и его супруги Динары Кулибаевой». Ограничение: Доли супругов внутри «Алмэкса» здесь не разделены. Контроль над банком не означает участия в решении по конкретному кредиту. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2006-12-31",
+   "Народный банк",
+   "Т. Кулибаев; Д. Кулибаева",
+   "HAL06FS",
+   "То же о дате 31.12.2006: банк контролировался «Алмэксом» (64,34%; 2005 — 82,03%; 2004 — 80,92%) и находился под фактическим контролем Т. Кулибаева и Д. Кулибаевой. Займы сторонам с существенным влиянием на 31.12.2006 — 4 971 066 тыс. ₸, резерв 958 846 тыс. ₸, заёмщики не названы. Ограничение: На 2004–2005 годы отчётность даёт только долю «Алмэкса»; слова о фактическом контроле относятся к концу 2006. Сопоставлять 4 971 млн с КазСтройСервисом нельзя: имя не раскрыто. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2007-12-31",
+   "Группа KazStroyService",
+   "Народный банк",
+   "SEBIPET07",
+   "ВЫВОД ИЗ ДВУХ ДОКУМЕНТОВ: в 2007 году у заёмщика и банка был общий конечный совладелец — Т. Кулибаев. Это объясняет, почему запись «Halyk Bank — related party» могла появиться в отчётности заёмщика; версия случайной ошибки ослаблена. Ограничение: Второй документ — HAL07FSRU. Сама отчётность KazStroyService основание записи не называет, поэтому причинная связь остаётся выводом. О выгоде, давлении или нарушении документы не говорят. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2007-12-31",
+   "Группа KazStroyService",
+   "Народный банк",
+   "CHKSS_AA08",
+   "В отчётности за 2008 год графа 2007 таблицы «Amounts owed to related parties» содержит только Oilex Investments Limited 1 162 196 долл.; строка Народного банка на 80 889 775 исчезла без пояснения. Прочие суммы за 2007 не изменились, сам долг банку в примечании о займах остался. Ограничение: Причина не названа. Аудитор тот же (Anthony Tiscoe & Co), определение связанных сторон то же. Снятие записи не отменяет общего совладельца, документированного 18.06.2008. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2007",
+   "Группа KazStroyService",
+   "—",
+   "CHKSS_AA07",
+   "Учётная политика заёмщика относит к связанным сторонам лиц с контролем, существенным влиянием или совместным контролем и требует смотреть «на существо отношений»; среди примеров — акционер группы и его дочерние компании, ключевое руководство, ассоциированные компании. Кредитор как таковой не упомянут. Ограничение: Политика не объясняет, под какой признак подведён банк. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2007-12-31",
+   "Народный банк",
+   "Связанные стороны",
+   "HAL07FSRU",
+   "Займы связанным сторонам 133 млн ₸ из 1 096 970 (2006: 5 246): 43 — ключевое руководство, 90 — прочие; материнской компании и сторонам «имеющим совместный контроль или влияние» — прочерк. Процентный доход от связанных сторон за 2007 — прочерк (2006: 464). Средства клиентов 3 735 (2006: 217 993). Ограничение: КазСтройСервис, Oilex и А. Тику не названы ни здесь, ни в проспекте 2008 года. Отсутствие строки не доказывает умысла или нарушения. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2006",
+   "Народный банк",
+   "«Самрук»; организации акционеров «Алмэкса»",
+   "HALPROSP08",
+   "Проспект объясняет состав перечня: стороны под влиянием держателя контрольного пакета — главным образом «Самрук» и его компании, где Т. Кулибаев был вице-президентом с января 2006 до августа 2007; стороны под общим контролем — «главным образом… организации, контролируемые акционерами» «Алмэкса». Выход «Самрука» объясняет падение остатков за 2007 год. Ограничение: На с. 181 того же проспекта должность указана по октябрь 2007 — внутреннее расхождение. Связь падения остатков с выходом «Самрука» — вывод из текста. О КазСтройСервисе проспект не говорит. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2008-01-01",
+   "Народный банк",
+   "Крупнейший заёмщик, связанный особыми отношениями",
+   "HALAR07K",
+   "Норматив к3.1 на 01.01.2008 — 3,90% при собственном капитале 174 948 944 тыс. ₸ и пределе 10%; к3 для несвязанного заёмщика — 15,80% при пределе 25%. На 01.01.2007: 6,50% и 14,20%. Ограничение: Заёмщики не названы. Методика к3 учитывает обеспечение и условные обязательства. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2008-01-01",
+   "Народный банк",
+   "Группа KazStroyService",
+   "HALAR07K",
+   "РАСЧЁТ: 3,90% капитала ≈ 6,82 млрд ₸, а долг КазСтройСервиса банку ≈ 9,73 млрд ₸ (80 889 775 × 120,30), или 5,56% капитала; без векселей — 8,86 млрд, 5,06%. Если бы банк включал весь этот долг в к3.1, показатель был бы выше 3,90%. Вероятно, банк не относил заёмщика к лицам, связанным особыми отношениями, и в этой отчётности. Ограничение: Возможны вычеты по обеспечению (в залоге требования и оборудование), тогда риск мог быть меньше долга. Критерий связанности в Законе о банках в редакции 2007 года не прочитан. Предел 10% не превышен при любом чтении. Нарушение не утверждается. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2007",
+   "МСФО (IAS) 24, редакция 2003 года",
+   "—",
+   "IAS24EU08",
+   "Действовавший стандарт исключал кредиторов из связанных сторон лишь «simply by virtue of their normal dealings» (п. 11). Компании под общим контролем входили (п. 9(a)(i)); компании, находящиеся под совместным контролем или влиянием лица, прямо названы только для ключевого руководства и близких родственников (п. 9(f) со ссылкой на (d) и (e)). Ограничение: Это текст, принятый в ЕС в 2008 году. Применимость к КазСтройСервису — вопрос квалификации: если Т. Кулибаев владел лишь половиной, «общего контроля» могло не быть, но через супругу п. 9(e)–(f) мог действовать. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2009-11-04",
+   "МСФО (IAS) 24, редакция 2009 года",
+   "—",
+   "IAS24EU10",
+   "Новая редакция прямо включила компании под совместным контролем лица, которое контролирует отчитывающуюся организацию (п. 9(b)(vi)), а целью изменений названо упрощение определения и устранение внутренних противоречий. Значит, в 2007 году у двух составителей были основания прийти к разным ответам. Ограничение: Второе предложение — вывод, а не текст документа. Обязательна для годов, начавшихся после 31.12.2010; к отчётности 2007 года не применяется. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2011-05-19",
+   "KazStroyService Global B.V.",
+   "KSS Holding B.V.; KSS Infrastructure B.V.; Fraseli Investments; ELQ Investors",
+   "SEBIPET11",
+   "KSS Global получила 100% KazStroyService Limited от KazStroyService Holding, Mercury Development Group, А. Тику и ELQ. Обычные акции класса A: KSS Holding B.V. и KSS Infrastructure B.V. по 611 111 (33,33%), Fraseli (группа Миттала) 611 112 (33,34%); ELQ — все 166 666 акций класса B. Единственный владелец KSS Holding B.V. — CIS Drilling Pte Limited, KSS Infrastructure B.V. — Steppe Capital Pte Limited. Ограничение: Владельцы CIS Drilling и Steppe Capital не названы; подставлять имена нельзя. Состояние 2011 года, на 2004–2010 не переносится. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2011-03-02",
+   "Fraseli Investments S.a.r.l. (группа Л. Миттала)",
+   "KSS Holding B.V.; KSS Infrastructure B.V.",
+   "SEBIPET11",
+   "Договор о покупке 33,34% акций класса A KSS Global за 379 000 000 долл.; среди условий — согласия кредиторов и третьих лиц. Ограничение: Кто из кредиторов давал согласие, не указано. Цена 2011 года не описывает стоимость группы в 2004–2007. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2008-07-30",
+   "KazStroyService Limited",
+   "индийской инжиниринговой компании",
+   "SEBIPET08P",
+   "По договорам от 14.06.2007 приобретено 3 945 393 акции (52,34%), в самом предложении — 10 130 (0,13%); всего 52,47%. Участниками предложения названы АО «НГСК КазСтройСервис» и KazStroyService Holding Ltd. Ограничение: Источник денег на сделку не раскрыт; связывать её с займами Народного банка оснований нет. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004",
+   "АО «НК «КазМунайГаз»",
+   "ЗАО «КазСтройСервис»",
+   "KMGPRO04",
+   "Проспект КазМунайГаза: ЗАО «КазСтройСервис» — 100% дочерняя организация, как и ЗАО «КазТрансОйл»; балансовая стоимость вложения 77 500 ₸. Ограничение: Состояние весны 2004. Когда и кому КазМунайГаз продал компанию, документ не говорит. Гипотезы: H-OIL-NOTES, H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004",
+   "КазТрансОйл",
+   "ЗАО «КазСтройСервис»",
+   "KTO04AUD",
+   "Аудит КазТрансОйла относит КазСтройСервис к связанным сторонам группы КазМунайГаз за 2003 и 2004: услуг куплено на 1 861 457 и 3 741 567 тыс. ₸, долг подрядчику 553 083 и 2 055 144 тыс. ₸, долгосрочное требование к нему 2 639 387 → 0. Это объясняет слова должника «a related party at that time». Ограничение: Продажа векселей 30.12.2004 тем самым погасила требование одной компании КазМунайГаза к другой, если КазСтройСервис к этой дате ещё не был продан; дата продажи документом не подтверждена. Гипотезы: H-OIL-NOTES.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-12-30",
+   "КазТрансОйл",
+   "Народный банк",
+   "CHKSS_AA07",
+   "РАСЧЁТ, проверка долга: четыре равных годовых платежа с купоном 2,75% и дисконтом 8,5% дают остаток последнего платежа ≈6,94 млн долл. против 6 935 436 в отчётности, если номинал ≈3 525 млн ₸ (курс пересчёта ≈122,5). При курсе 120,30 номинал ≈3 461 млн ₸ и остаток 6,81 млн, расхождение 1,8%. Ограничение: График — допущение: документ говорит только о ежегодных платежах до 2008. Курс ≈122,5 подобран, а не взят из документа. Гипотезы: H-OIL-NOTES.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-12-30",
+   "КазТрансОйл",
+   "Народный банк",
+   "KTO04AUD",
+   "РАСЧЁТ убытка 732,1 млн ₸ при номинале ≈3 525 млн: (а) требование 3 957,8 млн на 30.09.2004 минус 91,5% номинала = 732,4; доходность банка ≈6,6%; (б) дисконт до приведённой стоимости 431,8 плюс 8,5% номинала 299,6 = 731,5; доходность ≈13,3%. Оба чтения сходятся арифметически, поэтому выбрать цену нельзя. Ограничение: Возможно случайное совпадение. Чтение (а) спорит со словами, что часть долга погашена деньгами. Убыток КазТрансОйла не равен доходу банка; цена не раскрыта. Гипотезы: H-OIL-NOTES.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2006-01-27",
+   "Oilex Investments Ltd",
+   "АО «НГСК КазСтройСервис»",
+   "KASE188182",
+   "Решением единственного акционера Oilex Investments избран совет директоров: Царни (представитель акционера, председатель), Джайн, Гупта. Ограничение: Представитель акционера — не бенефициар. Кто стоит за Oilex Investments, не указано. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2006-05-25",
+   "Oilex Investments Ltd",
+   "АО «НГСК КазСтройСервис»",
+   "KASE1004233",
+   "Решением акционера Царни выведен из совета; введены Зана (независимый, председатель) и А. Тику (представитель акционера). Представителей Народного банка среди членов совета не названо. Ограничение: Состав на середину 2006. Отсутствие общих членов совета исключает лишь одно основание связанности. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2005-12-31",
+   "АО «НГСК КазСтройСервис»",
+   "—",
+   "KASE1001396",
+   "Аудированные данные: активы 14 459,0 млн ₸ (2004 — 9 866,3), собственный капитал 1 729,0 (923,9), уставный капитал 48,6 млн ₸ против 78 тыс. ₸ на конец 2004. Последняя сумма совпадает с вложением КазМунайГаза 77 500 ₸ после округления. Ограничение: Пересказ аудита биржей; сам аудит на KASE удалён. Совпадение уставного капитала не доказывает, что на 31.12.2004 владельцем оставался КазМунайГаз. Гипотезы: H-OIL-NOTES, H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2008-07-21",
+   "АО «НГСК КазСтройСервис»",
+   "Народный банк",
+   "KASE1052666",
+   "Совет директоров решил просить Народный банк увеличить линию со 155 до 300 млн долл. со сроком до 01.01.2012. Ограничение: Лимит, не выдача; решение заёмщика, не банка. Гипотезы: H-KSS-HALYK.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-09-01",
+   "КазТрансОйл",
+   "КазСтройСервис",
+   "KASE100405",
+   "По словам генерального директора КазТрансОйла, с 1 сентября 829 работников переведены в ремонтно-строительную компанию «Казстройсервис». Ограничение: Устное сообщение в пересказе агентства Kazakhstan Today; год события выведен из даты публикации (20.02.2002). Гипотезы: H-OIL-NOTES.",
+   "PRESSR",
+   "almex"
+  ],
+  [
+   "2002-05-22",
+   "КазМунайГаз",
+   "КазСтройСервис",
+   "KASE102047",
+   "Reuters в ленте KASE называет Казстройсервис «дочерним подразделением» КазМунайГаза и субподрядчиком нефтепровода Кенкияк — Атырау. Ограничение: Пересказ агентства, не корпоративный документ; прямое подтверждение 100% — проспект 2004 года. Гипотезы: H-OIL-NOTES.",
+   "PRESSR",
+   "almex"
+  ],
+  [
+   "2001-12-31",
+   "Medco Central Asia Ltd (MCA)",
+   "Central Asia Petroleum (CAP)",
+   "MEDCOAR01",
+   "Аудированная отчётность Medco Energi на 31.12.2001 (аудит 24.04.2002): «JSC-M’s major stockholder is Central Asia Petroleum, a subsidiary of MCA»; JSC-M — Мангистаумунайгаз. Дебиторская задолженность MCA перед Medco Energi — 551 912 588 тыс. рупий; MCA «still in the process of restructuring its debts». Ограничение: Утверждение кредитора MCA; формула почти дословно повторяется в отчётах за 1997–2002 годы, поэтому могла не обновляться. Доля MCA в CAP не названа. Дочерней CAP названа для MCA, а не для самой Medco Energi. Возврат долга сама отчётность называет сомнительным; резерв — 905 705 929 тыс. рупий из 921 458 313 (долги MCA, DUTA и INTI вместе); проценты с 2000 года не начисляются. Гипотезы: H-CAP-CONTROL, H-MMG-CASH.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-12-31",
+   "MCA",
+   "мажоритарный акционер Medco Energi",
+   "MEDCOAR01",
+   "Примечание 33: MCA названа среди сторон, у которых «major shareholder and management control are the same as the Company», то есть это компания под общим контролем, а не дочерняя компания Medco Energi. Ограничение: Физические бенефициары MCA и доли не раскрыты. В примечании 10 MCA названа «Ltd.», здесь — «P.T.»; одно ли это юридическое лицо, не пояснено. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-12-12",
+   "Cumin Ltd (CSFB)",
+   "PTTEPO",
+   "MEDCOAR01",
+   "В примечании о капитале: 85,44% Medco Energi у New Links Energy Resources; 12.12.2001 Cumin продала PTTEPO 40% New Links, после чего доли — Encore International (под контролем семьи Панигоро) 40,1%, PTTEPO 40%, Cumin 19,9%. Ограничение: Относится к самой Medco Energi. О смене контроля над MCA или CAP в связи с этой сделкой не сказано. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-12-31",
+   "MCA",
+   "CAP",
+   "MEDCOAR02",
+   "Отчётность на 31.12.2002 повторяет, что CAP — «a subsidiary of MCA»; долг MCA 53 068 518 долл. (на конец 2001 года — столько же); фраза о реструктуризации долгов MCA исчезла. Ограничение: Утверждение кредитора MCA; формула почти дословно повторяется в отчётах за 1997–2002 годы, поэтому могла не обновляться. Доля MCA в CAP не названа. Дочерней CAP названа для MCA, а не для самой Medco Energi. Возврат долга сама отчётность называет сомнительным; резерв — 87 087 109 долл. из 89 057 081 (долги MCA, DUTA и INTI вместе); проценты с 2000 года не начисляются. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1997-12-31",
+   "Medco Energi",
+   "MCA",
+   "MEDCOAR97",
+   "Примечание 15 за 1997 год: обеспечительный депозит MCA 234 676 132 тыс. рупий; CAP уже названа «a subsidiary of MCA»; меморандум от 12.05.1997: Medco назначается оператором ММГ, аванс до 150 млн долл. с возвратом с процентами, если оператором она не станет. Ограничение: Страница — скан, прочитана через OCR. Аванс до 150 млн — предел, не выплаченная сумма. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1997",
+   "Medco Energi",
+   "проект операторства ММГ",
+   "MEDCOAR97",
+   "В обзоре за 1997 год: первоначально внесено 120 млн долл. ради операторства на казахстанской концессии, к концу года оставалось около 50 млн долл. с процентами; компания рассматривает выход. Ограничение: Заявление менеджмента; кому и когда возвращены около 70 млн, не раскрыто. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1998-12-31",
+   "Medco Energi",
+   "MCA",
+   "MEDCOAR98",
+   "Руководство решило отказаться от плана операторства в Казахстане; в примечании 14 CAP названа мажоритарным акционером ММГ и дочерней компанией MCA. Ограничение: Утверждение кредитора MCA; формула почти дословно повторяется в отчётах за 1997–2002 годы, поэтому могла не обновляться. Доля MCA в CAP не названа. Дочерней CAP названа для MCA, а не для самой Medco Energi. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1999-12-31",
+   "MCA",
+   "неназванные покупатели",
+   "MEDCOAR99",
+   "Примечание 9: MCA реструктурирует долги и «is trying to sell part of or all of its unissued shares including the right to operate JSC-M»; возврат долга зависит от такой продажи. Меморандум истёк 12.11.1999 и не продлён. Ограничение: Намерение продать, не сделка: покупатель, доля и результат не названы. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2000-12-31",
+   "Medco Energi",
+   "MCA",
+   "MEDCOAR00",
+   "На 31.12.2000 CAP — «a subsidiary of MCA», долг MCA 509 278 615 тыс. рупий, MCA реструктурирует долги. Общий резерв по долгам связанных сторон — 504 488 885 тыс. рупий. Ограничение: Утверждение кредитора MCA; формула почти дословно повторяется в отчётах за 1997–2002 годы, поэтому могла не обновляться. Доля MCA в CAP не названа. Дочерней CAP названа для MCA, а не для самой Medco Energi. Резерв относится ко всем связанным сторонам, не только к MCA. Гипотезы: H-CAP-CONTROL, H-MMG-CASH.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-06",
+   "Medco Energi",
+   "PT JAIC Indonesia",
+   "MEDCOAR03",
+   "Долги MCA, Duta и INTI (всего около 87,09 млн долл.) проданы по тендеру за 1 910 383 долл. Упоминания ММГ и CAP из отчётности исчезли; MCA ещё числится связанной стороной. Ограничение: Продан долг, а не акции MCA или CAP. Контроль над CAP эта сделка не показывает. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1999-07-05",
+   "группа Medco",
+   "покупатель не назван",
+   "JNOC0107",
+   "Обзор JNOC: 5 июля 1999 года группа продала все акции туркменской нефтяной компании и часть акций казахстанской нефтяной компании. Ограничение: Вторичный обзор без указания источника. Доля, цена и покупатель не названы; прямо CAP в этой фразе не названа. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-07",
+   "Medco Central Asia; группа Setdco",
+   "Central Asia Petroleum Ltd",
+   "JNOC0107",
+   "Таблица 1, строка «PT Central Asia Petroleum Ltd.»: Medco Central Asia 25%, Setdco 35%, Казахстан 30%, прочие 10%. Ограничение: Две расшифровки: (а) состав акционеров самой CAP; (б) капитал ММГ, где 25+35=60% — пакет CAP, 30% — госпакет, 10% — прочие. Для (б) внутри CAP вышло бы ≈41,7% и ≈58,3% (расчёт). Ни в одной из них MCA не имеет большинства в CAP. Дата среза в таблице не указана. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1997",
+   "Medco Energi, Setdco, Mitsui",
+   "CAP",
+   "IEACASP98",
+   "МЭА: CAP — компания Британских Виргинских островов, принадлежащая Medco Energi и Setdco Group (Индонезия) и Mitsui (Япония); сообщённая цена 228 млн долл. плюс бонус 248 млн. Ограничение: Пересказ Интерфакса от 04.04.1997, доли не названы; о 2001 годе не говорит. Собственная отчётность Medco Energi называет CAP дочерней компанией MCA, а не своей. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1997",
+   "Medco",
+   "CAP / ММГ",
+   "PANIGORO10",
+   "Книга фонда Medco: в 1997 году через Central Asia Petroleum Ltd вложено 248 млн долл. в покупку 60% ММГ; покупка финансировалась долгом. Ограничение: Самоописание, издано спустя 13 лет. О выходе из актива и его дате сведений не найдено. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-05-29",
+   "Medco Group",
+   "CAP",
+   "BTAOC0305",
+   "Проспект Банка ТуранАлем: 60% ММГ в 1997 году проданы «to Central Asian Petroleum (formerly a part of the Medco Group of Indonesia)». Это самое раннее из прочитанных датированных свидетельств того, что CAP уже не входит в группу Medco. Ограничение: Обзорное приложение о стране, источник не указан; дата и покупатель не названы. Проспекты ККБ (04.2003, 04.2004) и БРК (02.2006) пишут без «formerly». Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-05-29",
+   "Республика Казахстан",
+   "CAP",
+   "BTAOC0305",
+   "Тот же проспект: «Central Asia Petroleum has now privatised the balance of the State shares in JSC Mangistaumunaigas» — покупателем остатка госпакета названа CAP; Ansdell не упомянута. Ограничение: Дата, цена и плательщик не названы; размер остатка не указан. Промежуточного держателя текст не исключает. Гипотезы: H-ANSDELL-30, H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-04-14",
+   "CAP",
+   "группа Medco",
+   "KKBOC0304",
+   "Проспект ККБ: 60% ММГ проданы «to Indonesia’s Central Asian Petroleum (part of the Medco group)». Ограничение: Фраза о сделке 1997 года; повторена в KKBOC0305 и позже — не проверка состава владельцев на 2003 год. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-04-05",
+   "CAP",
+   "группа Medco",
+   "KKBOC0404",
+   "Проспект ККБ 2004 года повторяет «part of the Medco group». Ограничение: Повтор готового текста, не независимое подтверждение. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2006-02-28",
+   "CAP",
+   "группа Medco",
+   "DBKBP06",
+   "Базовый проспект БРК всё ещё пишет «part of the Medco group», тогда как аудит самого ММГ за 2006 год (MMG06FS) называет иную контролирующую сторону. Ограничение: Показывает, что страновые приложения переписывались без обновления; для ноября 2001 года веса не имеет. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-12",
+   "консорциум во главе с ММГ",
+   "группа компаний, в том числе Алматинский торговый банк (АТФ)",
+   "BTAOC0305",
+   "Проспект Банка ТуранАлем: в декабре 2001 года консорциум продал пакет Народного банка «for the same price which it had acquired the share». Ограничение: Утверждение конкурента, не стороны сделки; источник не указан. Совпадает с воспоминаниями А. Сайденова (SAI23, 2023), но опубликовано на 20 лет раньше. Договор, плательщик и порядок расчётов неизвестны; возможный вклад ММГ остаётся неизвестным. Гипотезы: H-CONSORTIUM-NET, H-MMG-CASH, H-TARA-ALMEX-2001.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-12",
+   "консорциум во главе с ММГ",
+   "группа компаний, в том числе Алматинский торговый банк",
+   "KKBOC0304",
+   "Проспект ККБ: консорциум «led by JSC Mangistaumunaygaz» в декабре 2001 года продал долю группе компаний; цена не названа. Ограничение: Текст почти совпадает с проспектом Банка ТуранАлем, вероятен общий исходник. Гипотезы: H-CONSORTIUM-NET.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-12-31",
+   "Банк ТуранАлем",
+   "акционеры и связанные стороны",
+   "BTAOC0305",
+   "Кредиты акционерам и связанным сторонам: 2 344 млн ₸ на 31.12.2001 и 143 млн ₸ на 31.12.2002. Обыкновенных держателей свыше 5%, кроме номинальных, названо двое: г-н Татишев 20,12% и ТОО «Махта-Арал 2» 6,76%. Ограничение: Цель и обеспечение этих кредитов не раскрыты; связи с пакетом Народного банка не видно. На с. 71 также показаны номинальные держатели. Гипотезы: H-CONSORTIUM-NET.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-12-31",
+   "Казкоммерцбанк",
+   "заёмщики под залог акций",
+   "KKBOC0404",
+   "Кредиты под залог акций других компаний: 13 444 865 тыс. ₸ на 31.12.2003 и 10 650 747 тыс. ₸ на 31.12.2002. Ограничение: Акции каких компаний — не раскрыто. Сравнительная цифра за 2002 год отличается от 9 589 736 в отчётности 2003 года. Гипотезы: H-ALMEX-KKB-35.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-02-06",
+   "руководство Казкоммерцбанка",
+   "Central Asian Investment Company",
+   "KKBOC0404",
+   "CAIC — 52,1% простых акций, ЕБРР — 15,0%; менеджменту как группе бенефициарно принадлежит 50,5%; у Н. Субханбердина 38,1% (36,2% через CAIC). Ограничение: Снимок 2004 года, на 2001 год не переносится. Долей в Народном банке раздел не показывает. Гипотезы: H-CAIH-KKB-FUNDS.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-02-05",
+   "Central Asian Industrial Holdings N.V. (CAIH)",
+   "Hurricane Hydrocarbons",
+   "PKZOC0302",
+   "CAIH — 14 966 425 акций (19,0%), крупнейший акционер; по соглашению от 31.03.2000 CAIH назначала директоров, среди них Н. Субханбердин и А. Альшинбаев. CAIH получила ноты Hurricane на ≈54,9 млн долл., погашены 03.02.2003. Ограничение: Сведения о доле — по Schedule 13D/A от 18.12.2002, то есть не независимы от неё. Дальнейшее использование денег не раскрыто. Гипотезы: H-CAIH-KKB-FUNDS.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1999-01-12",
+   "ММГ",
+   "CAP",
+   "KASE82309",
+   "ЧОСА избрало совет из 7 человек; в ревизионную комиссию вошли двое из подразделения финансового контроля CAP. Принадлежность членов совета в сообщении не указана; Medco, Setdco и Mitsui в нём не упомянуты. Ограничение: Должности даны эмитентом; отсутствие упоминания не доказывает выход этих групп из CAP. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1998",
+   "исполнительные органы власти",
+   "ММГ",
+   "KASE82309",
+   "По данным эмитента, 6,96 млрд ₸ неосновного дохода за 1998 год — «субсидии, полученные от исполнительных органов власти (по контракту реализации 60% государственного пакета акций компании)»; без них год был бы убыточным (убыток от основной деятельности 2,69 млрд ₸). Ограничение: Данные эмитента в изложении биржи; форма субсидии (деньги или списание) не раскрыта. С покупкой пакета банка в 2001 году не связано. Гипотезы: H-MMG-CASH.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2005-03-17",
+   "Раимбек Баталов / Raimbek JSC",
+   "ICS",
+   "ICSMWP05",
+   "Дело о задолженности. По показаниям сторон, в 2001 году ICS планировала с г-ном Баталовым участвовать в тендере на услуги ценовой информации для казахстанской таможни; ему приписан интерес в McKellen Holdings и Raimbek JSC. Ограничение: УТВЕРЖДЕНИЯ СТОРОН: в п. 13 судья прямо указал, что не делает никаких выводов о фактах. Вывод суда (п. 120) — лишь то, что долг добросовестно оспаривается. Народный банк и ММГ не упомянуты. Гипотезы: H-CONSORTIUM-NET.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2026-12-22",
+   "ICSID",
+   "Казахстан",
+   "ICSIDKZ",
+   "Среди 16 дел против Казахстана в перечне ICSID ни в одном ММГ, CAP, Medco или Setdco не названы стороной. Ограничение: Проверены названия и стороны, не тексты решений. Гипотезы: H-CAP-CONTROL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2000-12-31",
+   "Казкоммерцбанк",
+   "клиенты-заёмщики",
+   "KASE96785",
+   "Аудит Deloitte за 2000 год: активы 124 015 677 тыс. ₸ (1999: 81 185 724), ссуды клиентам нетто 67 080 203 (48 339 227), капитал 17 352 087. В перечне дочерних и ассоциированных организаций Народного банка нет. Ограничение: Прочитано в изложении KASE. Залоги и отдельные заёмщики не раскрыты. Отсутствие в перечне не исключает залога или косвенного участия. Гипотезы: H-ISSUE5-BLOCK-2002, H-ALMEX-2001-NOMINEE-SOURCE, H-ALMEX-KKB-35.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-12-31",
+   "Казкоммерцбанк",
+   "клиенты-заёмщики",
+   "KASE101678",
+   "Аудит за 2001 год: ссуды клиентам нетто 137 661 500 тыс. ₸, капитал 24 423 028, активы 194 343 507. Народный банк среди дочерних и ассоциированных не назван. Ограничение: Сведений о залоге акций Народного банка в сообщении нет ни в подтверждение, ни в опровержение. Гипотезы: H-ISSUE5-BLOCK-2002, H-ALMEX-2001-NOMINEE-SOURCE, H-ALMEX-KKB-35.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-10-01",
+   "Казкоммерцбанк",
+   "клиенты-заёмщики",
+   "KASE99434",
+   "Валовой ссудный портфель, млн ₸: 52 514,9 (01.01.2000), 67 414,9 (01.01.2001), 114 564,8 (01.10.2001); «неудовлетворительные» 1 848,8 → 1 323,6 → 9 240,5. РАСЧЁТ: 28–32% акций Народного банка по 120 ₸ (1,82–2,08 млрд ₸) — 2,7–3,1% портфеля на 01.01.2001. Выдача кредитов на такую сумму для банка была посильна. Ограничение: Цена 120 ₸ взята для порядка величины. Сумма кредитов под залог нигде не названа; рост «неудовлетворительных» с этим залогом документом не связан. Гипотезы: H-ISSUE5-BLOCK-2002, H-ALMEX-2001-NOMINEE-SOURCE, H-ALMEX-KKB-35.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-11-01",
+   "Казкоммерцбанк",
+   "Нацбанк",
+   "KASE99440",
+   "По данным надзора Нацбанка на 01.11.2001, банк соблюдает установленные нормативы и лимиты. Ограничение: Общее утверждение. Оно ослабляет версию превышения лимита на одного заёмщика, но заёмщиков не раскрывает. Гипотезы: H-ISSUE5-BLOCK-2002, H-ALMEX-2001-NOMINEE-SOURCE, H-ALMEX-KKB-35.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-01-01",
+   "Казкоммерцбанк",
+   "клиенты-заёмщики",
+   "KASE94837",
+   "По сообщению Reuters: ссуды 73,646 млрд ₸ и резервы 6,566 млрд ₸ на 01.01.2001. Ограничение: Стандарт учёта отличается от листингового заключения; ряды не складывать. Гипотезы: H-ISSUE5-BLOCK-2002.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2000-12-06",
+   "Нацбанк",
+   "Казкоммерцбанк; Народный банк",
+   "KASE92296",
+   "Председатель Нацбанка заявил, что разрешения на объединение двух банков не дадут, довод — антимонопольный. Это вскоре после размещения 5-й эмиссии Народного банка. Ограничение: Заявление регулятора о намерении; о залоге акций в нём не говорится. Гипотезы: H-ISSUE5-BLOCK-2002, H-ALMEX-2001-NOMINEE-SOURCE, H-ALMEX-KKB-35.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-06-27",
+   "Казкоммерцбанк",
+   "претенденты на госпакет",
+   "KASE96033",
+   "Перед переносом торгов председатель совета директоров ККБ предположил («нельзя исключить»), что появилось ещё несколько покупателей; $70 млн за 33,3% он привёл как цену, названную в СМИ другим участником. Ограничение: Предположение участника торгов. Покупатели не названы, цена не подтверждена. Гипотезы: H-ISSUE5-BLOCK-2002.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-06",
+   "«Казахстанский Инвестор»",
+   "Народный банк",
+   "KASE95914",
+   "Вторым претендентом на госпакет назван «Казахстанский Инвестор», связанный с Темирбанком и ЦентрКредитом. Ограничение: Намерение, а не покупка. Гипотезы: H-ISSUE5-BLOCK-2002.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-10-17",
+   "Казкоммерцбанк",
+   "Народный банк",
+   "KASE98151",
+   "За месяц до торгов председатель совета директоров ККБ подтвердил участие банка в покупке госпакета и сообщил, что кроме ККБ и «Казахстанского Инвестора» участвовать намерена ещё одна группа компаний. Ограничение: Намерение. Не показывает, что залог был средством поглощения. Гипотезы: H-ISSUE5-BLOCK-2002, H-ALMEX-KKB-35.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-03-05",
+   "Central Asia Investment",
+   "Казкоммерцбанк",
+   "KASE93947",
+   "Компания названа аффилированной с ККБ и держателем 30,06% Казахтелекома. Ограничение: Участники компании не названы; к акциям Народного банка сообщение не относится. Гипотезы: H-ALMEX-KKB-35.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-04-29",
+   "Народный банк",
+   "ТОО «Фирма АЛМЭКС»; ТОО «Фьючер Кэпитал»",
+   "KASE109874",
+   "Годовое собрание одним решением утвердило крупную сделку с «Алмэксом» по размещению акций 7-й эмиссии и крупную сделку по предоставлению банком займа ТОО «Фьючер Кэпитал». Ограничение: Сумма, дата выдачи, цель и обеспечение займа не названы. Соседство в одном пункте протокола не означает связи между заёмщиком и «Алмэксом». Гипотезы: H-ALMEX-2002-TARA-ROLLUP.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-10-29",
+   "ТОО «Фьючер Кэпитал»",
+   "KASE",
+   "KASE98323",
+   "Брокер принят в члены KASE; зарегистрирован 26.03.2001, уставный капитал 25,0 млн ₸. Ограничение: Участники компании не названы.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-11-19",
+   "ТОО «Фьючер Кэпитал»",
+   "Министерство финансов",
+   "KASE98780",
+   "Минфин назвал эту компанию покупателем 10% госпакета Казахмыса за $63 150 488,13. Ограничение: За свой счёт или для клиента действовал брокер, в сообщении не сказано.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-12-21",
+   "Казахмыс",
+   "ТОО «Фьючер Кэпитал»",
+   "KASE99730",
+   "Собрание утвердило решение совета директоров от 14.11.2001: Фьючер Кэпитал выкупает 491 153 акции за счёт кредитов примерно на $64,5 млн под гарантию (залог денег на депозите) Казахмыса, с возможностью передать пакет Казахмысу. Ограничение: Банк-кредитор и банк, где лежал депозит, не названы.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-01-01",
+   "ТОО «Фьючер Кэпитал»",
+   "Казахмыс",
+   "KASE100422",
+   "В реестре на 01.01.2002 за компанией числится 10,00%. Ограничение: Держатель по реестру; экономический владелец не раскрыт.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-12-14",
+   "Казахмыс",
+   "не назван",
+   "KASE106854",
+   "Собрание утвердило обеспечение по сделке ориентировочно на $80,0 млн. Ограничение: Кредитор и предмет обеспечения не названы; биржа сама указала на нехватку сведений.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-12-27",
+   "Комитет госимущества",
+   "покупатель не назван",
+   "KASE106363",
+   "20% Казахмыса (982 307 акций) проданы на KASE единым лотом за 28 662 735 953 ₸ ($184,0 млн). Ограничение: Покупатель не назван.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-12-27",
+   "Комитет госимущества",
+   "покупатель не назван",
+   "KASE106371",
+   "4,65% Казахмыса (228 577 акций) проданы за 2 354 343 100 ₸ ($15,1 млн); вместе с 20% — 31 017 079 053 ₸ ($199,1 млн). Ограничение: Покупатель не назван.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-01-01",
+   "номинальные держатели",
+   "Казахмыс",
+   "KASE107493",
+   "На 01.01.2003 Фьючер Кэпитала и государства среди держателей свыше 5% нет. Центральный депозитарий — 26,67%, ABN AMRO Bank Kazakhstan — 19,51% (номинальные держатели). РАСЧЁТ: 19,51% = 9,51% годом раньше + 10,00%. Ограничение: Совпадение 9,51 + 10,00 — расчёт по совпадению; перевод пакета Фьючер Кэпитала к этому номинальному держателю документом не показан.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-02-26",
+   "Казахмыс",
+   "Народный банк; Ситибанк Казахстан",
+   "KASE108642",
+   "Собрание утвердило взаимосвязанные сделки: обеспечение по кредитным договорам с Народным банком до $160,0 млн и с Ситибанком Казахстан до $90,0 млн. Решение совета директоров принято 21.11.2002, за пять недель до продажи госпакета. Ограничение: Заёмщик в сообщении не назван. Это предел, а не выданная сумма. Назначение кредита не указано.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-07-08",
+   "ТОО «Фьючер Кэпитал»",
+   "Казахмыс",
+   "KASE154507",
+   "По данным KASE на 08.07.2003, за компанией 20,25%, за Cuprum Holding B.V. — 15,0%. Ограничение: Сведения приведены агентством через год. Из них не следует, что именно Фьючер Кэпитал купил госпакет 27.12.2002.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-12-31",
+   "Казахмыс",
+   "аудитор",
+   "KASE111829",
+   "Аудитор отказался выразить мнение об отчётности за 2002 год и среди причин упомянул ряд значительных операций с собственными акциями. Ограничение: Стороны и кредиторы этих операций в изложении KASE не названы.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-03-10",
+   "ТОО «Фьючер Кэпитал»",
+   "KASE",
+   "KASE151520",
+   "Членство на бирже прекращено после отзыва брокерской лицензии 09.02.2004. Ограничение: Причины отзыва и судьба займа не названы.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003",
+   "Казахмыс",
+   "Народный банк",
+   "HAL03EXP",
+   "Банк исправил на 227 747 тыс. ₸ излишне начисленные проценты по депозиту Казахмыса «в связи с досрочным закрытием депозита». Это показывает, что у Казахмыса был депозит в Народном банке, закрытый досрочно. Ограничение: Сумма депозита и дата закрытия не указаны. Что именно этот депозит обеспечивал кредиты Фьючер Кэпиталу — предположение.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-12-31",
+   "Народный банк",
+   "заёмщики не названы",
+   "HSBKAUD02R",
+   "Валовые займы 132 459 847 тыс. ₸; металлургия 6 158 711 (5%), «другие» 24 218 960 против 7 317 673 годом раньше; 10 крупнейших заёмщиков — 30%. РАСЧЁТ: $160 млн по курсу 155,76 — 24,9 млрд ₸, то есть весь предел не мог быть отражён в строке «металлургия» на эту дату. Ограничение: Прирост строки «другие» с Фьючер Кэпиталом документом не связан. Займ мог быть выдан после 31.12.2002 или быть меньше предела.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-12-31",
+   "Народный банк",
+   "заёмщики не названы",
+   "HAL03RUS",
+   "В отчётности за 2003 год доля десяти крупнейших заёмщиков на конец 2003 и 2002 годов — 30% и 27%. Ограничение: Для конца 2002 года расходится с отчётностью за 2002 год (30%).",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-02-14",
+   "ТОО «Дельта»",
+   "УКПФ",
+   "KASE107721",
+   "В реестре УКПФ ТОО «Дельта» держит 1 914 акций (10,00%); местонахождение указано в Восточно-Казахстанской области. Ограничение: Тождество с «Дельтой» — акционером Народного банка не установлено. Гипотезы: H-DELTA.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-04-22",
+   "ТОО «Дельта»",
+   "УКПФ",
+   "KASE154741",
+   "УКПФ выкупила у ТОО «Дельта» (Алматы) 1 193 собственные простые акции. Ограничение: Местонахождение отличается от выписки 2003 года. Это могут быть разные компании с одним названием. Гипотезы: H-DELTA.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1999-12-10",
+   "Комирбанк; Алматинский коммерческий банк; ТОО «Азия-Инвест»",
+   "Народный банк",
+   "KASE85891",
+   "Reuters через четыре дня после тендера назвал тех же трёх участников консорциума, что и позднейший пресс-релиз Комитета госимущества. Ограничение: Распределение оплаты, приглашённые участники и источник денег не названы. Гипотезы: H-AI, H-AKB-1999.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2000-01-21",
+   "ТОО «Дельта»",
+   "новые акционеры Народного банка",
+   "KASE86458",
+   "Руководитель «Дельты»: новые акционеры «изъявили желание участвовать в управлении». Ограничение: Не сказано, кто за ними стоит и чем оплачен пакет. Гипотезы: H-AI, H-AKB-1999.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2000-06-21",
+   "консорциум «Азия-Инвест»",
+   "Народный банк",
+   "KASE89206",
+   "Держателем 16,68% назван «консорциум Азия-Инвест», а не банки-участники. Ограничение: Краткое обозначение держателя. Договор консорциума не опубликован. Гипотезы: H-AI, H-AKB-1999.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1999-10-01",
+   "Комирбанк",
+   "—",
+   "KASE92284",
+   "За десять недель до тендера: кредиты 1 259 821 тыс. ₸, активы 1 574 454, ликвидные активы 99 747, капитал 1 043 465. Ограничение: Отчётность эмитента; забалансовые обязательства не показаны. Гипотезы: H-AI, H-AKB-1999.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2000-01-01",
+   "Комирбанк",
+   "—",
+   "KASE88217",
+   "Кредиты 2 017 331 тыс. ₸, активы 4 564 826, ликвидные активы 953 731. РАСЧЁТ: весь прирост кредитов за IV квартал, вместе с портфелем присоединённого банка, — 757,5 млн ₸, меньше цены пакета 1 387,3 млн ₸. Одними балансовыми кредитами Комирбанк покупку профинансировать не мог. Ограничение: Около 1,59 млрд ₸ неликвидных некредитных активов не расшифрованы, поэтому вложение или дебиторская задолженность не исключены. Аудит даёт другие величины. Гипотезы: H-AI, H-AKB-1999.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1999-12-26",
+   "Комирбанк",
+   "держатели облигаций",
+   "KASE93718",
+   "Банк разместил облигации на $2,0 млн со сроком обращения 26.12.1999–26.12.2000; погашение утверждено 16.02.2001. Ограничение: Выпуск начат после тендера и покрывает лишь часть цены; назначение денег не указано. Гипотезы: H-AI.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-06",
+   "Access Industries",
+   "Комирбанк",
+   "KASE98049",
+   "Председатель Нацбанка: Access Industries контролировала Комирбанк через третьи фирмы и в июне 2001 года сократила участие до 10%. Ограничение: Слова регулятора о 2001 годе. Кто владел банком 10.12.1999, прямо не сказано; роль в покупке акций Народного банка не показана. Гипотезы: H-AI, H-AKB-1999.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2000-12",
+   "Алматинский коммерческий банк",
+   "—",
+   "KASE100398",
+   "ОАО существовало с председателем правления в период 12.2000–07.2001. Ограничение: Владельцы и капитал не названы. Гипотезы: H-AKB-1999.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-02-06",
+   "Госпенсионный фонд",
+   "Комирбанк; Алма-атинский торгово-финансовый банк",
+   "KASE93403",
+   "Фонд держал депозиты в этих банках и ТуранАлеме. В английском переводе KASE второй банк назван Almaty Merchant Bank; по русскому тексту это АТФБ, а не «Алматинский коммерческий банк». Ограничение: Проверка перевода. К тендеру 1999 года не относится. Гипотезы: H-AKB-1999.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-05",
+   "брокеры KASE",
+   "Банк Каспийский",
+   "KASE109924",
+   "Рейтинг за май 2003: KIB 19,3; RG Securities 17,0; ТуранАлем Секьюритис 10,6; ККБ 5,2; Фьючер Кэпитал 5,1. Народного банка в списке нет. Ограничение: Рейтинг не показывает, кто исполнял конкретный блок и чьи были бумаги. Гипотезы: H-HALYK-CASPIAN-REGISTER.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-05-30",
+   "стороны не названы",
+   "Банк Каспийский",
+   "KASE109922",
+   "CSBN в мае: 4 сделки, 754 637 акций, 3 496,18 тыс. $ при обороте рынка 38 928,1 тыс. $. РАСЧЁТ: одна сторона блока — около 4,5% двустороннего оборота; брокер с меньшей долей один её исполнить не мог. Ограничение: Отсекает мелких брокеров, но покупателя и продавца не называет. Блок могли разделить между брокерами. Гипотезы: H-HALYK-CASPIAN-REGISTER.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-07-11",
+   "брокерская компания не названа",
+   "акции Баян-Сулу и ММГ",
+   "KASE102951",
+   "ИРБИС описал прямые сделки того дня как перераспределение денег между клиентами одной фирмы под залог акций. Ограничение: Об акциях Каспийского, проданных на следующий день, не говорится. Показывает только, что такая практика на рынке была. Гипотезы: H-HALYK-CASPIAN-REGISTER.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003-05-07",
+   "—",
+   "Банк Каспийский; Народный банк",
+   "KASEWR0304E",
+   "За 24.04–07.05.2003 сделок с простыми акциями обоих банков не было; CSBN: спрос 185,00, предложение 256,50 ₸. Ограничение: Обзор заменяет отсутствующий русский выпуск. Блок 30.05.2003 прошёл по 697 ₸, далеко от этих котировок. Гипотезы: H-HALYK-CASPIAN-REGISTER.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001",
+   "Astana Holding",
+   "Народный банк",
+   "HRW2004KZ3",
+   "HRW со ссылкой на Eurasianet (13.01.2003): перед продажей госпакета инвестиционная группа Astana Holding добивалась контроля над Народным банком и 17.11.2001 проиграла. Ограничение: Вторичный источник; сама статья Eurasianet не прочитана (403). День проигрыша расходится с датой торгов 20.11.2001 (Reuters, KASE98765). О залоге в ККБ не говорится. Гипотезы: H-ISSUE5-BLOCK-2002.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2002-07",
+   "Казкоммерцбанк",
+   "Народный банк",
+   "EUROM0207",
+   "Euromoney: ККБ был среди претендентов на 33% Народного банка, но пакет достался консорциуму местных банков. Ограничение: Обзорная статья без ссылки на источник. Продажа отнесена к «началу этого года» и Нацбанку, тогда как торги шли 20.11.2001 и продавал Минфин. Состав консорциума не назван. Гипотезы: H-ALMEX-KKB-35.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-11-20",
+   "Министерство финансов",
+   "Народный банк",
+   "KASE98765",
+   "Аукцион по 33,33% акций начался 20.11.2001 в 15:00; стартовая цена $35 млн. Ограничение: Итог торгов в этом сообщении не приведён. Гипотезы: H-ISSUE5-BLOCK-2002.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1998-06-23",
+   "Samsung C&T",
+   "АО «Жезказганцветмет» / корпорация «Казахмыс»",
+   "P66SCT1998",
+   "На 31.12.1998 Samsung C&T держала 24,00% (1 178 768 акций); стоимость пакета выросла с 16 971 до 30 058 млн вон после докупки 23.06.1998 на 13 087 млн вон. Ограничение: Учёт материнской компании; пакеты дочерних компаний сюда не входят. Продавец докупленных акций не назван. Гипотезы: C3, C6.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1998",
+   "Samsung C&T",
+   "иностранные кредиторы (не названы)",
+   "P66SCT1998",
+   "Отчёт о деятельности за 1998 год: под залог денежного потока медеплавильного бизнеса в Казахстане привлечено около $150 млн иностранных средств. Дочерние компании «Казахмыса»: АО «Жезкент» 65%, Kazakh Power Partners Ltd 100%. Ограничение: Заявление компании; кредиторы и договор не названы. Казахстанские банки не упомянуты. Гипотезы: C6, H-TRADE-FUND.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1998-12-31",
+   "Samsung C&T",
+   "Казахстан — СП «Казахстан – Самсунг»",
+   "P66SCT1998",
+   "В списках участий Samsung C&T за 1998 год из казахстанских компаний назван только «Казахмыс»; СП «Казахстан – Самсунг» 1992 года не значится. Ограничение: Отсутствие в списке не доказывает, что СП не создавалось: оно могло быть ликвидировано, не зарегистрировано или принадлежать другой компании группы. Гипотезы: H-1990.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1999-12-31",
+   "Samsung C&T",
+   "корпорация «Казахмыс»",
+   "P66SCT1999",
+   "Доля Samsung C&T — 27,97% (1 236 334 акции), стоимость 32 045 млн вон. В сводной отчётности группы есть Samsung Almaty Service Co. (100% Samsung Electronics), в стадии ликвидации. Ограничение: Доли других компаний группы Samsung в этой строке не учтены. Гипотезы: C3, C6.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2000-12-31",
+   "Samsung C&T и дочерняя компания",
+   "корпорация «Казахмыс»",
+   "P66SCT2000",
+   "Доля Samsung C&T — 28,15%; ещё 19,14% держала дочерняя компания. Вместе ≈47,29% (расчёт). Ограничение: Сумма долей — расчёт; дочерняя компания в примечании не названа. В таблице того же отчёта число акций 2 092 041 с этой долей не согласуется и отдельно не объяснено. Гипотезы: C3, C6.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-10-19",
+   "Samsung C&T",
+   "покупатель не назван",
+   "P66SCT2001",
+   "Совет директоров Samsung C&T одобрил продажу 736 730 акций «Казахмыса» (15% из 4 911 533) за 124 447 311 105 вон; после продажи остаётся 507 402 акции (10,33%), дата сделки — 22.10.2001, цель — улучшить денежный поток. По курсу отчёта 1 299,0 вон/$ это ≈$95,8 млн, ≈$130 за акцию (расчёт). Ограничение: Покупатель не назван. Дата 22.10.2001 — плановая. Число акций совпадает с госпакетом 15% по пост. № 1315, потому что оба равны 15% одного капитала; это разные продавцы, пакеты не отождествлять. Гипотезы: C3, C6.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-11-16",
+   "Samsung C&T",
+   "получатель гарантии не назван",
+   "P66SCT2001",
+   "Совет директоров одобрил «предоставление платёжной гарантии в связи с продажей 15% „Казахмыса“» (지급보증 제공). Ограничение: Известна только повестка: получатель, сумма, срок и обеспечиваемое обязательство не названы. Гипотезы: C6.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2003",
+   "Samsung C&T",
+   "покупатель не назван",
+   "P66SCT2003",
+   "В 2003 году Samsung C&T внесла в «Казахмыс» 9 697 млн вон при увеличении капитала (15.05) и списала 6 925 млн вон при продаже части акций (27.08); выручка по списку продаж — 9 517 250 473 вон. Ограничение: Покупатель и число проданных акций не выписаны. Списание — балансовая стоимость, не цена. Гипотезы: C6.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2004-08-13",
+   "Samsung C&T",
+   "покупатель не назван",
+   "P66SCT2004",
+   "Совет директоров одобрил продажу всего остатка акций «Казахмыса» «на 100 млн долларов»; 27.09.2004 заслушал отчёт о завершении продажи. Ограничение: Сумма — из решения совета, не платёжный документ. Покупатель не назван; выкуп менеджерами известен по странице компании. Гипотезы: C6.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1995",
+   "Правительство РК",
+   "экспортёры",
+   "P66WTO3",
+   "Правительство заявило ВТО: экспортные квоты полностью отменены в начале 1995 года, кроме квот России на нефтепровод и квот ЕС на текстиль; государственные торговые монополии отменены; лицензируется менее 2% торговли. Ограничение: Заявление правительства, не проверка исполнения. Получатели квот до 1995 года не названы. Гипотезы: H-1990, H-OIL, H-DELTA, H-AI.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1996-04-30",
+   "инвестиционные фонды",
+   "крупные банки и частные предприниматели",
+   "P66WTO3",
+   "Правительство: в массовой приватизации 1 712 компаний; акции в них получили более 150 инвестиционных фондов, «многие из которых связаны с крупными банками и местными частными предпринимателями». Ограничение: Общее утверждение: ни фонды, ни банки не названы, характер связи не раскрыт. О переходе активов фондов к банкам не сказано. Гипотезы: C1, C4.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1995",
+   "Казкоммерцбанк; Госпродкорпорация",
+   "держатели векселей",
+   "P66WTO3",
+   "В 1995 году векселя Казкоммерцбанка выпущены на $70 млн, векселя Госпродкорпорации — примерно на $165 млн. Ограничение: Объём выпуска, не остаток долга; держатели не названы. Гипотезы: H-TRADE-FUND.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1994-04",
+   "Правительство РК",
+   "государственные торговые компании; участники аукционов",
+   "P66WB15812",
+   "К апрелю 1994 года товаров под экспортными квотами осталось 7 вместо 34; 30% квот продавались на аукционах, остальные по-прежнему распределялись государственным торговым компаниям. Ограничение: Победители аукционов и фактический объём продаж не названы. Уточняет P56WBV2: там 30% с марта 1994 года. Гипотезы: H-1990, H-OIL, H-TRADE-FUND.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1993",
+   "группы с доступом к квотам и кредитам",
+   "государство",
+   "P66WB12856V1",
+   "Мнение авторов Всемирного банка: ренту 1993 года забирали группы с доступом к нормируемым товарам и административному контролю — через экспортные квоты и лицензии, льготный кредит, экспортные кредитные линии и приватизацию. Семь «квазигосударственных» торговых организаций имели монополию на экспорт части «стратегических товаров». Ограничение: Оценка авторов; ни группы, ни семь организаций не названы. Монополия рекомендована к отмене, дату отмены документ не даёт. Гипотезы: H-1990, H-OIL, H-TRADE-FUND.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1993-02",
+   "Правительство РК",
+   "экспортёры",
+   "P66WBP6123",
+   "Правительство сообщило банку, что в феврале 1993 года заметно сократило охват экспортных лицензий и квот и к сентябрю 1993 года намерено сократить его ещё, увеличив остающиеся квоты не менее чем на 20%. Ограничение: Намерение на сентябрь 1993 года, не исполнение. Получатели не названы. Гипотезы: H-1990, H-OIL.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2000",
+   "KfW",
+   "АТФ Банк; Казкоммерцбанк; Банк ТуранАлем",
+   "P66KFWKMU",
+   "Линия KfW для малого и среднего бизнеса: АТФ Банк (бывший Almaty Merchant Bank) — 6 055 808 евро, 23 кредита; Казкоммерцбанк — 4 953 646 евро, 10; Банк ТуранАлем — 2 795 426 евро, 10. Народного банка среди участников нет. Ограничение: Целевые кредиты малому и среднему бизнесу после 2000 года. Связь с покупкой акций банков документ не показывает. Гипотезы: H-TRADE-FUND.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1996",
+   "KfW",
+   "Эксимбанк Казахстана",
+   "P66KFWBAU",
+   "Кредит KfW промышленности стройматериалов (9,77 млн евро) шёл через Эксимбанк. Оценка KfW: банк был под политическим влиянием, убыточен во все годы, кроме 1999-го, и распущен в конце 2001 года. Ограничение: Оценка кредитора. Конечные заёмщики поимённо не выписаны. Гипотезы: H-TRADE-FUND.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1997-01-01",
+   "Казкоммерцбанк",
+   "Казэнергоинвестбанк; Газпромбанк (Казахстан)",
+   "P66EMKKB97",
+   "Банк сообщает, что основан в 1991 году как полностью частный и купил контрольные госпакеты Казэнергоинвестбанка и Газпромбанка; из эмиссии на $27,6 млн к 01.01.1997 размещено около $20 млн. Он вёл векселя зернового займа 1995 года. Ограничение: Похоже на рекламное самоописание. Продавец госпакетов, цена и акционеры самого банка не названы. Гипотезы: H-TRADE-FUND, C4.",
+   "PRESSR",
+   "almex"
+  ],
+  [
+   "1998",
+   "Народный банк",
+   "инвесторы еврооблигаций; Lehman Brothers",
+   "P66EMACORN",
+   "Народный банк тремя выпусками разместил 20% капитала и провёл роуд-шоу еврооблигаций на $100 млн (организатор — Lehman Brothers), но после российского кризиса выпуск снял. Весной 1999 года у государства оставалось 80%, долю намеревались снижать. Ограничение: Пресса. Покупатели 20% не названы. Интерес к облигациям — не интерес к покупке банка. Гипотезы: H-TRADE-FUND.",
+   "PRESSR",
+   "almex"
+  ],
+  [
+   "1998-03-01",
+   "Правительство РК",
+   "Народный банк; Банк ТуранАлем",
+   "P66JANDOSOV",
+   "Доклад 1998 года: программа поэтапной приватизации Народного банка на 1997–2001 годы утверждена и исполняется. 100% госпакета Банка ТуранАлем продано на тендере в начале 1998 года: старт «20 миллионов тенге», цена «72 миллиона тенге». Ограничение: Валюта цены, вероятно, указана ошибочно: в другой литературе — $72 млн. Покупатель не назван. Гипотезы: H-TRADE-FUND.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1995-07",
+   "Правительство РК",
+   "Алембанк",
+   "P66UNIDO",
+   "Крупнейший тогда Алембанк накопил около $100 млн плохих кредитов, в основном под госгарантии; в июле 1995 года государство дало ему кредит на 2 млрд тенге. На банк приходилось около 40% валютных операций. Ограничение: Пересказ ЮНИДО; должники не названы. Гипотезы: H-1990, H-TRADE-FUND.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1992-12-31",
+   "новые банки",
+   "государственные предприятия",
+   "P66UNIDO",
+   "К концу 1992 года в стране было 158 банков, из них 48 частных; большинство новых банков принадлежали госпредприятиям. Ограничение: Агрегат без имён. Гипотезы: H-1990.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1995-05-19",
+   "СП First Alpine (Voest Alpine Intertrading, «Бутя», канадская консалтинговая фирма)",
+   "Карагандинский меткомбинат (Кармет)",
+   "P66CONWAY",
+   "По диссертации, 19.05.1995 СП получило Кармет в управление на 5 лет; договор отменили менее чем через месяц: СП не внесло обещанные $40 млн. Ограничение: Работа опирается на интервью и вторичные источники; договор и акт об отмене не видны. Доля «Бути» в СП не указана. Гипотезы: C1, C6.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2010",
+   "авторы научных работ",
+   "группа Кулибаева; Утемуратов",
+   "P66JUNISBAI",
+   "Мнение автора (Junisbai, 2010): группа Кулибаева возглавляет Народный банк и имеет крупную долю в Казкоммерцбанке; Утемуратов — акционер Народного банка и БТА, бывший акционер АТФ. Ограничение: Классификация автора по прессе и вторичным работам, не реестр акционеров. Гипотезы: H-TRADE-FUND.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001-11-17",
+   "государство",
+   "финансовая группа, которую автор связывает с Алиевым",
+   "P66SCHMITZ",
+   "Мнение автора (Schmitz, 2003): 17.11.2001 госпакет Народного банка продан группе, «тесно связанной с Алиевым»; интерес до этого проявляли Казкоммерцбанк и инвестиционная группа во главе с Аблязовым. Ограничение: Автор опирается на прессу и интервью. Дата расходится с 20.11.2001 в репозитории. Связь с Алиевым покупателями-юрлицами документально не подтверждена. Гипотезы: H-TRADE-FUND.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "2001",
+   "государство",
+   "группа, которую автор связывает с Алиевым",
+   "P66ZAKIROV",
+   "Мнение автора (Zakirov, 2022): на аукционе Народный банк достался не группе Аблязова, а «группе Алиева». Ограничение: Вторичная работа, источник утверждения не проверен. Документы называют покупателями конкретные компании, а не эту группу. Гипотезы: H-TRADE-FUND.",
+   "FACT",
+   "almex"
+  ],
+  [
+   "1994",
+   "Республика Корея",
+   "Казахстан",
+   "P66SEOUL95",
+   "Товарооборот Кореи с Казахстаном за 1994 год — около $90 млн, все корейские инвестиции — около $6 млн. Ограничение: Пресса, округлённые итоги; период накопления инвестиций не указан, компании не названы. Гипотезы: H-1990.",
+   "PRESSR",
+   "almex"
+  ],
+  [
+   "1999-12-31",
+   "Комирбанк",
+   "",
+   "KN89711",
+   "Аудит Arthur Andersen: собственный капитал 1 463 527 тыс. ₸, активы 3 673 108, ликвидные активы 310 495, ссуды клиентам 2 005 176. РАСЧЁТ: цена пакета Народного банка 1 387 283 тыс. ₸ — 95% капитала и 38% активов. Ограничение: Изложение биржи; вложения в акции отдельной строкой не показаны. Гипотезы: H-AI.",
+   "PRESSR",
+   "almex"
+  ],
+  [
+   "2001-11-19",
+   "Корпорация «Казахмыс»",
+   "дилер корпорации (не назван)",
+   "KASE98837",
+   "Президент корпорации: «Казахмыс» купил десятипроцентный пакет «через своего дилера по высокой цене», акции оказались «в собственности корпорации»; новый цинковый завод уже заказан. Ограничение: Слова руководителя; дилер по имени не назван, кредитор не указан. Гипотезы: C6.",
+   "PRESSR",
+   "almex"
+  ],
+  [
+   "2003-07-09",
+   "Нацбанк",
+   "ТОО «Фьючер Кэпитал»",
+   "KASE110903",
+   "Действие брокерской лицензии приостановлено на срок до шести месяцев. Ограничение: Причина не названа; с займом Народного банка сообщение её не связывает.",
+   "PRESSR",
+   "almex"
+  ],
+  [
+   "2003-10",
+   "Корпорация «Казахмыс»",
+   "Балхашский цинковый завод",
+   "KASE154507",
+   "Завод запущен в октябре 2003 года, вложено порядка $150 млн, проект «профинансирован Казахмысом». Ограничение: Кредиторы не названы; сумма близка к пределу кредитов Народного банка ($160 млн), но связь документом не показана.",
+   "PRESSR",
+   "almex"
+  ]
+ ],
+ "hyp_updates": [
+  {
+   "id": "H-NELSON-HSBK",
+   "basis_add": "Шаг 75: кредитные договоры Казкоммерцбанка 2002 года и отчётность Chaparral.",
+   "sources": [
+    "CHAPKKB02",
+    "CHAPKKB02L",
+    "CHAP10K05"
+   ],
+   "status": "частично подтверждена только в части Казкоммерцбанка; участие Народного банка в кредитовании группы Nelson не подтверждено; директорская связь EII—Халык документирована; кредит Казкоммерцбанка Каракудукмунаю прочитан по договорам и полностью погашен 01.07.2005 за счёт линии BNP Paribas / KBC, Народный банк в них не упомянут"
+  },
+  {
+   "id": "H-NELSON-EII-TRACE",
+   "basis_add": "Шаг 75: форма 13G Bekem Metals.",
+   "sources": [
+    "BEKEM13G05",
+    "NEL13D04"
+   ],
+   "status": "открыта; суммы выхода раскрыты; через две недели после продажи 65% Nelson компания, принадлежащая трасту, договорилась о покупке 15,5% Bekem Metals; учредитель траста в мае 2004 года был директором Nelson и Народного банка (на октябрь 2005 года это не проверено) — совпадение по времени, источник денег не раскрыт"
+  },
+  {
+   "id": "H-1990",
+   "basis_add": "Шаг 75: режим экспортных квот по документам Всемирного банка и ВТО; отчётность Samsung C&T.",
+   "sources": [
+    "P66WB15812",
+    "P66WB12856V1",
+    "P66WTO3",
+    "P66SCT1998"
+   ],
+   "status": "открыта; документы концерна «Алтын-Алма» не найдены; профиль (торговля, алкоголь, досуг) известен по обзору прессы; Фонд, из которого он по прессе вышел, в 1992 году учредил СП с Samsung — концерн в акте не назван; по товарам, остававшимся под квотами в апреле 1994 года (7 из 34), 30% квот шли на аукционы, остальное — государственным торговым компаниям; с начала 1995 года, по заявлению правительства, квоты отменены, кроме квот России на нефтепровод и ЕС на текстиль; получатели поимённо, обороты, партнёры и кредиты не установлены"
+  },
+  {
+   "id": "H-CAIH-KKB-FUNDS",
+   "basis_add": "Шаг 75: циркуляры Hurricane 2002 и 2003 годов.",
+   "sources": [
+    "HURCIRC02",
+    "HURCIRC03",
+    "PKZ40F02",
+    "CAIH13DA02"
+   ],
+   "status": "открыта; принадлежность CAIH к кругу акционеров ККБ подтверждена проспектом, источник денег на Nelson в 2000 году не раскрыт; поступления CAIH от Hurricane в марте–июле 2000 года ($45,1 млн) документированы (PKZ40F02, CAIH13DA02) и предшествуют подписке на Nelson, но их направление в Nelson не документировано"
+  },
+  {
+   "id": "H-ANSDELL-30",
+   "basis_add": "Шаг 75: проспект Банка ТуранАлем 2003 года.",
+   "sources": [
+    "BTAOC0305",
+    "CHAP1058"
+   ],
+   "status": "частично прояснена: по аудиту компании CAP контролировала 30% Мангистаумунайгаза с января 2001, хотя сообщение KASE 02.2001 ещё числит госпакет; весь пакет Ansdell (3 268 381 акция) к 04.07.2003 числится за CAP (расчёт); проспект Банка ТуранАлем от 29.05.2003 называет покупателем остатка госпакета саму CAP, не упоминая Ansdell; это совместимо с держанием в интересах CAP, но и с обычной перепродажей, документа о номинальном держании нет; цена, плательщик и роль Ansdell неизвестны; связь с аукционом по банку не подтверждена; «Central Asia Petroleum» в бумагах Chaparral — её гернсийская дочерняя компания, к покупателю ММГ не относится"
+  },
+  {
+   "id": "H-MMG-CASH",
+   "basis_add": "Шаг 75: доклады МВФ 02/64 и 03/211, проспект Банка ТуранАлем.",
+   "sources": [
+    "BTAOC0305",
+    "SAI23",
+    "IMF0264",
+    "IMF03211"
+   ],
+   "status": "открыта; версия «ММГ оплатил и держал пакет» не подтверждается отчётностью; платёж такого масштаба был бы для компании посильным (подоходный налог за 2001 год — 14,2 млрд ₸), но это не доказательство: конечный плательщик не установлен, доля ММГ в $41 млн неизвестна; по проспекту Банка ТуранАлем (2003) и воспоминаниям руководителя банка пакет перепродан по цене покупки — договора и расчётов нет; в бюджетной статистике за IV кв. 2001 года сумма целиком не видна (прирост около 4 млрд ₸ против цены 6,09, расчёт), поэтому платёж мог целиком или частично пройти в I кв. 2002 года либо по другой статье; срок не установлен; само расхождение неуплаты не доказывает"
+  },
+  {
+   "id": "H-ISSUE5-BLOCK-2002",
+   "basis_add": "Шаг 75: листинговые сведения и отчётность ККБ, доклад МВФ 02/64.",
+   "sources": [
+    "KASE99434",
+    "KASE99440",
+    "KASE96785",
+    "KASE101678",
+    "IMF0264"
+   ],
+   "status": "ослаблена в исходной формулировке: залог в ККБ признан самим банком (28%) и регулятором (32%), к 10.01.2002, по словам руководителя Народного банка, снят; тождество «блок = залог = покупка „Алмэкса“ в 2002» не согласуется с остатком 7,67 млн акций на счёте депозитария на 01.01.2002 (расчёт); биржевых сделок такого размера в 2002 году нет; заёмщики и сделки не названы; по объёму портфеля ККБ мог выдать такие кредиты (расчёт при условной цене 120 ₸ за акцию: 2,7–3,1% портфеля на 01.01.2001; сумма кредитов не раскрыта), нормативы на 01.11.2001 соблюдались; автор главы доклада МВФ писал, что ККБ «уже контролирует» почти треть банка, основания не привёл"
+  },
+  {
+   "id": "H-OIL-NOTES",
+   "basis_add": "Шаг 75: проспект КазМунайГаза 2004 года.",
+   "sources": [
+    "KMGPRO04",
+    "KTO04AUD",
+    "CHKSS_AA07"
+   ],
+   "status": "операция подтверждена двумя сторонами (КазТрансОйл и должник); дата, номинал (в пересчёте), купон и срок раскрыты, график платежей и цена продажи — нет; 8,5% в учёте должника — эффективная годовая ставка, названная рыночной; „8.5% discount“ при продаже банку — вероятно, она же (расчёт); сверхдоход банка не подтверждён; убыток КазТрансОйла 732,1 млн ₸ воспроизводится двумя разными расчётами (доходность банка ≈6,6% или ≈13,3%), выбрать между ними без цены нельзя; весной 2004 должник и КазТрансОйл были 100% дочерними компаниями КазМунайГаза"
+  },
+  {
+   "id": "H-KSS-HALYK",
+   "basis_add": "Шаг 75: раскрытие покупателя по правилам SEBI и аудит банка за 2007 год.",
+   "sources": [
+    "SEBIPET07",
+    "SEBIPET08C",
+    "HAL07FSRU",
+    "CHKSS_AA07",
+    "CHKSS_AA08",
+    "CHKSS_363_08"
+   ],
+   "status": "подтверждена только в части общего совладельца на 2007–2008: сама компания в раскрытии SEBI 22.06.2007 и 18.06.2008 назвала конечными владельцами А. Тику и Т. Кулибаева, а банк на 31.12.2007 — под фактическим контролем Т. и Д. Кулибаевых; кредиты и запись «связанная сторона» за 2007 год документированы. В отчётности основание связанности не названо, почему запись затем снята — тоже; у банка долг среди связанных сторон не показан; доля Т. Кулибаева (≈45,75%) — расчёт; отчётность компании его владельцем не называет, а конечной материнской указывает Serene Universe (2007), затем Kazstroy Infrastructure BVI (2008); период до июня 2007 не доказан; льготность и нарушение не установлены"
+  },
+  {
+   "id": "H-CAP-CONTROL",
+   "basis_add": "Шаг 75: отчётность Medco Energi 1997–2003, обзор JNOC, проспект Банка ТуранАлем.",
+   "sources": [
+    "MEDCOAR01",
+    "MEDCOAR02",
+    "JNOC0107",
+    "BTAOC0305",
+    "MEDCOAR97",
+    "MEDCOAR99",
+    "KKBOC0304",
+    "DBKBP06"
+   ],
+   "status": "открыта, частично прояснена: на 31.12.2001 и 31.12.2002 аудированная отчётность Medco Energi называет CAP дочерней компанией Medco Central Asia (под общим контролем с основным акционером Medco), но доли не раскрыты, а формула повторяется с 1997 года; обзор JNOC (07.2001) в строке CAP даёт Medco Central Asia 25%, Setdco 35%, Казахстану 30%, прочим 10% — возможно, это состав Мангистаумунайгаза, а не CAP; о продаже 05.07.1999 части акций „казахстанской нефтяной компании“ пишет без названия; к 29.05.2003 проспект Банка ТуранАлем пишет, что CAP «ранее» входила в группу Medco; иная контролирующая сторона названа в отчётности за 2006 и 2007 годы и на ноябрь 2001 года не переносится; дата перехода, покупатель и состав участников CAP в ноябре 2001 года не установлены; проспекты ККБ 2003–2004 годов и БРК 2006 года, напротив, пишут „part of the Medco group“"
+  },
+  {
+   "id": "H-CONSORTIUM-NET",
+   "basis_add": "Шаг 75: проспект Банка ТуранАлем 2003 года.",
+   "sources": [
+    "BTAOC0305",
+    "KKBOC0304"
+   ],
+   "status": "открыта; версия о «Агыс», «Карат 24» и Dakot как временных держателях не подтверждается: их пакеты неизменны на 01.01.2002, 01.01.2003 и 01.04.2003; роль держателей в чужих интересах этим не исключена (реестр не показывает бенефициара); плательщик $41 млн не назван; о перепродаже пакета в декабре 2001 года „по той же цене“ группе компаний, включая Almaty Merchant Bank (позднее АТФБанк), пишет уже проспект Банка ТуранАлем от 29.05.2003 (его источник не указан), договор не найден"
+  },
+  {
+   "id": "H-AI",
+   "basis_add": "Шаг 75: отчётность Комирбанка на 01.10.1999 и 01.01.2000; вложение за счёт прочих активов и доли других участников этим не исключены.",
+   "sources": [
+    "KASE92284",
+    "KASE88217"
+   ],
+   "status": "открыта; расчётный признак «≈1 050 уставных капиталов» снят как ошибка атрибуции; маловероятно, что кредиты Комирбанка покрыли всю цену: чистый прирост портфеля за IV кв. 1999 года 757,5 млн ₸ против 1 387,3 млн ₸ (расчёт по отчётности эмитента); перевыдача погашенных кредитов, вложение за счёт прочих активов и доли других участников не исключены; плательщик не назван"
+  },
+  {
+   "id": "H-HALYK-CASPIAN-REGISTER",
+   "basis_add": "Шаг 75: рейтинг брокеров и оборот за май 2003.",
+   "sources": [
+    "KASE109924",
+    "KASE109922"
+   ],
+   "status": "номинальное держание подтверждено выпиской на 01.03.2003, собственность Народного банка не подтверждается; пакет 754 000 численно равен сделке 12.07.2002 (630 ₸) и близок к блоку 30.05.2003, тождество блоков не прослежено; к 01.07.2003 банка среди держателей >5% нет; прирост ТОО „ФантАзия“ и физлица численно равен 754 000 (расчёт из процентов, при допущении, что физлицо то же), но источником мог быть и другой исчезнувший пакет; депонент не установлен; Народный банк в рейтинге брокеров за май 2003 не значится; стороны блока 30.05.2003 не названы; покупка с финансированием под акции — лишь альтернатива, совместимая с ценами 630 и 697 ₸ (расчёт)"
+  },
+  {
+   "id": "H-AKB-1999",
+   "basis_add": "Шаг 75: сведения о руководителе банка.",
+   "sources": [
+    "KASE100398"
+   ],
+   "status": "усилена, не доказана: в 2001 ОАО «Алматинский коммерческий банк» и АТФБанк — разные организации (названы в одном сообщении KASE), поэтому версия обратного перевода для 2001 исключена; для тендера 12.1999 нужен договор или список банков НБРК; с 12.2000 по 07.2001 у банка был свой председатель правления; владельцы и капитал не найдены"
+  },
+  {
+   "id": "H-ALMEX-2002-TARA-ROLLUP",
+   "basis_add": "Шаг 75: протокол собрания 29.04.2003.",
+   "sources": [
+    "KASE109874"
+   ],
+   "status": "открыта; прирост «Алмэкса» ≈12,45 млн акций датирован 31.01–26.06.2002 и прошёл вне торгов KASE; остатка на счёте депозитария (7,67 млн) для него мало — нужен второй источник не менее ≈4,8 млн акций (расчёты); продавцы, включая Tara-Invest, и цена не названы; просмотр ленты KASE 11.1998–06.2005 продавцов и цены не дал; собрание банка 29.04.2003 одобрило сделку с «Алмэксом» по 7-й эмиссии как крупную, об источнике денег не сказано"
+  },
+  {
+   "id": "H-TRADE-FUND",
+   "basis_add": "Шаг 75: оценки KfW.",
+   "sources": [
+    "P66KFWKMU",
+    "P66KFWBAU",
+    "P66EMKKB97"
+   ],
+   "status": "общий международный кредитор и разные договоры подтверждены, линия KfW подтверждена для АТФ, Казкоммерцбанка и Банка ТуранАлем (не для Народного банка); реальное использование средств и связь с приобретением акций не установлены"
+  },
+  {
+   "id": "H-GSEC-TAX",
+   "basis_add": "Шаг 75: доклады МВФ 98/84 и 02/64.",
+   "sources": [
+    "IMF0264",
+    "IMF98PF"
+   ],
+   "status": "индивидуальной налоговой льготы нет: освобождение процентов по ГЦБ — общая норма; открыт вопрос о размере портфеля относительно конкурентов; секторная база для сравнения теперь есть (кредит банков правительству 66,2 млрд ₸ на 09.2001), доля Народного банка в ней не названа"
+  },
+  {
+   "id": "H-PENSION-AGENT",
+   "basis_add": "Шаг 75: доклад МВФ 98/84, табл. 38.",
+   "sources": [
+    "IMF98PF"
+   ],
+   "status": "фактические комиссии 1998–2003 установлены (1,17–1,31 млрд ₸ в год в 1998–2000); маржа, ставки и остатки неизвестны; чистый приток от банка фонду — 0,8 (1995), 1,5 (1996) и 0,9 млрд ₸ (1997, оценка по 9 месяцам)"
+  }
+ ],
+ "new_hyps": [
+  {
+   "id": "H-HALYK-FUTURECAPITAL-KZMS",
+   "module": "origins",
+   "text": "Возможно, заём Народного банка ТОО «Фьючер Кэпитал», утверждённый 29.04.2003, относится к кредитным договорам до $160 млн, по которым «Казахмыс» дал обеспечение, и связан с покупкой акций «Казахмыса».",
+   "status": "открыта, слабая: заём и сделка с «Алмэксом» по 7-й эмиссии утверждены одним собранием 29.04.2003, обеспечение «Казахмыса» до $160 млн документировано; сумма, цель и заёмщик по пределу не названы, связь с деньгами «Алмэкса» не показана; зарегистрирована в проходе 6",
+   "basis": "Наблюдение: Обеспечение одобрено советом директоров 21.11.2002, госпакет продан 27.12.2002 за $199,1 млн, собрание Казахмыса утвердило обеспечение 26.02.2003, собрание Народного банка утвердило заём 29.04.2003; на 08.07.2003 за Фьючер Кэпиталом 20,25%. Ограничения: Предел не равен выдаче. Связь с «Алмэксом» и с источником 1,3 млрд ₸ за 7-ю эмиссию не показана.",
+   "sources": [
+    "KASE109874",
+    "KASE99730",
+    "KASE106363",
+    "KASE106371",
+    "KASE108642",
+    "KASE154507",
+    "HAL03EXP",
+    "KASE98837",
+    "KASE110903"
+   ],
+   "observation": "Обеспечение одобрено советом директоров 21.11.2002, госпакет продан 27.12.2002 за $199,1 млн, собрание Казахмыса утвердило обеспечение 26.02.2003, собрание Народного банка утвердило заём 29.04.2003; на 08.07.2003 за Фьючер Кэпиталом 20,25%.",
+   "period": "11.2001–07.2003",
+   "actors": "Народный банк; ТОО «Фьючер Кэпитал»; Казахмыс; Ситибанк Казахстан",
+   "evidence_for": [
+    "по соглашению 2001 года та же компания должна была выкупить 10% на кредитные средства под депозит Казахмыса (KASE99730); о состоявшейся покупке говорит KASE98837",
+    "порядок дат и сумм",
+    "у Казахмыса был депозит в Народном банке, закрытый досрочно (HAL03EXP, с. 34)",
+    "президент «Казахмыса» в ноябре 2001: 10% куплены «через своего дилера» (KASE98837) — о сделке 2001 года, не о займе 2003"
+   ],
+   "evidence_against": [
+    "заёмщик по договорам до $160 млн не назван",
+    "покупатели госпакета 27.12.2002 не названы",
+    "в отчётности Народного банка этот заём отдельно не раскрыт",
+    "Балхашский цинковый завод стоимостью ≈$150 млн строился в те же месяцы: предел $160 млн мог относиться к нему (KASE154507)"
+   ],
+   "alternatives": [
+    "кредит самому «Казахмысу» на цинковый завод или иные производственные цели",
+    "заём Фьючер Кэпиталу на иные операции с бумагами",
+    "рефинансирование кредитов 2001 года"
+   ],
+   "confirm": "договор займа или протокол Народного банка от 29.04.2003 с суммой, целью и обеспечением Казахмыса",
+   "refute": "договор покажет другую цель, другое обеспечение или другого заёмщика по пределу $160 млн",
+   "documents": [
+    "полный протокол собрания Народного банка 29.04.2003",
+    "кредитные договоры и договоры залога Казахмыса",
+    "проспект Kazakhmys PLC 2005 года"
+   ],
+   "related": [
+    "H-ALMEX-2002-TARA-ROLLUP"
+   ],
+   "limits": "Предел не равен выдаче. Связь с «Алмэксом» и с источником 1,3 млрд ₸ за 7-ю эмиссию не показана.",
+   "priority": 2
+  }
+ ],
+ "conflicts": [
+  {
+   "asset": "almex",
+   "field": "цена выкупа акции Nelson, 2005",
+   "values": [
+    "US$2.1962 (BMO, 28.10.2005)",
+    "US$2,19162 (релиз о закрытии, 12.2005)"
+   ],
+   "sources": [
+    "NELBMO05",
+    "NELCLOSE05"
+   ],
+   "status": "открыт: либо разные даты расчёта, либо перестановка цифр; сверить по RNS",
+   "kind": "цена",
+   "resolution": "открыт: либо разные даты расчёта, либо перестановка цифр; сверить по RNS"
+  },
+  {
+   "asset": "almex",
+   "field": "дата кредита Халыка Balykshi",
+   "values": [
+    "договор 11.01.2007",
+    "февраль 2007"
+   ],
+   "sources": [
+    "CSIINV07",
+    "CSI10Q0607"
+   ],
+   "status": "вероятно, договор и выдача; прямо не сказано",
+   "kind": "дата",
+   "resolution": "вероятно, договор и выдача; прямо не сказано"
+  },
+  {
+   "asset": "almex",
+   "field": "обеспечение кредита Халыка Balykshi",
+   "values": [
+    "ипотека участка в пользу Halyk Bank (план 12.2006)",
+    "not collateralized"
+   ],
+   "sources": [
+    "CSIEBRD06",
+    "CSI10Q0607"
+   ],
+   "status": "открыт",
+   "kind": "механизм",
+   "resolution": "открыт"
+  },
+  {
+   "asset": "almex",
+   "field": "срок кредита ККБ — KKM",
+   "values": [
+    "3 года, до 06.05.2005",
+    "5 лет"
+   ],
+   "sources": [
+    "CHAPKKB02B",
+    "CHAPKKB02L"
+   ],
+   "status": "объяснён письмом банка о продлении; допсоглашение не прочитано",
+   "kind": "дата",
+   "resolution": "объяснён письмом банка о продлении; допсоглашение не прочитано"
+  },
+  {
+   "asset": "almex",
+   "field": "отношение ККБ к трети акций Народного банка, 2001",
+   "values": [
+    "«already controls nearly one third» — доклад МВФ 02/64",
+    "залог 28% — Казкоммерцбанк",
+    "залог 32% — председатель Нацбанка"
+   ],
+   "sources": [
+    "IMF0264",
+    "KASE94831",
+    "KASE94774"
+   ],
+   "status": "не разрешён; основание слова «контроль» не названо",
+   "kind": "доля",
+   "resolution": "не разрешён; основание слова «контроль» не названо"
+  },
+  {
+   "asset": "almex",
+   "field": "размер госпакета, проданного в ноябре 2001",
+   "values": [
+    "15%",
+    "одна треть"
+   ],
+   "sources": [
+    "IMF0263",
+    "IMF0264"
+   ],
+   "status": "разрешён в пользу одной трети: её подтверждают документы торгов; 15% — вероятная ошибка",
+   "kind": "доля",
+   "resolution": "разрешён в пользу одной трети: её подтверждают документы торгов; 15% — вероятная ошибка"
+  },
+  {
+   "asset": "almex",
+   "field": "дата последней продажи госпакета",
+   "values": [
+    "октябрь 2001",
+    "конец ноября 2001"
+   ],
+   "sources": [
+    "IMF04268",
+    "IMF0263"
+   ],
+   "status": "разрешён в пользу ноября: торги 20.11.2001",
+   "kind": "дата",
+   "resolution": "разрешён в пользу ноября: торги 20.11.2001"
+  },
+  {
+   "asset": "almex",
+   "field": "закрытие Крамдс Банка",
+   "values": [
+    "октябрь 1996, отзыв лицензии",
+    "сентябрь 1996"
+   ],
+   "sources": [
+    "IMFWP9896D",
+    "WB98"
+   ],
+   "status": "не разрешён (X27)",
+   "kind": "дата",
+   "resolution": "не разрешён (X27)"
+  },
+  {
+   "asset": "almex",
+   "field": "передача кредитов Турана Реабилитационному банку",
+   "values": [
+    "1994",
+    "запуск банка около середины 1995"
+   ],
+   "sources": [
+    "IMFWP9896D",
+    "IMF95PR"
+   ],
+   "status": "не разрешён; возможно, 1994 — решение или отчётная дата",
+   "kind": "дата",
+   "resolution": "не разрешён; возможно, 1994 — решение или отчётная дата"
+  },
+  {
+   "asset": "almex",
+   "field": "поступления от приватизации за 9 месяцев 2001, млрд ₸",
+   "values": [
+    "12,3",
+    "78"
+   ],
+   "sources": [
+    "IMF0264",
+    "IMF03211"
+   ],
+   "status": "объяснён расчётом: разница 65,7 почти равна 65,3 млрд ₸ за 5% Тенгизшевройла (IMF0263)",
+   "kind": "цена",
+   "resolution": "объяснён расчётом: разница 65,7 почти равна 65,3 млрд ₸ за 5% Тенгизшевройла (IMF0263)"
+  },
+  {
+   "asset": "almex",
+   "field": "поступления от приватизации 1998, млрд ₸",
+   "values": [
+    "75,0",
+    "66,7"
+   ],
+   "sources": [
+    "IMF0029",
+    "IMF0264"
+   ],
+   "status": "не разрешён",
+   "kind": "цена",
+   "resolution": "не разрешён"
+  },
+  {
+   "asset": "almex",
+   "field": "поступления от приватизации 1999, млрд ₸",
+   "values": [
+    "34,8",
+    "37"
+   ],
+   "sources": [
+    "IMF0264",
+    "IMF03211"
+   ],
+   "status": "не разрешён; охват бюджета может различаться",
+   "kind": "цена",
+   "resolution": "не разрешён; охват бюджета может различаться"
+  },
+  {
+   "asset": "almex",
+   "field": "связанность Народного банка и группы КазСтройСервис на 31.12.2007",
+   "values": [
+    "заёмщик в отчётности за 2007: связанная сторона, 80 889 775 долл.",
+    "заёмщик в отчётности за 2008, графа 2007: строки банка нет",
+    "банк: займы связанным сторонам 133 млн ₸, КазСтройСервис не назван"
+   ],
+   "sources": [
+    "CHKSS_AA07",
+    "CHKSS_AA08",
+    "HAL07FSRU"
+   ],
+   "status": "частично разрешён: общий конечный совладелец документирован (SEBIPET07, SEBIPET08C, HAL07FSRU). Дата у сторон одна, версия «другая дата» отпадает. Квалификация ",
+   "kind": "механизм",
+   "resolution": "частично разрешён: общий конечный совладелец документирован (SEBIPET07, SEBIPET08C, HAL07FSRU). Дата у сторон одна, версия «другая дата» отпадает. Квалификация и причина снятия записи не объяснены; вывода о нарушении нет"
+  },
+  {
+   "asset": "almex",
+   "field": "верхняя компания группы KazStroyService",
+   "values": [
+    "отчётность за 2007: Serene Universe Limited (45,75%, А. Тику)",
+    "SEBI 22.06.2007 и 18.06.2008: два конечных владельца — А. Тику и Т. Кулибаев"
+   ],
+   "sources": [
+    "CHKSS_AA07",
+    "SEBIPET07"
+   ],
+   "status": "раскрытия дополняют друг друга; английская отчётность второго владельца не назвала",
+   "kind": "механизм",
+   "resolution": "раскрытия дополняют друг друга; английская отчётность второго владельца не назвала"
+  },
+  {
+   "asset": "almex",
+   "field": "конец работы Т. Кулибаева в «Самруке»",
+   "values": [
+    "октябрь 2007 (с. 181)",
+    "август 2007 (с. 183)"
+   ],
+   "sources": [
+    "HALPROSP08",
+    "HALPROSP08"
+   ],
+   "status": "не разрешён; противоречие внутри одного проспекта. На 31.12.2007 должность в обоих вариантах закончилась",
+   "kind": "дата",
+   "resolution": "не разрешён; противоречие внутри одного проспекта. На 31.12.2007 должность в обоих вариантах закончилась"
+  },
+  {
+   "asset": "almex",
+   "field": "держатели KazStroyService PLC весной — летом 2007",
+   "values": [
+    "30.03.2007: Oilex Investments 99%, А. Тику 1%",
+    "22.06.2007: KazStroyService Holding 99%, А. Тику 1%"
+   ],
+   "sources": [
+    "CHKSS_363_07",
+    "SEBIPET07"
+   ],
+   "status": "не противоречие: 49 500 акций переданы 21.05.2007 (CHKSS_363_08)",
+   "kind": "доля",
+   "resolution": "не противоречие: 49 500 акций переданы 21.05.2007 (CHKSS_363_08)"
+  },
+  {
+   "asset": "almex",
+   "field": "доля Medco Central Asia в CAP, 2001",
+   "values": [
+    "«subsidiary» (доля не названа) — отчётность Medco на 31.12.2001",
+    "25% — обзор JNOC, 07.2001"
+   ],
+   "sources": [
+    "MEDCOAR01",
+    "JNOC0107"
+   ],
+   "status": "не разрешено; таблица JNOC допускает два прочтения",
+   "kind": "доля",
+   "resolution": "не разрешено; таблица JNOC допускает два прочтения"
+  },
+  {
+   "asset": "almex",
+   "field": "входит ли CAP в группу Medco, 2003–2006",
+   "values": [
+    "да — отчётность Medco на 31.12.2002; проспекты ККБ 2003 и 2004, БРК 2006",
+    "«formerly» — проспект БТА 29.05.2003",
+    "иная контролирующая сторона — аудит ММГ за 2006 и 2007"
+   ],
+   "sources": [
+    "KKBOC0404",
+    "BTAOC0305",
+    "MMG06FS"
+   ],
+   "status": "для 2006 года предпочтителен аудит ММГ; дата перехода не установлена",
+   "kind": "механизм",
+   "resolution": "для 2006 года предпочтителен аудит ММГ; дата перехода не установлена"
+  },
+  {
+   "asset": "almex",
+   "field": "кредиты ККБ под залог акций на 31.12.2002, тыс. ₸",
+   "values": [
+    "9 589 736 — отчётность за 2002 год",
+    "10 650 747 — сравнительные данные в отчётности за 2003 год"
+   ],
+   "sources": [
+    "KKBOC0304",
+    "KKBOC0404"
+   ],
+   "status": "не разрешено; вероятна перегруппировка или включение начисленных процентов — предположение",
+   "kind": "цена",
+   "resolution": "не разрешено; вероятна перегруппировка или включение начисленных процентов — предположение"
+  },
+  {
+   "asset": "almex",
+   "field": "сумма вложений Medco в покупку ММГ, 1997",
+   "values": [
+    "228 млн + бонус 248 млн — МЭА по Интерфаксу",
+    "248 млн — книга фонда Medco",
+    "аванс 120 млн, предел 150 млн — отчётность Medco Energi"
+   ],
+   "sources": [
+    "IEACASP98",
+    "PANIGORO10",
+    "MEDCOAR97"
+   ],
+   "status": "разные величины: цена для всего CAP, вложение по самоописанию и депозит Medco Energi; не складывать",
+   "kind": "цена",
+   "resolution": "разные величины: цена для всего CAP, вложение по самоописанию и депозит Medco Energi; не складывать"
+  },
+  {
+   "asset": "almex",
+   "field": "показатели Комирбанка на 31.12.1999",
+   "values": [
+    "эмитент: кредиты 2 017 331, активы 4 564 826, ликвидные 953 731 тыс. ₸",
+    "аудит (KASE89711): ссуды 2 005 176, активы 3 673 108, ликвидные 310 495"
+   ],
+   "sources": [
+    "KASE88217",
+    "KASE88217"
+   ],
+   "status": "не разрешено; вывод о кредитах не меняется",
+   "kind": "цена",
+   "resolution": "не разрешено; вывод о кредитах не меняется"
+  },
+  {
+   "asset": "almex",
+   "field": "доля 10 крупнейших заёмщиков Народного банка на 31.12.2002",
+   "values": [
+    "30% — отчётность за 2002 год",
+    "27% — отчётность за 2003 год"
+   ],
+   "sources": [
+    "HSBKAUD02R",
+    "HAL03RUS"
+   ],
+   "status": "не разрешено; возможна перестановка столбцов",
+   "kind": "доля",
+   "resolution": "не разрешено; возможна перестановка столбцов"
+  },
+  {
+   "asset": "almex",
+   "field": "местонахождение ТОО «Дельта» — акционера УКПФ",
+   "values": [
+    "Восточно-Казахстанская область (2003)",
+    "Алматы (2004)"
+   ],
+   "sources": [
+    "KASE107721",
+    "KASE154741"
+   ],
+   "status": "не разрешено",
+   "kind": "механизм",
+   "resolution": "не разрешено"
+  },
+  {
+   "asset": "almex",
+   "field": "день, когда претендент проиграл борьбу за госпакет Народного банка",
+   "values": [
+    "17.11.2001 — HRW (2004), Schmitz (2003)",
+    "20.11.2001 — торги начались в 15:00 (Reuters)"
+   ],
+   "sources": [
+    "HRW2004KZ3",
+    "KASE98765"
+   ],
+   "status": "разрешено в пользу 20.11.2001: сообщение дня торгов",
+   "kind": "дата",
+   "resolution": "разрешено в пользу 20.11.2001: сообщение дня торгов"
+  },
+  {
+   "asset": "almex",
+   "field": "кому достался госпакет Народного банка, 2001",
+   "values": [
+    "группа, которую авторы связывают с Алиевым, — Schmitz (2003), Zakirov (2022)",
+    "консорциум с «Мангистаумунайгазом», затем названные компании — документы банка"
+   ],
+   "sources": [
+    "P66SCHMITZ",
+    "HAL06"
+   ],
+   "status": "не разрешено; документы называют компании, авторы приписывают их группе без реестра и без ссылки на документ",
+   "kind": "доля",
+   "resolution": "не разрешено; документы называют компании, авторы приписывают их группе без реестра и без ссылки на документ"
+  },
+  {
+   "asset": "almex",
+   "field": "число государственных торговых организаций с монополией на экспорт",
+   "values": [
+    "семь — P66WB12856V1 (июль 1994)",
+    "одиннадцать — запись H1717 репозитория"
+   ],
+   "sources": [
+    "P66WB12856V1",
+    "P6554"
+   ],
+   "status": "не разрешено; списка нет ни в одном документе",
+   "kind": "механизм",
+   "resolution": "не разрешено; списка нет ни в одном документе"
+  }
+ ],
+ "links": [],
+ "tables": [
+  {
+   "title": "CAIH: поступления от Hurricane/PetroKazakhstan и Chaparral, 2000–2004 (применение не раскрыто) (направление P6_1)",
+   "note": "",
+   "rows": [
+    {
+     "date": "2000-03..07",
+     "source_of_funds": "Hurricane",
+     "holder": "CAIH",
+     "operation": "продажа ШНОС",
+     "recipient": "CAIH",
+     "asset": "88,35% ШНОС",
+     "amount": "45,1 млн деньгами",
+     "currency": "USD",
+     "edge_status": "установлено",
+     "source": "PKZ40F02"
+    },
+    {
+     "date": "2002-12-18",
+     "source_of_funds": "покупатели размещения",
+     "holder": "CAIH",
+     "operation": "продажа 8,8 млн акций",
+     "recipient": "CAIH",
+     "asset": "акции Hurricane",
+     "amount": "≈121,9 млн",
+     "currency": "CAD",
+     "edge_status": "расчёт",
+     "source": "CAIH13DA02"
+    },
+    {
+     "date": "2003-02-03",
+     "source_of_funds": "Hurricane",
+     "holder": "CAIH",
+     "operation": "погашение Senior Notes",
+     "recipient": "CAIH",
+     "asset": "12% Notes",
+     "amount": "47,185 млн с процентами",
+     "currency": "USD",
+     "edge_status": "установлено",
+     "source": "HURCIRC03"
+    },
+    {
+     "date": "2004-03..11",
+     "source_of_funds": "BMO, эмитент, рынок",
+     "holder": "CAIH",
+     "operation": "продажа 11 517 232 акций",
+     "recipient": "CAIH (427 700 акций — вероятно, для Missmira)",
+     "asset": "акции PetroKazakhstan",
+     "amount": "≈418,4 млн",
+     "currency": "CAD",
+     "edge_status": "расчёт",
+     "source": "CAIHPKZ0411B"
+    },
+    {
+     "date": "2004-05-17",
+     "source_of_funds": "вексель Nelson",
+     "holder": "CAIH",
+     "operation": "продажа 60% Chaparral",
+     "recipient": "CAIH",
+     "asset": "акции, вексель, варрант",
+     "amount": "23,912 млн векселем",
+     "currency": "USD",
+     "edge_status": "установлено",
+     "source": "CAIHSPA04"
+    }
+   ]
+  },
+  {
+   "title": "Госпакет Народного банка и бюджет, 2001–2002 (направление P6_2)",
+   "note": "",
+   "rows": [
+    {
+     "date": "2001-10 — 2001-12",
+     "source_of_funds": "неизвестно (все покупатели)",
+     "holder": "не раскрыт",
+     "operation": "поступления от приватизации, прирост за квартал",
+     "recipient": "бюджет Казахстана",
+     "asset": "все объекты",
+     "amount": "около 4 млрд (расчёт 82−78)",
+     "currency": "KZT",
+     "edge_status": "неизвестно",
+     "source": "IMF03211"
+    },
+    {
+     "date": "2002-01 — 2002-03",
+     "source_of_funds": "неизвестно (все покупатели)",
+     "holder": "не раскрыт",
+     "operation": "поступления от приватизации",
+     "recipient": "бюджет Казахстана",
+     "asset": "все объекты",
+     "amount": "18 млрд",
+     "currency": "KZT",
+     "edge_status": "неизвестно",
+     "source": "IMF03211"
+    }
+   ]
+  },
+  {
+   "title": "Конечные владельцы и кредитор КазСтройСервиса по датам (направление P6_3)",
+   "note": "",
+   "rows": [
+    {
+     "date": "2004, весна",
+     "source_of_funds": "—",
+     "holder": "АО «НК «КазМунайГаз»",
+     "operation": "владение 100%",
+     "recipient": "ЗАО «КазСтройСервис»",
+     "asset": "акции, балансовая стоимость",
+     "amount": "77 500",
+     "currency": "KZT",
+     "edge_status": "установлено",
+     "source": "KMGPRO04"
+    },
+    {
+     "date": "2006-01-27",
+     "source_of_funds": "неизвестно",
+     "holder": "Oilex Investments Ltd",
+     "operation": "решение единственного акционера",
+     "recipient": "АО «НГСК КазСтройСервис»",
+     "asset": "100% акций",
+     "amount": "неизвестно",
+     "currency": "—",
+     "edge_status": "неизвестно",
+     "source": "KASE188182"
+    },
+    {
+     "date": "2007-06-22",
+     "source_of_funds": "неизвестно",
+     "holder": "А. Тику; Т. Кулибаев",
+     "operation": "конечное владение",
+     "recipient": "KazStroyService PLC",
+     "asset": "100% акций через холдинг и напрямую",
+     "amount": "доли не названы",
+     "currency": "—",
+     "edge_status": "неизвестно",
+     "source": "SEBIPET07"
+    },
+    {
+     "date": "2007-12-31",
+     "source_of_funds": "Народный банк",
+     "holder": "группа KazStroyService",
+     "operation": "остаток займов и векселей",
+     "recipient": "группа KazStroyService",
+     "asset": "займы и векселя",
+     "amount": "80 889 775",
+     "currency": "USD-экв.",
+     "edge_status": "установлено",
+     "source": "CHKSS_AA07"
+    },
+    {
+     "date": "2008-06-18",
+     "source_of_funds": "—",
+     "holder": "А. Тику; Т. Кулибаев",
+     "operation": "конечное владение",
+     "recipient": "KazStroyService Holding Limited",
+     "asset": "холдинг с 91,5% KSS Ltd.",
+     "amount": "доли не названы",
+     "currency": "—",
+     "edge_status": "неизвестно",
+     "source": "SEBIPET08C"
+    },
+    {
+     "date": "2011-05-19",
+     "source_of_funds": "группа Л. Миттала",
+     "holder": "Fraseli Investments",
+     "operation": "покупка 33,34% акций класса A",
+     "recipient": "KSS Holding B.V.; KSS Infrastructure B.V.",
+     "asset": "акции KSS Global B.V.",
+     "amount": "379 000 000",
+     "currency": "USD",
+     "edge_status": "установлено",
+     "source": "SEBIPET11"
+    }
+   ]
+  },
+  {
+   "title": "CAP и Medco: движение денег и контроля, 1997–2003 (направление P6_4)",
+   "note": "",
+   "rows": [
+    {
+     "date": "1997",
+     "source_of_funds": "Medco Energi",
+     "holder": "Medco Central Asia",
+     "operation": "депозит за право операторства",
+     "recipient": "MCA",
+     "asset": "право операторства ММГ",
+     "amount": "120 млн внесено; ≈50 млн на конец года",
+     "currency": "USD",
+     "edge_status": "установлено",
+     "source": "MEDCOAR97"
+    },
+    {
+     "date": "1999-07-05",
+     "source_of_funds": "неизвестно",
+     "holder": "группа Medco",
+     "operation": "продажа части акций",
+     "recipient": "группа Medco",
+     "asset": "акции казахстанской нефтяной компании",
+     "amount": "неизвестно",
+     "currency": "—",
+     "edge_status": "неизвестно",
+     "source": "JNOC0107"
+    },
+    {
+     "date": "2001-12-31",
+     "source_of_funds": "—",
+     "holder": "MCA",
+     "operation": "долг перед Medco Energi",
+     "recipient": "Medco Energi",
+     "asset": "дебиторская задолженность",
+     "amount": "551 912 588 тыс.",
+     "currency": "IDR",
+     "edge_status": "установлено",
+     "source": "MEDCOAR01"
+    },
+    {
+     "date": "2003-06",
+     "source_of_funds": "PT JAIC Indonesia",
+     "holder": "PT JAIC Indonesia",
+     "operation": "покупка долгов MCA, Duta и INTI",
+     "recipient": "Medco Energi",
+     "asset": "требования на ≈87,09 млн долл.",
+     "amount": "1 910 383",
+     "currency": "USD",
+     "edge_status": "установлено",
+     "source": "MEDCOAR03"
+    }
+   ]
+  },
+  {
+   "title": "Пакет 33,33% Народного банка: перепродажа, декабрь 2001 (направление P6_4)",
+   "note": "",
+   "rows": [
+    {
+     "date": "2001-11-20",
+     "source_of_funds": "неизвестно (конечный плательщик)",
+     "holder": "консорциум с ММГ",
+     "operation": "покупка на аукционе",
+     "recipient": "бюджет",
+     "asset": "33,33% Народного банка",
+     "amount": "41 млн",
+     "currency": "USD",
+     "edge_status": "установлено",
+     "source": "KASE98771"
+    },
+    {
+     "date": "2001-12",
+     "source_of_funds": "неизвестно",
+     "holder": "новые акционеры",
+     "operation": "перепродажа «по той же цене»",
+     "recipient": "консорциум",
+     "asset": "тот же пакет",
+     "amount": "≈41 млн, если утверждение верно",
+     "currency": "USD",
+     "edge_status": "сценарий",
+     "source": "BTAOC0305"
+    }
+   ]
+  },
+  {
+   "title": "Фьючер Кэпитал и акции Казахмыса, 2001–2003 (направление P6_5)",
+   "note": "",
+   "rows": [
+    {
+     "date": "2001-11-19",
+     "source_of_funds": "кредиты под депозит Казахмыса; банк не назван",
+     "holder": "ТОО «Фьючер Кэпитал»",
+     "operation": "покупка госпакета",
+     "recipient": "Министерство финансов",
+     "asset": "10% Казахмыса",
+     "amount": "63 150 488,13",
+     "currency": "USD",
+     "edge_status": "установлено",
+     "source": "KASE98780"
+    },
+    {
+     "date": "2002-12-27",
+     "source_of_funds": "неизвестно",
+     "holder": "покупатель не назван",
+     "operation": "покупка госпакета",
+     "recipient": "республиканский бюджет",
+     "asset": "24,65% Казахмыса",
+     "amount": "31 017 079 053",
+     "currency": "KZT",
+     "edge_status": "установлено",
+     "source": "KASE106371"
+    },
+    {
+     "date": "2002-11-21 / 2003-02-26",
+     "source_of_funds": "Народный банк",
+     "holder": "заёмщик не назван",
+     "operation": "предел кредита с обеспечением Казахмыса",
+     "recipient": "неизвестно",
+     "asset": "—",
+     "amount": "до 160 000 000",
+     "currency": "USD",
+     "edge_status": "установлено",
+     "source": "KASE108642"
+    },
+    {
+     "date": "утверждено 2003-04-29",
+     "source_of_funds": "Народный банк",
+     "holder": "ТОО «Фьючер Кэпитал»",
+     "operation": "заём",
+     "recipient": "ТОО «Фьючер Кэпитал»",
+     "asset": "—",
+     "amount": "неизвестно",
+     "currency": "неизвестно",
+     "edge_status": "установлено",
+     "source": "KASE109874"
+    },
+    {
+     "date": "2002-12 — 2003",
+     "source_of_funds": "Народный банк",
+     "holder": "ТОО «Фьючер Кэпитал»",
+     "operation": "заём использован на акции Казахмыса",
+     "recipient": "неизвестно",
+     "asset": "акции Казахмыса",
+     "amount": "неизвестно",
+     "currency": "неизвестно",
+     "edge_status": "сценарий",
+     "source": "KASE109874"
+    }
+   ]
+  },
+  {
+   "title": "Тендер 10.12.1999: чем мог платить консорциум (направление P6_5)",
+   "note": "",
+   "rows": [
+    {
+     "date": "1999-12",
+     "source_of_funds": "кредиты Комирбанка",
+     "holder": "неизвестно",
+     "operation": "возможное финансирование",
+     "recipient": "Комитет госимущества",
+     "asset": "16,68% Народного банка",
+     "amount": "не более 757 500 000",
+     "currency": "KZT",
+     "edge_status": "расчёт",
+     "source": "KASE88217"
+    },
+    {
+     "date": "1999-12",
+     "source_of_funds": "неизвестно",
+     "holder": "консорциум «Азия-Инвест»",
+     "operation": "оплата пакета",
+     "recipient": "Комитет госимущества",
+     "asset": "16,68% Народного банка",
+     "amount": "1 387 300 000 (вся цена)",
+     "currency": "KZT",
+     "edge_status": "неизвестно",
+     "source": "KASE85891"
+    }
+   ]
+  },
+  {
+   "title": "Samsung C&T и «Казахмыс»: деньги и доли по отчётам Samsung C&T, 1998–2004 (направление P6_6)",
+   "note": "",
+   "rows": [
+    {
+     "date": "1998-06-23",
+     "source_of_funds": "Samsung C&T",
+     "holder": "Samsung C&T",
+     "operation": "докупка акций",
+     "recipient": "не назван",
+     "asset": "до 24,00%",
+     "amount": "13 087 144 000",
+     "currency": "KRW",
+     "edge_status": "установлено",
+     "source": "P66SCT1998"
+    },
+    {
+     "date": "1998",
+     "source_of_funds": "иностранные кредиторы (не названы)",
+     "holder": "Samsung C&T",
+     "operation": "кредит под денежный поток медного бизнеса",
+     "recipient": "не выписан",
+     "asset": "—",
+     "amount": "≈150 000 000",
+     "currency": "USD",
+     "edge_status": "неизвестно",
+     "source": "P66SCT1998"
+    },
+    {
+     "date": "2001-10-22 (план)",
+     "source_of_funds": "покупатель не назван",
+     "holder": "Samsung C&T",
+     "operation": "продажа",
+     "recipient": "Samsung C&T",
+     "asset": "736 730 акций, 15%",
+     "amount": "124 447 311 105",
+     "currency": "KRW",
+     "edge_status": "неизвестно",
+     "source": "P66SCT2001"
+    },
+    {
+     "date": "2003-05-15",
+     "source_of_funds": "Samsung C&T",
+     "holder": "Samsung C&T",
+     "operation": "увеличение капитала",
+     "recipient": "«Казахмыс»",
+     "asset": "число акций не выписано",
+     "amount": "9 697 000 000",
+     "currency": "KRW",
+     "edge_status": "установлено",
+     "source": "P66SCT2003"
+    },
+    {
+     "date": "2003",
+     "source_of_funds": "покупатель не назван",
+     "holder": "Samsung C&T",
+     "operation": "продажа",
+     "recipient": "Samsung C&T",
+     "asset": "число акций не выписано",
+     "amount": "9 517 250 473",
+     "currency": "KRW",
+     "edge_status": "установлено",
+     "source": "P66SCT2003"
+    },
+    {
+     "date": "2004-08/09",
+     "source_of_funds": "покупатель не назван",
+     "holder": "Samsung C&T",
+     "operation": "продажа остатка",
+     "recipient": "Samsung C&T",
+     "asset": "весь остаток",
+     "amount": "≈100 000 000",
+     "currency": "USD",
+     "edge_status": "неизвестно",
+     "source": "P66SCT2004"
+    }
+   ]
+  }
+ ],
+ "requests": []
+}

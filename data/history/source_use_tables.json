@@ -3493,5 +3493,445 @@
    }
   ],
   "step": 74
+ },
+ {
+  "title": "CAIH: поступления от Hurricane/PetroKazakhstan и Chaparral, 2000–2004 (применение не раскрыто) (направление P6_1)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2000-03..07",
+    "source_of_funds": "Hurricane",
+    "holder": "CAIH",
+    "operation": "продажа ШНОС",
+    "recipient": "CAIH",
+    "asset": "88,35% ШНОС",
+    "amount": "45,1 млн деньгами",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "PKZ40F02"
+   },
+   {
+    "date": "2002-12-18",
+    "source_of_funds": "покупатели размещения",
+    "holder": "CAIH",
+    "operation": "продажа 8,8 млн акций",
+    "recipient": "CAIH",
+    "asset": "акции Hurricane",
+    "amount": "≈121,9 млн",
+    "currency": "CAD",
+    "edge_status": "расчёт",
+    "source": "CAIH13DA02"
+   },
+   {
+    "date": "2003-02-03",
+    "source_of_funds": "Hurricane",
+    "holder": "CAIH",
+    "operation": "погашение Senior Notes",
+    "recipient": "CAIH",
+    "asset": "12% Notes",
+    "amount": "47,185 млн с процентами",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "HURCIRC03"
+   },
+   {
+    "date": "2004-03..11",
+    "source_of_funds": "BMO, эмитент, рынок",
+    "holder": "CAIH",
+    "operation": "продажа 11 517 232 акций",
+    "recipient": "CAIH (427 700 акций — вероятно, для Missmira)",
+    "asset": "акции PetroKazakhstan",
+    "amount": "≈418,4 млн",
+    "currency": "CAD",
+    "edge_status": "расчёт",
+    "source": "CAIHPKZ0411B"
+   },
+   {
+    "date": "2004-05-17",
+    "source_of_funds": "вексель Nelson",
+    "holder": "CAIH",
+    "operation": "продажа 60% Chaparral",
+    "recipient": "CAIH",
+    "asset": "акции, вексель, варрант",
+    "amount": "23,912 млн векселем",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "CAIHSPA04"
+   }
+  ],
+  "step": 75
+ },
+ {
+  "title": "Госпакет Народного банка и бюджет, 2001–2002 (направление P6_2)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2001-10 — 2001-12",
+    "source_of_funds": "неизвестно (все покупатели)",
+    "holder": "не раскрыт",
+    "operation": "поступления от приватизации, прирост за квартал",
+    "recipient": "бюджет Казахстана",
+    "asset": "все объекты",
+    "amount": "около 4 млрд (расчёт 82−78)",
+    "currency": "KZT",
+    "edge_status": "неизвестно",
+    "source": "IMF03211"
+   },
+   {
+    "date": "2002-01 — 2002-03",
+    "source_of_funds": "неизвестно (все покупатели)",
+    "holder": "не раскрыт",
+    "operation": "поступления от приватизации",
+    "recipient": "бюджет Казахстана",
+    "asset": "все объекты",
+    "amount": "18 млрд",
+    "currency": "KZT",
+    "edge_status": "неизвестно",
+    "source": "IMF03211"
+   }
+  ],
+  "step": 75
+ },
+ {
+  "title": "Конечные владельцы и кредитор КазСтройСервиса по датам (направление P6_3)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2004, весна",
+    "source_of_funds": "—",
+    "holder": "АО «НК «КазМунайГаз»",
+    "operation": "владение 100%",
+    "recipient": "ЗАО «КазСтройСервис»",
+    "asset": "акции, балансовая стоимость",
+    "amount": "77 500",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "KMGPRO04"
+   },
+   {
+    "date": "2006-01-27",
+    "source_of_funds": "неизвестно",
+    "holder": "Oilex Investments Ltd",
+    "operation": "решение единственного акционера",
+    "recipient": "АО «НГСК КазСтройСервис»",
+    "asset": "100% акций",
+    "amount": "неизвестно",
+    "currency": "—",
+    "edge_status": "неизвестно",
+    "source": "KASE188182"
+   },
+   {
+    "date": "2007-06-22",
+    "source_of_funds": "неизвестно",
+    "holder": "А. Тику; Т. Кулибаев",
+    "operation": "конечное владение",
+    "recipient": "KazStroyService PLC",
+    "asset": "100% акций через холдинг и напрямую",
+    "amount": "доли не названы",
+    "currency": "—",
+    "edge_status": "неизвестно",
+    "source": "SEBIPET07"
+   },
+   {
+    "date": "2007-12-31",
+    "source_of_funds": "Народный банк",
+    "holder": "группа KazStroyService",
+    "operation": "остаток займов и векселей",
+    "recipient": "группа KazStroyService",
+    "asset": "займы и векселя",
+    "amount": "80 889 775",
+    "currency": "USD-экв.",
+    "edge_status": "установлено",
+    "source": "CHKSS_AA07"
+   },
+   {
+    "date": "2008-06-18",
+    "source_of_funds": "—",
+    "holder": "А. Тику; Т. Кулибаев",
+    "operation": "конечное владение",
+    "recipient": "KazStroyService Holding Limited",
+    "asset": "холдинг с 91,5% KSS Ltd.",
+    "amount": "доли не названы",
+    "currency": "—",
+    "edge_status": "неизвестно",
+    "source": "SEBIPET08C"
+   },
+   {
+    "date": "2011-05-19",
+    "source_of_funds": "группа Л. Миттала",
+    "holder": "Fraseli Investments",
+    "operation": "покупка 33,34% акций класса A",
+    "recipient": "KSS Holding B.V.; KSS Infrastructure B.V.",
+    "asset": "акции KSS Global B.V.",
+    "amount": "379 000 000",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "SEBIPET11"
+   }
+  ],
+  "step": 75
+ },
+ {
+  "title": "CAP и Medco: движение денег и контроля, 1997–2003 (направление P6_4)",
+  "note": "",
+  "rows": [
+   {
+    "date": "1997",
+    "source_of_funds": "Medco Energi",
+    "holder": "Medco Central Asia",
+    "operation": "депозит за право операторства",
+    "recipient": "MCA",
+    "asset": "право операторства ММГ",
+    "amount": "120 млн внесено; ≈50 млн на конец года",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "MEDCOAR97"
+   },
+   {
+    "date": "1999-07-05",
+    "source_of_funds": "неизвестно",
+    "holder": "группа Medco",
+    "operation": "продажа части акций",
+    "recipient": "группа Medco",
+    "asset": "акции казахстанской нефтяной компании",
+    "amount": "неизвестно",
+    "currency": "—",
+    "edge_status": "неизвестно",
+    "source": "JNOC0107"
+   },
+   {
+    "date": "2001-12-31",
+    "source_of_funds": "—",
+    "holder": "MCA",
+    "operation": "долг перед Medco Energi",
+    "recipient": "Medco Energi",
+    "asset": "дебиторская задолженность",
+    "amount": "551 912 588 тыс.",
+    "currency": "IDR",
+    "edge_status": "установлено",
+    "source": "MEDCOAR01"
+   },
+   {
+    "date": "2003-06",
+    "source_of_funds": "PT JAIC Indonesia",
+    "holder": "PT JAIC Indonesia",
+    "operation": "покупка долгов MCA, Duta и INTI",
+    "recipient": "Medco Energi",
+    "asset": "требования на ≈87,09 млн долл.",
+    "amount": "1 910 383",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "MEDCOAR03"
+   }
+  ],
+  "step": 75
+ },
+ {
+  "title": "Пакет 33,33% Народного банка: перепродажа, декабрь 2001 (направление P6_4)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2001-11-20",
+    "source_of_funds": "неизвестно (конечный плательщик)",
+    "holder": "консорциум с ММГ",
+    "operation": "покупка на аукционе",
+    "recipient": "бюджет",
+    "asset": "33,33% Народного банка",
+    "amount": "41 млн",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "KASE98771"
+   },
+   {
+    "date": "2001-12",
+    "source_of_funds": "неизвестно",
+    "holder": "новые акционеры",
+    "operation": "перепродажа «по той же цене»",
+    "recipient": "консорциум",
+    "asset": "тот же пакет",
+    "amount": "≈41 млн, если утверждение верно",
+    "currency": "USD",
+    "edge_status": "сценарий",
+    "source": "BTAOC0305"
+   }
+  ],
+  "step": 75
+ },
+ {
+  "title": "Фьючер Кэпитал и акции Казахмыса, 2001–2003 (направление P6_5)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2001-11-19",
+    "source_of_funds": "кредиты под депозит Казахмыса; банк не назван",
+    "holder": "ТОО «Фьючер Кэпитал»",
+    "operation": "покупка госпакета",
+    "recipient": "Министерство финансов",
+    "asset": "10% Казахмыса",
+    "amount": "63 150 488,13",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "KASE98780"
+   },
+   {
+    "date": "2002-12-27",
+    "source_of_funds": "неизвестно",
+    "holder": "покупатель не назван",
+    "operation": "покупка госпакета",
+    "recipient": "республиканский бюджет",
+    "asset": "24,65% Казахмыса",
+    "amount": "31 017 079 053",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "KASE106371"
+   },
+   {
+    "date": "2002-11-21 / 2003-02-26",
+    "source_of_funds": "Народный банк",
+    "holder": "заёмщик не назван",
+    "operation": "предел кредита с обеспечением Казахмыса",
+    "recipient": "неизвестно",
+    "asset": "—",
+    "amount": "до 160 000 000",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "KASE108642"
+   },
+   {
+    "date": "утверждено 2003-04-29",
+    "source_of_funds": "Народный банк",
+    "holder": "ТОО «Фьючер Кэпитал»",
+    "operation": "заём",
+    "recipient": "ТОО «Фьючер Кэпитал»",
+    "asset": "—",
+    "amount": "неизвестно",
+    "currency": "неизвестно",
+    "edge_status": "установлено",
+    "source": "KASE109874"
+   },
+   {
+    "date": "2002-12 — 2003",
+    "source_of_funds": "Народный банк",
+    "holder": "ТОО «Фьючер Кэпитал»",
+    "operation": "заём использован на акции Казахмыса",
+    "recipient": "неизвестно",
+    "asset": "акции Казахмыса",
+    "amount": "неизвестно",
+    "currency": "неизвестно",
+    "edge_status": "сценарий",
+    "source": "KASE109874"
+   }
+  ],
+  "step": 75
+ },
+ {
+  "title": "Тендер 10.12.1999: чем мог платить консорциум (направление P6_5)",
+  "note": "",
+  "rows": [
+   {
+    "date": "1999-12",
+    "source_of_funds": "кредиты Комирбанка",
+    "holder": "неизвестно",
+    "operation": "возможное финансирование",
+    "recipient": "Комитет госимущества",
+    "asset": "16,68% Народного банка",
+    "amount": "не более 757 500 000",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "KASE88217"
+   },
+   {
+    "date": "1999-12",
+    "source_of_funds": "неизвестно",
+    "holder": "консорциум «Азия-Инвест»",
+    "operation": "оплата пакета",
+    "recipient": "Комитет госимущества",
+    "asset": "16,68% Народного банка",
+    "amount": "1 387 300 000 (вся цена)",
+    "currency": "KZT",
+    "edge_status": "неизвестно",
+    "source": "KASE85891"
+   }
+  ],
+  "step": 75
+ },
+ {
+  "title": "Samsung C&T и «Казахмыс»: деньги и доли по отчётам Samsung C&T, 1998–2004 (направление P6_6)",
+  "note": "",
+  "rows": [
+   {
+    "date": "1998-06-23",
+    "source_of_funds": "Samsung C&T",
+    "holder": "Samsung C&T",
+    "operation": "докупка акций",
+    "recipient": "не назван",
+    "asset": "до 24,00%",
+    "amount": "13 087 144 000",
+    "currency": "KRW",
+    "edge_status": "установлено",
+    "source": "P66SCT1998"
+   },
+   {
+    "date": "1998",
+    "source_of_funds": "иностранные кредиторы (не названы)",
+    "holder": "Samsung C&T",
+    "operation": "кредит под денежный поток медного бизнеса",
+    "recipient": "не выписан",
+    "asset": "—",
+    "amount": "≈150 000 000",
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "P66SCT1998"
+   },
+   {
+    "date": "2001-10-22 (план)",
+    "source_of_funds": "покупатель не назван",
+    "holder": "Samsung C&T",
+    "operation": "продажа",
+    "recipient": "Samsung C&T",
+    "asset": "736 730 акций, 15%",
+    "amount": "124 447 311 105",
+    "currency": "KRW",
+    "edge_status": "неизвестно",
+    "source": "P66SCT2001"
+   },
+   {
+    "date": "2003-05-15",
+    "source_of_funds": "Samsung C&T",
+    "holder": "Samsung C&T",
+    "operation": "увеличение капитала",
+    "recipient": "«Казахмыс»",
+    "asset": "число акций не выписано",
+    "amount": "9 697 000 000",
+    "currency": "KRW",
+    "edge_status": "установлено",
+    "source": "P66SCT2003"
+   },
+   {
+    "date": "2003",
+    "source_of_funds": "покупатель не назван",
+    "holder": "Samsung C&T",
+    "operation": "продажа",
+    "recipient": "Samsung C&T",
+    "asset": "число акций не выписано",
+    "amount": "9 517 250 473",
+    "currency": "KRW",
+    "edge_status": "установлено",
+    "source": "P66SCT2003"
+   },
+   {
+    "date": "2004-08/09",
+    "source_of_funds": "покупатель не назван",
+    "holder": "Samsung C&T",
+    "operation": "продажа остатка",
+    "recipient": "Samsung C&T",
+    "asset": "весь остаток",
+    "amount": "≈100 000 000",
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "P66SCT2004"
+   }
+  ],
+  "step": 75
  }
 ]

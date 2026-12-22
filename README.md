@@ -16,7 +16,7 @@ How did ownership of Kazakhstan's former state savings bank change, how was cont
 
 ## Published snapshot
 
-Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/1699a8401f29d87beb1e4b4595b3052a5bfe8462). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
+Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/b4c0e88a68ebe65ab249b114eaa7c625c8d5ae4c). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
 
 The Halyk dashboard presents ownership snapshots and a directed graph of transactions, the 2004 exchange and issuance reconstruction, origins of capital, public support and its repayment, dormant Soviet-era deposits and state compensation, pre-privatization public debt, pension agency, government securities, FX hedges and foreign trade finance, and a searchable evidence register. The historical explorer covers the wider comparative context: banks, industrial assets, privatization, financing, control and hypotheses.
 
@@ -24,14 +24,14 @@ Snapshot coverage (22 December 2026; counts refer to the research register, not 
 
 | Coverage | Halyk / Almex dashboard | Shared historical module |
 | --- | ---: | ---: |
-| Claims | 1314 | 1783 |
-| Source records | 917 | 1231 |
-| Conflicts between source records | 152 | 212 |
+| Claims | 1514 | 1983 |
+| Source records | 1061 | 1372 |
+| Conflicts between source records | 178 | 238 |
 | Historical assets / objects | — | 65 |
 
 These columns overlap; do not add them together. The Halyk ownership graph contains 16 dated snapshots and 25 transaction or related-operation records. These are not all completed transfers of ownership.
 
-Steps 70–74 (autonomous revision run, working branch `research/autonomous-run-2026-12-21`): every hypothesis and the six accumulation models were re-examined ([revision matrix](reports/history/HYPOTHESIS_REVISION.md)); 484 documents were read, 695 claims added, 50 hypotheses registered (78 capital-origin and 40 institutional hypotheses in the dashboard; 130 in the register, 22 of them linked as sub-items of another). The step-34 indicator “≈1,050 charter capitals” was withdrawn as an attribution error. Search-snippet leads are kept apart from verified claims ([unverified leads](reports/history/UNVERIFIED_LEADS.md)); open work is in the [research queue](reports/history/RESEARCH_QUEUE.md); money chains are in [source-and-use tables](reports/history/SOURCE_USE_TABLES.md), where every edge is marked established, calculated, scenario or unknown. Step 74 covers foreign records (Dutch and UK company registers, World Bank and IFC documents, issuer accounts); its independent audit rechecked every claim and led to 82 corrections. The 16.7% tender is now dated 10 December 1999: 1 December came from an English translation of the release. Hypotheses are open research questions, not findings of wrongdoing.
+Steps 70–75 (autonomous revision run, working branch `research/autonomous-run-2026-12-21`): every hypothesis and the six accumulation models were re-examined ([revision matrix](reports/history/HYPOTHESIS_REVISION.md)); 625 documents were read, 895 claims added, 51 hypotheses registered (79 capital-origin and 40 institutional hypotheses in the dashboard; 131 in the register, 22 of them linked as sub-items of another). The step-34 indicator “≈1,050 charter capitals” was withdrawn as an attribution error. Search-snippet leads are kept apart from verified claims ([unverified leads](reports/history/UNVERIFIED_LEADS.md)); open work is in the [research queue](reports/history/RESEARCH_QUEUE.md); money chains are in [source-and-use tables](reports/history/SOURCE_USE_TABLES.md), where every edge is marked established, calculated, scenario or unknown. Step 74 covers foreign records (Dutch and UK company registers, World Bank and IFC documents, issuer accounts); its independent audit rechecked every claim and led to 82 corrections. Step 75 adds SEC, IMF and Indian takeover filings, Medco Energi accounts and Korean, German and World Bank records; the audit of its first 100 claims and of every hypothesis status led to 26 corrections, and the audit of the remaining claims, conflicts and tables is still open. SEC pages were read through a summarising web reader and are marked as extracts. The 16.7% tender is now dated 10 December 1999: 1 December came from an English translation of the release. Hypotheses are open research questions, not findings of wrongdoing.
 
 Step 69: 8 additional source records, 14 claims, 7 typed links (315 total) and one capital-origin hypothesis (38 total). Halyk was explicitly a nominee for 200,000 Temirbank and 754,000 Caspian shares in March 2003. Dostar-Capital's 200,000-share position of August 2000 cannot be linked to the nominee account; affiliation and disposal remain unverified. No auction funding established.
 

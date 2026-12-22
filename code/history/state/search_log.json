@@ -2932,5 +2932,626 @@
   "state": "document_absent",
   "reason": "в прочитанных документах есть только отдельные даты; подписчики не названы",
   "next_strategy": "запрос в НБРК / Фондовый центр"
+ },
+ {
+  "agent": "P6_1",
+  "pass": 6,
+  "query": "KazakhGold CB/A 2010 и 2011 — «Floodgate Holding»",
+  "where": "WebFetch, все доступные части (426 и 460 тыс. знаков)",
+  "state": "access_blocked",
+  "reason": "Слова нет в доступном тексте; документы обрываются в разделе о Polyus Gold, индекс efts при этом подтверждает вхождение. Дальнейшая часть инструменту недоступна",
+  "next_strategy": "открыть в браузере вручную, искать «Floodgate» и «Vasilkovskoye»"
+ },
+ {
+  "agent": "P6_1",
+  "pass": 6,
+  "query": "Ansdell Development; Ansdell + Tortola",
+  "where": "efts.sec.gov, 2001+",
+  "state": "no_result",
+  "reason": "0 совпадений при исправном ответе",
+  "next_strategy": "реестр БВО"
+ },
+ {
+  "agent": "P6_1",
+  "pass": 6,
+  "query": "Mangistaumunaigaz + Halyk",
+  "where": "efts.sec.gov, 2001+",
+  "state": "no_result",
+  "reason": "запрос исправно выполнен: только Freedom Holding 2023–2026; вариант -gas — только проспект Nostrum 2014",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P6_1",
+  "pass": 6,
+  "query": "Halyk в Chaparral; Halyk Private Equity; Kazteleport; Altyn-Alma; Sparti; Korinth + Nelson; Nelson Gold",
+  "where": "efts.sec.gov, 2001+",
+  "state": "no_result",
+  "reason": "кроме уже известного 13D Nelson — нет; Korinth найден только в договоре Alstom",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P6_1",
+  "pass": 6,
+  "query": "PetroChina 20-F 2010 ex. 4.25 и 6-K 08.2009, 10.2009 — ММГ",
+  "where": "WebFetch",
+  "state": "no_result",
+  "reason": "«Central Asia Petroleum» здесь — китайская CNPC Central Asia Petroleum Company Limited, сделка по South Oil; ММГ не упомянут. Указатель ложный",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P6_1",
+  "pass": 6,
+  "query": "Cenovus 6-K 2011",
+  "where": "WebFetch",
+  "state": "no_result",
+  "reason": "Halyk — фамилия в списке сотрудников; указатель ложный",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P6_1",
+  "pass": 6,
+  "query": "CityView 20-F 2001, 6-K 05.2003; 20-F 2006 (504)",
+  "where": "WebFetch",
+  "state": "no_result",
+  "reason": "в прочитанных частях есть только должность директора в Central Asia Petroleum Limited; о Казахстане и ММГ нет",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P6_1",
+  "pass": 6,
+  "query": "Nostrum, проспект 2014",
+  "where": "WebFetch, первые 200 тыс. из 478 тыс. знаков",
+  "state": "no_result",
+  "reason": "Халык назван только в факторе риска о поддержке четырёх банков",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P6_1",
+  "pass": 6,
+  "query": "VimpelCom 20-F 2007 — Halyk + KaR-Tel",
+  "where": "WebFetch",
+  "state": "access_blocked",
+  "reason": "доступный текст обрывается до раздела ликвидности; фрагмент не найден",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P6_1",
+  "pass": 6,
+  "query": "Bekem Metals 10-K 2009 — казахстанские банки",
+  "where": "WebFetch, знаки 50–150 тыс.",
+  "state": "no_result",
+  "reason": "банки не названы в прочитанной части",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P6_1",
+  "pass": 6,
+  "query": "Parker Drilling 2001 ex. 4-c; China Energy Ventures ex. 10.65",
+  "where": "WebFetch",
+  "state": "no_result",
+  "reason": "Almaty Merchant Bank — только банк для расчётов подрядчика (China Energy Ventures); у Parker фрагмент в первых 100 тыс. из 802 тыс. знаков не найден",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P6_1",
+  "pass": 6,
+  "query": "Freeport 2001",
+  "where": "efts.sec.gov",
+  "state": "no_result",
+  "reason": "Freeport + Kazakhstan + Halyk — 0; номера подачи в проходе 5 нет, документ не открывался",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P6_1",
+  "pass": 6,
+  "query": "Hurricane 1996–2001",
+  "where": "карточка EDGAR CIK 1013746",
+  "state": "document_absent",
+  "reason": "до 2002 года в электронном виде только SC 13G; подачи 01–10.2002 бумажные",
+  "next_strategy": "SEDAR"
+ },
+ {
+  "agent": "P6_1",
+  "pass": 6,
+  "query": "Newmont 10-K 1994 и 1997; Snyder Oil 10-K 1995 и 1997; Chaparral 10-K405 1996, 10-K 1997, 2000, 2001",
+  "where": "WebFetch, первые части",
+  "state": "no_result",
+  "reason": "казахстанских банков нет; у Newmont только Узбекистан; прочитаны не целиком",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P6_1",
+  "pass": 6,
+  "query": "Central Asian-American Enterprise Fund",
+  "where": "EDGAR, поиск компании; WebSearch",
+  "state": "no_result",
+  "reason": "карточки нет",
+  "next_strategy": "отчёты USAID"
+ },
+ {
+  "agent": "P6_1",
+  "pass": 6,
+  "query": "Placer Dome — Васильковское 1995–1997",
+  "where": "карточка EDGAR, WebSearch",
+  "state": "no_result",
+  "reason": "формы 10-K не показаны, выдача нерелевантна",
+  "next_strategy": "SEDAR, 40-F"
+ },
+ {
+  "agent": "P6_2",
+  "pass": 6,
+  "query": "SCR 96/22",
+  "where": "imf.org; elibrary.imf.org",
+  "state": "access_blocked",
+  "reason": "404 на imf.org; elibrary — 403 и для curl, и для WebFetch",
+  "next_strategy": "запросить у МВФ или в библиотеке"
+ },
+ {
+  "agent": "P6_2",
+  "pass": 6,
+  "query": "SCR 97/67",
+  "where": "imf.org; elibrary.imf.org",
+  "state": "access_blocked",
+  "reason": "404 на imf.org; elibrary — 403 и для curl, и для WebFetch",
+  "next_strategy": "запросить у МВФ или в библиотеке"
+ },
+ {
+  "agent": "P6_2",
+  "pass": 6,
+  "query": "CR 04/265 как доклад о Казахстане",
+  "where": "imf.org",
+  "state": "no_result",
+  "reason": "Под этим номером — Чехия, Selected Issues; номер в задании ошибочен",
+  "next_strategy": "не искать"
+ },
+ {
+  "agent": "P6_2",
+  "pass": 6,
+  "query": "CR 04/338",
+  "where": "imf.org",
+  "state": "no_result",
+  "reason": "Открыт, но это тот же документ, что WB79204 (H1642, H1643); новых фактов не внесено",
+  "next_strategy": "не дублировать"
+ },
+ {
+  "agent": "P6_2",
+  "pass": 6,
+  "query": "письма о намерениях 1996, 1998, 2000–2001",
+  "where": "imf.org; поиск",
+  "state": "no_result",
+  "reason": "Угаданные адреса дают 404, поиск нашёл только письмо 22.11.1999",
+  "next_strategy": "архив МВФ по запросу"
+ },
+ {
+  "agent": "P6_2",
+  "pass": 6,
+  "query": "FSSA 2000 года (FO/DIS/00/142)",
+  "where": "imf.org",
+  "state": "no_result",
+  "reason": "Упомянут в 02/64, опубликованного текста не найдено",
+  "next_strategy": "архив МВФ по запросу"
+ },
+ {
+  "agent": "P6_2",
+  "pass": 6,
+  "query": "рекапитализация Народного банка 1995–1999, неактивные вклады, портфель ГЦБ банка, форвард Нацбанка",
+  "where": "прочитанные документы МВФ",
+  "state": "no_result",
+  "reason": "Не упомянуты. Это не доказывает, что событий не было",
+  "next_strategy": "отчётность банка, архив Нацбанка"
+ },
+ {
+  "agent": "P6_2",
+  "pass": 6,
+  "query": "покупатель и цена ММГ, зачёты по налогам ММГ, Ansdell, CAP",
+  "where": "прочитанные документы МВФ",
+  "state": "no_result",
+  "reason": "Есть только 60%, март 1997 года, «foreign firm»",
+  "next_strategy": "договор приватизации"
+ },
+ {
+  "agent": "P6_2",
+  "pass": 6,
+  "query": "квоты на экспорт 1993–1996; купоны, ИПФ (C1–C5); «Алтын-Алма» (H-1990)",
+  "where": "прочитанные документы МВФ",
+  "state": "no_result",
+  "reason": "Имён и оценок нет; вероятное место — недоступные 96/22 и 97/67",
+  "next_strategy": "получить 96/22 и 97/67"
+ },
+ {
+  "agent": "P6_3",
+  "pass": 6,
+  "query": "файлы эмитента KASS: аудит 2004–2007, проспект облигаций, листинговые заключения",
+  "where": "kase.kz/files/emitters/KASS",
+  "state": "no_result",
+  "reason": "все проверенные адреса — 404; раздел акционеров в API пуст",
+  "next_strategy": "запрос эмитенту или в архив KASE"
+ },
+ {
+  "agent": "P6_3",
+  "pass": 6,
+  "query": "документы MERK (Меркурий): меморандум и аудит 2005–2006",
+  "where": "локальные загрузки с kase.kz",
+  "state": "no_result",
+  "reason": "файлы по 146 байт — страницы ошибки, не документы",
+  "next_strategy": "запрос в архив KASE"
+ },
+ {
+  "agent": "P6_3",
+  "pass": 6,
+  "query": "Letter of Offer по индийская инжиниринговая компания от 12.06.2008",
+  "where": "sebi.gov.in",
+  "state": "no_result",
+  "reason": "проверены 8 предполагаемых имён файла и списки за 2007–2008: 404; поиск не нашёл",
+  "next_strategy": "запрос SEBI, BSE или менеджеру предложения; там должен быть раздел о KazStroyService Holding"
+ },
+ {
+  "agent": "P6_3",
+  "pass": 6,
+  "query": "отчётность КазМунайГаза 2003–2005 о продаже КазСтройСервиса",
+  "where": "kase.kz/files/emitters/KMGZ",
+  "state": "no_result",
+  "reason": "404; доступен скан 2006 года на 50 страниц — распознавание прервано после 4 страниц, документ не прочитан",
+  "next_strategy": "прочитать скан kmgzf6_2006.pdf визуально: сравнительные данные за 2005"
+ },
+ {
+  "agent": "P6_3",
+  "pass": 6,
+  "query": "Закон о банках, ст. 40 в редакции на 01.01.2008",
+  "where": "adilet.zan.kz; zakon.uchet.kz",
+  "state": "no_result",
+  "reason": "adilet.zan.kz не ответил; открылась лишь действующая редакция, её к 2007 году применять нельзя",
+  "next_strategy": "получить редакцию 2007 года"
+ },
+ {
+  "agent": "P6_3",
+  "pass": 6,
+  "query": "CIS Drilling Pte Limited, Steppe Capital Pte Limited — владельцы",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "первичных документов нет",
+  "next_strategy": "реестр ACRA, Сингапур"
+ },
+ {
+  "agent": "P6_3",
+  "pass": 6,
+  "query": "продажа КазСтройСервиса КазМунайГазом в 2004–2005",
+  "where": "WebSearch; новости KASE 162295, 165246, 169928, 184812",
+  "state": "no_result",
+  "reason": "в перечнях проданных активов КазСтройСервис не встретился",
+  "next_strategy": "решения совета директоров КазМунайГаза"
+ },
+ {
+  "agent": "P6_3",
+  "pass": 6,
+  "query": "сообщение прессы о покупке индийская инжиниринговая компания",
+  "where": "dnaindia.com",
+  "state": "access_blocked",
+  "reason": "403; WebFetch не применялся, поскольку найден первичный документ SEBI",
+  "next_strategy": "не требуется"
+ },
+ {
+  "agent": "P6_3",
+  "pass": 6,
+  "query": "регламенты ЕС 1126/2008 и 632/2010",
+  "where": "eur-lex.europa.eu",
+  "state": "access_blocked",
+  "reason": "ответ 202 без текста; те же официальные документы открыты на legislation.gov.uk",
+  "next_strategy": "не требуется"
+ },
+ {
+  "agent": "P6_4",
+  "pass": 6,
+  "query": "Mangistaumunaigas, Central Asia Petroleum, Ansdell, Setdco, ATFBank, Almaty Merchant Bank и др. (точные фразы)",
+  "where": "caselaw.nationalarchives.gov.uk, лента atom",
+  "state": "no_result",
+  "reason": "0 решений; охват — только фонд сервиса",
+  "next_strategy": "BAILII вручную"
+ },
+ {
+  "agent": "P6_4",
+  "pass": 6,
+  "query": "те же стороны",
+  "where": "courtlistener.com",
+  "state": "access_blocked",
+  "reason": "сайт 403, API 401 (нужен вход)",
+  "next_strategy": "поиск человеком с учётной записью"
+ },
+ {
+  "agent": "P6_4",
+  "pass": 6,
+  "query": "те же стороны",
+  "where": "italaw.com",
+  "state": "access_blocked",
+  "reason": "403",
+  "next_strategy": "вручную; перечень ICSID проверен отдельно"
+ },
+ {
+  "agent": "P6_4",
+  "pass": 6,
+  "query": "Central Asia Petroleum, Ansdell",
+  "where": "eccourts.org",
+  "state": "no_result",
+  "reason": "открывается только оболочка сайта, результаты строятся скриптом; поиск не выполнен",
+  "next_strategy": "вручную"
+ },
+ {
+  "agent": "P6_4",
+  "pass": 6,
+  "query": "проспекты казахстанских эмитентов",
+  "where": "live.euronext.com (Дублин), прежний ise.ie",
+  "state": "no_result",
+  "reason": "поиск инструментов отвечает 202 без содержимого; список облигаций не отфильтрован по запросу и казахстанских имён не показал; архив проспектов через него не найден",
+  "next_strategy": "запрос в Euronext Dublin / Central Bank of Ireland"
+ },
+ {
+  "agent": "P6_4",
+  "pass": 6,
+  "query": "ATF, HSBK, KazMunaiGaz, Temirbank, Tengizchevroil",
+  "where": "luxse.com, поиск бумаг и документов",
+  "state": "no_result",
+  "reason": "таких записей в поиске нет, хотя проспекты HSBK 2006 и ATF 2005 упоминают листинг в Люксембурге",
+  "next_strategy": "запрос в LuxSE"
+ },
+ {
+  "agent": "P6_4",
+  "pass": 6,
+  "query": "проспекты 1998–2002: TuranAlem 2001 и 2002, KazTransOil 2001, Hurricane, Республика Казахстан, БРК 2002",
+  "where": "luxse.com",
+  "state": "document_absent",
+  "reason": "бумаги в списке есть, документов при них нет",
+  "next_strategy": "запрос в LuxSE по ISIN XS0131688227, XS0148572901, XS0132391938"
+ },
+ {
+  "agent": "P6_4",
+  "pass": 6,
+  "query": "проспекты АТФ Банка 2004, 2005, 2006 (atfbe2e_2004, atfbf9e4_2005e и др.)",
+  "where": "kase.kz, www.kase.kz, WebFetch",
+  "state": "url_unavailable",
+  "reason": "404 всюду",
+  "next_strategy": "письменный запрос в KASE"
+ },
+ {
+  "agent": "P6_4",
+  "pass": 6,
+  "query": "индонезийская биржа, отчётность Medco до 2006",
+  "where": "idx.co.id",
+  "state": "access_blocked",
+  "reason": "403; отчёты взяты с сайта эмитента",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P6_4",
+  "pass": 6,
+  "query": "статьи 1997–2003 о CAP",
+  "where": "thefreelibrary.com; tehrantimes.com",
+  "state": "access_blocked",
+  "reason": "403 и в WebFetch; второй сайт не ответил (503)",
+  "next_strategy": "библиотечные базы прессы"
+ },
+ {
+  "agent": "P6_4",
+  "pass": 6,
+  "query": "участие Mitsui в CAP",
+  "where": "годовые отчёты Mitsui",
+  "state": "url_unavailable",
+  "reason": "404 по проверенному адресу",
+  "next_strategy": "запрос в архив Mitsui"
+ },
+ {
+  "agent": "P6_5",
+  "pass": 6,
+  "query": "реестры Народного банка на 01.04, 01.07, 01.10 и 01.11.2001",
+  "where": "лента KASE 10.2000–01.2003, заголовки",
+  "state": "no_result",
+  "reason": "выписок на эти даты нет",
+  "next_strategy": "запрос регистратору или KASE"
+ },
+ {
+  "agent": "P6_5",
+  "pass": 6,
+  "query": "заёмщики ККБ под залог акций Народного банка",
+  "where": "лента KASE 11.2000–03.2002, отчётность ККБ в изложении KASE",
+  "state": "no_result",
+  "reason": "заёмщики, суммы и погашение не названы",
+  "next_strategy": "кредитные досье ККБ у правопреемника"
+ },
+ {
+  "agent": "P6_5",
+  "pass": 6,
+  "query": "Алмэкс, Agys, Dakot, Karat 24, Tara-Invest как стороны сделок других эмитентов",
+  "where": "лента KASE 11.1998–06.2005",
+  "state": "no_result",
+  "reason": "новых сделок нет; известны только АТФБанк (Dakot) и Казахинстрах (Алмэкс)",
+  "next_strategy": "реестры и аудиты вне KASE"
+ },
+ {
+  "agent": "P6_5",
+  "pass": 6,
+  "query": "17 приглашённых на тендер 10.12.1999; договор консорциума",
+  "where": "лента KASE, adilet.zan.kz",
+  "state": "no_result",
+  "reason": "перечень не опубликован",
+  "next_strategy": "архив Комитета госимущества"
+ },
+ {
+  "agent": "P6_5",
+  "pass": 6,
+  "query": "Алматинский коммерческий банк: владельцы и капитал",
+  "where": "KASE, old.adilet.zan.kz, веб-поиск",
+  "state": "no_result",
+  "reason": "только упоминания в составе консорциума и биографиях",
+  "next_strategy": "список банков НБРК на 01.01.2000"
+ },
+ {
+  "agent": "P6_5",
+  "pass": 6,
+  "query": "ТОО «ФантАзия»: участники",
+  "where": "KASE, веб-поиск",
+  "state": "no_result",
+  "reason": "известны только доли 9,48% и 7,82%",
+  "next_strategy": "регистрационное дело"
+ },
+ {
+  "agent": "P6_5",
+  "pass": 6,
+  "query": "Eurasianet, Kazakhstan’s Critical Choice",
+  "where": "eurasianet.org",
+  "state": "access_blocked",
+  "reason": "403 и на прямой запрос, и через WebFetch",
+  "next_strategy": "библиотечная копия"
+ },
+ {
+  "agent": "P6_5",
+  "pass": 6,
+  "query": "поиск по сайту газеты «Караван»",
+  "where": "caravan.kz",
+  "state": "access_blocked",
+  "reason": "403, проверка браузера; не обходилась",
+  "next_strategy": "печатная подшивка"
+ },
+ {
+  "agent": "P6_5",
+  "pass": 6,
+  "query": "меморандумы и отчётность Каспийского за 2003, ККБ 2001–2002, АТФБанк, Казахмыс 2004",
+  "where": "kase.kz/files/emitters",
+  "state": "url_unavailable",
+  "reason": "404, хотя файлы есть в поисковой выдаче",
+  "next_strategy": "письменный запрос KASE"
+ },
+ {
+  "agent": "P6_6",
+  "pass": 6,
+  "query": "Country Commercial Guide и отчёты о Казахстане 1997–2001",
+  "where": "1997-2001.state.gov",
+  "state": "access_blocked",
+  "reason": "403 и на прямой запрос, и через WebFetch",
+  "next_strategy": "библиотечные копии CCG 1996–1999"
+ },
+ {
+  "agent": "P6_6",
+  "pass": 6,
+  "query": "IMF, Kazakstan: Recent Economic Developments, 1996 (Туранбанк, Алембанк)",
+  "where": "elibrary.imf.org",
+  "state": "access_blocked",
+  "reason": "403 и на прямой запрос, и через WebFetch",
+  "next_strategy": "библиотека МВФ"
+ },
+ {
+  "agent": "P6_6",
+  "pass": 6,
+  "query": "Gretsky (2014), To Break the Bank",
+  "where": "репозиторий Georgetown",
+  "state": "access_blocked",
+  "reason": "страница проверки браузера; не обходилась",
+  "next_strategy": "запрос автору или межбиблиотечный абонемент"
+ },
+ {
+  "agent": "P6_6",
+  "pass": 6,
+  "query": "CASE № 89 (1996), The Banking System in Kazakstan",
+  "where": "case-research.eu; SSRN",
+  "state": "url_unavailable",
+  "reason": "404 на сайте CASE и зеркалах; SSRN — 403 на прямой запрос (WebFetch не пробовал)",
+  "next_strategy": "библиотека CASE; WebFetch для SSRN"
+ },
+ {
+  "agent": "P6_6",
+  "pass": 6,
+  "query": "отчёты USAID о приватизации и банках Казахстана",
+  "where": "pdf.usaid.gov, dec.usaid.gov",
+  "state": "url_unavailable",
+  "reason": "502 / узел недоступен",
+  "next_strategy": "повторить позже"
+ },
+ {
+  "agent": "P6_6",
+  "pass": 6,
+  "query": "рассекреченные депеши о банках Казахстана 1995–2001",
+  "where": "foia.state.gov; clintonlibrary.gov",
+  "state": "url_unavailable",
+  "reason": "API foia.state.gov — ошибка 500; поиск библиотеки Клинтона списка не дал; в общем поиске только депеши после 2004 года из неофициальных копий",
+  "next_strategy": "повторить; запрос FOIA"
+ },
+ {
+  "agent": "P6_6",
+  "pass": 6,
+  "query": "Kazkommertsbank, Halyk Bank в слушаниях Конгресса 1990-х",
+  "where": "api.govinfo.gov",
+  "state": "no_result",
+  "reason": "0 совпадений; затем исчерпан лимит демо-ключа (429)",
+  "next_strategy": "повторить с зарегистрированным ключом"
+ },
+ {
+  "agent": "P6_6",
+  "pass": 6,
+  "query": "казахстанские банки, квоты, «Бутя», Samsung в пяти слушаниях Конгресса 1998–2002 (CHRG-105shrg51257, 106hhrg65201, 106shrg69745, 107shrg77602, 107shrg82602) и GAO NSIAD-99-221",
+  "where": "govinfo.gov",
+  "state": "no_result",
+  "reason": "поиск по словам в полном тексте: по теме ничего, только общая политика и Фонд Центральной Азии и США",
+  "next_strategy": "отчёты самого фонда CAAEF"
+ },
+ {
+  "agent": "P6_6",
+  "pass": 6,
+  "query": "GAO, ОЭСР, ЮНКТАД, CORE, репозитории Salykova, Salina, Yim",
+  "where": "gao.gov, oecd.org, unctad.org, core.ac.uk и др.",
+  "state": "access_blocked",
+  "reason": "403 на прямой запрос",
+  "next_strategy": "WebFetch по точным адресам; библиотеки"
+ },
+ {
+  "agent": "P6_6",
+  "pass": 6,
+  "query": "Akimov (2015), политэкономия финансовых реформ",
+  "where": "Griffith University",
+  "state": "url_unavailable",
+  "reason": "по ссылке на PDF отдаётся HTML-страница, файл не получен",
+  "next_strategy": "найти новую ссылку на файл в карточке 10072/390307"
+ },
+ {
+  "agent": "P6_6",
+  "pass": 6,
+  "query": "Alimov, Affiliated companies in RK: history of formation",
+  "where": "vestnik.zqai.kz",
+  "state": "url_unavailable",
+  "reason": "узел не отвечает (две попытки)",
+  "next_strategy": "повторить позже"
+ },
+ {
+  "agent": "P6_6",
+  "pass": 6,
+  "query": "«Алтын-Алма», «Астана-холдинг», «Дельта», «Азия-Инвест», «Алмэкс», «Достар» в зарубежных источниках 1990-х",
+  "where": "WebSearch, OpenAlex, DART",
+  "state": "no_result",
+  "reason": "документов нет; «Almex Holding Group» встречается только в работе Del Sordi (2012) без источника",
+  "next_strategy": "архив Минюста РК; газеты 1992–1996"
+ },
+ {
+  "agent": "P6_6",
+  "pass": 6,
+  "query": "СП «Казахстан – Самсунг», 1992",
+  "where": "DART, корейская пресса (Сеул синмун 1992)",
+  "state": "no_result",
+  "reason": "электронные отчёты DART начинаются с 1999 года; в двух статьях 1992 года Казахстана нет",
+  "next_strategy": "регистрационное дело СП; корейские газеты июля 1992"
+ },
+ {
+  "agent": "P6_6",
+  "pass": 6,
+  "query": "АБР, оценка пенсионной реформы (PCR 31091): роль Народного банка",
+  "where": "adb.org",
+  "state": "document_absent",
+  "reason": "документ прочитан поиском по словам: Народный банк не назван",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P6_6",
+  "pass": 6,
+  "query": "турецкие источники о «Буте», Okan, DEİK",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "прямых документов не найдено; проект Ramstore уже в репозитории (H1648)",
+  "next_strategy": "ежегодники Migros Türk 1999–2000"
  }
 ]

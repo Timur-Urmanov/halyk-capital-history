@@ -888,7 +888,8 @@ def test_step74_fifth_pass():
     assert "уже на 01.03.2002" in st["H-CAPITAL-GAP-2002"]
     R=json.load(open(pathlib.Path(r.__file__).parent/"state"/"round74.json",encoding="utf-8"))
     assert all(u["sources"] for u in R["hyp_updates"])
-    loi=[c for c in C if c["source"] in ("IMFLOI99","IMFLOI99R")]; assert len(loi)==2 and all("отклонил прямой запрос" in c["note"] for c in loi)
+    # на шаге 75 письмо 1999 года получено прямым запросом и сверено; прежняя пометка об отказе снята только поэтому
+    loi=[c for c in C if c["source"] in ("IMFLOI99","IMFLOI99R")]; assert sum("прямым запросом" in c["note"] for c in loi)==2 and all("отклонил прямой запрос" not in c["note"] for c in loi)
     assert [p["pass"] for p in L("research_progress")["passes"]][:5]==[1,2,3,4,5]
 
 def test_step74_audit():
@@ -911,3 +912,40 @@ def test_step74_audit():
     # почтовые адреса компаний и номера кредитных договоров в реестр не попадают
     T=json.dumps(C,ensure_ascii=False)+json.dumps(L("source_conflicts"),ensure_ascii=False)
     assert not re.search(r"Orlyplein|Grote Markt|KS 01-06-20|№ 646",T)
+
+
+def test_step75_sixth_pass():
+    import archive_round75 as r
+    a=r.applied; S={s["id"]:s for s in L("source_dependency")["sources"]}; C=L("historical_claims"); st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    assert len(a["sources"])>=140 and a["claims"]>=195 and all(S[k]["read_as"] in (ORIG,EXTR) for k in a["sources"])
+    R=json.load(open(pathlib.Path(r.__file__).parent/"state"/"round75.json",encoding="utf-8")); assert all(u["sources"] for u in R["hyp_updates"])
+    # документы SEC прочитаны через WebFetch: это выписка с пометкой способа, а не оригинал
+    sec=[k for k in a["sources"] if "sec.gov" in S[k]["url"]]; assert len(sec)>=25
+    assert all(S[k]["read_as"]==EXTR and "WebFetch" in R["sources"][k][6] for k in sec)
+    # материалы, полученные с чужим User-Agent, и веб-архивы не вошли
+    assert not [k for k in a["sources"] if any(h in S[k]["url"] for h in ("adilet.zan.kz","web.archive.org"))]
+    # общий совладелец документирован раскрытием; доля — расчёт, нарушение не утверждается
+    k=st["H-KSS-HALYK"]; assert k.startswith("подтверждена только в части") and "расчёт" in k and "нарушение не установлены" in k and "льготность" in k
+    assert abs(46120/50400/2-0.4575)<5e-4
+    # цена госпакета больше прироста поступлений IV квартала, но неуплаты это не доказывает
+    assert 82-78<6.09 and "неуплаты не доказывает" in st["H-MMG-CASH"] and "конечный плательщик не установлен" in st["H-MMG-CASH"]
+    # новая гипотеза слабая, с альтернативой про цинковый завод; деньги «Алмэкса» ею не объясняются
+    h=next(x for x in R["new_hyps"] if x["id"]=="H-HALYK-FUTURECAPITAL-KZMS"); assert "слабая" in h["status"] and any("цинковый завод" in x for x in h["evidence_against"]) and "не показана" in h["status"]
+    # Крамдс закрыт, а не возвращён государству
+    assert all(c["mechanism"]!="вернулось государству" for c in C if c["asset"]=="kramds")
+    assert [p["pass"] for p in L("research_progress")["passes"]][:6]==[1,2,3,4,5,6]
+    assert not __import__("re").search(r"Scharlooweg|Azerbaev Street|Zenkova Street",json.dumps(C,ensure_ascii=False))
+
+
+def test_step75_audit_part1():
+    R=json.load(open(pathlib.Path(__file__).resolve().parents[1]/"state"/"round75.json",encoding="utf-8")); st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    by=lambda k,d: next(c[4] for c in R["claims"] if c[3]==k and c[0]==d)
+    # погашение кредита Казкоммерцбанка: источник денег назван самим отчётом
+    assert "BNP Paribas / KBC" in by("CHAP10K05","2005-07-01") and "BNP Paribas" in st["H-NELSON-HSBK"]
+    # срок платежа за госпакет не сужается квартальными итогами
+    assert "ноября 2001 — января 2002" not in st["H-MMG-CASH"] and "срок не установлен" in st["H-MMG-CASH"]
+    # собственная отчётность компании второго владельца не называет
+    assert "его владельцем не называет" in st["H-KSS-HALYK"]
+    assert "маловероятно" in st["H-AI"] and "Almaty Merchant Bank" in st["H-CONSORTIUM-NET"]
+    assert not __import__("re").search("3086/10|линии № 250",json.dumps(R,ensure_ascii=False))
+    assert not [c for c in R["claims"] if "$450 млн" in c[4] and "рогноз" not in c[4]]
