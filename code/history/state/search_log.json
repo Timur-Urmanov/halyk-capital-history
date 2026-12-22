@@ -6163,5 +6163,365 @@
   "state": "document_absent",
   "reason": "сайт отдаёт страницу-заглушку вместо номера",
   "next_strategy": "Национальная библиотека"
+ },
+ {
+  "agent": "P22_1",
+  "pass": 22,
+  "query": "Т. Кулибаев, Р. Алиев, Дарменбаев, Султангалиев, Косубаев, Утемуратов, Какимжанов, К. Масимов до 1997 года",
+  "where": "jp, 1 596 выпусков, включая 152 файла JPRS",
+  "state": "no_result",
+  "reason": "имён нет; у Кулибаева — только отец; обзор выборочный",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_1",
+  "pass": 22,
+  "query": "М. Абдрахманов (связь), Ю. Цхай, В. Тё, «Достар», «Алтын-Алма», «Куат»",
+  "where": "jp",
+  "state": "no_result",
+  "reason": "только тёзки",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_1",
+  "pass": 22,
+  "query": "«Рахат», корейские партнёры, Ponds, Hanwha как владельцы частных фирм",
+  "where": "jp",
+  "state": "no_result",
+  "reason": "полезных записей не найдено",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_1",
+  "pass": 22,
+  "query": "«Бутя», «КРАМДС», «Казконтракт», биржи, НТТМ в JPRS Economic Affairs",
+  "where": "152 файла JPRS",
+  "state": "no_result",
+  "reason": "повторено после докачки: только Казахинторг (оборот) и общие законы",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_1",
+  "pass": 22,
+  "query": "получатели квот и лицензий на нефть, металл, зерно 1991–1995 по именам",
+  "where": "jp",
+  "state": "no_result",
+  "reason": "есть правила и общие обвинения, списка фирм нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_1",
+  "pass": 22,
+  "query": "владельцы купонных фондов",
+  "where": "jp, список 21.02.1995",
+  "state": "no_result",
+  "reason": "даны только названия и купоны",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_1",
+  "pass": 22,
+  "query": "малая приватизация: покупатели магазинов, жилья, домов быта по именам",
+  "where": "jp, 1991–1995",
+  "state": "no_result",
+  "reason": "есть указы, правила и итоги; из покупателей назван только частный магазин в Капчагае",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_1",
+  "pass": 22,
+  "query": "ранние деньги Кулибаева, Какимжанова, «Бути»",
+  "where": "rf, 1995–2003",
+  "state": "no_result",
+  "reason": "до 1997 года ничего; полезна одна запись 09.07.2001",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_2",
+  "pass": 22,
+  "query": "какие банки купили акции Народного банка в 1994 (T288)",
+  "where": "FBIS/JPRS 1988–1996, 1595 файлов",
+  "state": "no_result",
+  "reason": "Главный запрос повторён после полной загрузки. Есть только «негосударственные акционеры» без имён.",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_2",
+  "pass": 22,
+  "query": "покупатели Народного банка 1998, 1999, 2001; Halyk / People's Bank / Kazkommertsbank / TuranAlem",
+  "where": "RFE/RL Newsline 1995–2003, повторено после загрузки 1995–2003 целиком (≈2,2 тыс. файлов)",
+  "state": "no_result",
+  "reason": "Сами продажи не описаны, имён покупателей нет.",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_2",
+  "pass": 22,
+  "query": "Алтын-Алма, Алмэкс, Т. Кулибаев до 1997",
+  "where": "FBIS/JPRS",
+  "state": "no_result",
+  "reason": "Только не относящиеся к делу совпадения.",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_2",
+  "pass": 22,
+  "query": "Комирбанк, Нурбанк, АТФ, Казпромстройбанк, Технополисбанк, Интеринвест",
+  "where": "FBIS/JPRS",
+  "state": "no_result",
+  "reason": "Не найдены; возможно и другое написание.",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_2",
+  "pass": 22,
+  "query": "приговоры по делам Туранбанка и Г. Байназарова",
+  "where": "FBIS/JPRS, Newsline",
+  "state": "no_result",
+  "reason": "Есть только аресты и доследование.",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_3",
+  "pass": 22,
+  "query": "Т. Кулибаев (Kulibayev, Kulibaev, Kulybayev)",
+  "where": "FBIS/JPRS 1991–1996 (jp)",
+  "state": "no_result",
+  "reason": "Найден только A. Kulibayev, статья 1986 года. Отсутствие в выборке переводов ничего не доказывает.",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_3",
+  "pass": 22,
+  "query": "Мунай-Импэкс, Kazvit, Палымбетов, Алтын-Алма, Дельта, Rakhat/Dariga",
+  "where": "FBIS/JPRS 1991–1996 (jp)",
+  "state": "no_result",
+  "reason": "Поиск по казахстанским окнам текста; ошибки распознавания возможны.",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_3",
+  "pass": 22,
+  "query": "Аукцион 20.11.2001 по 33,33% Народного банка, его участники и источник денег",
+  "where": "RFE/RL Newsline 1995 — середина февраля 2003 (rf)",
+  "state": "no_result",
+  "reason": "Сделка в сводках не найдена.",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_3",
+  "pass": 22,
+  "query": "Казахгейт: деньги на покупку банков или акций",
+  "where": "RFE/RL Newsline 1995 — середина февраля 2003 (rf)",
+  "state": "no_result",
+  "reason": "Есть счета, пенсии и Национальный фонд; покупки банков нет.",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_3",
+  "pass": 22,
+  "query": "Т. Кулибаев как сторона конфликта ноября 2001 года",
+  "where": "RFE/RL Newsline, 2001–2002 (rf)",
+  "state": "no_result",
+  "reason": "Назван только по должностям в «КазТрансОйле» и «КазМунайГазе».",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_3",
+  "pass": 22,
+  "query": "Выпуски Newsline после середины февраля 2003 года",
+  "where": "dl/P22_rf",
+  "state": "no_result",
+  "reason": "На момент сдачи корпус ещё докачивался другим процессом; остаток 2003 года не просмотрен.",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_4",
+  "pass": 22,
+  "query": "Крамдс; Мунай-Импэкс; Южнефтегаз 1996; Мангистаумунайгаз/Medco 1997; продажи Народного банка 1998, 1999, 2001, 2004; Казкоммерцбанк 1996–98; убийства банкиров",
+  "where": "kommersant.ru через поисковик",
+  "state": "no_result",
+  "reason": "внутренний поиск запрещён robots.txt, страница номера показывает только часть статей; это не доказывает отсутствия статей",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_4",
+  "pass": 22,
+  "query": "М. Абдрахманов, С. Дарменбаев, Р. Рамазанов до 2002",
+  "where": "kommersant.ru через поисковик",
+  "state": "no_result",
+  "reason": "ничего не найдено",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_4",
+  "pass": 22,
+  "query": "Папа Назарбаев, 26.04.2005",
+  "where": "ng.ru",
+  "state": "access_blocked",
+  "reason": "403",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_4",
+  "pass": 22,
+  "query": "статьи о группе Кулибаева",
+  "where": "eurasianet.org, jamestown.org",
+  "state": "access_blocked",
+  "reason": "403",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_4",
+  "pass": 22,
+  "query": "page_20476, page_9524, page_34927; infoprint/47066",
+  "where": "compromat.ru, flb.ru",
+  "state": "url_unavailable",
+  "reason": "соединение сброшено",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_4",
+  "pass": 22,
+  "query": "Kazakhstan oil privatization, Alembank, Kramds",
+  "where": "themoscowtimes.com",
+  "state": "no_result",
+  "reason": "по теме только проблемы экспорта Тенгиза",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_4",
+  "pass": 22,
+  "query": "Kulibayev / Halyk 1990s",
+  "where": "nytimes, latimes, economist",
+  "state": "access_blocked",
+  "reason": "поисковику недоступны",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_4",
+  "pass": 22,
+  "query": "интервью З. Какимжанова о компенсации ММГ (2001–2002)",
+  "where": "открытый поиск",
+  "state": "no_result",
+  "reason": "найдены только пересказы 2008 и 2010 годов",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_4",
+  "pass": 22,
+  "query": "карточка С. Султангалиева (person2 1189496098)",
+  "where": "centrasia.org",
+  "state": "url_unavailable",
+  "reason": "соединение сброшено дважды",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_5",
+  "pass": 22,
+  "query": "поиск по полному тексту «Әділет» (гарантия, Достар, Алтын-Алма, Акцепт)",
+  "where": "old.adilet.zan.kz/rus/search",
+  "state": "access_blocked",
+  "reason": "раздел закрыт в robots.txt; один пробный запрос сделан до чтения правил, дальше не использовался. Вместо него — открытый указатель по месяцам и чтение актов по номерам",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_5",
+  "pass": 22,
+  "query": "сплошное чтение актов 1993 года по номерам",
+  "where": "zakon.uchet.kz",
+  "state": "access_blocked",
+  "reason": "сайт ответил 429 после нескольких запросов; больше не обращался",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_5",
+  "pass": 22,
+  "query": "распоряжение № 484-р от 02.12.1994 (поправка к № 315-р)",
+  "where": "old.adilet.zan.kz",
+  "state": "document_absent",
+  "reason": "в базе нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_5",
+  "pass": 22,
+  "query": "корейские линии Samsung, Goldstar, KOTRA: гарантии и получатели",
+  "where": "указатель «Әділет» 1992–1998, WebSearch",
+  "state": "no_result",
+  "reason": "найдены только одобрение СП «Казахстан – Самсунг» (уже в реестре, H1712) и подряд Samsung в Жезказгане",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_5",
+  "pass": 22,
+  "query": "поимённые получатели межзачёта и директивных кредитов",
+  "where": "№ 652 и приложения, № 826, № 205",
+  "state": "no_result",
+  "reason": "в актах только правила и пустые бланки",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_5",
+  "pass": 22,
+  "query": "реестр требований кредиторов АО «КАСП \"Рахат\"» от 03.09.2024",
+  "where": "almaty.kgd.gov.kz",
+  "state": "url_unavailable",
+  "reason": "соединение сброшено, через WebFetch — ошибка 503",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_5",
+  "pass": 22,
+  "query": "учредители СП «Рахат», «Азат», «ТАИМ», «Игилик»",
+  "where": "WebSearch, «Әділет»",
+  "state": "no_result",
+  "reason": "акты называют фирмы без учредителей",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_5",
+  "pass": 22,
+  "query": "указатель актов за июнь–декабрь 1999 года и сентябрь–декабрь 1991 года",
+  "where": "old.adilet.zan.kz",
+  "state": "no_result",
+  "reason": "не успели просмотреть по заголовкам; за эти месяцы читались только отдельные акты",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P22_5",
+  "pass": 22,
+  "query": "строительно-коммерческая ассоциация «Казахстан»: руководители, «Ет-Алтын», цементный завод",
+  "where": "WebSearch, указатель «Әділет»",
+  "state": "no_result",
+  "reason": "ничего, кроме распоряжений № 229-р и № 310-р",
+  "next_strategy": ""
+ },
+ {
+  "agent": "coordinator",
+  "pass": 22,
+  "query": "статьи 2000–2010 годов",
+  "where": "old.petroleumjournal.kz",
+  "state": "access_blocked",
+  "reason": "сайт требует вход (код 401); обход не применялся",
+  "next_strategy": "подписка или библиотека"
+ },
+ {
+  "agent": "coordinator",
+  "pass": 22,
+  "query": "статьи о Народном банке и приватизации 1997–2002 годов",
+  "where": "zonakz.net, investkz.com, continent.kz",
+  "state": "document_absent",
+  "reason": "на первом сайте только новые статьи, два других адреса заняты посторонними сайтами",
+  "next_strategy": "Национальная библиотека"
+ },
+ {
+  "agent": "coordinator",
+  "pass": 22,
+  "query": "выпуски micro_IA1176916_0279 и micro_IA1176915_0899",
+  "where": "archive.org, обзоры FBIS/JPRS",
+  "state": "url_unavailable",
+  "reason": "текст двух выпусков из 1 598 не загрузился",
+  "next_strategy": "повторить отдельно"
  }
 ]

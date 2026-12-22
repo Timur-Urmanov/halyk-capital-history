@@ -1265,3 +1265,22 @@ def test_step91_panorama():
     assert "возглавлял «Алмэкс»" in st["H-DELTA"] and "H2433" in d[0]["note"]
     # самая большая скидка в ноябре 1999 года была не у «Мангистаумунайгаза»
     assert round((176-120)/176*100)==32 and any("Сазанкулак" in c["note"] and "больше, чем у ММГ" in c["note"] for c in G("PANOR00_08"))
+
+
+def test_step92_guarantees_and_reviews():
+    C=L("historical_claims"); st={x["id"]:x["status"] for x in L("hypothesis_register")}
+    G=lambda k: " ".join(c["note"] or "" for c in C if c["source"]==k)
+    # отменённая гарантия не записана полученными деньгами, поручение — оплатой
+    assert "не полученные деньги" in G("R940186") and "платёжек нет" in G("P940855")
+    assert "ослаблена" in st["H-GUARANTEED-CREDIT-1990S"] and st["H-GUARANTEED-CREDIT-1990S"].startswith("открыта")
+    # верна сумма акта, а не сообщения агентства; обе сохранены
+    x=[x for x in L("source_conflicts") if "FBIS_940826" in str(x)]; assert x and "489,3" in str(x) and "498,3" in str(x)
+    # поздняя доля в отеле не переносится на 1990-е, слух остаётся слухом
+    assert "на 1993–2004 годы её переносить нельзя" in G("FORB19RAH") and any("слух" in (c["note"] or "").lower() and "Дельта" in c["note"] for c in C if c["source"]=="NOMADKR02")
+    # обвинение без решения суда не выдано за установленное
+    assert "отрицал" in G("FBIS_940913") and -(-41_000_000//800_000)==52
+    # вывод ограничен известными покупателями: банки 1994 года (H2150) не названы
+    h=st["H-GUARANTEED-CREDIT-1990S"]; assert "известных покупателей" in h and "списки неполные" in h and "H2150" in G("R940186")
+    # торговый долг «Казконтракта» не стоит в таблице кредитов под гарантии; медь задержали, а не вывезли
+    assert all(x.get("source")!="U984184" for t in json.loads((R/"code/history/state/round92.json").read_text(encoding="utf-8"))["tables"] for x in t["rows"])
+    assert "пытались вывезти" in G("FBIS_941122")

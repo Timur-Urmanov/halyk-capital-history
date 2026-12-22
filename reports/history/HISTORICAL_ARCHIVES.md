@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 1811, утверждений: 2805.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 1904, утверждений: 2917.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,8 +15,8 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 1381.
-- Автоматическая выписка: 1122.
+- Текст оригинала: 1492.
+- Автоматическая выписка: 1123.
 - Выдержка в поиске: 302.
 
 ## Источники
@@ -70,7 +70,7 @@
 | `GALE` | [Kazakhstan's presidential transition and the evolution of elite networks](https://go.gale.com/ps/i.do?asid=a6e7b054&id=GALE%7CA600697356&it=r&p=AONE&sid=googleScholar&u=googlescholar&v=2.1) | научная статья, Gale OneFile | дата не прочитана | аналитический пересказ | выдержка в поиске |
 | `USC` | [City of Almaty v. Ablyazov](https://case-law.vlex.com/vid/city-of-almaty-v-940205708) | федеральный суд США, Нью-Йорк | дата не прочитана | первичный документ | выдержка в поиске |
 | `EWHC25` | [[2025] EWHC 452 (Comm), World Wide Minerals v Kazakhstan](https://www.italaw.com/sites/default/files/case-documents/italaw1826639.pdf) | Высокий суд Англии | 2025 | первичный документ | выдержка в поиске |
-| `LITER` | [Елбасы и бизнес-элита](https://liter.kz/elbasy-i-biznes-elita-torzhestvo-liberalnogo-diskursa/) | Liter.kz | 2021 | пресса | выдержка в поиске |
+| `LITER` | [Элбасы и бизнес-элита: торжество либерального дискурса (часть вторая), Д. Ашимбаев](https://liter.kz/elbasy-i-biznes-elita-torzhestvo-liberalnogo-diskursa/) | Liter.kz | 2020-06-11 | пресса | текст оригинала |
 | `MAR01` | [Kazkommertsbank controls 32% of Halyk Bank already](https://kase.kz/en/information/news/show/129842/) | KASE / ИРБИС по Reuters, со слов председателя Нацбанка Г. Марченко | 2001-04-19 | пресса | текст оригинала |
 | `KAB01` | [Kazkommertsbank still wishes to merge with Halyk Bank](https://kase.kz/en/information/news/show/133746/) | KASE / ИРБИС по Reuters | 2001-11-16 | пресса | выдержка в поиске |
 | `MOF01` | [Consortium with the participation of Mangistaumunaigas bought 33.33% of state shares of Halyk Bank](https://kase.kz/en/information/news/show/133807/) | Reuters по пресс-релизу Минфина, на сайте KASE | 2001-11-20 | пресса | текст оригинала |
@@ -1833,6 +1833,99 @@
 | `PANOR09_04` | [Т120 млрд для Народного банка будут использованы на капитализацию и кредитование корпоративных клиентов — «Панорама» № 4 за 2009 год](https://panoramakz.com/archiv/2009/04.htm) | «Панорама» (Алматы) | 2009-02-06 | пресса | текст оригинала |
 | `PANOR00_03` | [Прокуратура Алматы о «Латур Альянс Банке» — «Панорама» № 3 за 2000 год](https://panoramakz.com/archiv/2000/03.htm) | «Панорама» (Алматы) | 2000-01-21 | пресса | текст оригинала |
 | `KASE110061` | [Изменения в составе Правления ОАО «Темiрбанк»](https://kase.kz/ru/information/news/show/110061) | KASE, по письму банка | 2003-06-09 | первичный документ | текст оригинала |
+| `FBIS_950316` | [FBIS Daily Report: Central Eurasia, № 95-051-S, 16.03.1995](https://archive.org/details/micro_IA1176916_0427) | Foreign Broadcast Information Service (США), перевод | 1995-03-16 | пресса | текст оригинала |
+| `FBIS_950117` | [FBIS Daily Report: Central Eurasia, № 95-010-S, 17.01.1995](https://archive.org/details/micro_IA1176916_0376) | Foreign Broadcast Information Service (США), перевод | 1995-01-17 | пресса | текст оригинала |
+| `FBIS_940614` | [FBIS Daily Report: Central Eurasia, № 94-114, 14.06.1994](https://archive.org/details/micro_IA1176916_0218) | Foreign Broadcast Information Service (США), перевод | 1994-06-14 | пресса | текст оригинала |
+| `FBIS_930621` | [FBIS Daily Report: Central Eurasia, № 93-117, 21.06.1993](https://archive.org/details/micro_IA1176915_1438) | Foreign Broadcast Information Service (США), перевод | 1993-06-21 | пресса | текст оригинала |
+| `FBIS_941228` | [FBIS Daily Report: Central Eurasia, № 94-249, 28.12.1994](https://archive.org/details/micro_IA1176916_0362) | Foreign Broadcast Information Service (США), перевод | 1994-12-28 | пресса | текст оригинала |
+| `FBIS_950131` | [FBIS Daily Report: Central Eurasia, № 95-020, 31.01.1995](https://archive.org/details/micro_IA1176916_0386) | Foreign Broadcast Information Service (США), перевод | 1995-01-31 | пресса | текст оригинала |
+| `FBIS_950628` | [FBIS Daily Report: Central Eurasia, № 95-124, 28.06.1995](https://archive.org/details/micro_IA1176916_0533) | Foreign Broadcast Information Service (США), перевод | 1995-06-28 | пресса | текст оригинала |
+| `FBIS_950720` | [FBIS Daily Report: Central Eurasia, № 95-139-S, 20.07.1995](https://archive.org/details/micro_IA1176916_0556) | Foreign Broadcast Information Service (США), перевод | 1995-07-20 | пресса | текст оригинала |
+| `FBIS_950714` | [FBIS Daily Report: Central Eurasia, № 95-135-S, 14.07.1995](https://archive.org/details/micro_IA1176916_0551) | Foreign Broadcast Information Service (США), перевод | 1995-07-14 | пресса | текст оригинала |
+| `FBIS_941122` | [FBIS Daily Report: Central Eurasia, № 94-225, 22.11.1994](https://archive.org/details/micro_IA1176916_0337) | Foreign Broadcast Information Service (США), перевод | 1994-11-22 | пресса | текст оригинала |
+| `FBIS_940913` | [FBIS Daily Report: Central Eurasia, № 94-177, 13.09.1994](https://archive.org/details/micro_IA1176916_0285) | Foreign Broadcast Information Service (США), перевод | 1994-09-13 | пресса | текст оригинала |
+| `FBIS_951108` | [FBIS Daily Report: Central Eurasia, № 95-216, 08.11.1995](https://archive.org/details/micro_IA1176916_0658) | Foreign Broadcast Information Service (США), перевод | 1995-11-08 | пресса | текст оригинала |
+| `FBIS_950426` | [FBIS Daily Report: Central Eurasia, № 95-080, 26.04.1995](https://archive.org/details/micro_IA1176916_0467) | Foreign Broadcast Information Service (США), перевод | 1995-04-26 | пресса | текст оригинала |
+| `FBIS_950113` | [FBIS Daily Report: Central Eurasia, № 95-009, 13.01.1995](https://archive.org/details/micro_IA1176916_0374) | Foreign Broadcast Information Service (США), перевод | 1995-01-13 | пресса | текст оригинала |
+| `FBIS_920609` | [FBIS Daily Report: Central Eurasia, № 92-111, 09.06.1992](https://archive.org/details/micro_IA1176915_1243) | Foreign Broadcast Information Service (США), перевод | 1992-06-09 | пресса | текст оригинала |
+| `FBIS_950928` | [FBIS Daily Report: Central Eurasia, № 95-188-S, 28.09.1995](https://archive.org/details/micro_IA1176916_0623) | Foreign Broadcast Information Service (США), перевод | 1995-09-28 | пресса | текст оригинала |
+| `FBIS_911121` | [FBIS Daily Report: Soviet Union, № 91-225, 21.11.1991](https://archive.org/details/micro_IA1176915_1128) | Foreign Broadcast Information Service (США), перевод | 1991-11-21 | пресса | текст оригинала |
+| `RFN_010709` | [RFE/RL Newsline, 2001-07-09](https://www.rferl.org/a/1142436.html) | Radio Free Europe/Radio Liberty | 2001-07-09 | пресса | текст оригинала |
+| `FBIS_930111` | [FBIS Daily Report: Central Eurasia, № 006, 11.01.1993](https://archive.org/details/micro_IA1176915_1323) | Foreign Broadcast Information Service (США), перевод | 1993-01-11 | пресса | текст оригинала |
+| `FBIS_930303` | [FBIS Daily Report: Central Eurasia, № 040, 3.03.1993](https://archive.org/details/micro_IA1176915_1358) | Foreign Broadcast Information Service (США), перевод | 1993-03-03 | пресса | текст оригинала |
+| `FBIS_950425` | [FBIS Daily Report: Central Eurasia, № 079, 25.04.1995](https://archive.org/details/micro_IA1176916_0466) | Foreign Broadcast Information Service (США), перевод | 1995-04-25 | пресса | текст оригинала |
+| `FBIS_931115` | [FBIS Daily Report: Central Eurasia, № 218, 15.11.1993](https://archive.org/details/micro_IA1176916_0067) | Foreign Broadcast Information Service (США), перевод | 1993-11-15 | обзор госоргана или международной организации | текст оригинала |
+| `FBIS_940503` | [FBIS Daily Report: Central Eurasia, № 085, 3.05.1994](https://archive.org/details/micro_IA1176916_0188) | Foreign Broadcast Information Service (США), перевод | 1994-05-03 | пресса | текст оригинала |
+| `FBIS_941017` | [FBIS Daily Report: Central Eurasia, № 200, 17.10.1994](https://archive.org/details/micro_IA1176916_0310) | Foreign Broadcast Information Service (США), перевод | 1994-10-17 | пресса | текст оригинала |
+| `FBIS_941209` | [FBIS Daily Report: Central Eurasia, № 237, 9.12.1994](https://archive.org/details/micro_IA1176916_0350) | Foreign Broadcast Information Service (США), перевод | 1994-12-09 | пресса | текст оригинала |
+| `FBIS_950331` | [FBIS Daily Report: Central Eurasia, № 062, 31.03.1995](https://archive.org/details/micro_IA1176916_0440) | Foreign Broadcast Information Service (США), перевод | 1995-03-31 | обзор госоргана или международной организации | текст оригинала |
+| `FBIS_950213` | [FBIS Daily Report: Central Eurasia, № 029, 13.02.1995](https://archive.org/details/micro_IA1176916_0394) | Foreign Broadcast Information Service (США), перевод | 1995-02-13 | пресса | текст оригинала |
+| `FBIS_950804` | [FBIS Daily Report: Central Eurasia, № 150, 4.08.1995](https://archive.org/details/micro_IA1176916_0572) | Foreign Broadcast Information Service (США), перевод | 1995-08-04 | пресса | текст оригинала |
+| `FBIS_950328` | [FBIS Daily Report: Central Eurasia, № 059, 28.03.1995](https://archive.org/details/micro_IA1176916_0435) | Foreign Broadcast Information Service (США), перевод | 1995-03-28 | пресса | текст оригинала |
+| `FBIS_960508` | [FBIS Daily Report: Central Eurasia, № 090, 8.05.1996](https://archive.org/details/micro_IA1176916_0788) | Foreign Broadcast Information Service (США), перевод | 1996-05-08 | пресса | текст оригинала |
+| `RFN_980701` | [RFE/RL Newsline](https://www.rferl.org/a/1141689.html) | Радио «Свободная Европа/Радио Свобода» | 1998-07-01 | пресса | текст оригинала |
+| `RFN_991007` | [RFE/RL Newsline, 1999-10-07](https://www.rferl.org/a/1142008.html) | Radio Free Europe/Radio Liberty | 1999-10-07 | пресса | текст оригинала |
+| `RFN_991214` | [RFE/RL Newsline, 1999-12-14](https://www.rferl.org/a/1142053.html) | Radio Free Europe/Radio Liberty | 1999-12-14 | пресса | текст оригинала |
+| `RFN_971015` | [RFE/RL Newsline, 1997-10-15](https://www.rferl.org/a/1141516.html) | Radio Free Europe/Radio Liberty | 1997-10-15 | пресса | текст оригинала |
+| `RFN_980422` | [RFE/RL Newsline, 1998-04-22](https://www.rferl.org/a/1141641.html) | Radio Free Europe/Radio Liberty | 1998-04-22 | пресса | текст оригинала |
+| `RFN_990825` | [RFE/RL Newsline, 1999-08-25](https://www.rferl.org/a/1141977.html) | Radio Free Europe/Radio Liberty | 1999-08-25 | пресса | текст оригинала |
+| `RFN_010511` | [RFE/RL Newsline, 2001-05-11](https://www.rferl.org/a/1142399.html) | Radio Free Europe/Radio Liberty | 2001-05-11 | пресса | текст оригинала |
+| `RFN_020221` | [RFE/RL Newsline, 2002-02-21](https://www.rferl.org/a/1142620.html) | Radio Free Europe/Radio Liberty | 2002-02-21 | пресса | текст оригинала |
+| `FBIS_960604` | [FBIS Daily Report: Central Eurasia, № 108, 1996-06-04](https://archive.org/details/micro_IA1176916_0805) | Foreign Broadcast Information Service (США), перевод | 1996-06-04 | пресса | текст оригинала |
+| `FBIS_960528` | [FBIS Daily Report: Central Eurasia, № 103, 1996-05-28](https://archive.org/details/micro_IA1176916_0800) | Foreign Broadcast Information Service (США), перевод | 1996-05-28 | пресса | текст оригинала |
+| `FBIS_940805` | [FBIS Daily Report: Central Eurasia, № 151, 1994-08-05](https://archive.org/details/micro_IA1176916_0259) | Foreign Broadcast Information Service (США), перевод | 1994-08-05 | пресса | текст оригинала |
+| `FBIS_941205` | [FBIS Daily Report: Central Eurasia, № 233, 1994-12-05](https://archive.org/details/micro_IA1176916_0346) | Foreign Broadcast Information Service (США), перевод | 1994-12-05 | пресса | текст оригинала |
+| `FBIS_940826` | [FBIS Daily Report: Central Eurasia, № 166, 1994-08-26](https://archive.org/details/micro_IA1176916_0273) | Foreign Broadcast Information Service (США), перевод | 1994-08-26 | пресса | текст оригинала |
+| `FBIS_950808S` | [FBIS Daily Report: Central Eurasia, Supplement, № 152-S, 1995-08-08](https://archive.org/details/micro_IA1176916_0575) | Foreign Broadcast Information Service (США), перевод | 1995-08-08 | обзор госоргана или международной организации | текст оригинала |
+| `RFN_980728` | [RFE/RL Newsline, 1998-07-28](https://www.rferl.org/a/1141706.html) | Radio Free Europe/Radio Liberty | 1998-07-28 | пресса | текст оригинала |
+| `RFN_981211` | [RFE/RL Newsline, 1998-12-11](https://www.rferl.org/a/1141801.html) | Radio Free Europe/Radio Liberty | 1998-12-11 | пресса | текст оригинала |
+| `RFN_011126` | [RFE/RL Newsline, 2001-11-26](https://www.rferl.org/a/1142531.html) | Radio Free Europe/Radio Liberty | 2001-11-26 | пресса | текст оригинала |
+| `RFN_010718` | [RFE/RL Newsline, 2001-07-18](https://www.rferl.org/a/1142443.html) | Radio Free Europe/Radio Liberty | 2001-07-18 | пресса | текст оригинала |
+| `RFN_010807` | [RFE/RL Newsline, 2001-08-07](https://www.rferl.org/a/1142457.html) | Radio Free Europe/Radio Liberty | 2001-08-07 | пресса | текст оригинала |
+| `RFN_020418` | [RFE/RL Newsline, 2002-04-18](https://www.rferl.org/a/1142658.html) | Radio Free Europe/Radio Liberty | 2002-04-18 | пресса | текст оригинала |
+| `RFN_001213` | [RFE/RL Newsline, 2000-12-13](https://www.rferl.org/a/1142301.html) | Radio Free Europe/Radio Liberty | 2000-12-13 | пресса | текст оригинала |
+| `RFN_020308` | [RFE/RL Newsline, 2002-03-08](https://www.rferl.org/a/1142631.html) | Radio Free Europe/Radio Liberty | 2002-03-08 | пресса | текст оригинала |
+| `ELIMCOURT98` | [Решение Московского судебного участка Жетысуского суда Алматы от 12.03.1998 (Абдрахманов против «Каравана»)](https://nomad.su/?a=11-200204180002) | архив фонда «Адил соз», перепечатка nomad.su | 2002-04-18 | обзор госоргана или международной организации | текст оригинала |
+| `KOMM950505` | [Дело о взыскании $1 млн.](https://www.kommersant.ru/doc/108171) | Коммерсантъ | 1995-05-05 | пресса | текст оригинала |
+| `KOMM940921` | [Перестановки в правительстве Казахстана](https://www.kommersant.ru/doc/90226) | Коммерсантъ | 1994-09-21 | пресса | текст оригинала |
+| `ASHLITER1` | [Элбасы и бизнес-элита. На заре независимости (часть первая), Д. Ашимбаев](https://centrasia.org/newsA.php?st=1591850040) | liter.kz; прочитано в перепечатке centrasia.org | 2020-06-10 | аналитический пересказ | текст оригинала |
+| `CASARS` | [Сарсенов Р. Т., справка](https://centrasia.org/person2.php?st=1293998439) | centrasia.org |  | аналитический пересказ | текст оригинала |
+| `ASHNG14` | [Ашимбаев, история нефтегазовых компаний](https://centrasia.org/newsA.php?st=1409894340) | centrasia.org (перепечатка) | 2014-09-05 | аналитический пересказ | текст оригинала |
+| `CAPALYM` | [Палымбетов Б. А., справка](https://centrasia.org/person2.php?st=1082191694) | centrasia.org |  | аналитический пересказ | текст оригинала |
+| `SUNKAR08` | [Первый шаг к национализации АО «Мангистаумунайгаз», А. Тонкопрядченко](https://nomad.su/?a=13-200806100812) | suncar.kz, перепечатка nomad.su | 2008-06-10 | пресса | текст оригинала |
+| `KOMM011116` | [Нурсултан Назарбаев разоблачил зятя](https://www.kommersant.ru/doc/292849) | Коммерсантъ | 2001-11-16 | пресса | текст оригинала |
+| `KOMM030120` | [Орел степной, казах лихой](https://www.kommersant.ru/doc/359664) | Коммерсантъ | 2003-01-20 | пресса | текст оригинала |
+| `KOMM051003` | [ЛУКОЙЛ закрепится в Казахстане](https://www.kommersant.ru/doc/614088) | Коммерсантъ | 2005-10-03 | пресса | текст оригинала |
+| `R940186` | [Распоряжение Премьер-министра № 186-р «Об аннулировании правительственных гарантий»](https://old.adilet.zan.kz/rus/docs/R940000186_) | Правительство РК (база «Әділет») | 1994-05-06 | первичный документ | текст оригинала |
+| `R940315` | [Распоряжение Премьер-министра № 315-р «О правительственных гарантиях» (с поправкой № 484-р от 02.12.1994)](https://old.adilet.zan.kz/rus/docs/R940000315_) | Правительство РК (база «Әділет») | 1994-08-10 | первичный документ | текст оригинала |
+| `P941300` | [Постановление Кабмина № 1300 «Об упорядочении учета гарантий Республики Казахстан»](https://old.adilet.zan.kz/rus/docs/P940001300_) | Правительство РК (база «Әділет») | 1994-11-16 | первичный документ | текст оригинала |
+| `P940855` | [Постановление Кабмина № 855 «Об обеспечении выполнения обязательств Республики Казахстан по погашению иностранных кредитов»](https://old.adilet.zan.kz/rus/docs/P940000855_) | Правительство РК (база «Әділет») | 1994-07-29 | первичный документ | текст оригинала |
+| `K941814` | [Постановление Президента № 1814 «О чрезвычайных мерах по обеспечению выполнения обязательств… по иностранным кредитам»](https://old.adilet.zan.kz/rus/docs/K940001814_) | Правительство РК (база «Әділет») | 1994-07-16 | первичный документ | текст оригинала |
+| `P940109` | [Постановление Кабмина № 109 о привлечении иностранных кредитов для закупки продовольствия и товаров](https://old.adilet.zan.kz/rus/docs/P940000109_) | Правительство РК (база «Әділет») | 1994-01-31 | первичный документ | текст оригинала |
+| `P940866` | [Постановление Кабмина № 866 «Об утверждении перечня проектов, финансируемых за счет кредита… Турецкой Республики»](https://old.adilet.zan.kz/rus/docs/P940000866_) | Правительство РК (база «Әділет») | 1994-08-02 | первичный документ | текст оригинала |
+| `P930503` | [Постановление Кабмина № 503 о проектах по технологии фирмы «Мерхав»](https://old.adilet.zan.kz/rus/docs/P930000503_) | Правительство РК (база «Әділет») | 1993-06-14 | первичный документ | текст оригинала |
+| `P960308` | [Постановление Правительства № 308 «О погашении задолженности финансово-инвестиционной компании "Алемсистем"»](https://old.adilet.zan.kz/rus/docs/P960000308_) | Правительство РК (база «Әділет») | 1996-03-13 | первичный документ | текст оригинала |
+| `P971860` | [Постановление Правительства № 1860 о платежах за несостоятельных заемщиков](https://old.adilet.zan.kz/rus/docs/P970001860_) | Правительство РК (база «Әділет») | 1997-12-30 | первичный документ | текст оригинала |
+| `P980419` | [Постановление Правительства № 419 о платежах за несостоятельных заемщиков](https://old.adilet.zan.kz/rus/docs/P980000419_) | Правительство РК (база «Әділет») | 1998-05-08 | первичный документ | текст оригинала |
+| `P991267` | [Постановление Правительства № 1267 о платежах за несостоятельных заемщиков за сентябрь 1999 года](https://old.adilet.zan.kz/rus/docs/P990001267_) | Правительство РК (база «Әділет») | 1999-08-27 | первичный документ | текст оригинала |
+| `P180277` | [Постановление Правительства № 277 о долге АО «Казахско-Австрийское СП "Рахат"»](https://old.adilet.zan.kz/rus/docs/P1800000277) | Правительство РК (база «Әділет») | 2018-05-17 | первичный документ | текст оригинала |
+| `FORB19RAH` | [«Какая судьба ждёт отель Кайрата Боранбаева»](https://forbes.kz/articles/kakaya_sudba_jdet_otel_kayrata_boranbaeva) | Forbes Kazakhstan | 2019-04-04 | пресса | автоматическая выписка |
+| `P960652` | [Постановление Правительства № 652 о реализации долгов по директивным кредитам и межзачёту](https://old.adilet.zan.kz/rus/docs/P960000652_) | Правительство РК (база «Әділет») | 1996-05-28 | первичный документ | текст оригинала |
+| `P941022` | [Постановление Кабмина № 1022 о комбайнах для «Кен дала» (с поправками до 23.09.1996)](https://old.adilet.zan.kz/rus/docs/P940001022_) | Правительство РК (база «Әділет») | 1994-09-14 | первичный документ | текст оригинала |
+| `P990702` | [Постановление Правительства № 702 «О Программе правительственного и гарантированного правительством заимствования на 1999–2008 годы»](https://old.adilet.zan.kz/rus/docs/P990000702_) | Правительство РК (база «Әділет») | 1999-06-05 | первичный документ | текст оригинала |
+| `U984184` | [Указ № 4184 об утверждении Соглашения РК и РФ от 08.10.1998 о взаимных финансовых вопросах (текст с поправкой 09.10.2000)](https://old.adilet.zan.kz/rus/docs/U980004184_) | Правительство РК (база «Әділет») | 1998-12-24 | первичный документ | текст оригинала |
+| `P950296` | [Постановление Кабмина № 296 о проектах концерна «Азат» по германской линии](https://old.adilet.zan.kz/rus/docs/P950000296_) | Правительство РК (база «Әділет») | 1995-03-17 | первичный документ | текст оригинала |
+| `P960210` | [Постановление Правительства № 210 «О погашении задолженности финансово-инвестиционной компании "Алемсистем"»](https://old.adilet.zan.kz/rus/docs/P960000210_) | Правительство РК (база «Әділет») | 1996-02-19 | первичный документ | текст оригинала |
+| `R960570` | [Распоряжение Премьер-министра № 570-р «О платежах по иностранным кредитам»](https://old.adilet.zan.kz/rus/docs/R960000570_) | Правительство РК (база «Әділет») | 1996-12-18 | первичный документ | текст оригинала |
+| `P961134` | [Постановление Правительства № 1134 «О проведении зачета по бюджетным долгам»](https://old.adilet.zan.kz/rus/docs/P960001134_) | Правительство РК (база «Әділет») | 1996-09-18 | первичный документ | текст оригинала |
+| `R960442` | [Распоряжение Премьер-министра № 442-р «Об открытии валютного счета»](https://old.adilet.zan.kz/rus/docs/R960000442_) | Правительство РК (база «Әділет») | 1996-09-17 | первичный документ | текст оригинала |
+| `R970229` | [Распоряжение Премьер-министра № 229-р о возврате кредитов межзачёта (с поправкой № 310-р от 16.09.1997)](https://old.adilet.zan.kz/rus/docs/R970000229_) | Правительство РК (база «Әділет») | 1997-07-14 | первичный документ | текст оригинала |
+| `P971495` | [Постановление Правительства № 1495 о платежах по негосударственным займам с госгарантией](https://old.adilet.zan.kz/rus/docs/P970001495_) | Правительство РК (база «Әділет») | 1997-11-05 | первичный документ | текст оригинала |
+| `FBIS_940616` | [FBIS Daily Report: Central Eurasia, № 116, 16.06.1994](https://archive.org/details/micro_IA1176916_0220) | Foreign Broadcast Information Service (США), перевод | 1994-06-16 | пресса | текст оригинала |
+| `FBIS_940909` | [FBIS Daily Report: Central Eurasia, № 175, 09.09.1994](https://archive.org/details/micro_IA1176916_0283) | Foreign Broadcast Information Service (США), перевод | 1994-09-09 | пресса | текст оригинала |
+| `FBIS_960311` | [FBIS Daily Report: Central Eurasia, № 048, 11.03.1996](https://archive.org/details/micro_IA1176916_0742) | Foreign Broadcast Information Service (США), перевод | 1996-03-11 | пресса | текст оригинала |
+| `P970896` | [Постановление Правительства № 896 о возврате в бюджет долга конечных заёмщиков по проекту фирмы «Мерхав»](https://old.adilet.zan.kz/rus/docs/P970000896_) | Правительство РК (база «Әділет») | 1997-05-28 | первичный документ | текст оригинала |
+| `FBIS_941202` | [FBIS Daily Report: Central Eurasia, № 232, 2.12.1994](https://archive.org/details/micro_IA1176916_0345) | Foreign Broadcast Information Service (США), перевод | 1994-12-02 | пресса | текст оригинала |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
