@@ -1062,3 +1062,15 @@ def test_step79_pledged_shares():
     assert "(вывод; в статье 2001 года переговоры не упомянуты)" in st["H-HALYK-KKB-MERGER-TRACK"] and round(212/2120*100,6)==10 and any('212 млн' in v for x in R['conflicts'] for v in x['values'])
     # взнос опирается на объявление продавца, а не на ноябрьское сообщение Reuters
     assert 'KASE95380' in R['conflicts'][1]['sources'] and not any('KASE98711' in c[4] for c in R['claims'])
+
+
+def test_step80_june_tender():
+    R=json.load(open(pathlib.Path(__file__).resolve().parents[1]/"state"/"round80.json",encoding="utf-8")); st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    # $17 млн отвечает 138 ₸ за акцию, а не 120 ₸
+    assert round(18075334*138/146.45/1e6,1)==17.0 and round(18075334*120/146.45/1e6,1)==14.8
+    # слух об инициаторе назван неподтверждённым, статус гипотезы из-за него не меняется
+    assert any("Не доказательство" in c[4] and "неподтвержденным" in c[4] for c in R["claims"]) and not next(u for u in R["hyp_updates"] if u["id"]=="H-TEMIR-ASTANA-BLOCK").get("status")
+    assert st["H-ALMATYKUS-GROUP"].startswith("открыта") and "не показано" in st["H-CONSORTIUM-NET"]
+    assert all(r["edge_status"]=="неизвестно" for r in R["tables"][0]["rows"] if "взноса" in r["operation"])
+    # главный довод против: состав «Казахстанского инвестора» сократился к ноябрю
+    assert "состав менялся" in R["new_hyps"][0]["evidence_against"][0] and {"Казкоммерцбанк"}<={r["holder"] for r in R["tables"][0]["rows"]}

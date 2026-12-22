@@ -2150,13 +2150,13 @@
   },
   {
    "id": "CAR01A",
-   "title": "Тендер по продаже госпакета акций Народного банка будет перенесён (стартовая цена 2,12 млрд ₸)",
+   "title": "Тендер по продаже госпакета акций Народного банка будет перенесен на конец июля – начало августа",
    "publisher": "Караван / Kz-today",
    "published": "2001-06-27",
    "doc_class": "пресса",
-   "read_as": "выдержка в поиске",
-   "url": "https://www.caravan.kz/?p=167014",
-   "locator": "фрагмент в поисковой выдаче; страница сайта недоступна из рабочей среды",
+   "read_as": "текст оригинала",
+   "url": "https://www.caravan.kz/news/tender-po-prodazhe-gospaketa-akcijj-narodnogo-banka-budet-perenesen-na-konec-iyulya-nachalo-avgusta-167014/",
+   "locator": "полный текст, файл владельца проекта от 22.12.2026",
    "depends_on": []
   },
   {
@@ -16638,6 +16638,72 @@
    "read_as": "текст оригинала",
    "url": "https://kase.kz/ru/information/news/show/95685",
    "locator": "текст сообщения целиком (kase.kz/api/news, id 95685, поле body; помета GSRW 07.06.01)",
+   "depends_on": []
+  },
+  {
+   "id": "CAR01CONS",
+   "title": "Создан консорциум «Казахстанские инвесторы» для участия в тендере по покупке госпакета Народного банка — глава консорциума",
+   "publisher": "Kz-today / Караван",
+   "published": "2001-06-22",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.caravan.kz/news/sozdan-konsorcium-kazakhstanskie-investory-dlya-uchastiya-v-tendere-po-pokupke-gospaketa-narodnogo-banka-glava-konsorciuma-166966/",
+   "locator": "полный текст, файл владельца проекта от 22.12.2026",
+   "depends_on": []
+  },
+  {
+   "id": "CAR01POL",
+   "title": "Политика консорциума «Казахстанский инвестор» по покупке госпакета акций Народного банка будет разумной — глава консорциума",
+   "publisher": "Kz-today / Караван",
+   "published": "2001-06-26",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.caravan.kz/news/politika-konsorciuma-kazakhstanskijj-investor-po-pokupke-gospaketa-akcijj-narodnogo-banka-budet-razumnojj-glava-konsorciuma-167036/",
+   "locator": "полный текст, файл владельца проекта от 22.12.2026",
+   "depends_on": []
+  },
+  {
+   "id": "CAR01KKBPREF",
+   "title": "Акционеры Казкоммерцбанка обсудят вопросы выпуска привилегированных акций и создания дочерних банков в других странах",
+   "publisher": "Караван, по пресс-релизу банка",
+   "published": "2001-07-03",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.caravan.kz/news/akcionery-kazkommercbanka-obsudyat-voprosy-vypuska-privilegirovannykh-akcijj-i-sozdaniya-dochernikh-bankov-v-drugikh-stranakh-167174/",
+   "locator": "полный текст, файл владельца проекта от 22.12.2026",
+   "depends_on": []
+  },
+  {
+   "id": "KASE96156",
+   "title": "ОАО «Алматы Кус» вошло в состав консорциума для участия в аукционе по покупке госпакета акций ОАО «Народный Банк Казахстана»",
+   "publisher": "KASE",
+   "published": "2001-07-03",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/96156",
+   "locator": "текст сообщения целиком (kase.kz/api/news, id 96156, поле body): изложение протокола собрания",
+   "depends_on": []
+  },
+  {
+   "id": "KASE96018",
+   "title": "Казахстан продаст госпакет Халык банка в конце июля–августе, повысив цену",
+   "publisher": "Reuters (лента KASE)",
+   "published": "2001-06-27",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/96018",
+   "locator": "текст сообщения целиком (kase.kz/api/news, id 96018, поле body)",
+   "depends_on": []
+  },
+  {
+   "id": "KASE96179",
+   "title": "Тендер по продаже 33% Халык банка Казахстана будет не раньше августа–сентября — Нацбанк",
+   "publisher": "Reuters (лента KASE)",
+   "published": "2001-07-04",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/96179",
+   "locator": "текст сообщения целиком (kase.kz/api/news, id 96179, поле body)",
    "depends_on": []
   }
  ],

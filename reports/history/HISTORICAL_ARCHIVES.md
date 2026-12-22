@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 1494, утверждений: 2218.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 1500, утверждений: 2229.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 914.
+- Текст оригинала: 926.
 - Автоматическая выписка: 1022.
-- Выдержка в поиске: 282.
+- Выдержка в поиске: 281.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -210,7 +210,7 @@
 | `SAI23` | [История создания Halyk Bank. Часть 2: Операция «приватизация» — воспоминания А. Сайденова (председатель правления в 2000–2002 годах)](https://kapital.kz/finance/119610/istoriya-sozdaniya-halyk-bank-chast-2-operatsiya-privatizatsiya.html) | Kapital.kz | 2023-10-17 | пресса | текст оригинала |
 | `KASE121137` | [Kazakhstan sold 16.7% in Halyk Bank (Reuters)](https://kase.kz/en/news/show/121137) | KASE / ИРБИС | 1999-12-14 | пресса | выдержка в поиске |
 | `KASE121263` | [16.7% shares of Halyk Savings Bank of Kazakhstan was sold at the closed tender (пресс-релиз Комитета по приватизации)](https://kase.kz/en/news/show/121263) | KASE | 1999-12-22 | пресса | выдержка в поиске |
-| `CAR01A` | [Тендер по продаже госпакета акций Народного банка будет перенесён (стартовая цена 2,12 млрд ₸)](https://www.caravan.kz/?p=167014) | Караван / Kz-today | 2001-06-27 | пресса | выдержка в поиске |
+| `CAR01A` | [Тендер по продаже госпакета акций Народного банка будет перенесен на конец июля – начало августа](https://www.caravan.kz/news/tender-po-prodazhe-gospaketa-akcijj-narodnogo-banka-budet-perenesen-na-konec-iyulya-nachalo-avgusta-167014/) | Караван / Kz-today | 2001-06-27 | пресса | текст оригинала |
 | `CAR01B` | [Стартовая цена госпакета акций Народного банка большой роли не играет — вице-премьер](https://www.caravan.kz/?p=168496) | Караван / Kz-today | 2001 | пресса | выдержка в поиске |
 | `KASE133856` | [ANALYSIS: Halyk Bank shareholders may use high selling price of SBS to receive profit](https://kase.kz/en/news/show/133856) | KASE / ИРБИС | 2001-11-22 | аналитический пересказ | автоматическая выписка |
 | `KASE134653` | [Mangistaumunaigas consortium sold block of Halyk Bank shares in the amount of 33.33% to new group of shareholders](https://kase.kz/en/news/show/134653/) | KASE / Kazakhstan today | 2002-01-10 | пресса | выдержка в поиске |
@@ -1516,6 +1516,12 @@
 | `CAR01KKB` | [Казкоммерцбанк намерен подать заявку на участие в тендере по продаже госпакета акций Народного банка «под самый занавес»](https://www.caravan.kz/news/kazkommercbank-nameren-podat-zayavku-na-uchastie-v-tendere-po-prodazhe-gospaketa-akcijj-narodnogo-banka-pod-samyjj-zanaves-predsedatel-soveta-direkto-166534/) | Караван (caravan.kz) | 2001-06-06 | пресса | текст оригинала |
 | `KASE95380` | [28 июня 2001 года состоится аукцион по продаже 33,33% акций ОАО «Народный Банк Казахстана»](https://kase.kz/ru/information/news/show/95380) | ИРБИС / KASE | 2001-05-24 | пресса | текст оригинала |
 | `KASE95685` | [Казкоммерцбанк подаст заявку на участие в тендере по продаже госпакета акций Народного банка](https://kase.kz/ru/information/news/show/95685) | GSRW (лента KASE) | 2001-06-08 | пресса | текст оригинала |
+| `CAR01CONS` | [Создан консорциум «Казахстанские инвесторы» для участия в тендере по покупке госпакета Народного банка — глава консорциума](https://www.caravan.kz/news/sozdan-konsorcium-kazakhstanskie-investory-dlya-uchastiya-v-tendere-po-pokupke-gospaketa-narodnogo-banka-glava-konsorciuma-166966/) | Kz-today / Караван | 2001-06-22 | пресса | текст оригинала |
+| `CAR01POL` | [Политика консорциума «Казахстанский инвестор» по покупке госпакета акций Народного банка будет разумной — глава консорциума](https://www.caravan.kz/news/politika-konsorciuma-kazakhstanskijj-investor-po-pokupke-gospaketa-akcijj-narodnogo-banka-budet-razumnojj-glava-konsorciuma-167036/) | Kz-today / Караван | 2001-06-26 | пресса | текст оригинала |
+| `CAR01KKBPREF` | [Акционеры Казкоммерцбанка обсудят вопросы выпуска привилегированных акций и создания дочерних банков в других странах](https://www.caravan.kz/news/akcionery-kazkommercbanka-obsudyat-voprosy-vypuska-privilegirovannykh-akcijj-i-sozdaniya-dochernikh-bankov-v-drugikh-stranakh-167174/) | Караван, по пресс-релизу банка | 2001-07-03 | пресса | текст оригинала |
+| `KASE96156` | [ОАО «Алматы Кус» вошло в состав консорциума для участия в аукционе по покупке госпакета акций ОАО «Народный Банк Казахстана»](https://kase.kz/ru/information/news/show/96156) | KASE | 2001-07-03 | пресса | текст оригинала |
+| `KASE96018` | [Казахстан продаст госпакет Халык банка в конце июля–августе, повысив цену](https://kase.kz/ru/information/news/show/96018) | Reuters (лента KASE) | 2001-06-27 | пресса | текст оригинала |
+| `KASE96179` | [Тендер по продаже 33% Халык банка Казахстана будет не раньше августа–сентября — Нацбанк](https://kase.kz/ru/information/news/show/96179) | Reuters (лента KASE) | 2001-07-04 | пресса | текст оригинала |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
