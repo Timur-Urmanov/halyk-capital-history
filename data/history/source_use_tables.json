@@ -5558,5 +5558,527 @@
    }
   ],
   "step": 82
+ },
+ {
+  "title": "Чем финансировались Arna-Sprint и New Tech / ASTEL",
+  "note": "Пустые места не заполнены догадкой.",
+  "rows": [
+   {
+    "date": "1993-03",
+    "source_of_funds": "неизвестно",
+    "holder": "учредители Arna-Sprint Data Communications",
+    "operation": "вклады в капитал",
+    "recipient": "Arna-Sprint",
+    "asset": "капитал СП",
+    "amount": "неизвестно",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "FORBAST16"
+   },
+   {
+    "date": "1994",
+    "source_of_funds": "банк (в источнике «ТуранАлем»)",
+    "holder": "Arna-Sprint",
+    "operation": "кредит на областные узлы",
+    "recipient": "Arna-Sprint",
+    "asset": "сеть KazNet",
+    "amount": "не раскрыто",
+    "currency": "",
+    "edge_status": "сценарий",
+    "source": "DBKAZ24"
+   },
+   {
+    "date": "1997-01-13",
+    "source_of_funds": "четыре учредителя",
+    "holder": "ТОО «New Tech»",
+    "operation": "взносы в капитал",
+    "recipient": "New Tech",
+    "asset": "100% долей",
+    "amount": "530 000",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "ASTLMEM06"
+   },
+   {
+    "date": "2000-08-29",
+    "source_of_funds": "New Tech",
+    "holder": "New Tech",
+    "operation": "покупка товарных знаков",
+    "recipient": "Arna-Sprint",
+    "asset": "«ASTEL», «KazNet»",
+    "amount": "не раскрыто",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "ASTLMEM06"
+   },
+   {
+    "date": "1999–2003",
+    "source_of_funds": "IT Invest Ltd",
+    "holder": "New Tech / ASTEL",
+    "operation": "займы",
+    "recipient": "New Tech / ASTEL",
+    "asset": "линии 2002–2003 годов — телекоммуникационное оборудование и оборотные средства (отчёт ASTEL за 2007 год); по займам 1999 и 2001 годов не раскрыто",
+    "amount": "2 011 900",
+    "currency": "USD",
+    "edge_status": "расчёт",
+    "source": "ASTLPROS04"
+   },
+   {
+    "date": "2001-07-10",
+    "source_of_funds": "Darley Investments",
+    "holder": "ASTEL",
+    "operation": "заём",
+    "recipient": "New Tech / ASTEL",
+    "asset": "не раскрыто",
+    "amount": "499 972",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "ASTLPROS04"
+   },
+   {
+    "date": "2001-12 – 2003-02",
+    "source_of_funds": "«ТехноЦентр Лтд»; IT Invest",
+    "holder": "ОАО «ASTEL»",
+    "operation": "оплата акций",
+    "recipient": "ASTEL",
+    "asset": "75 000 акций",
+    "amount": "75 000 000",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "ASTLPROS04"
+   },
+   {
+    "date": "2008-10-01 – 2009-01-01",
+    "source_of_funds": "неизвестно",
+    "holder": "шесть физических лиц, включая М. Абдрахманова и А. Тунгушбаева (на 31.12.2007 он владел 100 % IT Invest)",
+    "operation": "вход в капитал вместо IT Invest",
+    "recipient": "неизвестно",
+    "asset": "по 18 080 акций",
+    "amount": "не раскрыто",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "ASTLHOLD"
+   },
+   {
+    "date": "2006-I кв.",
+    "source_of_funds": "не раскрыто",
+    "holder": "«ТехноЦентр», IT Invest, «Реалти Аксес»",
+    "operation": "оплата 151 000 акций",
+    "recipient": "ASTEL",
+    "asset": "акции ASTEL",
+    "amount": "151 000",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "ASTLFIN05"
+   }
+  ],
+  "step": 83
+ },
+ {
+  "title": "Деньги: КазТрансОйл/«Интергаз» → KazTransCom → ASTEL",
+  "note": "Пустые места не заполнены догадкой.",
+  "rows": [
+   {
+    "date": "2001",
+    "source_of_funds": "КазТрансОйл",
+    "holder": "KazTransCom",
+    "operation": "оплата услуг связи (выручка)",
+    "recipient": "KazTransCom",
+    "asset": "услуги",
+    "amount": "401 591",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTCFIN02ER"
+   },
+   {
+    "date": "2002",
+    "source_of_funds": "КазТрансОйл",
+    "holder": "KazTransCom",
+    "operation": "выручка",
+    "recipient": "KazTransCom",
+    "asset": "услуги",
+    "amount": "914 683",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTCFIN02ER"
+   },
+   {
+    "date": "2002",
+    "source_of_funds": "Интергаз Центральная Азия",
+    "holder": "KazTransCom",
+    "operation": "выручка",
+    "recipient": "KazTransCom",
+    "asset": "услуги",
+    "amount": "965 478",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTCFIN02ER"
+   },
+   {
+    "date": "2004",
+    "source_of_funds": "КазТрансОйл",
+    "holder": "KazTransCom",
+    "operation": "выручка",
+    "recipient": "KazTransCom",
+    "asset": "услуги",
+    "amount": "961 685 (по КазТрансОйлу; по KazTransCom — 985 701)",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTO04AUD"
+   },
+   {
+    "date": "2005",
+    "source_of_funds": "КазТрансОйл",
+    "holder": "KazTransCom",
+    "operation": "выручка",
+    "recipient": "KazTransCom",
+    "asset": "услуги",
+    "amount": "1 240 342",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTCFIN06"
+   },
+   {
+    "date": "2003",
+    "source_of_funds": "KazTransCom",
+    "holder": "ASTEL",
+    "operation": "выручка",
+    "recipient": "ASTEL",
+    "asset": "услуги связи",
+    "amount": "198 025",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "ASTLPROS04"
+   },
+   {
+    "date": "2003",
+    "source_of_funds": "КазТрансОйл",
+    "holder": "ASTEL",
+    "operation": "выручка",
+    "recipient": "ASTEL",
+    "asset": "услуги связи",
+    "amount": "50 408",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "ASTLPROS04"
+   },
+   {
+    "date": "01–10.2005",
+    "source_of_funds": "KazTransCom",
+    "holder": "ASTEL",
+    "operation": "выручка",
+    "recipient": "ASTEL",
+    "asset": "оборудование и услуги",
+    "amount": "990 392",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "ASTLMEM06"
+   },
+   {
+    "date": "1992–2004",
+    "source_of_funds": "ASTEL / KazTransCom / М. Абдрахманов",
+    "holder": "",
+    "operation": "передача денег — в прочитанных документах не найдено",
+    "recipient": "Т. Кулибаев или «Алмэкс»",
+    "asset": "",
+    "amount": "",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "KTCMEM04R ASTLMEM06"
+   }
+  ],
+  "step": 83
+ },
+ {
+  "title": "Кредиторы KazTransCom и ASTEL",
+  "note": "Пустые места не заполнены догадкой.",
+  "rows": [
+   {
+    "date": "2001-12-31",
+    "source_of_funds": "Казкоммерцбанк",
+    "holder": "KazTransCom",
+    "operation": "остаток займа",
+    "recipient": "KazTransCom",
+    "asset": "",
+    "amount": "453 011",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTCFIN02ER"
+   },
+   {
+    "date": "2002-12-31",
+    "source_of_funds": "Казкоммерцбанк",
+    "holder": "KazTransCom",
+    "operation": "остаток займа",
+    "recipient": "KazTransCom",
+    "asset": "",
+    "amount": "719 578",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTCFIN02ER"
+   },
+   {
+    "date": "2002-12-31",
+    "source_of_funds": "Альянс Банк",
+    "holder": "KazTransCom",
+    "operation": "остаток займа",
+    "recipient": "KazTransCom",
+    "asset": "",
+    "amount": "60 000",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTCFIN02ER"
+   },
+   {
+    "date": "1999–2003",
+    "source_of_funds": "IT Invest Ltd (BVI)",
+    "holder": "ASTEL",
+    "operation": "займы (остаток основного долга; получено 502 000; 499 950; 250 000; 759 950)",
+    "recipient": "ASTEL",
+    "asset": "",
+    "amount": "63 053; 474 586; 250 000; 759 950",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "ASTLMEM06"
+   },
+   {
+    "date": "1997–2005",
+    "source_of_funds": "Народный банк Казахстана",
+    "holder": "",
+    "operation": "заём — в прочитанных документах не найдено; есть гарантия ASTEL в адрес банка за третьих лиц, 47 915 тыс. ₸ на 31.12.2005–31.12.2007",
+    "recipient": "ASTEL / KazTransCom / «Родник»",
+    "asset": "",
+    "amount": "",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "KTCMEM04R ASTLMEM06"
+   }
+  ],
+  "step": 83
+ },
+ {
+  "title": "Как «Родник» получил 49,9999 % и 79,95 % KazTransCom",
+  "note": "Пустые места не заполнены догадкой.",
+  "rows": [
+   {
+    "date": "1999-09-17",
+    "source_of_funds": "увеличение капитала КазТрансОйла",
+    "holder": "государство",
+    "operation": "поручение передать госпакет «Байланыса» (размер не указан)",
+    "recipient": "КазТрансОйл",
+    "asset": "акции «Байланыса»",
+    "amount": "не раскрыто",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "PP1400"
+   },
+   {
+    "date": "до 2001-05-02",
+    "source_of_funds": "неизвестно",
+    "holder": "неизвестно",
+    "operation": "приобретение ≈96 % «Байланыса»",
+    "recipient": "«Родник» (вероятно)",
+    "asset": "акции «Байланыса»",
+    "amount": "неизвестно",
+    "currency": "KZT",
+    "edge_status": "неизвестно",
+    "source": "TNG591"
+   },
+   {
+    "date": "2001-06-08 – 2001-12-31",
+    "source_of_funds": "вероятно, акции «Байланыса»; денежный взнос не показан",
+    "holder": "«Родник»",
+    "operation": "обмен 5 к 1 (возможно, и последующее перераспределение)",
+    "recipient": "«Родник»",
+    "asset": "994 623 простых акций KazTransCom",
+    "amount": "чистые активы «Байланыса» 668 859 (весь, 100 %)",
+    "currency": "тыс. KZT",
+    "edge_status": "расчёт",
+    "source": "KTCFIN02ER"
+   },
+   {
+    "date": "2001-06-08 – 2001-12-31",
+    "source_of_funds": "акции «Байланыса»",
+    "holder": "ТНГ / КМГ",
+    "operation": "обмен 5 к 1",
+    "recipient": "государство",
+    "asset": "36 710 акций KazTransCom",
+    "amount": "7 342 акции «Байланыса»",
+    "currency": "шт.",
+    "edge_status": "расчёт",
+    "source": "KTCFIN02ER"
+   },
+   {
+    "date": "2004-08 – 2005-02",
+    "source_of_funds": "дивиденды 2003 года",
+    "holder": "все акционеры",
+    "operation": "допэмиссия 397 850 акций по 20 ₸",
+    "recipient": "«Родник», КМГ; «Союз-Инвест» — предположительно",
+    "asset": "акции",
+    "amount": "7 957",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTCAGM04D KTCFIN05"
+   },
+   {
+    "date": "2005-12-29",
+    "source_of_funds": "неизвестно",
+    "holder": "«Родник»",
+    "operation": "покупка",
+    "recipient": "КазМунайГаз",
+    "asset": "714 936 акций",
+    "amount": "1 036 657",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTCFIN05"
+   },
+   {
+    "date": "2005-12-29",
+    "source_of_funds": "неизвестно",
+    "holder": "«Телеком-Азия»",
+    "operation": "покупка",
+    "recipient": "КазМунайГаз",
+    "asset": "237 516 акций",
+    "amount": "344 398",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTCFIN05"
+   },
+   {
+    "date": "2005-12-29",
+    "source_of_funds": "неизвестно",
+    "holder": "«Технотекс»",
+    "operation": "покупка",
+    "recipient": "КазМунайГаз",
+    "asset": "237 516 акций",
+    "amount": "344 398",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTCFIN05"
+   }
+  ],
+  "step": 83
+ },
+ {
+  "title": "Сеть: доставшееся и построенное заново",
+  "note": "Пустые места не заполнены догадкой.",
+  "rows": [
+   {
+    "date": "2000-12-31",
+    "source_of_funds": "не раскрыто (старое, индексированное имущество)",
+    "holder": "«КазТрансСвязь»",
+    "operation": "остаток, оборудование",
+    "recipient": "",
+    "asset": "износ 76 %",
+    "amount": "642 797 (первоначальная); 156 087 (остаточная)",
+    "currency": "тыс. KZT",
+    "edge_status": "расчёт",
+    "source": "KTCFIN01"
+   },
+   {
+    "date": "2001",
+    "source_of_funds": "присоединение двух компаний",
+    "holder": "KazTransCom",
+    "operation": "получены основные средства",
+    "recipient": "",
+    "asset": "",
+    "amount": "1 305 983 (первоначальная); износ 573 682",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTCFIN01"
+   },
+   {
+    "date": "2001",
+    "source_of_funds": "вероятно, кредит Казкоммерцбанка (получено 453 011) и свои средства",
+    "holder": "KazTransCom",
+    "operation": "покупка основных средств",
+    "recipient": "",
+    "asset": "",
+    "amount": "431 794",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTCFIN01"
+   },
+   {
+    "date": "2002",
+    "source_of_funds": "вероятно, кредиты (получено 480 445) и свои средства",
+    "holder": "KazTransCom",
+    "operation": "покупка основных средств",
+    "recipient": "",
+    "asset": "",
+    "amount": "550 717",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTCFIN02ER"
+   },
+   {
+    "date": "2004",
+    "source_of_funds": "облигации 2003 года и свои средства",
+    "holder": "KazTransCom",
+    "operation": "покупка основных средств",
+    "recipient": "",
+    "asset": "",
+    "amount": "660 159",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTCFIN05"
+   },
+   {
+    "date": "2005",
+    "source_of_funds": "облигации, векселя, свои средства",
+    "holder": "KazTransCom",
+    "operation": "покупка основных средств",
+    "recipient": "",
+    "asset": "",
+    "amount": "1 631 531",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTCFIN05"
+   }
+  ],
+  "step": 83
+ },
+ {
+  "title": "«Транстелеком»: капитал и цена частного входа",
+  "note": "Пустые места не заполнены догадкой.",
+  "rows": [
+   {
+    "date": "2000-11-08",
+    "source_of_funds": "государство (форма взноса не раскрыта)",
+    "holder": "Комитет госимущества",
+    "operation": "первый выпуск акций",
+    "recipient": "Транстелеком",
+    "asset": "399 858 акций",
+    "amount": "399 858",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "TTCMEM19"
+   },
+   {
+    "date": "2015-05 (итог конкурса); 2016-06-17 (переход акций)",
+    "source_of_funds": "неизвестно",
+    "holder": "М. Муханов",
+    "operation": "покупка 49 %",
+    "recipient": "КТЖ",
+    "asset": "акции",
+    "amount": "более 8 940 000",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "TTC15T"
+   },
+   {
+    "date": "2018-04-16 (договор); 2020-01-29 (переход акций)",
+    "source_of_funds": "неизвестно",
+    "holder": "М. Муханов",
+    "operation": "покупка 26 % минус 1 акция (сумма — по сообщению прессы; переход акций установлен)",
+    "recipient": "КТЖ",
+    "asset": "акции",
+    "amount": "9 450 000",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "TTCINB18"
+   }
+  ],
+  "step": 83
  }
 ]

@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 1519, утверждений: 2301.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 1565, утверждений: 2389.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,8 +15,8 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 963.
-- Автоматическая выписка: 1039.
+- Текст оригинала: 1040.
+- Автоматическая выписка: 1050.
 - Выдержка в поиске: 299.
 
 ## Источники
@@ -1541,6 +1541,52 @@
 | `BSTG11132` | [Tribunal pénal fédéral, Cour des plaintes, décision BB.2011.132 (A. c. MPC, B., trust C.)](https://entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BB-2011-132_2012-06-27.pdf) | Федеральный уголовный суд Швейцарии (копия entscheidsuche.ch) | 2012-06-27 | первичный документ | текст оригинала |
 | `P980231` | [Постановление Правительства РК № 231 «Об активизации работы совместных межправительственных комиссий…»](https://old.adilet.zan.kz/rus/docs/P980000231_) | Правительство РК (Әділет) | 1998-03-19 | первичный документ | текст оригинала |
 | `P920992` | [Постановление КМ РК № 992 (казахско-пакистанская комиссия)](https://old.adilet.zan.kz/rus/docs/P920000992_) | Кабинет Министров РК (Әділет) | 1992-11-26 | первичный документ | текст оригинала |
+| `ASTLMEM06` | [Инвестиционный меморандум АО «ASTEL»](https://kase.kz/files/emitters/ASTL/astlf7_2006.pdf) | АО «ASTEL» (файл KASE) | 2006 | первичный документ | текст оригинала |
+| `ASTLPROS04` | [Проспект эмиссии облигаций ОАО «ASTEL» (данные на 01.05.2004)](https://kase.kz/files/emitters/ASTL/astlf9_2006.pdf) | ОАО «ASTEL» (файл KASE) | 2004 | первичный документ | текст оригинала |
+| `ASTLHOLD` | [KASE: держатели 5% и более акций ASTL, поквартальный архив 01.10.2006–01.10.2026](https://kase.kz/api/companies/issuers/ASTL/shareholders) | Казахстанская фондовая биржа | 2026 | первичный документ | текст оригинала |
+| `KAZTEL94` | [Постановление Кабинета Министров РК от 17.06.1994 № 666 «О создании национальной акционерной компании „Казактелеком“»](https://zakon.uchet.kz/rus/docs/P940000666_) | Кабинет Министров РК (база uchet.kz) | 1994-06-17 | первичный документ | текст оригинала |
+| `KZTKCH01` | [ОАО «Казахтелеком»: характеристика деятельности (по заключению листинговой комиссии)](https://kase.kz/en/information/news/show/129524/) | KASE / IRBIS | 2001-04-04 | первичный документ | текст оригинала |
+| `KZTKFIN01` | [Финансовая отчётность ОАО «Казахтелеком» за 2001 год (аудит)](https://kase.kz/files/emitters/KZTK/kztk_2001.pdf) | ОАО «Казахтелеком» (файл KASE) | 2002 | первичный документ | текст оригинала |
+| `MINSV91` | [Постановление Кабинета Министров Казахской ССР 1991 года № 688 «Вопросы Министерства связи Казахской ССР»](https://old.adilet.zan.kz/rus/docs/P910000688_) | Кабинет Министров КазССР (ИПС «Әділет») | 1991 | первичный документ | текст оригинала |
+| `MINSV92` | [Постановление Кабинета Министров РК от 11.03.1992 № 215 «О неотложных мерах по обеспечению самостоятельности систем связи»](https://zakon.uchet.kz/rus/docs/P920000215_) | Кабинет Министров РК (база uchet.kz) | 1992-03-11 | первичный документ | текст оригинала |
+| `FORBAST16` | [Центр связи / Как франшиза из США стала крупной телеком-корпорацией Казахстана](https://forbes.kz/articles/tsentr_svyazi_1) | Forbes Kazakhstan | 2016 | пресса | текст оригинала |
+| `FORBMA21` | [Герой с обложки: чем живёт один из самых успешных бизнес-ангелов Казахстана](https://forbes.kz/articles/na_kapitanskom_mostike_1634525490) | Forbes Kazakhstan | 2021-10 | пресса | текст оригинала |
+| `TUNGOB21` | [Скончался Алдар Тунгушбаев](https://tengrinews.kz/kazakhstan_news/skonchalsya-aldar-tungushbaev-434953/) | Tengrinews (сообщение ASTEL) | 2021-04 | пресса | текст оригинала |
+| `DBKAZ24` | [Доступ через городской телефон… с чего начинался Казнет](https://digitalbusiness.kz/2024-06-13/dostup-cherez-gorodskoy-telefon-sumasshedshie-tseni-i-nizkaya-skorost-vspominaem-s-chego-nachinalsya-kaznet/) | Digital Business | 2024-06-13 | пресса | текст оригинала |
+| `NYTSPR90` | [Global Ventures by US Sprint (перепечатка заметки New York Times в TELECOM Digest)](https://utzoo.superglobalmegacorp.com/usenet/b157/comp/dcom/telecom/7447.txt) | TELECOM Digest, comp.dcom.telecom | 1990-03-14 | пресса | текст оригинала |
+| `IPIMNET94` | [Kazakhstan: Snapshot of the Internet around 1990 (доклад Б. Булешева, 1994)](https://sites.google.com/site/internethistoryasia/book1/kazakhstan-snapshot-of-internet-around-1990) | Asia Internet History Projects | 1994 | аналитический пересказ | текст оригинала |
+| `KTCANN06` | [KazTransCom: итоговая информация о событиях за 2006 год](https://kase.kz/files/emitters/KZTC/kztcp_2006.pdf) | KazTransCom (файл KASE) | 2007 | первичный документ | текст оригинала |
+| `KTCMEM04R` | [Инвестиционный меморандум KazTransCom 2004](https://kase.kz/files/emitters/KZTC/kztcf7_2004.pdf) | KazTransCom (файл KASE) | 2004 | первичный документ | текст оригинала |
+| `KTCFIN02ER` | [Audited financial statements KazTransCom 2002](https://kase.kz/files/emitters/KZTC/kztcf6_2002_e.pdf) | KazTransCom (файл KASE) | 2003 | первичный документ | текст оригинала |
+| `ASTLFIN07` | [Аудированная консолидированная отчётность ASTEL 2007](https://kase.kz/files/emitters/ASTL/astlf6_2007.pdf) | ASTEL (файл KASE) | 2008 | первичный документ | текст оригинала |
+| `KASEW010823` | [Обзор рынка KASE, 23–29.08.2001 (сообщение о КазТрансОйле)](https://kase.kz/files/weekly_reports/ru/2001/nbfr08230829.pdf) | KASE | 2001-08 | первичный документ | текст оригинала |
+| `KTCFIN01` | [ОАО «KazTransCom»: финансовая отчётность за 2001 и 2000 годы, аудит Deloitte & Touche (01.03.2003)](https://kase.kz/files/emitters/KZTC/kztcf6_2001.pdf) | KazTransCom / KASE | 2003-03-01 | первичный документ | текст оригинала |
+| `TNG591` | [Постановление Правительства РК от 02.05.2001 № 591 «О создании ЗАО „НК «Транспорт Нефти и Газа»“», приложение 1](https://old.adilet.zan.kz/rus/docs/P010000591_) | Әділет | 2001-05-02 | первичный документ | текст оригинала |
+| `KTO461` | [Постановление Правительства РК от 02.04.1997 № 461 о слиянии ПО «Южнефтепровод» и ПО «Магистральные нефтепроводы Казахстана и Средней Азии»](https://old.adilet.zan.kz/rus/docs/P970000461_) | Әділет | 1997-04-02 | первичный документ | текст оригинала |
+| `UKAZ410` | [Указ Президента Казахской ССР от 31.08.1991 № 410 о переходе предприятий союзного подчинения в ведение республики](https://old.adilet.zan.kz/rus/docs/U910000410_) | Әділет | 1991-08-31 | первичный документ | текст оригинала |
+| `KTZ1101` | [Постановление Правительства РК от 04.08.1999 № 1101 «О мерах по реорганизации РГП „Казакстан темiр жолы“»](https://old.adilet.zan.kz/rus/docs/P990001101_) | Әділет | 1999-08-04 | первичный документ | текст оригинала |
+| `KTZPLAN01` | [План развития РГП «Казакстан темiр жолы» на 2001–2005 годы (ПП РК от 25.09.2001 № 1237)](https://old.adilet.zan.kz/rus/docs/P010001237_) | Әділет | 2001-09-25 | первичный документ | текст оригинала |
+| `TTCMEM19` | [АО «Транстелеком»: инвестиционный меморандум первого выпуска облигаций](https://kase.kz/files/emitters/TCOM/tcomf7b1_2019.pdf) | Транстелеком / KASE | 2019 | первичный документ | текст оригинала |
+| `TTCPROS11` | [АО «Транстелеком»: изменения в проспект выпуска акций, 16.08.2011](https://kase.kz/files/emitters/TCOM/tcomf9_izm_160811.pdf) | Транстелеком / KASE | 2011-08-16 | первичный документ | текст оригинала |
+| `TRACECA99` | [TRACECA/Tacis — Central Asian Railways Restructuring, Module E: Telecommunications, Final Report](https://traceca-org.org/fileadmin/fm-dam/TAREP/18la/ps_lib/18_16_4_ENG_456.pdf) | TRACECA (ЕС) совместно с ЕБРР | 1999-03 | обзор госоргана или международной организации | текст оригинала |
+| `KTOFOL02` | [KazTransOil CJSC made first payment on loan offered by Sumitomo Fujikura Consortium (IRBIS, 29.08.2002)](https://kase.kz/en/news/show/138849/) | KASE / ИРБИС | 2002-08-29 | пресса | текст оригинала |
+| `ESCAPKZ20` | [Страновое исследование по совместному развёртыванию ИКТ с транспортом и энергетикой в Казахстане](https://www.unescap.org/sites/default/d8files/National_Report_Kazakhstan_Russian_ids_1.pdf) | ЭСКАТО ООН | 2020 | аналитический пересказ | текст оригинала |
+| `KZTCWK00` | [Неделя биржевого фондового рынка Казахстана 25–31 мая 2000](https://kase.kz/files/weekly_reports/ru/2000/nbfr05250531.pdf) | KASE | 2000-05-31 | первичный документ | текст оригинала |
+| `KZTCWK00D` | [Неделя биржевого фондового рынка Казахстана 5–11 октября 2000](https://kase.kz/files/weekly_reports/ru/2000/nbfr10051011.pdf) | KASE | 2000-10-11 | первичный документ | текст оригинала |
+| `UNRISD115` | [R. Rohozinski. Mapping Russian Cyberspace (UNRISD Discussion Paper 115), со ссылкой на Campbell 1995](https://www.files.ethz.ch/isn/29036/dp115.pdf) | UNRISD | 1999-10 | аналитический пересказ | текст оригинала |
+| `MUNTEL18` | [ТОО «Мунайтелеком» нам 20 лет](https://www.lada.kz/company_news/66147-too-munaytelekom-nam-20-let.html) | Лада (Актау) | 2018-12 | аналитический пересказ | текст оригинала |
+| `TTC15T` | [49 percent of Transtelecom shares sold](https://www.trend.az/business/economy/2395753.html) | Trend / azh.kz | 2015-05-14 | пресса | текст оригинала |
+| `TTCINB18` | [«КТЖ» продала контроль в «Транстелекоме»](https://inbusiness.kz/ru/news/ktzh-prodal-kontrol-v-%C2%ABtranstelekom%C2%BB) | inbusiness.kz | 2018 | пресса | текст оригинала |
+| `ASTLAR16` | [Годовой отчёт ASTEL 2016](https://kase.kz/files/emitters/ASTL/astlp_2016_rus.pdf) | ASTEL (файл KASE) | 2017 | первичный документ | текст оригинала |
+| `KTCFIN03` | [ОАО «KazTransCom»: финансовая отчётность за 2003 год (Ernst & Young, 25.03.2004)](https://kase.kz/files/emitters/KZTC/kztcf6_2003.pdf) | KazTransCom / KASE | 2004-03-25 | первичный документ | текст оригинала |
+| `KZTKFIN02` | [ОАО «Казахтелеком»: аудированная отчётность за 2002 год (Deloitte & Touche)](https://kase.kz/files/emitters/KZTK/kztkf6_2002.pdf) | «Казахтелеком» (файл KASE) | 2003 | первичный документ | текст оригинала |
+| `ASTLFIN05` | [Консолидированная отчётность АО «ASTEL» за 2005 год](https://kase.kz/files/emitters/ASTL/astlf_2005.pdf) | АО «ASTEL» (файл KASE) | 2006 | первичный документ | текст оригинала |
+| `KTCFIN04` | [АО «KazTransCom»: аудированная отчётность за 2004 год (KPMG)](https://kase.kz/files/emitters/KZTC/kztcf6_2004.pdf) | KazTransCom (файл KASE) | 2005 | первичный документ | текст оригинала |
+| `PP405` | [Постановление Правительства РК от 12.04.1999 № 405 (первоначальная редакция), перечень госпакетов](https://old.adilet.zan.kz/rus/archive/docs/P990000405_/12.04.1999) | Әділет, архивная редакция | 1999-04-12 | обзор госоргана или международной организации | текст оригинала |
+| `PP1400` | [Постановление Правительства РК от 17.09.1999 № 1400 (первоначальная редакция)](https://old.adilet.zan.kz/rus/archive/docs/P990001400_/17.09.1999) | Әділет, архивная редакция | 1999-09-17 | обзор госоргана или международной организации | текст оригинала |
+| `TTCAR21` | [АО «Транстелеком»: годовой отчёт за 2021 год](https://kase.kz/files/emitters/TCOM/tcomp_2021_rus.pdf) | АО «Транстелеком» (файл KASE) | 2022 | первичный документ | текст оригинала |
+| `TTCSK15` | [Business establishes contact with the state](https://sk.kz/press-center/news/55344/?lang=en) | Самрук-Қазына | 2015 | обзор госоргана или международной организации | текст оригинала |
+| `DBABD25` | [Digital Business: интервью с М. Абдрахмановым](https://digitalbusiness.kz/2025-10-12/kak-murat-abdrahmanov-zarabotal-millioni-dollarov-na-startapah/) | Digital Business | 2025-10-12 | пресса | текст оригинала |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 

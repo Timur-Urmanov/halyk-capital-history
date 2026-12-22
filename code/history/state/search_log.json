@@ -4201,5 +4201,239 @@
   "state": "access_blocked",
   "reason": "403",
   "next_strategy": "ручной просмотр"
+ },
+ {
+  "agent": "P13_1",
+  "pass": 14,
+  "query": "«Казсвязьтехника»: акт о создании, форма, имущество",
+  "where": "adilet, uchet.kz, prg.kz, веб-поиск",
+  "state": "no_result",
+  "reason": "ни одного акта с этим названием",
+  "next_strategy": "Центральный госархив РК, фонд Министерства связи КазССР, приказы 1989–1993"
+ },
+ {
+  "agent": "P13_1",
+  "pass": 14,
+  "query": "учредительный договор и вклады Arna-Sprint 1993",
+  "where": "веб-поиск RU/EN",
+  "state": "no_result",
+  "reason": "в сети только интервью",
+  "next_strategy": "регистрационное дело в «Правительстве для граждан»; архив «Казахтелекома»"
+ },
+ {
+  "agent": "P13_1",
+  "pass": 14,
+  "query": "Kazakhstan / Arna в Sprint 10-K за 1994",
+  "where": "sec.gov 0000101830-95-000013",
+  "state": "no_result",
+  "reason": "curl 403; через WebFetch прочитаны 100 тыс. из 817 тыс. знаков, Казахстана нет",
+  "next_strategy": "дочитать остаток и приложение 21"
+ },
+ {
+  "agent": "P13_1",
+  "pass": 14,
+  "query": "отчёты BISNIS, USAID, Всемирного банка о телекоме Казахстана 1992–1998",
+  "where": "веб-поиск; DTIC ADA356379",
+  "state": "no_result",
+  "reason": "BISNIS не найден; DTIC отвечает 403",
+  "next_strategy": "архив bisnis.doc.gov в университетских коллекциях; документы Всемирного банка по проекту связи Казахстана"
+ },
+ {
+  "agent": "P13_1",
+  "pass": 14,
+  "query": "справочники СП СССР 1988–1991: «Казсвязьтехника», Telenet USSR в Казахстане",
+  "where": "веб-поиск RU/EN",
+  "state": "no_result",
+  "reason": "названий казахстанских узлов нет",
+  "next_strategy": "бумажные справочники СП и журнал Networks / Computerworld USSR"
+ },
+ {
+  "agent": "P13_1",
+  "pass": 14,
+  "query": "история ASTEL на Kapital.kz",
+  "where": "https://kapital.kz/tehnology/121716/",
+  "state": "access_blocked",
+  "reason": "403; использован только фрагмент",
+  "next_strategy": "номер издания в библиотеке"
+ },
+ {
+  "agent": "P13_1",
+  "pass": 14,
+  "query": "статья «Жарык (компания)»",
+  "where": "ru.wikipedia.org",
+  "state": "access_blocked",
+  "reason": "429, повтор не делался",
+  "next_strategy": "открыть позже и взять первичные ссылки"
+ },
+ {
+  "agent": "P13_1",
+  "pass": 14,
+  "query": "проспект ОАО «Арна» 2003 (учредители)",
+  "where": "kase.kz и old.kase.kz ARNA/arnap_2003.pdf",
+  "state": "url_unavailable",
+  "reason": "вместо PDF отдана HTML-страница; old.kase.kz не отвечает",
+  "next_strategy": "страница эмитента ARNA на KASE"
+ },
+ {
+  "agent": "P13_1",
+  "pass": 14,
+  "query": "Концепция информатизации РК под ред. Ашимова (1993)",
+  "where": "museum.satbayev.university",
+  "state": "url_unavailable",
+  "reason": "соединение не установлено",
+  "next_strategy": "библиотека КазНИТУ"
+ },
+ {
+  "agent": "P13_2",
+  "pass": 14,
+  "query": "общие учредительства, комсомол, НТТМ, Фонд, «Алтын-Алма» — М. Абдрахманов и Т. Кулибаев",
+  "where": "WebSearch, Forbes, lyakhov.kz, реестр проекта",
+  "state": "no_result",
+  "reason": "совпадений до 2000 года нет",
+  "next_strategy": "личные дела и газеты 1988–1996 в архиве"
+ },
+ {
+  "agent": "P13_2",
+  "pass": 14,
+  "query": "участники ОАО «Родник» 2001–2006",
+  "where": "файлы KZTC на KASE, WebSearch",
+  "state": "no_result",
+  "reason": "владельцы раскрыты лишь с отчётности 2011–2012 годов",
+  "next_strategy": "регистрационное дело в Минюсте"
+ },
+ {
+  "agent": "P13_2",
+  "pass": 14,
+  "query": "проспекты и перечни АТФБанка",
+  "where": "kase.kz/files/emitters/ATFB",
+  "state": "url_unavailable",
+  "reason": "по прежним проверкам проекта 404; повторно не запрашивал",
+  "next_strategy": "запрос KASE"
+ },
+ {
+  "agent": "P13_2",
+  "pass": 14,
+  "query": "Абдрахманов, ASTEL, KazTransCom, «Родник» в документах Народного банка 2002–2004",
+  "where": "ранее скачанные файлы HSBK проекта",
+  "state": "no_result",
+  "reason": "полнотекстовый поиск пуст; сканы не распознаны",
+  "next_strategy": "перечни аффилированных лиц банка 2005–2012"
+ },
+ {
+  "agent": "P13_2",
+  "pass": 14,
+  "query": "ст. 64 закона об АО в редакции на май 2009 года",
+  "where": "adilet.zan.kz",
+  "state": "url_unavailable",
+  "reason": "страница не отвечает, WebFetch пуст; прочитан текст KASE более поздней редакции",
+  "next_strategy": "редакция в «Параграфе»"
+ },
+ {
+  "agent": "P13_2",
+  "pass": 14,
+  "query": "перечень держателей и общие собрания ASTEL, сканы 2007–2022",
+  "where": "kase.kz ASTL",
+  "state": "no_result",
+  "reason": "OCR не дал текста; реестр держателей прочитан агентом P13_1 (ASTLHOLD)",
+  "next_strategy": "визуальное чтение при необходимости"
+ },
+ {
+  "agent": "P13_2",
+  "pass": 14,
+  "query": "биография М. Абдрахманова",
+  "where": "marketscreener.com, kapital.kz, подкаст «Физматчане»",
+  "state": "no_result",
+  "reason": "403, 403, 500",
+  "next_strategy": "открыть в браузере"
+ },
+ {
+  "agent": "P13_2",
+  "pass": 14,
+  "query": "проспект KazTransCom 2009 (KTCPROS09)",
+  "where": "old.kase.kz",
+  "state": "url_unavailable",
+  "reason": "соединение оборвано",
+  "next_strategy": "повторить; содержание перекрыто KTCMEM09"
+ },
+ {
+  "agent": "P13_3",
+  "pass": 14,
+  "query": "приватизация ОАО «Байланыс» (Павлодар): продавец, цена, конкурс; связь с «Родником»",
+  "where": "WebSearch (4 запроса), old.adilet.zan.kz (3), недельные отчёты KASE 2000 года",
+  "state": "no_result",
+  "reason": "упоминаний продавца и цены нет",
+  "next_strategy": "Госархив Павлодарской области; приказы территориального комитета госимущества; реестродержатель «Байланыса»"
+ },
+ {
+  "agent": "P13_3",
+  "pass": 14,
+  "query": "Прикаспийское ПТУС, «Главнефтесвязь», «Союзнефтесвязь», связь нефтепровода Узень — Гурьев — Куйбышев до 1991 года",
+  "where": "WebSearch на русском и английском",
+  "state": "no_result",
+  "reason": "министерство, километры и год постройки не найдены",
+  "next_strategy": "РГАЭ, фонд Миннефтепрома и Главтранснефти; Госархив Атырауской области"
+ },
+ {
+  "agent": "P13_3",
+  "pass": 14,
+  "query": "JPRS USSR Report: Energy — ADA355031, ADA355266, ADA333089, ADA364252, ADA346742, ADA362966, ADA355223, ADA355708",
+  "where": "apps.dtic.mil",
+  "state": "no_result",
+  "reason": "403 на curl; не обходилось",
+  "next_strategy": "читать в библиотеке или через CIA Reading Room по номеру JPRS"
+ },
+ {
+  "agent": "P13_3",
+  "pass": 14,
+  "query": "OTA «Technology and Soviet Energy Availability», главы 8127/04–05",
+  "where": "princeton.edu/~ota",
+  "state": "no_result",
+  "reason": "403",
+  "next_strategy": "бумажная или другая официальная копия"
+ },
+ {
+  "agent": "P13_3",
+  "pass": 14,
+  "query": "радиорелейная линия Челябинск — Караганда вдоль железной дороги; связь района Караганды (CIA)",
+  "where": "cia.gov/readingroom node/301383, node/873495, RDP78T05439A000100080003-0",
+  "state": "no_result",
+  "reason": "по ссылкам открывается общая страница, без PDF",
+  "next_strategy": "поиск по номеру документа на самом сайте"
+ },
+ {
+  "agent": "P13_3",
+  "pass": 14,
+  "query": "чистые активы «Транстелекома» на 31.12.2014 и 31.12.2015",
+  "where": "kase.kz/files/emitters/TCOM (6 вариантов имени), admin.ttc.kz, old.kase.kz",
+  "state": "url_unavailable",
+  "reason": "404 или нет соединения",
+  "next_strategy": "запросить у KASE или в депозитарии финансовой отчётности"
+ },
+ {
+  "agent": "P13_3",
+  "pass": 14,
+  "query": "передаточный акт и перечень имущества «Транстелекома» 1999–2000",
+  "where": "old.adilet.zan.kz, WebSearch",
+  "state": "no_result",
+  "reason": "есть только постановление и номера приказов № 135 от 01.09.1999 и № 213 от 13.09.2000",
+  "next_strategy": "запрос в Комитет госимущества или архив КТЖ"
+ },
+ {
+  "agent": "P13_3",
+  "pass": 14,
+  "query": "Всемирный банк, ИТУ: ведомственные сети Казахстана 1992–1999",
+  "where": "documents1.worldbank.org: 12856, 15020-KZ, стратегия связи 1999",
+  "state": "no_result",
+  "reason": "в тексте нет ведомственных сетей железных дорог и трубопроводов",
+  "next_strategy": "отчёты ITU по Казахстану 1993–1996, TACIS"
+ },
+ {
+  "agent": "P13_3",
+  "pass": 14,
+  "query": "kapital.kz, railwaypro.com, kaztransoil.kz/istoriia_razvitiia",
+  "where": "curl",
+  "state": "no_result",
+  "reason": "403",
+  "next_strategy": "не обходить"
  }
 ]

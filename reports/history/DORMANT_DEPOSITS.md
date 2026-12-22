@@ -833,28 +833,28 @@
 ### H-CAREER-NET
 Профессиональная сеть Кулибаев — Мурат Абдрахманов — Артыгалин могла влиять на доступ к руководящим постам.
 
-**Статус:** Документированы пересечения в КТО/КМГ и встречные кадровые переходы 05.01.2004; личное покровительство не доказано..
+**Статус:** Документированы пересечения в КТО/КМГ и встречные кадровые переходы 05.01.2004; личное покровительство не доказано; шаг 83: самое раннее документированное пересечение — КазТрансОйл, 03.05.2000; для 1983–1999 годов общего места работы или фирмы не найдено; М. Абдрахманов до КазТрансОйла работал в МВД, Минсвязи, «Казсвязьтехнике» и Arna-Sprint; источники упоминают также его кооператив (после 1988) и период в «Казахтелекоме» без дат; отсутствие упоминаний знакомства не исключает.
 
-**Подтвердит:** Приказы, полномочия, конкурсы, рекомендации, ранние места работы, сравнение с другими кандидатами.
+**Подтвердит:** Приказы, полномочия, конкурсы, рекомендации, ранние места работы, сравнение с другими кандидатами. Шаг 83: отчётность и меморандумы KazTransCom, биографии, постановление № 591.
 
 **Опровергнет или ограничит:** Назначения по компетенции и опыту без вмешательства сети.
 
 Не утверждается, что Кулибаев назначил Артыгалина; не объединять Анвара и Мурата Абдрахмановых.
 
-Источники: [Казатомпром / KASE](https://old.kase.kz/files/emitters/KZAP/kzapf9e1_2010_eng.pdf#page=122); [КМГ / KASE](https://kase.kz/files/emitters/KMGZ/kmgzf9_2004.pdf#page=9); [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12); [КМГ / Номад](https://nomad.su/?a=19-200401070012); [А. Ляхов](https://lyakhov.kz/pancakes/02/020610.shtml); [А. Ляхов](https://lyakhov.kz/editorial/08/e0812.shtml); [РД КМГ / KASE](https://kase.kz/files/emitters/RDGZ/rdgzf71cp_2010.pdf#page=28).
+Источники: [Казатомпром / KASE](https://old.kase.kz/files/emitters/KZAP/kzapf9e1_2010_eng.pdf#page=122); [КМГ / KASE](https://kase.kz/files/emitters/KMGZ/kmgzf9_2004.pdf#page=9); [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12); [КМГ / Номад](https://nomad.su/?a=19-200401070012); [А. Ляхов](https://lyakhov.kz/pancakes/02/020610.shtml); [А. Ляхов](https://lyakhov.kz/editorial/08/e0812.shtml); [РД КМГ / KASE](https://kase.kz/files/emitters/RDGZ/rdgzf71cp_2010.pdf#page=28); [KazTransCom (файл KASE)](https://kase.kz/files/emitters/KZTC/kztcf7_2004.pdf); [Forbes Kazakhstan](https://forbes.kz/articles/na_kapitanskom_mostike_1634525490).
 
 ### H-KTC-PRIV
 Проверить переход от управления государственным телеком-активом к частному владению и условия продажи.
 
-**Статус:** Покупатель Родник и дата 29.12.2005 установлены; биржевой оборот 1 728,9 млн ₸ соответствует расчётному объёму пакета КМГ по 1 450 ₸; точная цена конкретной сделки, лоты, финансирование и конечные покупатели не установлены..
+**Статус:** Покупатель Родник и дата 29.12.2005 установлены; биржевой оборот 1 728,9 млн ₸ соответствует расчётному объёму пакета КМГ по 1 450 ₸; лоты, финансирование и конечные владельцы покупателей не установлены; шаг 83: цены и покупатели 29.12.2005 названы в примечании к аудированной отчётности: 1 450 ₸ за акцию (расчёт), всего 1 725 453 тыс. ₸, ≈1,84–1,93 балансовой стоимости (расчёт); доля «Родника» 2001 года возникла при присоединении «Байланыса», вероятно обменом акций; источник денег покупателей и приобретение «Байланыса» неизвестны.
 
-**Подтвердит:** Реестр на 28–31.12.2005, четыре биржевые сделки, договор КМГ–Родник, цена и платёж, конкурсные условия и оценка.
+**Подтвердит:** Реестр на 28–31.12.2005, четыре биржевые сделки, договор КМГ–Родник, цена и платёж, конкурсные условия и оценка. Шаг 83: отчётность и меморандумы KazTransCom, биографии, постановление № 591.
 
 **Опровергнет или ограничит:** Рыночная продажа независимому покупателю и самостоятельное приобретение пакета менеджером позже.
 
 Не утверждается приобретение госдоли Абдрахмановым или Кулибаевым, не считать заём 2008 финансированием покупки.
 
-Источники: [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf9_2004.pdf); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztc_minutes_general_meeting_240316.pdf#page=1); [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcp_2020_rus.pdf#page=25); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2002_e.pdf#page=15); [KazTransCom / KASE](https://kase.kz/ru/information/news/show/164949/); [KazTransCom / KPMG / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2006.pdf); [ИРБИС / KASE](https://kase.kz/en/information/news/show/186240/); [ИРБИС / KASE](https://old.kase.kz/files/weekly_reports/ru/2005/nbfr12290109.pdf#page=4); [KASE / ИРБИС](https://kase.kz/files/weekly_reports/en/2005/nbfr12151228.pdf#page=10).
+Источники: [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf9_2004.pdf); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztc_minutes_general_meeting_240316.pdf#page=1); [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcp_2020_rus.pdf#page=25); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2002_e.pdf#page=15); [KazTransCom / KASE](https://kase.kz/ru/information/news/show/164949/); [KazTransCom / KPMG / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2006.pdf); [ИРБИС / KASE](https://kase.kz/en/information/news/show/186240/); [ИРБИС / KASE](https://old.kase.kz/files/weekly_reports/ru/2005/nbfr12290109.pdf#page=4); [KASE / ИРБИС](https://kase.kz/files/weekly_reports/en/2005/nbfr12151228.pdf#page=10); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2005.pdf); [KazTransCom (файл KASE)](https://kase.kz/files/emitters/KZTC/kztcf6_2002_e.pdf); [Әділет](https://old.adilet.zan.kz/rus/docs/P010000591_).
 
 ### H-KTC-VISOR
 Проверить происхождение и конечный контроль пакетов Родник, приобретённых Visor/Sonera, и последующий выход.
@@ -1028,15 +1028,15 @@
 ### H-KTC-SPLIT
 Госпакет KazTransCom (≈1 192 338 акций) в декабре 2005 разошёлся между тремя лицами — Родник (~60%), Телеком-Азия и ТехноТекс (по ~20%).
 
-**Статус:** расчёт: на 31.12.2005 Родник 79,95%, Телеком-Азия и Технотекс по 237 516 акций; аудит называет покупателем у КМГ только Родник.
+**Статус:** расчёт: на 31.12.2005 Родник 79,95%, Телеком-Азия и Технотекс по 237 516 акций; шаг 83: деление пакета КМГ между тремя покупателями подтверждено примечанием к аудированной отчётности: «Родник» 714 936 акций, «Телеком-Азия» и «Технотекс» по 237 516; покупатель ещё 2 370 акций (расчёт) не назван.
 
-**Подтвердит:** реестр до/после
+**Подтвердит:** реестр до/после Шаг 83: отчётность и меморандумы KazTransCom, биографии, постановление № 591.
 
 **Опровергнет или ограничит:** две компании владели пакетами до 12.2005
 
 вне основной линии
 
-Источники: [KazTransCom / KPMG / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2006.pdf); [ИРБИС / KASE](https://kase.kz/en/information/news/show/186240/).
+Источники: [KazTransCom / KPMG / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2006.pdf); [ИРБИС / KASE](https://kase.kz/en/information/news/show/186240/); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2005.pdf).
 
 ### H-2009-RESALE
 Сценарий (расчёт по совпадению объёмов, не утверждение о нарушении): 29,0 млн простых акций октябрьского размещения 2009 (104,03 ₸) и биржевые сделки 30.10.2009 (≈29,1 млн акций по ≈276,58 ₸) совпадают по объёму; проверить, были ли это одни и те же акции и кто выступал сторонами. Подписчики и стороны сделок не названы ни в одном документе; реестр не различает собственные и пенсионные активы фонда.
