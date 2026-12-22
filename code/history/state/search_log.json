@@ -5461,5 +5461,347 @@
   "state": "access_blocked",
   "reason": "одна попытка: curl без ответа, WebFetch с архивом не работает",
   "next_strategy": ""
+ },
+ {
+  "agent": "P20_1",
+  "pass": 20,
+  "query": "участники и цена тендера 1998 года, «Дельта»",
+  "where": "WebSearch (рус., англ.)",
+  "state": "no_result",
+  "reason": "только известные сообщения",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_1",
+  "pass": 20,
+  "query": "17 приглашённых на тендер 10.12.1999",
+  "where": "WebSearch; лента KASE",
+  "state": "no_result",
+  "reason": "имена не названы",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_1",
+  "pass": 20,
+  "query": "размещение по 138 ₸ до 27.06.2001",
+  "where": "лента KASE 06.2000–07.2001, рус.; торги HSBK по дням",
+  "state": "no_result",
+  "reason": "совпадения только с курсом доллара",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_1",
+  "pass": 20,
+  "query": "пять компаний за Центральным депозитарием, заёмщики ККБ",
+  "where": "WebSearch; лента KASE",
+  "state": "no_result",
+  "reason": "везде «несколько компаний»",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_1",
+  "pass": 20,
+  "query": "Medco Energi 05.07.1999: покупатель, цена, рассрочка",
+  "where": "WebSearch (англ., индонез., япон.)",
+  "state": "no_result",
+  "reason": "годовые отчёты 1998–1999 прочитаны раньше, покупатель не назван",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_1",
+  "pass": 20,
+  "query": "статьи APS о CAP",
+  "where": "thefreelibrary.com",
+  "state": "access_blocked",
+  "reason": "403, не обходил",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_1",
+  "pass": 20,
+  "query": "десять крупнейших заёмщиков Народного банка поимённо",
+  "where": "WebSearch; отчётность в реестре; лента KASE",
+  "state": "no_result",
+  "reason": "есть только общие суммы (H2662)",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_1",
+  "pass": 20,
+  "query": "полный отчёт Deloitte ККБ за 1999 год, проспекты 2000–2002",
+  "where": "WebSearch; лента KASE",
+  "state": "no_result",
+  "reason": "в ленте лишь изложения",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_1",
+  "pass": 20,
+  "query": "акции Народного банка в залоге, 1999–2000",
+  "where": "лента KASE",
+  "state": "no_result",
+  "reason": "первые сообщения — конец 2000 и 04.2001",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_1",
+  "pass": 20,
+  "query": "постановление P980000402_",
+  "where": "old.adilet.zan.kz",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_2",
+  "pass": 20,
+  "query": "заявки, отзывы, протокол аукциона 20.11.2001, состав и взносы консорциума",
+  "where": "вся лента KASE 07.2001–03.2002, «Әділет», веб-поиск",
+  "state": "no_result",
+  "reason": "названы только интересующиеся, без заявок и взносов",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_2",
+  "pass": 20,
+  "query": "согласие Нацбанка победителю торгов, ходатайства «Дельты» и «Азия-Инвест»",
+  "where": "лента KASE, «Әділет», отчёт Нацбанка за 2001 год",
+  "state": "no_result",
+  "reason": "индивидуальные согласия не найдены",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_2",
+  "pass": 20,
+  "query": "отчёт об исполнении бюджета и отчёт Счётного комитета за 2001 год",
+  "where": "«Әділет», лента KASE 01.2002–06.2003",
+  "state": "no_result",
+  "reason": "разбивки по сделке нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_2",
+  "pass": 20,
+  "query": "перечень офшорных зон, действовавший в 2001 году",
+  "where": "«Әділет», лента KASE, веб-поиск",
+  "state": "no_result",
+  "reason": "найдены только перечни 2003, 2005, 2008 годов и новее",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_2",
+  "pass": 20,
+  "query": "полная отчётность Мангистаумунайгаза за 2001 год с примечаниями",
+  "where": "KASE",
+  "state": "document_absent",
+  "reason": "есть только пересказ показателей",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_2",
+  "pass": 20,
+  "query": "раскрытие конечных собственников Народного банка в 2002–2003 годах",
+  "where": "лента KASE, веб-поиск",
+  "state": "no_result",
+  "reason": "документ, о котором пишет Сайденов, не найден",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_2",
+  "pass": 20,
+  "query": "воспоминания Сайденова на сайте издания",
+  "where": "kapital.kz",
+  "state": "access_blocked",
+  "reason": "403; отказ не обходили, использована локальная копия",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_3",
+  "pass": 20,
+  "query": "продавец 5,4 млн акций в 12.2001 и ≈12,45 млн в 01–06.2002; раскрытие владельцев «Алмэкса»",
+  "where": "лента KASE 12.2000–01.2005; «Панорама» № 22/2001 – № 30/2003 (кроме отсутствующего 51/2002)",
+  "state": "no_result",
+  "reason": "«Алмэкс» назван только как держатель 9,96% и по совету директоров; продавец, цена и владельцы не названы",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_3",
+  "pass": 20,
+  "query": "суммы легализации по банкам",
+  "where": "лента KASE, годовой отчёт Нацбанка за 2001, «Панорама» 2001",
+  "state": "document_absent",
+  "reason": "опубликованы только общая сумма и доля девяти банков",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_3",
+  "pass": 20,
+  "query": "кастодиан НПФ Народного банка в 2002 году",
+  "where": "лента KASE, «Панорама», отчёты Нацбанка",
+  "state": "no_result",
+  "reason": "прямо не назван",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_3",
+  "pass": 20,
+  "query": "портфель НПФ Народного банка по датам 2002 года",
+  "where": "таблицы пенсионного рынка KASE",
+  "state": "document_absent",
+  "reason": "по фонду даны только активы и доходность, вложения — по всем фондам вместе",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_3",
+  "pass": 20,
+  "query": "покупатели 1 500 000 и 2 070 000 акций у АТФБанка в 2003 году",
+  "where": "лента KASE, «Панорама» № 1–30/2003",
+  "state": "no_result",
+  "reason": "сделки не описаны; номера 31–50/2003 не проверены",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_3",
+  "pass": 20,
+  "query": "atfbf5_2002, atfbf5_2003, atfbf6_2001/2003, atfbf5_2001, atfbp_2001, kkgbf5_2002",
+  "where": "kase.kz/files",
+  "state": "url_unavailable",
+  "reason": "ответ 404",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_3",
+  "pass": 20,
+  "query": "те же файлы",
+  "where": "old.kase.kz",
+  "state": "url_unavailable",
+  "reason": "нет соединения",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_3",
+  "pass": 20,
+  "query": "акционеры Алматинского коммерческого банка (T254)",
+  "where": "лента KASE, поиск в сети",
+  "state": "no_result",
+  "reason": "найдены только упоминания двух сотрудников",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_3",
+  "pass": 20,
+  "query": "заёмщики Народного банка — связанные стороны 2001–2002; полные отчёты Fitch 08.2002, 04.2003",
+  "where": "лента KASE, «Панорама», поиск",
+  "state": "no_result",
+  "reason": "имён, сроков и обеспечения сверх реестра нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_3",
+  "pass": 20,
+  "query": "статьи caravan.kz",
+  "where": "caravan.kz",
+  "state": "access_blocked",
+  "reason": "страница-заслон; не обходил",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_3",
+  "pass": 20,
+  "query": "статистические бюллетени Нацбанка 2002 года",
+  "where": "nationalbank.kz",
+  "state": "no_result",
+  "reason": "отдельно не просмотрены: архив 2002 года не найден",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_4",
+  "pass": 20,
+  "query": "Отчётность и проспект «Алмэкса» за 2004–2006 (almxf6_2004, almxf9b1, almxp, almxf7b1)",
+  "where": "kase.kz/files, каталоги ALMX и NL/ALMX",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_4",
+  "pass": 20,
+  "query": "Отчётность КазМунайГаза за 2003–2005 и РД КМГ",
+  "where": "kase.kz/files KMGZ, RDGZ",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_4",
+  "pass": 20,
+  "query": "Отчётность «Химфарма» за 2003–2005",
+  "where": "kase.kz/files CHFM",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_4",
+  "pass": 20,
+  "query": "Fleming Holdings Group Inc, NEOWICE",
+  "where": "поиск в сети; полный пакет ICIJ от 07.12.2026; лента KASE 05–12.2004 и 05–10.2005",
+  "state": "no_result",
+  "reason": "Только однофамильные компании",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_4",
+  "pass": 20,
+  "query": "Кредиты Народного банка кругу Fleming и NEOWICE в сентябре 2004 года (T335)",
+  "where": "циркуляр HAL04E, перечень сделок собрания 24.11.2004, лента KASE",
+  "state": "no_result",
+  "reason": "Заёмщики по именам не раскрыты",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_4",
+  "pass": 20,
+  "query": "Предложение миноритариям по ст. 25 закона об АО",
+  "where": "лента KASE 05–12.2004 и 05–10.2005",
+  "state": "no_result",
+  "reason": "Сообщений нет; закон требовал публикации в газете, газеты за 2004 год не открывались",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_4",
+  "pass": 20,
+  "query": "Протокол и цена конкурса по КазСтройСервису 22.12.2004",
+  "where": "лента KASE 12.2004 и 01.2005, поиск в сети",
+  "state": "no_result",
+  "reason": "Только письмо М. Аблязова",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_4",
+  "pass": 20,
+  "query": "Счета КазМунайГаза в Нурбанке",
+  "where": "проспект КМГ 2004, лента KASE",
+  "state": "no_result",
+  "reason": "Нурбанк не назван",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_4",
+  "pass": 20,
+  "query": "АТФБанк: номинальные владельцы",
+  "where": "лента KASE 05–12.2004 и 05–10.2005",
+  "state": "no_result",
+  "reason": "Кроме уже известного Dakot (H1420) нового нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P20_4",
+  "pass": 20,
+  "query": "Статья fergananews id=13896",
+  "where": "fergananews.com",
+  "state": "document_absent",
+  "reason": "Открывается общая страница без статьи",
+  "next_strategy": ""
  }
 ]

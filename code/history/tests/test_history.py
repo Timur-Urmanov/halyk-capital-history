@@ -1232,3 +1232,18 @@ def test_step89_oil_traders():
     # номера банковских счетов из статьи в реестр не попадают: ни упоминания, ни длинных цифровых строк
     import re
     assert not [c["id"] for c in C if re.search(r"номер\w* сч[её]т|\d{8,}",re.sub(r"узел ICIJ \d+","",c["note"] or ""))]
+
+
+def test_step90_payment_traces():
+    C=L("historical_claims"); st={x["id"]:x["status"] for x in L("hypothesis_register")}
+    nb=[c for c in C if c["source"]=="NBKAR01" and "37,0" in (c["note"] or "")]; assert len(nb)==1 and "Плательщик" in nb[0]["note"]
+    # цена минус гарантийный взнос в тенге даёт почти ту же сумму в долларах; это расчёт, а не доказательство
+    assert round((6090.55-518)/150.60,1)==37.0 and round((6090.55-518)/148.55,1)==37.5 and "расчёт" in nb[0]["note"]
+    # поступление денег не выдаётся за установленного плательщика
+    m=st["H-MMG-CASH"]; assert m.startswith("открыта") and "$37,0 млн" in m and "конечный плательщик не установлен" in m
+    # заём «Химфарма» — след, а не вывод: цель не названа, связь с акциями не показана
+    h=[c for c in C if c["source"]=="KASE161485"]; assert len(h)==1 and "Цель займа не названа" in h[0]["note"] and "до объявления аукциона" in h[0]["note"]
+    # продажи активов «КазМунайГаза», найденные этим проходом, прошли позже обеих покупок 2004 года
+    k=[c for c in C if c["source"]=="KASE165025"]; assert k and all(c["event_date"]>"2004-09-27" for c in k)
+    # четвёртая эмиссия: одни права государства (1 к 5) — 4,82 млн; прежняя разбивка «4,7 млн чужих прав» была невозможна
+    assert 24107000//5==4821400 and 5311324-602400<4821400 and "целиком чужие" in next(c["note"] for c in C if c["source"]=="KN86021" and "4,82" in (c["note"] or ""))
