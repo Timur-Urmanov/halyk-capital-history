@@ -1091,3 +1091,17 @@ def test_step81_origin_of_almex_money():
     assert all("слабая" in st[i] for i in("H-KUAT-JUNE2001-TSKHAI","H-DOSTAR-GOSSNAB"))
     # цены покупок не раскрыты: строки остаются сценарием
     rows=[r for t in R["tables"] for r in t["rows"] if "12 457 117" in str(r["operation"])]; assert rows and all(r["edge_status"]=="сценарий" for r in rows)
+
+
+def test_step82_first_capital_open():
+    st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    R=json.load(open(pathlib.Path(__file__).resolve().parents[1]/"state"/"round82.json",encoding="utf-8"))
+    # первые деньги не документированы: ни одна строка до 1997 года не названа установленной
+    early=[r for r in R["tables"][0]["rows"] if str(r["date"])<"1997"]; assert [r["edge_status"] for r in early]==["сценарий","неизвестно","неизвестно","неизвестно"] and "предположение" in early[0]["operation"]
+    assert "слабая" in st["H-LATE-GROWTH"] and "H-FAMILY-OFFICE-CAPITAL" not in st
+    # швейцарское дело прекращено: оговорка стоит в каждой записи по этому решению
+    sw=[c[4] for c in R["claims"] if c[3]=="BSTG11132"]; assert len(sw)==4 and all("Дело прекращено" in n and "вывода суда о нарушении нет" in n for n in sw)
+    # уставный капитал КаР-Тела ничтожен: обмен «доля за доступ» не доказан
+    assert "решение не говорит" in st["H-ACCESS-FOR-EQUITY"] and 0.4*750000==300000
+    # позиция истцов не выдана за вывод трибунала
+    assert [c[5] for c in R["claims"] if "founded by President" in c[4]]==["PARTY"]

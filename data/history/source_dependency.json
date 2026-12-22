@@ -2502,13 +2502,13 @@
   },
   {
    "id": "LT13",
-   "title": "Berne classe la plainte pénale visant le gendre du chef d'État kazakh (пересказ zakon.kz и Tengrinews)",
+   "title": "Berne classe la plainte pénale visant le gendre du chef d'État kazakh",
    "publisher": "Le Temps",
-   "published": "2013-06",
+   "published": "2013-12-13",
    "doc_class": "пресса",
-   "read_as": "выдержка в поиске",
+   "read_as": "текст оригинала",
    "url": "https://www.letemps.ch/economie/berne-classe-plainte-penale-visant-gendre-chef-detat-kazakh",
-   "locator": "фрагменты; пересказ на zakon.kz",
+   "locator": "статья целиком; «classée il y a quinze jours»",
    "depends_on": []
   },
   {
@@ -16803,6 +16803,116 @@
    "read_as": "текст оригинала",
    "url": "https://kase.kz/ru/information/news/show/80324",
    "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "NOMADKR02",
+   "title": "«Крот, кролик и Зейнулла»",
+   "publisher": "Номад (nomadkz.su)",
+   "published": "2002-04-29",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://nomadkz.su/?a=2-200204290100",
+   "locator": "абзацы о Фонде (ФКСНТР), бирже «Казахстан», концерне «Алтын-Алма», «Медеу-банке»",
+   "depends_on": []
+  },
+  {
+   "id": "NOMADMYR02",
+   "title": "«Кому полномочия, а кому – за дверь»",
+   "publisher": "Номад (nomadkz.su)",
+   "published": "2002-03-17",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://nomadkz.su/?a=2-200203170100",
+   "locator": "абзацы о концерне «Алтын-Алма» (руководители и вице-президенты 1992–1995), «Айсель-Казахстан», создании АТФБанка",
+   "depends_on": []
+  },
+  {
+   "id": "NOMADPR02",
+   "title": "«Между Атырау и Тибетом. Новый премьер – старые проблемы»",
+   "publisher": "Номад (nomadkz.su)",
+   "published": "2002-01-29",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://nomadkz.su/?a=2-200201291000",
+   "locator": "абзац о владельце АТФБанка и Народного банка",
+   "depends_on": []
+  },
+  {
+   "id": "KOSUBINB",
+   "title": "Досье: Косубаев Есетжан Муратович",
+   "publisher": "inbusiness.kz",
+   "published": "2020-11",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://inbusiness.kz/ru/appointment/dose-kosubaev-esetzhan-muratovich",
+   "locator": "трудовая деятельность, строки 1990–1998",
+   "depends_on": []
+  },
+  {
+   "id": "SYRGFIN",
+   "title": "Сыргабекова Асия Нарымановна (персональная справка)",
+   "publisher": "finance.kz",
+   "published": "н/д",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://finance.kz/persons/syrgabekova_asiya_narymanovna-156",
+   "locator": "трудовая деятельность, строки 1989–2006",
+   "depends_on": []
+  },
+  {
+   "id": "KIMVPRG",
+   "title": "Ким Владимир Сергеевич (персональная справка)",
+   "publisher": "ИС «Параграф» (prg.kz)",
+   "published": "н/д",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://prg.kz/m/amp/document/31452707",
+   "locator": "трудовой стаж, строки 1988–1995",
+   "depends_on": []
+  },
+  {
+   "id": "RAMAZCO",
+   "title": "Рамазанов Ельдос Муратович (персональная справка)",
+   "publisher": "continent-online.com",
+   "published": "2023",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://continent-online.com/Document/?doc_id=31408064",
+   "locator": "трудовой стаж, строка 08.1993–08.1994",
+   "depends_on": []
+  },
+  {
+   "id": "BSTG11132",
+   "title": "Tribunal pénal fédéral, Cour des plaintes, décision BB.2011.132 (A. c. MPC, B., trust C.)",
+   "publisher": "Федеральный уголовный суд Швейцарии (копия entscheidsuche.ch)",
+   "published": "2012-06-27",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BB-2011-132_2012-06-27.pdf",
+   "locator": "Faits A–B; consid. 3.6–3.7; dispositif",
+   "depends_on": []
+  },
+  {
+   "id": "P980231",
+   "title": "Постановление Правительства РК № 231 «Об активизации работы совместных межправительственных комиссий…»",
+   "publisher": "Правительство РК (Әділет)",
+   "published": "1998-03-19",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P980000231_",
+   "locator": "приложение 1 (редакция с изменениями)",
+   "depends_on": []
+  },
+  {
+   "id": "P920992",
+   "title": "Постановление КМ РК № 992 (казахско-пакистанская комиссия)",
+   "publisher": "Кабинет Министров РК (Әділет)",
+   "published": "1992-11-26",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P920000992_",
+   "locator": "состав: Кулибаев А.А.",
    "depends_on": []
   }
  ],

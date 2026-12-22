@@ -5381,5 +5381,182 @@
    }
   ],
   "step": 81
+ },
+ {
+  "title": "Т. Кулибаев и «Алтын-Алма» / «Алмэкс»: известные источники денег до 1999 года",
+  "note": "Пустые места не заполнены догадкой.",
+  "rows": [
+   {
+    "date": "1990-01-10",
+    "source_of_funds": "не раскрыто",
+    "holder": "Фонд культурного, социального и научно-технического развития",
+    "operation": "передача средств концерну — предположение, актом не показана",
+    "recipient": "«Алтын-Алма»",
+    "asset": "—",
+    "amount": "не раскрыто",
+    "currency": "",
+    "edge_status": "сценарий",
+    "source": "P56FUND90"
+   },
+   {
+    "date": "1992",
+    "source_of_funds": "торговля, в том числе алкоголем",
+    "holder": "«Алтын-Алма»",
+    "operation": "выручка",
+    "recipient": "акционеры не названы",
+    "asset": "—",
+    "amount": "не раскрыто",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "LENTAKUL"
+   },
+   {
+    "date": "1995-01-20",
+    "source_of_funds": "не раскрыто",
+    "holder": "учредители АТФБанка",
+    "operation": "взнос в капитал",
+    "recipient": "АТФБанк",
+    "asset": "доли учредителей",
+    "amount": "не раскрыто",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "ATFFS03"
+   },
+   {
+    "date": "1996-06-24",
+    "source_of_funds": "не раскрыто",
+    "holder": "учредители «Алмэкса»",
+    "operation": "уставный капитал",
+    "recipient": "ТОО «Фирма „Алмэкс“»",
+    "asset": "—",
+    "amount": "не раскрыто",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "ICSID08R"
+   },
+   {
+    "date": "1998-02-11",
+    "source_of_funds": "не раскрыто",
+    "holder": "«Алмэкс»",
+    "operation": "учреждение",
+    "recipient": "Investel",
+    "asset": "51% акций",
+    "amount": "взнос не раскрыт",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "ICSID08R"
+   }
+  ],
+  "step": 82
+ },
+ {
+  "title": "KaR-Tel, 1998–1999: кто внёс деньги, а кто получил долю",
+  "note": "Пустые места не заполнены догадкой.",
+  "rows": [
+   {
+    "date": "1998-05-16",
+    "source_of_funds": "Rumeli",
+    "holder": "Rumeli 70%, Investel 30%",
+    "operation": "деньги — обязанность Rumeli; разрешения и помещения — обязанность Investel",
+    "recipient": "KaR-Tel",
+    "asset": "доли участия",
+    "amount": "весь уставный капитал 750 000 ₸ (≈10 000 долл., § 4); что его целиком внесла Rumeli, — позиция истцов (§ 341); размер обещанных дополнительных вложений в § 81 не назван",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "ICSID08R"
+   },
+   {
+    "date": "1998-07-17",
+    "source_of_funds": "Rumeli",
+    "holder": "Rumeli",
+    "operation": "аванс на залог аукциона",
+    "recipient": "KaR-Tel",
+    "asset": "залог для лицензии GSM",
+    "amount": "1 650 000",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "ICSID08R"
+   },
+   {
+    "date": "1998-08-20",
+    "source_of_funds": "Motorola под гарантию Telsim",
+    "holder": "KaR-Tel",
+    "operation": "займ и оплата лицензии",
+    "recipient": "Министерство транспорта и коммуникаций",
+    "asset": "лицензия GSM",
+    "amount": "60 000 000 — часть бридж-займа 65 000 000, предназначенная на лицензию (§ 93); цена лицензии 67 500 000 включает зачтённый аванс 1 650 000",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "ICSID08R"
+   },
+   {
+    "date": "1999-04-14",
+    "source_of_funds": "не названо",
+    "holder": "Investel",
+    "operation": "увеличение доли с 30% до 40%",
+    "recipient": "Investel",
+    "asset": "доля в KaR-Tel",
+    "amount": "плата не названа",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "ICSID08R"
+   },
+   {
+    "date": "2000-12",
+    "source_of_funds": "Telecom Invest",
+    "holder": "Investel",
+    "operation": "передача 40% (номинал: 40% × 750 000 ₸)",
+    "recipient": "Investel",
+    "asset": "доля в KaR-Tel",
+    "amount": "300 000",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "ICSID08R"
+   }
+  ],
+  "step": 82
+ },
+ {
+  "title": "Общество F. (вероятно, Nelson Resources), конец 2002 года, по решению BB.2011.132",
+  "note": "По предварительной оценке швейцарского суда; дело прекращено в ноябре 2013 года без вывода о нарушении. Тождество общества F. с Nelson Resources — вывод.",
+  "rows": [
+   {
+    "date": "2002",
+    "source_of_funds": "компании K. и L. (бенефициар — A.), M. и N.",
+    "holder": "общество O.",
+    "operation": "займ через посредника (дата не указана; предварительная оценка суда)",
+    "recipient": "общество G.",
+    "asset": "—",
+    "amount": "не раскрыто",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "BSTG11132"
+   },
+   {
+    "date": "2002-11-15",
+    "source_of_funds": "общество G.",
+    "holder": "директор и траст",
+    "operation": "покупка 13 613 804 акций по 0,65",
+    "recipient": "продавцы",
+    "asset": "акции F.",
+    "amount": "8 848 973 (расчёт)",
+    "currency": "CAD",
+    "edge_status": "расчёт",
+    "source": "BSTG11132"
+   },
+   {
+    "date": "2002",
+    "source_of_funds": "происхождение денег K., L., M., N.",
+    "holder": "—",
+    "operation": "—",
+    "recipient": "K., L., M., N.",
+    "asset": "—",
+    "amount": "не раскрыто",
+    "currency": "",
+    "edge_status": "неизвестно",
+    "source": "BSTG11132"
+   }
+  ],
+  "step": 82
  }
 ]

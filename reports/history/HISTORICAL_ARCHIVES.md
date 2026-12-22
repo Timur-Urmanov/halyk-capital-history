@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 1509, утверждений: 2276.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 1519, утверждений: 2301.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 945.
-- Автоматическая выписка: 1033.
-- Выдержка в поиске: 298.
+- Текст оригинала: 963.
+- Автоматическая выписка: 1039.
+- Выдержка в поиске: 299.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -242,7 +242,7 @@
 | `KZM06` | [Kazakhmys PLC — Share transfers amongst major shareholders](https://kase.kz/en/news/show/1013907/) | Kazakhmys PLC / KASE | 2006-12-21 | первичный документ | выдержка в поиске |
 | `GW14` | [Questions still remain over who controls Kazakhmys plc](https://www.globalwitness.org/library/questions-still-remain-over-who-controls-kazakhmys-plc) | Global Witness | 2014 | аналитический пересказ | выдержка в поиске |
 | `SWI10` | [Money probe into Kazakh leader's son-in-law](https://www.swissinfo.ch/eng/money-probe-into-kazakh-leader-s-son-in-law/28890258) | swissinfo.ch | 2010-11-26 | пресса | выдержка в поиске |
-| `LT13` | [Berne classe la plainte pénale visant le gendre du chef d'État kazakh (пересказ zakon.kz и Tengrinews)](https://www.letemps.ch/economie/berne-classe-plainte-penale-visant-gendre-chef-detat-kazakh) | Le Temps | 2013-06 | пресса | выдержка в поиске |
+| `LT13` | [Berne classe la plainte pénale visant le gendre du chef d'État kazakh](https://www.letemps.ch/economie/berne-classe-plainte-penale-visant-gendre-chef-detat-kazakh) | Le Temps | 2013-12-13 | пресса | текст оригинала |
 | `KASE128059` | [Results of 1999 annual meeting of Mangistaumunaigas OJSC shareholders](https://kase.kz/en/news/show/128059/) | KASE / ИРБИС | 2001-01-16 | пресса | выдержка в поиске |
 | `KASE1064278` | [KazMunaiGaz and Central Asia Petroleum signed an agreement on acquisition of 50% + 2 voting shares of Mangistaumunaigaz](https://kase.kz/en/news/show/1064278/) | KASE / Интерфакс-Казахстан | 2009-01-13 | пресса | выдержка в поиске |
 | `EIA02` | [Kazakhstan: Energy Market Privatization](https://corpora.tika.apache.org/base/docs/govdocs1/473/473612.html) | Управление энергетической информации США (EIA) | 2002-01 | обзор госоргана или международной организации | выдержка в поиске |
@@ -1531,6 +1531,16 @@
 | `KASE1009754` | [Акции АО «Алматинский ликеро-водочный завод» прошли на KASE процедуру листинга по категории «B»](https://kase.kz/ru/news/show/1009754) | KASE | 2006-10-13 | первичный документ | текст оригинала |
 | `P960000347` | [Постановление Правительства РК от 25.03.1996 № 347 «О закрытом тендере по продаже государственного пакета акций акционерного общества „Вторма“»](https://old.adilet.zan.kz/rus/docs/P960000347_) | Әділет | 1996-03-25 | первичный документ | текст оригинала |
 | `KASE80324` | [НКЦБ приостановлены операции с лицевым счетом «КАВИМПЕКС ГМБХ»](https://kase.kz/ru/information/news/show/80324) | ИРБИС / KASE | 1998-12-01 | первичный документ | текст оригинала |
+| `NOMADKR02` | [«Крот, кролик и Зейнулла»](https://nomadkz.su/?a=2-200204290100) | Номад (nomadkz.su) | 2002-04-29 | пресса | текст оригинала |
+| `NOMADMYR02` | [«Кому полномочия, а кому – за дверь»](https://nomadkz.su/?a=2-200203170100) | Номад (nomadkz.su) | 2002-03-17 | пресса | текст оригинала |
+| `NOMADPR02` | [«Между Атырау и Тибетом. Новый премьер – старые проблемы»](https://nomadkz.su/?a=2-200201291000) | Номад (nomadkz.su) | 2002-01-29 | пресса | текст оригинала |
+| `KOSUBINB` | [Досье: Косубаев Есетжан Муратович](https://inbusiness.kz/ru/appointment/dose-kosubaev-esetzhan-muratovich) | inbusiness.kz | 2020-11 | аналитический пересказ | текст оригинала |
+| `SYRGFIN` | [Сыргабекова Асия Нарымановна (персональная справка)](https://finance.kz/persons/syrgabekova_asiya_narymanovna-156) | finance.kz | н/д | аналитический пересказ | текст оригинала |
+| `KIMVPRG` | [Ким Владимир Сергеевич (персональная справка)](https://prg.kz/m/amp/document/31452707) | ИС «Параграф» (prg.kz) | н/д | аналитический пересказ | текст оригинала |
+| `RAMAZCO` | [Рамазанов Ельдос Муратович (персональная справка)](https://continent-online.com/Document/?doc_id=31408064) | continent-online.com | 2023 | аналитический пересказ | текст оригинала |
+| `BSTG11132` | [Tribunal pénal fédéral, Cour des plaintes, décision BB.2011.132 (A. c. MPC, B., trust C.)](https://entscheidsuche.ch/docs/CH_BSTG/CH_BSTG_001_BB-2011-132_2012-06-27.pdf) | Федеральный уголовный суд Швейцарии (копия entscheidsuche.ch) | 2012-06-27 | первичный документ | текст оригинала |
+| `P980231` | [Постановление Правительства РК № 231 «Об активизации работы совместных межправительственных комиссий…»](https://old.adilet.zan.kz/rus/docs/P980000231_) | Правительство РК (Әділет) | 1998-03-19 | первичный документ | текст оригинала |
+| `P920992` | [Постановление КМ РК № 992 (казахско-пакистанская комиссия)](https://old.adilet.zan.kz/rus/docs/P920000992_) | Кабинет Министров РК (Әділет) | 1992-11-26 | первичный документ | текст оригинала |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
