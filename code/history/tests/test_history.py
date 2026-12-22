@@ -949,3 +949,19 @@ def test_step75_audit_part1():
     assert "маловероятно" in st["H-AI"] and "Almaty Merchant Bank" in st["H-CONSORTIUM-NET"]
     assert not __import__("re").search("3086/10|линии № 250",json.dumps(R,ensure_ascii=False))
     assert not [c for c in R["claims"] if "$450 млн" in c[4] and "рогноз" not in c[4]]
+
+
+def test_step75_audit_part2():
+    R=json.load(open(pathlib.Path(__file__).resolve().parents[1]/"state"/"round75.json",encoding="utf-8")); C=R["claims"]
+    # покупатели пакетов Samsung названы отчётами продавца; владельцы покупателей — нет
+    a=next(c for c in C if c[2]=="Cuprum Holding B.V." and c[0]=="2001-10-22"); b=next(c for c in C if c[2]=="Perry Partners" and c[0]=="2004-08-16")
+    assert "94,734" in a[4] and "не раскрыты" in a[4] and "на 2001 год не переносить" in a[4] and "не раскрыты" in b[4]
+    assert abs(37.493+62.507-100)<1e-9 and abs(94734000/736730-128.6)<0.05
+    # чистый прирост портфеля — не предел выдачи; утверждение займа — не выдача
+    assert "Одними балансовыми кредитами" not in json.dumps(C,ensure_ascii=False)
+    rows=[r for t in R["tables"] for r in t["rows"]]
+    assert not [r for r in rows if str(r["amount"]).startswith("не более 757")]
+    assert all("не показана" in r["operation"] for r in rows if "Фьючер" in r["recipient"] and "KASE109874" in r["source"])
+    assert not [r for r in rows if r["edge_status"]=="установлено" and "план" in r["date"]]
+    # у каждого значения противоречия — свой источник, если документов несколько
+    k=next(x for x in R["conflicts"] if x["field"].startswith("показатели Комирбанка")); assert len(set(k["sources"]))==2

@@ -3544,7 +3544,7 @@
     "amount": "≈418,4 млн",
     "currency": "CAD",
     "edge_status": "расчёт",
-    "source": "CAIHPKZ0411B"
+    "source": "CAIHPKZ0403 CAIHPKZ0404 CAIHPKZ0408 CAIHPKZ0409 CAIHPKZ0411 CAIHPKZ0411B"
    },
    {
     "date": "2004-05-17",
@@ -3771,7 +3771,7 @@
     "amount": "63 150 488,13",
     "currency": "USD",
     "edge_status": "установлено",
-    "source": "KASE98780"
+    "source": "KASE98780 KASE99730"
    },
    {
     "date": "2002-12-27",
@@ -3801,7 +3801,7 @@
     "date": "утверждено 2003-04-29",
     "source_of_funds": "Народный банк",
     "holder": "ТОО «Фьючер Кэпитал»",
-    "operation": "заём",
+    "operation": "утверждение сделки о займе (выдача не показана)",
     "recipient": "ТОО «Фьючер Кэпитал»",
     "asset": "—",
     "amount": "неизвестно",
@@ -3835,7 +3835,7 @@
     "operation": "возможное финансирование",
     "recipient": "Комитет госимущества",
     "asset": "16,68% Народного банка",
-    "amount": "не более 757 500 000",
+    "amount": "чистый прирост кредитов за квартал 757 500 000; выдача не раскрыта",
     "currency": "KZT",
     "edge_status": "расчёт",
     "source": "KASE88217"
@@ -3884,15 +3884,15 @@
     "source": "P66SCT1998"
    },
    {
-    "date": "2001-10-22 (план)",
-    "source_of_funds": "покупатель не назван",
+    "date": "2001-10-22 (договор)",
+    "source_of_funds": "Cuprum Holding B.V. (происхождение её денег не раскрыто)",
     "holder": "Samsung C&T",
     "operation": "продажа",
     "recipient": "Samsung C&T",
     "asset": "736 730 акций, 15%",
-    "amount": "124 447 311 105",
-    "currency": "KRW",
-    "edge_status": "неизвестно",
+    "amount": "94 734 000",
+    "currency": "USD",
+    "edge_status": "установлено",
     "source": "P66SCT2001"
    },
    {
@@ -3920,15 +3920,15 @@
     "source": "P66SCT2003"
    },
    {
-    "date": "2004-08/09",
-    "source_of_funds": "покупатель не назван",
-    "holder": "Samsung C&T",
+    "date": "2004-08-16",
+    "source_of_funds": "Perry Partners (происхождение её денег не раскрыто)",
+    "holder": "Samsung C&T (37,493 млн) и Samsung Hong Kong (62,507 млн)",
     "operation": "продажа остатка",
-    "recipient": "Samsung C&T",
+    "recipient": "Samsung C&T (37,493 млн) и Samsung Hong Kong (62,507 млн)",
     "asset": "весь остаток",
-    "amount": "≈100 000 000",
+    "amount": "100 000 000",
     "currency": "USD",
-    "edge_status": "неизвестно",
+    "edge_status": "установлено",
     "source": "P66SCT2004"
    }
   ],
