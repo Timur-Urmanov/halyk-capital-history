@@ -16,7 +16,7 @@ How did ownership of Kazakhstan's former state savings bank change, how was cont
 
 ## Published snapshot
 
-Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/9f711447537719a9ec5e59bb73220e45060d2e0c). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
+Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/7543d002eafec986ea0c5141385b949f0eb2218e). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
 
 The Halyk dashboard presents ownership snapshots and a directed graph of transactions, the 2004 exchange and issuance reconstruction, origins of capital, public support and its repayment, dormant Soviet-era deposits and state compensation, pre-privatization public debt, pension agency, government securities, FX hedges and foreign trade finance, and a searchable evidence register. The historical explorer covers the wider comparative context: banks, industrial assets, privatization, financing, control and hypotheses.
 
@@ -24,14 +24,14 @@ Snapshot coverage (21 December 2026; counts refer to the research register, not 
 
 | Coverage | Halyk / Almex dashboard | Shared historical module |
 | --- | ---: | ---: |
-| Claims | 961 | 1430 |
-| Source records | 662 | 983 |
-| Conflicts between source records | 92 | 152 |
+| Claims | 1130 | 1599 |
+| Source records | 770 | 1091 |
+| Conflicts between source records | 116 | 176 |
 | Historical assets / objects | — | 65 |
 
 These columns overlap; do not add them together. The Halyk ownership graph contains 16 dated snapshots and 25 transaction or related-operation records. These are not all completed transfers of ownership.
 
-Steps 70–72 (autonomous revision run, working branch `research/autonomous-run-2026-12-21`): every hypothesis and the six accumulation models were re-examined ([revision matrix](reports/history/HYPOTHESIS_REVISION.md)); 236 documents were read in the original, 342 claims added, 45 hypotheses registered (73 capital-origin and 40 institutional hypotheses in the dashboard; 125 in the register). The step-34 indicator “≈1,050 charter capitals” was withdrawn as an attribution error. Search-snippet leads are kept apart from verified claims ([unverified leads](reports/history/UNVERIFIED_LEADS.md)); open work is in the [research queue](reports/history/RESEARCH_QUEUE.md); money chains are in [source-and-use tables](reports/history/SOURCE_USE_TABLES.md), where every edge is marked established, calculated, scenario or unknown. Hypotheses are open research questions, not findings of wrongdoing.
+Steps 70–73 (autonomous revision run, working branch `research/autonomous-run-2026-12-21`): every hypothesis and the six accumulation models were re-examined ([revision matrix](reports/history/HYPOTHESIS_REVISION.md)); 344 documents were read, 511 claims added, 46 hypotheses registered (74 capital-origin and 40 institutional hypotheses in the dashboard; 126 in the register, 22 of them linked as sub-items of another). The step-34 indicator “≈1,050 charter capitals” was withdrawn as an attribution error. Search-snippet leads are kept apart from verified claims ([unverified leads](reports/history/UNVERIFIED_LEADS.md)); open work is in the [research queue](reports/history/RESEARCH_QUEUE.md); money chains are in [source-and-use tables](reports/history/SOURCE_USE_TABLES.md), where every edge is marked established, calculated, scenario or unknown. Hypotheses are open research questions, not findings of wrongdoing.
 
 Step 69: 8 additional source records, 14 claims, 7 typed links (315 total) and one capital-origin hypothesis (38 total). Halyk was explicitly a nominee for 200,000 Temirbank and 754,000 Caspian shares in March 2003. Dostar-Capital's 200,000-share position of August 2000 cannot be linked to the nominee account; affiliation and disposal remain unverified. No auction funding established.
 

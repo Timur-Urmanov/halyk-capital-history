@@ -828,4 +828,39 @@ def test_step72_third_pass():
     C=json.dumps(L("historical_claims"),ensure_ascii=False)
     assert "на 26.06.02 согласно имеющимся на KASE документам" in C and "20.10.2009 размещено 65 259 845" in C
     assert L("almex_origin_map")["target"]["unexplained_min_kzt_thousand"]==2597098
-    P=L("research_progress"); assert [p["pass"] for p in P["passes"]]==[1,2,3] and len(P["rounds"])==3
+    P=L("research_progress"); assert [p["pass"] for p in P["passes"]][:3]==[1,2,3] and len(P["rounds"])>=3
+
+
+def test_step73_merges_keep_history():
+    reg={h["id"]:h for h in L("hypothesis_register")}; M={x["id"]:x for x in L("hypothesis_revision_matrix")}
+    mg={i:h["merged_into"] for i,h in reg.items() if h.get("merged_into")}
+    # подпункт остаётся в реестре со своим статусом и ссылается на самостоятельную гипотезу, без цепочек
+    assert len(mg)>=22 and all(v in reg and v not in mg and reg[i]["status"] for i,v in mg.items())
+    assert all(M[i]["merged_into"]==v and M[i]["merge_reason"] for i,v in mg.items())
+    Q=L("research_queue"); assert all(t.get("result") for t in Q if t["status"]!="открыта")
+
+
+def test_step73_fourth_pass():
+    import archive_round73 as r
+    a=r.applied; S={s["id"]:s for s in L("source_dependency")["sources"]}
+    assert len(a["sources"])>=100 and a["claims"]>=160 and all(S[k]["read_as"] in (ORIG,EXTR) for k in a["sources"])
+    st={h["id"]:h["status"] for h in L("hypothesis_register")}; C=json.dumps(L("historical_claims"),ensure_ascii=False)
+    # клиент номинала АТФБанка не назван: ни одна из двух расшифровок блока не выдаётся за установленную
+    assert "32,93%" in st["H-ATF-NOMINEE"] and "клиент не назван" in st["H-ATF-NOMINEE"] and "не разрешено" in st["H-ATF-NOMINEE"]
+    stale=[w for w in ("Следовательно, весь перепроданный госпакет","после выпуска ≈239 530") if w in C]; assert stale==[]  # не сравниваем мегабайтную строку в самом assert: pytest зависает на diff
+    assert 18075334-220431==17854903
+    # дата списка не датирует контроль над «Кипросом»: он не установлен и не опровергнут
+    assert "не установлен и не опровергнут" in st["H-KIPROS-2001"]
+    # пенсионный фонд в 2001 году не был дочерним
+    h={x["id"]:x for x in L("hypothesis_register")}
+    assert "дочернего пенсионного фонда" not in json.dumps(h["H-NPF-BIRLIK"],ensure_ascii=False)
+    # нефтяные каналы: спред — расчёт, сверхдоход не объявляется
+    assert "сверхдоход не подтверждён и не исключён" in st["H-OIL-PROJECT"] and "не подтверждена" in st["H-ANSDELL-30"]
+    # сравнение 120 ₸ с балансом не выдаётся за доказательство занижения; мотив 7-й эмиссии не доказан
+    assert "не доказан" in st["H-ISSUE5-STATE-WAIVER"] and st["H-CAPITAL-GAP-2002"].startswith("ослаблена")
+    bad=[c["id"] for c in L("historical_claims") if "Нехватка капитала — установленный мотив" in (c.get("note") or "")]; assert bad==[]
+    assert [p["pass"] for p in L("research_progress")["passes"]][:4]==[1,2,3,4]
+    # аудит шага 73: у каждого обновления статуса есть источник; лимит кредита не выдаётся за выдачу
+    R=json.load(open(pathlib.Path(r.__file__).parent/"state"/"round73.json",encoding="utf-8"))
+    assert all(u["sources"] for u in R["hyp_updates"])
+    mt=next(t for t in L("source_use_tables") if "МунайТасу" in t["title"]); assert "лимит" in mt["rows"][0]["amount"] and "не раскрыта" in mt["rows"][2]["amount"]

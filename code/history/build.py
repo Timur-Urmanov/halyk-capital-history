@@ -4,7 +4,7 @@ from collections import Counter
 from functools import lru_cache
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from data import *
-import finance as FN, banks3 as B3, halyk_state as HS, foreign_sources as FS, aviso as AV, deval as DV, mgmt as MG, sugar as SG, metal as MT, restruct as RS, halyk_graph as HG, coupon as CP, origins as OR, dormant as DM, archive_round49, archive_round50, archive_round51, archive_round52, archive_round53, archive_round54, archive_round55, archive_round56, archive_round57, archive_round58, archive_round59, archive_round60, archive_round61, archive_round62, archive_round63, archive_round64, archive_round65, archive_round66, archive_round67, archive_round68, archive_round69, archive_round70, archive_round71, archive_round72, research_state as RSN
+import finance as FN, banks3 as B3, halyk_state as HS, foreign_sources as FS, aviso as AV, deval as DV, mgmt as MG, sugar as SG, metal as MT, restruct as RS, halyk_graph as HG, coupon as CP, origins as OR, dormant as DM, archive_round49, archive_round50, archive_round51, archive_round52, archive_round53, archive_round54, archive_round55, archive_round56, archive_round57, archive_round58, archive_round59, archive_round60, archive_round61, archive_round62, archive_round63, archive_round64, archive_round65, archive_round66, archive_round67, archive_round68, archive_round69, archive_round70, archive_round71, archive_round72, archive_round73, research_state as RSN
 SRC.update(FN.NEW_SRC); DEP.extend(FN.NEW_DEP); UP.update(FN.NEW_UP); ASSETS.update(FN.NEW_ASSETS)
 SRC.update(B3.SRC3); DEP.extend(B3.DEP3); UP.update(B3.UP3); ASSETS.update(B3.NEW_ASSETS3); FN.VER.update(B3.VER3)
 FN.SNAP.extend(B3.SNAP3); FN.BANKS.extend(B3.BANKS3); FN.CAREER.extend(B3.CAREER3)
@@ -55,8 +55,13 @@ def conflicts(Q):
     for i, x in enumerate(out, 1): x["id"] = f"X{i:02d}"
     return out
 def _indep(src):
+    # independent(a, b) означает непересечение {a}∪roots(a) и {b}∪roots(b); поэтому достаточно копить объединение, а не сравнивать попарно
+    cl = {t: roots(t) | {t} for t in src}
     for s in src:
-        g = [s]; [g.append(t) for t in src if all(independent(t, u) for u in g)]; yield g
+        g, used = [s], set(cl[s])
+        for t in src:
+            if used.isdisjoint(cl[t]): g.append(t); used |= cl[t]
+        yield g
 def snapshots():
     return [dict(id=f"S{i:02d}", asset=a, date=d, holders=[dict(holder=h, share=v[0], kind=v[1]) for h, v in hs.items()], total_known=round(sum(v[0] for v in hs.values()), 2), source=s, note=n or None) for i, (a, d, hs, s, n) in enumerate(FN.SNAP, 1)]
 def registry(Q, SN):
@@ -120,8 +125,8 @@ def main():
         ("hypothesis_register", [dict(id=h[0], text=h[1], status=h[2], module="origins") for h in OR.HYP] + [dict(id=h[0], text=h[1], status=RSN.COUPON_STATUS.get(h[0], "см. купонный слой"), module="coupon") for h in CP.HYP]
             + [dict(id=x["id"], text=x["text"], status=x.get("status", "открыта"), module=m) for m, x in (("aviso", AV.HYP), ("deval", DV.HYP), ("mgmt", MG.HYP), ("sugar", SG.HYP), ("restruct", RS.HYP))] + [dict(id=x["id"], text=x["text"], status=x["status"], module="dormant") for x in DM.HYPOTHESES]),
         ("eurasian_bank_track", dict(steps=[dict(date=d, what=w, source=s, claim_type=t) for d, w, s, t in HS.EUB_TRACK], offshore_holders=[dict(name=n, jurisdiction=j, status=st) for n, j, st in HS.OFFSHORE], world_bank_table_date=None)))
+    reg = RSN.mark_merged(dict(out)["hypothesis_register"])
     for n, d in out: save(n, d)
-    reg = dict(out)["hypothesis_register"]
     for n, d in (("hypothesis_revision_matrix", RSN.matrix(reg, hypotheses()["hypotheses"])), ("research_queue", RSN.queue()), ("research_progress", RSN.progress()), ("source_use_tables", RSN.tables()), ("unverified_leads", RSN.leads())): save(n, d)
     return summary(Q, A, X, F)
 if __name__ == "__main__": print(json.dumps(main(), ensure_ascii=False, indent=1))

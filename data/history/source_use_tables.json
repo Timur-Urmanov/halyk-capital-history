@@ -876,10 +876,10 @@
  },
  {
   "title": "EU Guardline LLP: источники и использование (USD) (направление F2)",
-  "note": "",
+  "note": "Все суммы — по неаудированной отчётности LLP; бухгалтеры прямо указали, что полноту и точность не проверяли. Сверено с оригиналами повторно (шаг 73).",
   "rows": [
    {
-    "date": "2005-07-29 (дата начала процентов)",
+    "date": "2005-07 (вложение; проценты начислены задним числом с 29.07.2005)",
     "source_of_funds": "заём участника",
     "holder": "Oilex N.V. (позднее Xena Investments S.à r.l.)",
     "operation": "заём LLP, 4% сложных, до востребования",
@@ -888,11 +888,11 @@
     "amount": "500 000",
     "currency": "USD",
     "edge_status": "установлено",
-    "source": "CHEUGAA10"
+    "source": "CHGUARD09 CHEUGAA10"
    },
    {
-    "date": "2005–2006",
-    "source_of_funds": "заём Oilex",
+    "date": "2005-07",
+    "source_of_funds": "заём Xena Investments (прежде Oilex NV)",
     "holder": "EU Guardline LLP",
     "operation": "покупка 79 306 паёв",
     "recipient": "ЗПИФРИ «Compass Global Investments» (УК Compass)",
@@ -900,10 +900,10 @@
     "amount": "500 000",
     "currency": "USD",
     "edge_status": "установлено",
-    "source": "CHEUGAA10"
+    "source": "CHGUARD09 CHEUGAA10"
    },
    {
-    "date": "2006-01-02",
+    "date": "дата взноса не указана (участник с 02.01.2006)",
     "source_of_funds": "взнос участника",
     "holder": "Sparti Investments B.V.",
     "operation": "взнос в капитал LLP",
@@ -912,13 +912,13 @@
     "amount": "2 (£1)",
     "currency": "USD",
     "edge_status": "установлено",
-    "source": "CHEUGAA10"
+    "source": "CHEUG288A CHEUGAA10"
    },
    {
-    "date": "2012-07/2013-06; получено 2014",
+    "date": "ликвидация фонда 02.2013; деньги перечислены 03.2014",
     "source_of_funds": "ликвидация инвестиции",
     "holder": "фонд Compass",
-    "operation": "выплата выручки",
+    "operation": "выплата выручки; до перечисления деньги держало АО «Visor Capital»",
     "recipient": "EU Guardline LLP",
     "asset": "денежные средства",
     "amount": "85 973 497,98 ₸ = 466 266,42 USD",
@@ -1247,13 +1247,13 @@
  },
  {
   "title": "Реабилитационный банк: движение по перечню пост. № 656 (направление G2)",
-  "note": "",
+  "note": "«Установлено» относится к решению правительства; исполнение передачи или продажи, цена и покупатель в актах не показаны. Сверено с текстами постановлений повторно (шаг 73).",
   "rows": [
    {
     "date": "1995-11-16",
     "source_of_funds": "",
     "holder": "Реабилитационный банк",
-    "operation": "исключение из перечня (долг погашен, платёжеспособность восстановлена)",
+    "operation": "решение правительства: исключение из перечня (долг погашен, платёжеспособность восстановлена)",
     "recipient": "—",
     "asset": "АО «Ачполиметалл»; АО «Алматинский завод „Поршень“»",
     "amount": "",
@@ -1265,9 +1265,9 @@
     "date": "1996-06-25",
     "source_of_funds": "",
     "holder": "Реабилитационный банк",
-    "operation": "исключение (сокращение кредиторской задолженности)",
+    "operation": "решение правительства: исключение (сокращение кредиторской задолженности)",
     "recipient": "—",
-    "asset": "АО «Карбид»",
+    "asset": "АО «Карбид» (в акте 1996 — «Карбит»)",
     "amount": "",
     "currency": "",
     "edge_status": "установлено",
@@ -1277,7 +1277,7 @@
     "date": "1996-09-19",
     "source_of_funds": "",
     "holder": "Реабилитационный банк",
-    "operation": "исключение",
+    "operation": "решение правительства: исключение",
     "recipient": "неизвестно",
     "asset": "АО «Фосфохим»; АО «Петропавловский завод малолитражных двигателей»",
     "amount": "",
@@ -1289,7 +1289,7 @@
     "date": "1997-04-28",
     "source_of_funds": "",
     "holder": "Реабилитационный банк",
-    "operation": "исключение + поручение продать госпакет",
+    "operation": "решение правительства: исключение + поручение продать госпакет",
     "recipient": "покупатель неизвестен",
     "asset": "АО «Каршахтострой» («Карагандашахтострой»)",
     "amount": "",
@@ -1301,7 +1301,7 @@
     "date": "1998-04-07",
     "source_of_funds": "",
     "holder": "Реабилитационный банк",
-    "operation": "передача госпакета департаменту госимущества",
+    "operation": "решение правительства: передача госпакета департаменту госимущества",
     "recipient": "Департамент госимущества и приватизации МФ",
     "asset": "АО «Петропавловский завод тяжёлого машиностроения»",
     "amount": "",
@@ -1313,7 +1313,7 @@
     "date": "1999-07-16",
     "source_of_funds": "",
     "holder": "Реабилитационный банк",
-    "operation": "исключение; госпакет — в коммунальную собственность Астаны",
+    "operation": "решение правительства: исключение; госпакет — в коммунальную собственность Астаны",
     "recipient": "акимат Астаны",
     "asset": "АО «Акмоласельхозмаш»",
     "amount": "",
@@ -2352,5 +2352,692 @@
    }
   ],
   "step": 72
+ },
+ {
+  "title": "СП Hanwha Dostar: вклады и выход Hanwha (направление P4_1)",
+  "note": "",
+  "rows": [
+   {
+    "date": "не позднее 31.12.1997 (в таблице вложений — 17.06.1994)",
+    "source_of_funds": "Hanwha Energy",
+    "holder": "Hanwha Energy",
+    "operation": "приобретение 60% (стоимость приобретения); форма и даты вкладов не раскрыты",
+    "recipient": "Hanwha Dostar",
+    "asset": "651 000 долей, 60%",
+    "amount": "510,12 млн",
+    "currency": "KRW",
+    "edge_status": "установлено",
+    "source": "HEC98AR"
+   },
+   {
+    "date": "1995–1997",
+    "source_of_funds": "неизвестно",
+    "holder": "местный партнёр",
+    "operation": "вклад в капитал",
+    "recipient": "Hanwha Dostar",
+    "asset": "434 000 долей, 40%",
+    "amount": "≈434 тыс. (номинал)",
+    "currency": "USD",
+    "edge_status": "неизвестно",
+    "source": "HEC99H1"
+   },
+   {
+    "date": "1999-08-31",
+    "source_of_funds": "Hanwha Corporation",
+    "holder": "Hanwha Energy",
+    "operation": "внутригрупповая продажа",
+    "recipient": "Hanwha Corporation",
+    "asset": "60% СП",
+    "amount": "510 млн",
+    "currency": "KRW",
+    "edge_status": "установлено",
+    "source": "HEC99AR"
+   },
+   {
+    "date": "2000-09-07",
+    "source_of_funds": "неизвестно",
+    "holder": "Hanwha Corporation",
+    "operation": "продажа",
+    "recipient": "покупатель не назван",
+    "asset": "60% СП",
+    "amount": "≈332 млн (510−178)",
+    "currency": "KRW",
+    "edge_status": "неизвестно",
+    "source": "HWC00AR"
+   }
+  ],
+  "step": 73
+ },
+ {
+  "title": "Seven Rivers Capital: вложение и выход Hanwha (направление P4_1)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2007–2011",
+    "source_of_funds": "Hanwha Securities",
+    "holder": "Hanwha Securities",
+    "operation": "подписка на акции",
+    "recipient": "Seven Rivers Capital",
+    "asset": "328 570 акций",
+    "amount": "2 527 млн",
+    "currency": "KRW",
+    "edge_status": "установлено",
+    "source": "HWS11AR"
+   },
+   {
+    "date": "2013-04 – 2013-06",
+    "source_of_funds": "не назван в отчёте",
+    "holder": "Hanwha I&S",
+    "operation": "продажа",
+    "recipient": "Hanwha I&S (поступление)",
+    "asset": "328 570 акций, 47,36%",
+    "amount": "841 864 098",
+    "currency": "KRW",
+    "edge_status": "установлено",
+    "source": "HWS13Q1"
+   }
+  ],
+  "step": 73
+ },
+ {
+  "title": "СП «Глобал Фарм»: известные платежи и поставки (направление P4_2)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2001",
+    "source_of_funds": "средства Hanseo; кредитный или собственный источник не указан",
+    "holder": "Hanseo Pharm",
+    "operation": "взнос в капитал",
+    "recipient": "Global Pharm JV",
+    "asset": "26,9%",
+    "amount": "500 000",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "HANSEO01AR"
+   },
+   {
+    "date": "2001",
+    "source_of_funds": "неизвестно",
+    "holder": "BADY и DOSTAR CORPORATION",
+    "operation": "вложение в капитал (форма не раскрыта)",
+    "recipient": "Global Pharm JV",
+    "asset": "73,1%",
+    "amount": "1 360 000",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "HANSEO01AR"
+   },
+   {
+    "date": "2001",
+    "source_of_funds": "неизвестно",
+    "holder": "Global Pharm JV",
+    "operation": "поставка оборудования на $800 000 (отражена продажа); оплата подтверждена только авансом $120 000 (03.2001)",
+    "recipient": "Hanseo Pharm",
+    "asset": "оборудование",
+    "amount": "800 000",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "HANSEO01AR"
+   },
+   {
+    "date": "2003-12",
+    "source_of_funds": "неизвестно",
+    "holder": "плательщик не назван",
+    "operation": "возврат части вложения",
+    "recipient": "Hanseo Pharm",
+    "asset": "17,2%",
+    "amount": "320 000",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "HANSEO04PR"
+   },
+   {
+    "date": "2012",
+    "source_of_funds": "неизвестно",
+    "holder": "покупатель не назван",
+    "operation": "покупка доли",
+    "recipient": "Celltrion Pharm",
+    "asset": "9,7%",
+    "amount": "503 828 000",
+    "currency": "KRW",
+    "edge_status": "расчёт",
+    "source": "CELLT12AUD"
+   }
+  ],
+  "step": 73
+ },
+ {
+  "title": "«Казахинстрах»: акции и доли 2001–2003 (расчёт по раскрытым долям и выпускам) (направление P4_3)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2001-10-23 (дата по выдержке)",
+    "source_of_funds": "неизвестно",
+    "holder": "«Алмэкс» и НПФ",
+    "operation": "покупка госпакета, 80 000 акций",
+    "recipient": "государство",
+    "asset": "100% «Казахинстраха»",
+    "amount": "неизвестно",
+    "currency": "KZT",
+    "edge_status": "неизвестно",
+    "source": "HSBK04M5"
+   },
+   {
+    "date": "2002-09-01 (регистрация выпуска, KZIS03PF)",
+    "source_of_funds": "неизвестно",
+    "holder": "«Алмэкс» ≈70 360 акций, прочие ≈9 650",
+    "operation": "второй выпуск, 80 000 акций по 1 000 ₸",
+    "recipient": "«Казахинстрах»",
+    "asset": "акции",
+    "amount": "не менее 80,0 млн по номиналу (расчёт)",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "KASE166085"
+   },
+   {
+    "date": "2003-09-19 — 2003-12-31",
+    "source_of_funds": "неизвестно",
+    "holder": "«Алмэкс» +25 700 акций",
+    "operation": "рост доли с 46,08% до 56,81%",
+    "recipient": "НПФ (−16 050) и прочие (−9 650) — по арифметике долей",
+    "asset": "10,73% «Казахинстраха»",
+    "amount": "неизвестно",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "HAL03EXP"
+   }
+  ],
+  "step": 73
+ },
+ {
+  "title": "Кредит МунайТасу под депозит КазТрансОйла, 2002–2004 (направление P4_4)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2002-06-21",
+    "source_of_funds": "Народный банк",
+    "holder": "МунайТас",
+    "operation": "кредитная линия, 9,0%",
+    "recipient": "МунайТас",
+    "asset": "нефтепровод Кенкияк–Атырау",
+    "amount": "81,6 (лимит кредитной линии, не выдача)",
+    "currency": "млн USD",
+    "edge_status": "установлено",
+    "source": "KTO04AUD"
+   },
+   {
+    "date": "2003-12-31",
+    "source_of_funds": "КазТрансОйл",
+    "holder": "Народный банк",
+    "operation": "депозит-обеспечение, 6,85%",
+    "recipient": "Народный банк",
+    "asset": "залог по кредиту МунайТаса",
+    "amount": 11.8,
+    "currency": "млрд KZT",
+    "edge_status": "установлено",
+    "source": "KTO04AUD"
+   },
+   {
+    "date": "2004-07",
+    "source_of_funds": "ЕБРР",
+    "holder": "МунайТас",
+    "operation": "досрочное погашение кредита Народного банка (сумма не раскрыта)",
+    "recipient": "Народный банк (погашение)",
+    "asset": "кредит МунайТаса",
+    "amount": "не раскрыта (лимит займа ЕБРР — 81,6 млн)",
+    "currency": "млн USD",
+    "edge_status": "установлено",
+    "source": "KTO04AUD"
+   },
+   {
+    "date": "2002–2004",
+    "source_of_funds": "процентная разница",
+    "holder": "Народный банк",
+    "operation": "валовой спред 2,15 п.п.",
+    "recipient": "Народный банк",
+    "asset": "доход банка до расходов",
+    "amount": 3,
+    "currency": "млн USD, порядок величины",
+    "edge_status": "расчёт",
+    "source": "KTO04AUD"
+   }
+  ],
+  "step": 73
+ },
+ {
+  "title": "Векселя КазСтройСервиса, 2004 (направление P4_4)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2004",
+    "source_of_funds": "КазСтройСервис",
+    "holder": "КазТрансОйл",
+    "operation": "погашение долга деньгами и векселями",
+    "recipient": "КазТрансОйл",
+    "asset": "долг за оборудование",
+    "amount": "не раскрыта (3 993 069 — остаток долга на 31.12.2003)",
+    "currency": "тыс. KZT",
+    "edge_status": "установлено",
+    "source": "KTO04AUD"
+   },
+   {
+    "date": "2004",
+    "source_of_funds": "Народный банк",
+    "holder": "Народный банк",
+    "operation": "учёт векселей с дисконтом 8,5%",
+    "recipient": "КазТрансОйл",
+    "asset": "векселя КазСтройСервиса",
+    "amount": null,
+    "currency": "KZT",
+    "edge_status": "неизвестно",
+    "source": "KTO04AUD"
+   }
+  ],
+  "step": 73
+ },
+ {
+  "title": "30% Мангистаумунайгаза, 2000–2003 (направление P4_4)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2001-01",
+    "source_of_funds": "неизвестно",
+    "holder": "CAP (контроль)",
+    "operation": "приобретение контроля",
+    "recipient": "государство (продавец; платёж не найден)",
+    "asset": "3 268 381 акция",
+    "amount": null,
+    "currency": null,
+    "edge_status": "неизвестно",
+    "source": "MMGAUD03"
+   },
+   {
+    "date": "2002-07-01",
+    "source_of_funds": "неизвестно",
+    "holder": "Ansdell Development",
+    "operation": "запись в реестре",
+    "recipient": null,
+    "asset": "3 268 381 акция",
+    "amount": null,
+    "currency": null,
+    "edge_status": "неизвестно",
+    "source": "KASE103449"
+   },
+   {
+    "date": "2003-07-04",
+    "source_of_funds": "неизвестно",
+    "holder": "CAP",
+    "operation": "запись в реестре, 90%",
+    "recipient": null,
+    "asset": "акции Мангистаумунайгаза",
+    "amount": null,
+    "currency": null,
+    "edge_status": "установлено",
+    "source": "KASE112892"
+   }
+  ],
+  "step": 73
+ },
+ {
+  "title": "Рост пакета Алмэкса и пакета АТФБанка в Народном банке, 2002–2003 (направление P4_5)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2002-01-31 → 2002-06-26",
+    "source_of_funds": "неизвестно",
+    "holder": "ТОО «Фирма Алмэкс»",
+    "operation": "внебиржевое приобретение (расчёт прироста)",
+    "recipient": "не названы",
+    "asset": "≈12,45 млн простых акций",
+    "amount": "неизвестно",
+    "currency": "—",
+    "edge_status": "расчёт",
+    "source": "HSBKQ302"
+   },
+   {
+    "date": "2002-11/12-11",
+    "source_of_funds": "неизвестно",
+    "holder": "ТОО «Фирма Алмэкс»",
+    "operation": "7-я эмиссия по 100 ₸",
+    "recipient": "Народный банк",
+    "asset": "13 020 620 простых акций",
+    "amount": "1 302 062 000",
+    "currency": "KZT",
+    "edge_status": "неизвестно",
+    "source": "HALQ103"
+   },
+   {
+    "date": "2002-11/12-11",
+    "source_of_funds": "неизвестно",
+    "holder": "ОАО «АТФБанк»",
+    "operation": "7-я эмиссия по 100 ₸",
+    "recipient": "Народный банк",
+    "asset": "6 979 380 простых акций",
+    "amount": "697 938 000",
+    "currency": "KZT",
+    "edge_status": "неизвестно",
+    "source": "HALQ103"
+   },
+   {
+    "date": "2003-01",
+    "source_of_funds": "неизвестно",
+    "holder": "ТОО «Фирма Алмэкс»",
+    "operation": "прирост; у «Дельты» равная убыль",
+    "recipient": "не назван",
+    "asset": "1 500 000 простых акций",
+    "amount": "неизвестно",
+    "currency": "—",
+    "edge_status": "неизвестно",
+    "source": "KASE107347 HALAR02"
+   },
+   {
+    "date": "2003",
+    "source_of_funds": "—",
+    "holder": "АТФБанк",
+    "operation": "выбытие вне торгов KASE: −1 500 000 до 01.04, −2 070 000 после",
+    "recipient": "не названы",
+    "asset": "3 570 000 простых акций",
+    "amount": "неизвестно",
+    "currency": "—",
+    "edge_status": "неизвестно",
+    "source": "HALAR03"
+   }
+  ],
+  "step": 73
+ },
+ {
+  "title": "Биржевые сделки с простыми акциями HSBK на KASE по месяцам (направление P4_5)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2002-01",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "0 сделок",
+    "recipient": "—",
+    "asset": "0 акций",
+    "amount": "0",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON02"
+   },
+   {
+    "date": "2002-02",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "0 сделок",
+    "recipient": "—",
+    "asset": "0 акций",
+    "amount": "0",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON02"
+   },
+   {
+    "date": "2002-03",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "0 сделок",
+    "recipient": "—",
+    "asset": "0 акций",
+    "amount": "0",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON02"
+   },
+   {
+    "date": "2002-04",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "0 сделок",
+    "recipient": "—",
+    "asset": "0 акций",
+    "amount": "0",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON02"
+   },
+   {
+    "date": "2002-05",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "0 сделок",
+    "recipient": "—",
+    "asset": "0 акций",
+    "amount": "0",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON02"
+   },
+   {
+    "date": "2002-06",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "0 сделок",
+    "recipient": "—",
+    "asset": "0 акций",
+    "amount": "0",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON02"
+   },
+   {
+    "date": "2002-07",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "0 сделок",
+    "recipient": "—",
+    "asset": "0 акций",
+    "amount": "0",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON02"
+   },
+   {
+    "date": "2002-08",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "0 сделок",
+    "recipient": "—",
+    "asset": "0 акций",
+    "amount": "0",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON02"
+   },
+   {
+    "date": "2002-09",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "0 сделок",
+    "recipient": "—",
+    "asset": "0 акций",
+    "amount": "0",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON02"
+   },
+   {
+    "date": "2002-10",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "0 сделок",
+    "recipient": "—",
+    "asset": "0 акций",
+    "amount": "0",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON02"
+   },
+   {
+    "date": "2002-11",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "4 сделок",
+    "recipient": "—",
+    "asset": "17 391 акций",
+    "amount": "14,67",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON0211"
+   },
+   {
+    "date": "2002-12",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "0 сделок",
+    "recipient": "—",
+    "asset": "0 акций",
+    "amount": "0",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON0212"
+   },
+   {
+    "date": "2003-01",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "0 сделок",
+    "recipient": "—",
+    "asset": "0 акций",
+    "amount": "0",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON03"
+   },
+   {
+    "date": "2003-02",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "0 сделок",
+    "recipient": "—",
+    "asset": "0 акций",
+    "amount": "0",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON03"
+   },
+   {
+    "date": "2003-03",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "1 сделок",
+    "recipient": "—",
+    "asset": "7 697 акций",
+    "amount": "5,50",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON03"
+   },
+   {
+    "date": "2003-04",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "1 сделок",
+    "recipient": "—",
+    "asset": "100 акций",
+    "amount": "0,12",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON03"
+   },
+   {
+    "date": "2003-05",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "0 сделок",
+    "recipient": "—",
+    "asset": "0 акций",
+    "amount": "0",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON03"
+   },
+   {
+    "date": "2003-06",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "0 сделок",
+    "recipient": "—",
+    "asset": "0 акций",
+    "amount": "0",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON03"
+   },
+   {
+    "date": "2003-07",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "2 сделок",
+    "recipient": "—",
+    "asset": "1 167 акций",
+    "amount": "0,95",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON03"
+   },
+   {
+    "date": "2003-08",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "2 сделок",
+    "recipient": "—",
+    "asset": "842 акций",
+    "amount": "0,69",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON03"
+   },
+   {
+    "date": "2003-09",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "1 сделок",
+    "recipient": "—",
+    "asset": "240 акций",
+    "amount": "0,20",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON03"
+   },
+   {
+    "date": "2003-10",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "2 сделок",
+    "recipient": "—",
+    "asset": "3 826 акций",
+    "amount": "3,12",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON03"
+   },
+   {
+    "date": "2003-11",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "3 сделок",
+    "recipient": "—",
+    "asset": "2 338 акций",
+    "amount": "1,9",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON03"
+   },
+   {
+    "date": "2003-12",
+    "source_of_funds": "—",
+    "holder": "участники торгов",
+    "operation": "7 сделок",
+    "recipient": "—",
+    "asset": "7 477 акций",
+    "amount": "5,8",
+    "currency": "тыс. USD",
+    "edge_status": "установлено",
+    "source": "KASEMON03"
+   }
+  ],
+  "step": 73
  }
 ]

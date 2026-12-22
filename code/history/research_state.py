@@ -91,11 +91,25 @@ MATRIX_FIELDS = ("formulation", "sub_claims", "evidence_for", "evidence_against"
                  "missing_links", "alternatives", "decisive_documents", "premature_closure", "recommended_status", "status_rationale")
 
 
+def merges():
+    """Гипотезы, ставшие подпунктами других. Запись и идентификатор не удаляются: иначе теряется история проверки."""
+    return {x["id"]: x for x in load("merges", [])}
+
+
+def mark_merged(register):
+    ids = {h["id"] for h in register}; m = merges()
+    for i, x in m.items():
+        assert i in ids and x["into"] in ids and x["into"] not in m and x["why"], i  # без цепочек и висячих ссылок
+    for h in register:
+        if h["id"] in m: h["merged_into"] = m[h["id"]]["into"]
+    return register
+
+
 def matrix(register, models):
     """Матрица ревизии: каждая гипотеза реестра и каждая обобщающая модель — ровно одна запись."""
     m = load("revision_matrix", [])
     st = {h["id"]: h for h in register}; mod = {h["id"]: h for h in models}
-    by = {x["id"]: x for x in m}
+    by = {x["id"]: x for x in m}; mg = merges()
     for i, h in EXTRA.items():  # новая гипотеза прогона: карточка ревизии строится из её регистрационных полей, пока нет отдельной ревизии
         if i not in by:
             m.append(dict(id=i, formulation=h["text"], sub_claims=[h["observation"]], evidence_for=h.get("evidence_for", []), evidence_against=h.get("evidence_against", []),
@@ -113,7 +127,7 @@ def matrix(register, models):
         for d in x["decisive_documents"]: assert d["probability"] in ("высокая", "средняя", "низкая") and 1 <= d["priority"] <= 5, i
         out.append(dict(id=i, kind="модель" if i in mod else "гипотеза", module=st[i]["module"] if i in st else "accumulation",
                         register_status=st[i]["status"] if i in st else "обобщающая модель; победитель не выбран", **{k: x.get(k) for k in MATRIX_FIELDS},
-                        reviewed_in_pass=x.get("reviewed_in_pass", 1), new_in_run=i in EXTRA, extended=EXTRA.get(i)))
+                        reviewed_in_pass=x.get("reviewed_in_pass", 1), new_in_run=i in EXTRA, extended=EXTRA.get(i), merged_into=mg.get(i, {}).get("into"), merge_reason=mg.get(i, {}).get("why")))
     return out
 
 
@@ -150,12 +164,16 @@ def revision_report(M):
     pre = [x for x in M if not x["premature_closure"].startswith("нет")]
     o = ["# Ревизия реестра гипотез", "", f"Сгенерировано из `code/history/state/revision_matrix.json`. Записей: {len(M)} (гипотез {sum(x['kind'] == 'гипотеза' for x in M)}, обобщающих моделей {sum(x['kind'] == 'модель' for x in M)}). "
          "Статус — не вероятность. Машиночитаемая версия: `data/history/hypothesis_revision_matrix.json`.", "",
-         f"- Рекомендовано изменить статус: {len(ch)}", f"- Признаки преждевременного закрытия: {len(pre)}", f"- Новых гипотез прогона: {sum(x['new_in_run'] for x in M)}", "",
+         f"- Рекомендовано изменить статус: {len(ch)}", f"- Признаки преждевременного закрытия: {len(pre)}", f"- Новых гипотез прогона: {sum(x['new_in_run'] for x in M)}",
+         f"- Объединено как подпункты других гипотез: {sum(bool(x['merged_into']) for x in M)}; самостоятельных линий: {sum(x['kind'] == 'гипотеза' and not x['merged_into'] for x in M)}", "",
          "## Сводная таблица", "", "| ID | Модуль | Статус в реестре | Рекомендация | Преждевременное закрытие |", "|---|---|---|---|---|"]
     for x in M: o.append(f"| {x['id']} | {x['module']} | {x['register_status'][:120]} | {x['recommended_status'][:140]} | {x['premature_closure'][:120]} |".replace("\n", " "))
+    if any(x["merged_into"] for x in M):
+        o += ["", "## Объединённые гипотезы", "", "| ID | Подпункт гипотезы | Основание |", "|---|---|---|"]
+        o += [f"| {x['id']} | {x['merged_into']} | {x['merge_reason']} |".replace("\n", " ") for x in M if x["merged_into"]]
     o += ["", "## Карточки"]
     for x in M:
-        o += ["", f"### {x['id']}", "", f"**Формулировка.** {x['formulation']}", "", f"**Статус в реестре.** {x['register_status']}", "",
+        o += ["", f"### {x['id']}" + (f" → подпункт {x['merged_into']}" if x["merged_into"] else ""), "", f"**Формулировка.** {x['formulation']}", "", f"**Статус в реестре.** {x['register_status']}", "",
               "**Проверяемые утверждения.** " + _l(x["sub_claims"]), "", "**За.** " + _l(x["evidence_for"]), "", "**Против.** " + _l(x["evidence_against"]), "",
               f"**Происхождение и независимость источников.** {x['source_independence']}", "", f"**Достаточность.** {x['sufficiency']}", "",
               f"**Подтверждается, если:** {x['confirm_if']}", "", f"**Опровергается, если:** {x['refute_if']}", "",
