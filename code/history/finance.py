@@ -14,7 +14,7 @@ NEW_SRC = {
 "TCP98": ("Kazaktelecom 30% stake to be sold by bank","Telecompaper","1998-06-21",PRESS,SNIP,"https://www.telecompaper.com/news/kazaktelecom-30-stake-to-be-sold-by-bank--141513","заметка целиком"),
 "JAM98T": ("Kazakhtelecom in favorable telecommunications deal","Jamestown Foundation","1998-10-09",PRESS,SNIP,"https://jamestown.org/kazakhtelecom-in-favorable-telecommunications-deal/","со ссылкой на EIU"),
 "CCG99W": ("Country Commercial Guide FY2000, глава VIII","Посольство США / Госдепартамент","1999-07",OFF,SNIP,"https://1997-2001.state.gov/www/about_state/business/com_guides/2000/europe/kazak00_08.html","Brief Description of Banking System"),
-"IMF97": ("Staff Country Report 97/67","МВФ","1997",OFF,SNIP,"https://www.elibrary.imf.org/view/journals/002/1997/067/article-A001-en.xml","раздел о банках"),
+"IMF97": ("Staff Country Report 97/67","МВФ","1997",OFF,ORIG,"https://www.elibrary.imf.org/view/journals/002/1997/067/article-A001-en.xml","с. 19, 33; приложение I, с. 63–70; полный текст, файл владельца проекта от 22.12.2026"),
 "WB20522": ("Отчёт № 20522: Performance Audit Report, SAL и FSAL","Всемирный банк","2000-06-07",OFF,EXTR,"https://documents1.worldbank.org/curated/en/928811511188993330/pdf/multi-page.pdf","лицензии банков по годам"),
 "P6554": ("President's Report P-6554-KZ","Всемирный банк","1995",OFF,SNIP,"https://documents1.worldbank.org/curated/en/586171468089688380/pdf/multi0page.pdf","п. 26"),
 "WB728": ("Обзор банковских кризисов переходных стран","Всемирный банк","дата не прочитана",OFF,SNIP,"https://documents1.worldbank.org/curated/en/728671468772190114/pdf/multi-page.pdf","число банков"),

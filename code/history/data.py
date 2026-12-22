@@ -22,7 +22,7 @@ SRC = {
 "CCG99": ("Country Commercial Guide: Kazakhstan, FY 2000","Посольство США / Госдепартамент","1999-07",OFF,EXTR,"https://1997-2001.state.gov/about_state/business/com_guides/2000/europe/kazakh_CCG2000.pdf","главы об экономике и инвестициях"),
 "USGS97": ("The Mineral Industry of Kazakhstan — 1997","Геологическая служба США","1999",OFF,EXTR,"https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/1997/9422097.pdf","весь раздел"),
 "IMF98": ("Recent Economic Developments, 98/84","МВФ","1998-09-23",OFF,SNIP,"https://www.elibrary.imf.org/view/journals/002/1998/084/article-A001-en.xml","раздел о приватизации"),
-"IMF96": ("Recent Economic Developments, 96/22","МВФ","1996",OFF,SNIP,"https://www.elibrary.imf.org/view/journals/002/1996/022/article-A001-en.xml","раздел о приватизации"),
+"IMF96": ("Recent Economic Developments, 96/22","МВФ","1996",OFF,ORIG,"https://www.elibrary.imf.org/view/journals/002/1996/022/article-A001-en.xml","с. 9, 36, 38–39, табл. 22; полный текст, файл владельца проекта от 22.12.2026"),
 "OECD98": ("Caspian Oil and Gas","МЭА / ОЭСР","1998",OFF,SNIP,"https://www.oecd.org/content/dam/oecd/en/publications/reports/1998/05/caspian-oil-and-gas_g1gh19d6/9789264180970-en.pdf","глава о Казахстане"),
 "EURM98": ("Kazakhstan builds its local markets","Euromoney","1998-04-01",PRESS,SNIP,"https://www.euromoney.com/article/27bjsstsqxhkmh1335gm4/kazakhstan-builds-its-local-markets/","вводная часть"),
 "JAM98": ("Kazakhstan takes first steps toward blue chips sale","Jamestown Foundation","1998-04-28",PRESS,SNIP,"https://jamestown.org/program/kazakhstan-takes-first-steps-toward-blue-chips-sale/","пересказ «Деловой недели» и «Панорамы»"),

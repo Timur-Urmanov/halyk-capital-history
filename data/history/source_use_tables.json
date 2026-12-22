@@ -3933,5 +3933,560 @@
    }
   ],
   "step": 75
+ },
+ {
+  "title": "Госпакеты «Казахмыса»: деньги и акции, 2001–2004 (направление P7_1)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2001-11-19",
+    "source_of_funds": "по решению «Казахмыса» — кредиты под залог его депозита (≈$64,5 млн); фактический источник и кредитор не подтверждены",
+    "holder": "ТОО «Фьючер Кэпитал»",
+    "operation": "покупка на торгах",
+    "recipient": "республиканский бюджет",
+    "asset": "10% «Казахмыса»",
+    "amount": "63 150 488",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "KASE98780 KASE99730"
+   },
+   {
+    "date": "2002-12-27",
+    "source_of_funds": "неизвестно",
+    "holder": "покупатель не назван",
+    "operation": "покупка на торгах",
+    "recipient": "республиканский бюджет",
+    "asset": "982 307 акций (20%)",
+    "amount": "28 662 735 953",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "KASE106363"
+   },
+   {
+    "date": "2002-12/2003-04",
+    "source_of_funds": "Народный банк",
+    "holder": "ТОО «Фьючер Кэпитал»",
+    "operation": "заём",
+    "recipient": "неизвестно",
+    "asset": "лот 20% — предположение",
+    "amount": "не раскрыта",
+    "currency": "",
+    "edge_status": "сценарий",
+    "source": "KASE109874"
+   },
+   {
+    "date": "2003-02-26",
+    "source_of_funds": "«Казахмыс»: обеспечение",
+    "holder": "заёмщик не назван",
+    "operation": "предел обеспечения",
+    "recipient": "Народный банк",
+    "asset": "обязательства по кредитам",
+    "amount": "до 160 000 000",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "KASE108642"
+   },
+   {
+    "date": "2003-07/09",
+    "source_of_funds": "неизвестно",
+    "holder": "«Казахмыс»",
+    "operation": "изъятие собственных акций",
+    "recipient": "прежний держатель не назван",
+    "asset": "1 473 460 акций по номиналу",
+    "amount": "884 076 000 (номинал, списанный с капитала; цена выкупа неизвестна)",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "KASE114394 KASE112367"
+   },
+   {
+    "date": "2004-03-19",
+    "source_of_funds": "",
+    "holder": "«Казахмыс»",
+    "operation": "уменьшение выпуска",
+    "recipient": "",
+    "asset": "3 438 059 акций",
+    "amount": "2 062 835 400",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "KASE152797"
+   }
+  ],
+  "step": 76
+ },
+ {
+  "title": "Пакеты Samsung и Perry Partners, 2004 (направление P7_1)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2004-08-19",
+    "source_of_funds": "неизвестно",
+    "holder": "один счёт депо",
+    "operation": "прямые сделки на KASE",
+    "recipient": "Samsung (расчёт)",
+    "asset": "6 083 601 акция",
+    "amount": "13 629 943 024",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "KASE159902"
+   },
+   {
+    "date": "2004-11",
+    "source_of_funds": "обмен акций",
+    "holder": "Perry Partners S.A.",
+    "operation": "внесение в KCC International PLC",
+    "recipient": "KCC International PLC",
+    "asset": "6 083 601 акция",
+    "amount": "",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "KZMALLOT04"
+   },
+   {
+    "date": "около 2004-11-19 (дата выпуска особой акции)",
+    "source_of_funds": "Credit Suisse First Boston, Лондон",
+    "holder": "Perry Partners S.A.",
+    "operation": "рефинансирование долга",
+    "recipient": "прежний кредитор не назван",
+    "asset": "",
+    "amount": "не раскрыта",
+    "currency": "",
+    "edge_status": "установлено",
+    "source": "KZMACC04"
+   }
+  ],
+  "step": 76
+ },
+ {
+  "title": "33,33% Народного банка: цена, оплата, держатель и источник денег, 11.2001–03.2002 (направление P7_2)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2001-11-20",
+    "source_of_funds": "неизвестно",
+    "holder": "консорциум во главе с ММГ",
+    "operation": "победа на аукционе",
+    "recipient": "государство",
+    "asset": "33,33% акций (18 075 334 — по другому источнику)",
+    "amount": "≈41 млн",
+    "currency": "USD",
+    "edge_status": "установлено",
+    "source": "KASE99616"
+   },
+   {
+    "date": "до 2001-12-25",
+    "source_of_funds": "неизвестно",
+    "holder": "«Агыс LTD» (в KASE99443 — «Аргыс LTD»)",
+    "operation": "покупка, «оплачены безналичным путем»",
+    "recipient": "консорциум во главе с ММГ (по KASE99616; в KASE99443 не назван)",
+    "asset": "12 649 207 акций",
+    "amount": "неизвестно",
+    "currency": "—",
+    "edge_status": "неизвестно",
+    "source": "KASE99443 KASE99616"
+   },
+   {
+    "date": "2001, IV квартал",
+    "source_of_funds": "все договоры приватизации",
+    "holder": "—",
+    "operation": "зачисление в республиканский бюджет",
+    "recipient": "бюджет",
+    "asset": "все объекты",
+    "amount": "≈3,9 млрд (расчёт)",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "KASE98249"
+   },
+   {
+    "date": "2002 (по МВФ — почти всё в I квартале)",
+    "source_of_funds": "договоры 2001 года",
+    "holder": "—",
+    "operation": "зачисление в республиканский бюджет",
+    "recipient": "бюджет",
+    "asset": "все объекты",
+    "amount": "14 003,4 млн",
+    "currency": "KZT",
+    "edge_status": "неизвестно",
+    "source": "KASE106979 IMF03211"
+   }
+  ],
+  "step": 76
+ },
+ {
+  "title": "Проверка сходимости договоров приватизации 2001 года (расчёт) (направление P7_2)",
+  "note": "",
+  "rows": [
+   {
+    "date": null,
+    "source_of_funds": null,
+    "holder": null,
+    "operation": "продано за 2001 год",
+    "recipient": null,
+    "asset": null,
+    "amount": "29 463,0 млн ₸",
+    "currency": null,
+    "edge_status": "установлено",
+    "source": "KASE100162"
+   },
+   {
+    "date": null,
+    "source_of_funds": null,
+    "holder": null,
+    "operation": "поступило к 01.10.2001",
+    "recipient": null,
+    "asset": null,
+    "amount": "11 542 млн ₸",
+    "currency": null,
+    "edge_status": "установлено",
+    "source": "KASE98249"
+   },
+   {
+    "date": null,
+    "source_of_funds": null,
+    "holder": null,
+    "operation": "поступило в 2002 году по договорам 2001 года",
+    "recipient": null,
+    "asset": null,
+    "amount": "14 003,4 млн ₸",
+    "currency": null,
+    "edge_status": "установлено",
+    "source": "KASE106979"
+   },
+   {
+    "date": null,
+    "source_of_funds": null,
+    "holder": null,
+    "operation": "остаётся на IV квартал 2001 года",
+    "recipient": null,
+    "asset": null,
+    "amount": "≈3 918 млн ₸; таблица МВФ даёт 82 − 78 = 4 млрд ₸",
+    "currency": null,
+    "edge_status": "расчёт",
+    "source": "KASE100162 KASE98249 KASE106979 IMF03211"
+   },
+   {
+    "date": null,
+    "source_of_funds": null,
+    "holder": null,
+    "operation": "цена пакета Народного банка",
+    "recipient": null,
+    "asset": null,
+    "amount": "≈6 090 млн ₸ → не менее ≈2,2 млрд ₸ зачислено в 2002 году, если сводки сопоставимы; с округлением МВФ — не менее ≈1 млрд ₸",
+    "currency": null,
+    "edge_status": "расчёт",
+    "source": "KASE99616"
+   }
+  ],
+  "step": 76
+ },
+ {
+  "title": "Кто оплатил капитал Народного банка, 1999–2003 (направление P7_3)",
+  "note": "",
+  "rows": [
+   {
+    "date": "1999",
+    "source_of_funds": "покупатели 4-й эмиссии",
+    "holder": "не названы",
+    "operation": "оплата акций",
+    "recipient": "Народный банк Казахстана",
+    "asset": "6 031 066 простых акций",
+    "amount": "850 466 тыс.",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "CHHAL00R"
+   },
+   {
+    "date": "2000-11",
+    "source_of_funds": "покупатели 5-й эмиссии",
+    "holder": "не названы здесь",
+    "operation": "оплата акций",
+    "recipient": "Народный банк Казахстана",
+    "asset": "18 075 338 акций по 120 ₸",
+    "amount": "2 169 039 тыс.",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "CHHAL00R"
+   },
+   {
+    "date": "2002-04-26/2002-07-02",
+    "source_of_funds": "пенсионные активы",
+    "holder": "пенсионные фонды",
+    "operation": "6-я эмиссия",
+    "recipient": "Народный банк Казахстана",
+    "asset": "15,74–16,74 млн привилегированных по 150 ₸",
+    "amount": "2 361–2 511 млн",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "KASE102789"
+   },
+   {
+    "date": "2002-04-26/2002-07-02",
+    "source_of_funds": "неизвестно",
+    "holder": "брокеры и прочие",
+    "operation": "6-я эмиссия",
+    "recipient": "Народный банк Казахстана",
+    "asset": "1,26–2,26 млн привилегированных",
+    "amount": "189–339 млн",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "KASE102789"
+   },
+   {
+    "date": "2002-09-30",
+    "source_of_funds": "пенсионные активы",
+    "holder": "НПФ Народного банка (первичный покупатель 16 500 000 по HALAR02; эти 4 500 000 — расчёт)",
+    "operation": "преимущественное право, 7-я эмиссия",
+    "recipient": "Народный банк Казахстана",
+    "asset": "4 500 000 привилегированных",
+    "amount": "675 000 000",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "KASE104457 HALAR02"
+   },
+   {
+    "date": "2002-10/2002-12-11",
+    "source_of_funds": "неизвестно",
+    "holder": "Фирма «Алмэкс»",
+    "operation": "7-я эмиссия",
+    "recipient": "Народный банк Казахстана",
+    "asset": "13 020 620 простых по 100 ₸",
+    "amount": "1 302 062 000",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "HALQ103"
+   },
+   {
+    "date": "2002-10/2002-12-11",
+    "source_of_funds": "неизвестно",
+    "holder": "АТФБанк",
+    "operation": "7-я эмиссия",
+    "recipient": "Народный банк Казахстана",
+    "asset": "6 979 380 простых по 100 ₸",
+    "amount": "697 938 000",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "HALQ103"
+   },
+   {
+    "date": "2003-01-30",
+    "source_of_funds": "пенсионные активы",
+    "holder": "не назван",
+    "operation": "7-я эмиссия",
+    "recipient": "Народный банк Казахстана",
+    "asset": "2 130 504 привилегированных",
+    "amount": "319 575 600",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "KASE107039"
+   },
+   {
+    "date": "2002-12-31",
+    "source_of_funds": "старые вкладчики Сбербанка Казахской ССР",
+    "holder": "—",
+    "operation": "списание на доход, без движения денег",
+    "recipient": "Народный банк Казахстана",
+    "asset": "неподвижные счета",
+    "amount": "3 698 298 тыс.",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "HSBKAUD02R"
+   },
+   {
+    "date": "2000-01-05",
+    "source_of_funds": "Нацбанк РК",
+    "holder": "Нацбанк РК",
+    "operation": "курсовая разница по конвертации",
+    "recipient": "Народный банк Казахстана",
+    "asset": "форвард 88,3 ₸/$",
+    "amount": "939 991 тыс.",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "CHHAL00R"
+   }
+  ],
+  "step": 76
+ },
+ {
+  "title": "«Казахинстрах», третий выпуск, 2003 (направление P7_3)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2003-08-06",
+    "source_of_funds": "средства Народного банка",
+    "holder": "Народный банк Казахстана",
+    "operation": "покупка на первичном рынке",
+    "recipient": "Казахинстрах",
+    "asset": "79 500 акций, 33,19%",
+    "amount": "380 010 000",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "HSBK04M5 KASE111539"
+   },
+   {
+    "date": "2003-09-19/2003-12-31",
+    "source_of_funds": "неизвестно",
+    "holder": "НПФ Народного банка",
+    "operation": "снижение доли с 16,7% до 10%",
+    "recipient": "не назван",
+    "asset": "≈6,7% акций",
+    "amount": "неизвестно",
+    "currency": "KZT",
+    "edge_status": "расчёт",
+    "source": "KASE112979 HAL03RUS"
+   }
+  ],
+  "step": 76
+ },
+ {
+  "title": "Народный банк: акционирование и возврат государству, 1993–1996 (направление P7_4)",
+  "note": "",
+  "rows": [
+   {
+    "date": "1993-06-22",
+    "source_of_funds": "неизвестно",
+    "holder": "государство",
+    "operation": "предписано преобразовать в акционерный банк",
+    "recipient": "Госкомимущество",
+    "asset": "госпакет Казсбербанка",
+    "amount": "неизвестно",
+    "currency": "—",
+    "edge_status": "установлено",
+    "source": "UP93N1274"
+   },
+   {
+    "date": "не позже 1995-02-15",
+    "source_of_funds": "неизвестно",
+    "holder": "негосударственные акционеры (не названы)",
+    "operation": "приобретение акций",
+    "recipient": "неизвестно (банк или государство)",
+    "asset": "акции Народного банка",
+    "amount": "неизвестно",
+    "currency": "—",
+    "edge_status": "неизвестно",
+    "source": "UP95N2044"
+   },
+   {
+    "date": "1995-02-15/1995-07-04",
+    "source_of_funds": "неизвестно",
+    "holder": "негосударственные акционеры",
+    "operation": "выкуп или иной возврат акций",
+    "recipient": "государство",
+    "asset": "акции до 100%",
+    "amount": "неизвестно",
+    "currency": "—",
+    "edge_status": "расчёт",
+    "source": "UP95N2044 KM95N916"
+   },
+   {
+    "date": "1995-07-04",
+    "source_of_funds": "прибыль банка, отчисленная в 1994 году в фонд дивидендов",
+    "holder": "Народный банк",
+    "operation": "предписано направить в уставный капитал",
+    "recipient": "Народный банк",
+    "asset": "уставный капитал",
+    "amount": "99 млн",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "KM95N916"
+   },
+   {
+    "date": "1996-06-28",
+    "source_of_funds": "не раскрыт; постановление № 916 годом раньше велело внести здания и 99 млн ₸ прибыли",
+    "holder": "Правительство РК (100%)",
+    "operation": "увеличение уставного фонда",
+    "recipient": "Народный банк",
+    "asset": "уставный фонд",
+    "amount": "762 514 000 (новый размер)",
+    "currency": "KZT",
+    "edge_status": "установлено",
+    "source": "GOV96N826 KM95N916"
+   }
+  ],
+  "step": 76
+ },
+ {
+  "title": "Банк Каспийский: держатели и разводнение, 2004–2005 (направление P7_4)",
+  "note": "",
+  "rows": [
+   {
+    "date": "2004-10/2004-11",
+    "source_of_funds": "неизвестно",
+    "holder": "Caspian Investment Services",
+    "operation": "вероятная передача пакета (равная доля)",
+    "recipient": "Blooming Market Estate",
+    "asset": "8,86% акций",
+    "amount": "неизвестно",
+    "currency": "—",
+    "edge_status": "расчёт",
+    "source": "KASE162400 KASE163752"
+   },
+   {
+    "date": "2004-10/2004-11",
+    "source_of_funds": "неизвестно",
+    "holder": "Madoc Capital",
+    "operation": "вероятная передача пакета (равная доля)",
+    "recipient": "физическое лицо",
+    "asset": "5,85% акций",
+    "amount": "неизвестно",
+    "currency": "—",
+    "edge_status": "расчёт",
+    "source": "KASE162400 KASE163752"
+   },
+   {
+    "date": "2005-05/2005-06",
+    "source_of_funds": "неизвестно",
+    "holder": "акционеры на 01.05.2005",
+    "operation": "доли четырёх держателей уменьшились в одинаковой пропорции (×0,956): число размещённых акций выросло примерно на 4,5%",
+    "recipient": "неизвестный подписчик",
+    "asset": "новые акции",
+    "amount": "≈4,5% прежнего числа акций",
+    "currency": "—",
+    "edge_status": "расчёт",
+    "source": "KASE175006"
+   },
+   {
+    "date": "2005-06/2005-08",
+    "source_of_funds": "неизвестно",
+    "holder": "неизвестно",
+    "operation": "появление среди держателей ≥5%",
+    "recipient": "CASPIAN REAL ESTATE LTD",
+    "asset": "1 272 700 акций (8,61%)",
+    "amount": "неизвестно",
+    "currency": "—",
+    "edge_status": "неизвестно",
+    "source": "KASE175006 KASE178247"
+   }
+  ],
+  "step": 76
+ },
+ {
+  "title": "Акции Народного банка, 1994–1995: что известно о первой приватизации и возврате",
+  "note": "Пустые места не заполнены догадкой.",
+  "rows": [
+   {
+    "date": "1994",
+    "source_of_funds": "неизвестно",
+    "holder": "другие банки (не названы)",
+    "operation": "покупка 49% акций по воспоминаниям",
+    "recipient": "неизвестно",
+    "asset": "акции Народного банка",
+    "amount": "неизвестно",
+    "currency": "KZT",
+    "edge_status": "неизвестно",
+    "source": "KAK23"
+   },
+   {
+    "date": "1995-02-15 – 1995-07-04",
+    "source_of_funds": "неизвестно",
+    "holder": "Правительство",
+    "operation": "возврат акций государству; выкуп или безвозмездная передача — не установлено",
+    "recipient": "негосударственные акционеры",
+    "asset": "акции Народного банка",
+    "amount": "неизвестно",
+    "currency": "KZT",
+    "edge_status": "неизвестно",
+    "source": "UP95N2044 KM95N916"
+   }
+  ],
+  "step": 77
  }
 ]

@@ -4,7 +4,7 @@
 import banks3 as B3
 import origins as OR
 import dormant as DM
-from data import PRIM, OFF, PRESS, EXTR, BAL
+from data import PRIM, OFF, PRESS, EXTR, ORIG, BAL
 from finance import FACT, PRESSR
 from archive_round51 import edge
 
@@ -24,6 +24,7 @@ sources = {
 for k,(t,p,d,c,u,l) in sources.items():
     B3.SRC3[k]=(t,p,d,c,EXTR,u,l)
     B3.CLASS[k]="A" if c==PRIM else "C"
+B3.SRC3["KZT01AUC"]=B3.SRC3["KZT01AUC"][:4]+(ORIG,)+B3.SRC3["KZT01AUC"][5:]  # полный текст: снимок страницы от владельца проекта, 22.12.2026
 B3.DEP3.extend([("ALMXFS04FULL","ALMXFS04","тот же аудит, теперь прочитан полный извлечённый текст; не независимый источник"),("KZT01AUC","MOF01","обе публикации ссылаются на сообщение Минфина, цена в тенге различается"), ("IRBIS01AUC","MOF01","тот же аукцион; число акций и расчёт по рыночному курсу")])
 
 def claim(asset,d,a,b,s,n,t=FACT):
