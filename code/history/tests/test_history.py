@@ -1029,3 +1029,36 @@ def test_step77_owner_documents():
     import datetime as d
     assert d.date(2001,11,20).weekday()==1 and d.date(2001,11,17).weekday()==5
     assert round(8/172*100,1)==4.7
+    # таблица 19 МВФ: впервые предложены 1 268 из 1 781, а 756 — впервые предложенные и проданные; описка текста не повторена
+    k=next(x for x in C if "1 268" in x[4]); assert 1268+389+124==1781 and 756+312==1068 and "расходится" in k[4]
+    # раскрытие собственников по воспоминаниям — указатель для поиска, а не доказательство
+    assert any("а не доказательство" in x[4] and x[3]=="SAI23" for x in C)
+
+
+def test_step78_related_borrowers():
+    R=json.load(open(pathlib.Path(__file__).resolve().parents[1]/"state"/"round78.json",encoding="utf-8")); st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    # риск = доля капитала × капитал, млн ₸
+    assert round(0.153*10702.516)==1637 and round(0.093*21121.620)==1964
+    # отсутствие раскрытия не доказывает отсутствия кредита
+    assert "отсутствие раскрытия кредита не исключает" in st["H-ALMEX-2002-TARA-ROLLUP"]
+    # заёмщик не назван: обе версии остаются открытыми
+    for k in ("H-K3-RELATED-SUBSIDIARY","H-K3-RELATED-COMMONDIR"): assert st[k].startswith("открыта") and "не назван" in st[k]
+    # проверка сумм скорее против версии о дочерних компаниях: половина разницы портфелей уже больше 15,3% капитала
+    assert 84454522-80965522==3489000 and round(3489000/2/10702516*100,1)==16.3 and "скорее против" in st["H-K3-RELATED-SUBSIDIARY"]
+    # займы «сторонам с общими директорами» почти равны займам КазМунайГазу
+    assert 4622491-1841014==2781477 and any("2 781 477" in c[4] for c in R["claims"])
+    # риск на одного заёмщика не может превышать совокупный: противоречие сохранено
+    assert any("25,37%" in v for x in R["conflicts"] for v in x["values"])
+    assert [r for t in R["tables"] for r in t["rows"] if r["operation"]=="кредит на покупку акций" and r["edge_status"]=="неизвестно"]
+
+
+def test_step79_pledged_shares():
+    R=json.load(open(pathlib.Path(__file__).resolve().parents[1]/"state"/"round79.json",encoding="utf-8")); st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    # пять заёмщиков и пять компаний за депозитарием — совпадение числа, а не тождество: 5 × 5% < 28%
+    assert 5*5<28 and any("не тождество" in c[4] for c in R["claims"])
+    h=st["H-ISSUE5-BLOCK-2002"]; assert h.startswith("ослаблена") and "имена не названы" in h
+    # оплата эмиссии этими кредитами документом не показана
+    r=next(x for x in R["tables"][0]["rows"] if "оплата акций" in x["operation"]); assert r["edge_status"]=="неизвестно"
+    assert "(вывод; в статье 2001 года переговоры не упомянуты)" in st["H-HALYK-KKB-MERGER-TRACK"] and round(212/2120*100,6)==10 and any('212 млн' in v for x in R['conflicts'] for v in x['values'])
+    # взнос опирается на объявление продавца, а не на ноябрьское сообщение Reuters
+    assert 'KASE95380' in R['conflicts'][1]['sources'] and not any('KASE98711' in c[4] for c in R['claims'])

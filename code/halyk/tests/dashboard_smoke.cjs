@@ -31,7 +31,7 @@ assert.equal(ids.tradeChart.children.length,4);
 assert.equal(ids.shareChart.children.length,3);
 assert.equal(ids.stateFlows.children.length,5);
 assert.equal(ids.ledgerRows.children.length,34);
-assert.equal(ids.hypotheses.children.length,80);
+assert.equal(ids.hypotheses.children.length,82);
 assert.ok(ids.earlyCapital.children.length>10);
 assert.ok(ids.nelsonCapital.children.length>15);
 assert.equal(ids.dormantProfit.children.length,3);

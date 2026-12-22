@@ -3868,5 +3868,59 @@
   "state": "access_blocked",
   "reason": "all.biz — 403; в поиске только похожие названия",
   "next_strategy": "справка реестра юрлиц"
+ },
+ {
+  "agent": "P8_1",
+  "pass": 9,
+  "query": "примечания и крупные заёмщики АТФБанка: atfbf5_2002, atfbf5_2003, atfbf6_2002, atfbf7b6_2007",
+  "where": "https://kase.kz/files/emitters/ATFB/",
+  "state": "url_unavailable",
+  "reason": "404 на 22.12.2026",
+  "next_strategy": "запросить отчётность у KASE или в библиотеке; отчёт за 2002 год упомянут в новости KASE 109777"
+ },
+ {
+  "agent": "P8_1",
+  "pass": 9,
+  "query": "примечания Казкоммерцбанка: kkgbf5_2002, kkgbf6_2002, kkgbf4e8_2006e, kkgbe5_1e",
+  "where": "https://kase.kz/files/emitters/KKGB/, NL_KKGB/",
+  "state": "url_unavailable",
+  "reason": "404 на 22.12.2026",
+  "next_strategy": "проспект еврооблигаций через биржу листинга"
+ },
+ {
+  "agent": "P8_1",
+  "pass": 9,
+  "query": "отчётность и проспект «Алмэкса»: almxf6_2004e, almxf6_2005e, almxf9b1_2006, almxf6_2006",
+  "where": "https://kase.kz/files/emitters/ALMX/",
+  "state": "url_unavailable",
+  "reason": "404 на 22.12.2026; прежние числа — из поискового индекса",
+  "next_strategy": "запрос KASE/депозитария отчётности"
+ },
+ {
+  "agent": "P8_1",
+  "pass": 9,
+  "query": "hsbkfq4_2003, hsbkf6_2000, hsbkf5_2004",
+  "where": "https://kase.kz/files/emitters/HSBK/",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": "запрос банку"
+ },
+ {
+  "agent": "P8_1",
+  "pass": 9,
+  "query": "АТФБанк, Казкоммерцбанк, Алмэкс, «связанных», «аффилиированными», «заемщиков», 2001–2007",
+  "where": "API новостей KASE",
+  "state": "no_result",
+  "reason": "крупные и связанные заёмщики по именам не названы; просмотрены выдачи не более 100 записей на запрос, полнота не гарантирована",
+  "next_strategy": "листинговые заключения KASE"
+ },
+ {
+  "agent": "P8_1",
+  "pass": 9,
+  "query": "санкция или уведомление Нацбанка о превышении предела 10%",
+  "where": "HALAR03 п. 8.6; HAL04M разд. 7",
+  "state": "no_result",
+  "reason": "в перечне санкций 2003 года такого уведомления нет; перечислены мелкие штрафы и пени",
+  "next_strategy": "архив Нацбанка, фонд банковского надзора"
  }
 ]
