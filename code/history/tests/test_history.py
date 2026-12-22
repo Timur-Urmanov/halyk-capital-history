@@ -1212,6 +1212,23 @@ def test_step88_lender_check():
     # спад в квартале тендера 1999 года, рост в квартале признанных банком кредитов
     assert v[1]-v[0]==-6280331000 and v[3]-v[2]==16772522000
     assert abs(1387283180/13374826000-0.104)<0.0005 and 1387283180>0.1*13374826000
-    # довод против — не опровержение: обе версии ослаблены, а не сняты
-    for h in ("H-AI-KKB-CREDIT-1999","H-MMG-1999-HALYK-CREDIT"): assert st[h].startswith("ослаблена") and "не исключ" in st[h]
+    # после аудита: данные банка заём не подтверждают и не опровергают; крупнейший заёмщик и молчание пересказов доводами не служат
+    k=st["H-AI-KKB-CREDIT-1999"]; assert k.startswith("слабая") and "не подтверждают и не опровергают" in k and "крупнейш" not in k
+    assert st["H-MMG-1999-HALYK-CREDIT"].startswith("ослаблена") and "не исключ" in st["H-MMG-1999-HALYK-CREDIT"]
     assert not any(c["claim_type"]=="факт по документу" and "оплачен" in (c["note"] or "") and "Казкоммерцбанк" in (c["note"] or "") and c["source"]=="KLEPTO01" for c in C)
+
+
+def test_step89_oil_traders():
+    import datetime as dt
+    C=[c for c in L("historical_claims") if "H-OIL-TRADERS-2001" in (c["note"] or "")]; h={x["id"]:x for x in L("hypothesis_register")}["H-OIL-TRADERS-2001"]
+    acra=[c for c in C if c["source"]=="ACRA200000885K"]; assert len(acra)==1 and acra[0]["event_date"]=="2000-02-02"
+    # фирма учреждена позже тендера 1999 года, поэтому плательщиком в день сделки быть не могла
+    assert (dt.date(2000,2,2)-dt.date(1999,12,10)).days==54 and round(3280000/63)==52063
+    # существование фирмы не выдаётся за платёж: ни одно утверждение о покупке акций не записано фактом
+    assert h["status"].startswith("слабая") and "ни одного платежа" in h["status"] and "«Алтын-Алмы»" in h["text"]
+    # полная тёзка на Багамах: отождествление офшорной фирмы не выдаётся за доказанное
+    assert any(c["source"]=="ICIJEAOBAH" for c in C)
+    assert all(c["claim_type"]!="факт по документу" for c in C if c["source"] in ("ISAEV010413","LENTAPED"))
+    # номера банковских счетов из статьи в реестр не попадают: ни упоминания, ни длинных цифровых строк
+    import re
+    assert not [c["id"] for c in C if re.search(r"номер\w* сч[её]т|\d{8,}",re.sub(r"узел ICIJ \d+","",c["note"] or ""))]

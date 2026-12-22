@@ -5164,5 +5164,302 @@
   "state": "no_result",
   "reason": "каталоги закрыты заглушкой; доступны только отдельные страницы",
   "next_strategy": ""
+ },
+ {
+  "agent": "P19_1",
+  "pass": 19,
+  "query": "Transoil, Euro Asia/Asian Oil, Euroasia/Eurasian Oil, Munai/Munay-Impex, Alma-Impex, Altyn — все варианты",
+  "where": "ICIJ Offshore Leaks, полный пакет CSV от 07.12.2026",
+  "state": "no_result",
+  "reason": "Transoil Investment(s) и Alma-Impex отсутствуют; прочие Transoil (Багамы, Сейшелы, Невис) — другие имена и даты, второго признака нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_1",
+  "pass": 19,
+  "query": "директора и акционеры Transoil Investments Pte Ltd",
+  "where": "sgpbusiness.com; companies.sg",
+  "state": "access_blocked",
+  "reason": "403 (curl и WebFetch); данные ACRA о лицах — платные",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_1",
+  "pass": 19,
+  "query": "извещение о ликвидации Transoil Investments (около 2015–2017)",
+  "where": "WebSearch, Singapore Government Gazette",
+  "state": "no_result",
+  "reason": "извещение в индексе не найдено",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_1",
+  "pass": 19,
+  "query": "Transoil Investments + CPC Blend / Aktau / Almaty / представительство",
+  "where": "WebSearch (4 запроса, рус. и англ.)",
+  "state": "no_result",
+  "reason": "кроме отчёта Народного банка за 2012 год — только одноимённые фирмы",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_1",
+  "pass": 19,
+  "query": "Мунай-Импекс, Transoil, Euro Asia Oil, Алма-Импекс, Казахойл-Коммерция (рус. и англ.)",
+  "where": "лента KASE 1996–2006",
+  "state": "no_result",
+  "reason": "есть только «Мунай-Импэкс»; Transoil, Euro Asia Oil, Alma-Impex не встречаются. Поиск нечёткий; при числе ответов свыше 100 просмотрена первая сотня",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_1",
+  "pass": 19,
+  "query": "те же имена",
+  "where": "old.adilet.zan.kz, поиск по тексту",
+  "state": "no_result",
+  "reason": "есть только «Мунай-Импекс/Импэкс»; «Transoil Investments» и «Alma-Impex» — 0",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_1",
+  "pass": 19,
+  "query": "Euro-Asian Oil AG: дата, учредители, органы",
+  "where": "zefix.ch",
+  "state": "access_blocked",
+  "reason": "страница работает только в браузере, данные не отданы",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_1",
+  "pass": 19,
+  "query": "кто такая Euro-Asian Oil SA (истец против Abilo и Credit Suisse)",
+  "where": "bailii.org [2016] EWHC 3340, [2013] EWHC 485",
+  "state": "access_blocked",
+  "reason": "403; в решении апелляции 2018 года (quadrantchambers.com) сведений о владельцах и Казахстане нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_1",
+  "pass": 19,
+  "query": "Проспект «Химфарма» 2003, биография Казинформа 2014",
+  "where": "kase.kz; inform.kz",
+  "state": "url_unavailable",
+  "reason": "404 и 403; использованы записи реестра проекта",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_1",
+  "pass": 19,
+  "query": "Transoil, Euro-Asian Oil в деле Гиффена",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "фирмы не названы; сам текст обвинения в этом проходе не перечитывался",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_1",
+  "pass": 19,
+  "query": "покупатели нефти Мангистаумунайгаза 1999–2001",
+  "where": "WebSearch (рус., индонез.), аудит за 2000 год в ленте KASE (135789)",
+  "state": "no_result",
+  "reason": "покупатели и дебиторы не названы",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_1",
+  "pass": 19,
+  "query": "Friedrich Czaufal + Naftex + Казахстан",
+  "where": "WebSearch; vallcore.com",
+  "state": "url_unavailable",
+  "reason": "сайт не ответил (сброс соединения, 503); по поисковому фрагменту он один из основателей группы Naftex",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_1",
+  "pass": 19,
+  "query": "Companies House, реестр Кипра, реестр БВО, таможенные данные, списки экспортёров, подшивки «Панорамы» и Petroleum Argus",
+  "where": "—",
+  "state": "document_absent",
+  "reason": "целевого поиска в самих реестрах не было: бесплатного поиска по БВО нет, таможенные данные 1999–2001 годов не опубликованы; Hurricane проверена только по ранее сохранённым отчётам (упоминаний нет), отчётность Nelson не просматривалась",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Отчётность Казкоммерцбанка по МСФО за 1999 и 2000 годы, годовые отчёты 1999–2001",
+  "where": "WebSearch (расширенный, рус./англ.), kase.kz, Cbonds",
+  "state": "no_result",
+  "reason": "полного текста нет; найдены только пересказы KASE и сводные таблицы",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "kkgbe5_1e.pdf, kkgb_memo_350.pdf, kkgbf5_2002.pdf, kkgbf7_2002.pdf, kkgbf7e21-22.pdf, kkgbe5_b4_list.pdf",
+  "where": "kase.kz/files/emitters",
+  "state": "url_unavailable",
+  "reason": "404; в поисковой выдаче файлы видны. Проспект 2004 года ($350 млн) содержит отчётность за 2001–2003 годы и 1999 год всё равно не закрыл бы",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "kkgbf7_2002.pdf и другие файлы",
+  "where": "old.kase.kz",
+  "state": "url_unavailable",
+  "reason": "узел недоступен: curl — 502 от прокси, WebFetch — имя не разрешается. Повторить из другой сети",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Проспект XS0146008171 (май 2002)",
+  "where": "cbonds.com.ua/bonds/754, cbonds.com/company/346, WebSearch",
+  "state": "access_blocked",
+  "reason": "на Cbonds есть только краткие проспекты на русском, без входа не открываются; cbonds.com отвечает 403. Соседние номера data.cbonds.info не перебирались; в поиске другие файлы не появились",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "XS0146008171, XS0081674359",
+  "where": "luxse.com: поиск и карточки",
+  "state": "no_result",
+  "reason": "страница поиска строится скриптом; карточка требует внутреннего номера бумаги, в поисковиках его нет. Есть ли у биржи копия, не установлено",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Проспект еврооблигаций 1998 года ($100 млн), GDR 1997 года, меморандумы синдицированных кредитов",
+  "where": "WebSearch, KASE",
+  "state": "no_result",
+  "reason": "только упоминания и параметры",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Казкоммерцбанк в списках эмитентов с льготой 12g3-2(b)",
+  "where": "Federal Register: 26.02.1998, 17.05.1999, 07.05.2002, 17.06.2004 (govinfo.gov)",
+  "state": "document_absent",
+  "reason": "банка в четырёх списках нет; в 1999 году из Казахстана есть только «Казахтелеком», 82-4921. Списки включают лишь тех, кто недавно подавал бумаги. Список 2003 года не прочитан",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Kazkom*",
+  "where": "SEC EDGAR, поиск компаний (curl — 403; прочитано штатным WebFetch)",
+  "state": "no_result",
+  "reason": "No matching companies. Полнотекстовый поиск EDGAR за 2001–2003 годы — 403",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Kazkommertsbank в отчётах фондов 1999–2001 годов; ссуды под акции Народного банка",
+  "where": "WebSearch по sec.gov",
+  "state": "no_result",
+  "reason": "нужных отчётов в выдаче нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Kazkommertsbank",
+  "where": "каталоги: DNB, BnF, Princeton, Cornell, Open Library, Archive.org, UK National Archives Discovery",
+  "state": "no_result",
+  "reason": "записей об отчётах банка нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Kazkommertsbank",
+  "where": "каталоги: Jisc Library Hub, HathiTrust, Harvard, Stanford, Indiana, NLA (Австралия)",
+  "state": "access_blocked",
+  "reason": "403 или проверка браузера; не обходилось",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Kazkommertsbank",
+  "where": "WorldCat, LSE Library, Library of Congress, K10plus, Sudoc, Columbia, РГБ, LMA/Guildhall",
+  "state": "url_unavailable",
+  "reason": "результаты строятся скриптом либо сервер не ответил; наличие не проверено — это не отрицательный результат",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Казкоммерцбанк",
+  "where": "Национальная академическая библиотека РК, nabrk.kz",
+  "state": "url_unavailable",
+  "reason": "параметры адреса на выдачу не влияют, поиск идёт через форму; наличие не проверено",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Kazkommerts International B.V.",
+  "where": "kvk.nl",
+  "state": "no_result",
+  "reason": "результаты строятся скриптом, номер KvK не найден. Отчёты KvK выдаёт лишь за последние 7 лет (по поисковому фрагменту)",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Полные отчёты Moody's, Fitch, S&P, Thomson BankWatch о банке за 1999–2000 годы",
+  "where": "WebSearch, KASE",
+  "state": "no_result",
+  "reason": "доступны только пресс-релизы",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Проекты ЕБРР, МФК, DEG, FMO, Всемирного банка с данными о портфеле банка",
+  "where": "ebrd.com, disclosures.ifc.org, documents.worldbank.org, WebSearch",
+  "state": "no_result",
+  "reason": "в WDS за 1997–2004 годы только два пресс-релиза МФК; о крупных заёмщиках и залогах ничего",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Euromoney, The Banker, Institutional Investor о Казкоммерцбанке и Народном банке, 1999–2001",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "найдена только рекламная статья Euromoney от 01.04.1997",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Кто финансировал «Азия-Инвест», «Дельту», покупателей пятой эмиссии (12.1999–04.2001)",
+  "where": "WebSearch, api KASE (рус./англ.)",
+  "state": "no_result",
+  "reason": "независимых сообщений нет; первое известное упоминание кредитов — Нацбанк, 19.04.2001",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Недельные обзоры KASE за декабрь 1999 года",
+  "where": "kase.kz/files/weekly_reports/ru/1999",
+  "state": "url_unavailable",
+  "reason": "404 для обеих недель; обзоры за 2000–2002 годы открываются, о займе в просмотренных ничего нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P19_2",
+  "pass": 19,
+  "query": "Старые сайты kkb.kz и kazkom.kz",
+  "where": "web.archive.org",
+  "state": "access_blocked",
+  "reason": "одна попытка: curl без ответа, WebFetch с архивом не работает",
+  "next_strategy": ""
  }
 ]
