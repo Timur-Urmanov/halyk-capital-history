@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 1091, утверждений: 1599.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 1231, утверждений: 1783.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 495.
-- Автоматическая выписка: 824.
-- Выдержка в поиске: 280.
+- Текст оригинала: 626.
+- Автоматическая выписка: 875.
+- Выдержка в поиске: 282.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -56,7 +56,7 @@
 | `JAM98T` | [Kazakhtelecom in favorable telecommunications deal](https://jamestown.org/kazakhtelecom-in-favorable-telecommunications-deal/) | Jamestown Foundation | 1998-10-09 | пресса | выдержка в поиске |
 | `CCG99W` | [Country Commercial Guide FY2000, глава VIII](https://1997-2001.state.gov/www/about_state/business/com_guides/2000/europe/kazak00_08.html) | Посольство США / Госдепартамент | 1999-07 | обзор госоргана или международной организации | выдержка в поиске |
 | `IMF97` | [Staff Country Report 97/67](https://www.elibrary.imf.org/view/journals/002/1997/067/article-A001-en.xml) | МВФ | 1997 | обзор госоргана или международной организации | выдержка в поиске |
-| `WB20522` | [Отчёт № 20522](https://documents1.worldbank.org/curated/en/928811511188993330/pdf/multi-page.pdf) | Всемирный банк | дата не прочитана | обзор госоргана или международной организации | выдержка в поиске |
+| `WB20522` | [Отчёт № 20522: Performance Audit Report, SAL и FSAL](https://documents1.worldbank.org/curated/en/928811511188993330/pdf/multi-page.pdf) | Всемирный банк | 2000-06-07 | обзор госоргана или международной организации | автоматическая выписка |
 | `P6554` | [President's Report P-6554-KZ](https://documents1.worldbank.org/curated/en/586171468089688380/pdf/multi0page.pdf) | Всемирный банк | 1995 | обзор госоргана или международной организации | выдержка в поиске |
 | `WB728` | [Обзор банковских кризисов переходных стран](https://documents1.worldbank.org/curated/en/728671468772190114/pdf/multi-page.pdf) | Всемирный банк | дата не прочитана | обзор госоргана или международной организации | выдержка в поиске |
 | `FKZ12` | [Казахстанские банки: кто есть кто](https://forbes.kz/articles/kazahstanskie_banki_kto_est_kto) | Forbes Kazakhstan | 2012 | пресса | выдержка в поиске |
@@ -1113,6 +1113,146 @@
 | `KASE108062` | [АТФБанк уменьшил долю в Народном банке до 5,76% (перечитан)](https://kase.kz/ru/information/news/show/108062) | KASE / ИРБИС | 2003-03-14 | первичный документ | текст оригинала |
 | `KASE115127` | [Совет директоров АО «АТФБанк» принял решение о цене размещения акций нового выпуска](https://kase.kz/ru/information/news/show/115127) | KASE / ИРБИС | 2004-01-08 | первичный документ | текст оригинала |
 | `ADL020902` | [ИПС «Әділет»: перечень актов с датой принятия 02.09.2002 (12 документов)](https://old.adilet.zan.kz/rus/search/docs/dt=2002-09-02) | Министерство юстиции РК | 2026-12-21 | первичный документ | текст оригинала |
+| `KKBOC0305` | [Kazkommerts International B.V., U.S.$150,000,000 8.5 per cent. Notes due 2013 (further issue): Offering Circular, с аудированной отчётностью ККБ за 2002, 2001 и 2000 годы (Deloitte Touche Tohmatsu, 07.03.2003)](http://data.cbonds.info/emissions/755/KazkomIntl13_Prospectus2.pdf) | Kazkommerts International B.V. / Kazkommertsbank (копия Cbonds) | 2003-05-07 | первичный документ | автоматическая выписка |
+| `KASE94831` | [Интервью: Казкоммерцбанк претендует на госпакет Народного банка](https://kase.kz/ru/information/news/show/94831) | Reuters (лента KASE) | 2001-04-23 | пресса | текст оригинала |
+| `KASE94785` | [Нацбанк Казахстана не против покупки Халык-банк Казкоммерцем](https://kase.kz/ru/information/news/show/94785) | Reuters (лента KASE) | 2001-04-19 | пресса | текст оригинала |
+| `KASE97734` | [Казахстан изменит порядок продажи 33,3% Халык банка](https://kase.kz/ru/information/news/show/97734) | Reuters (лента KASE) | 2001-09-27 | пресса | текст оригинала |
+| `KASE98050` | [Казахстан утвердил схему продажи Халык банка, вскоре объявит дату](https://kase.kz/ru/information/news/show/98050) | Reuters (лента KASE) | 2001-10-12 | пресса | текст оригинала |
+| `KASE92677` | [Казкоммерцбанк не исключает слияния с Халык банком](https://kase.kz/ru/information/news/show/92677) | Reuters (лента KASE) | 2000-12-27 | пресса | текст оригинала |
+| `KASE92355` | [Итоги внеочередного Общего собрания акционеров ОАО «Народный Банк Казахстана» 31.10.2000 (изложение протокола)](https://kase.kz/ru/information/news/show/92355) | KASE | 2000-12-11 | первичный документ | текст оригинала |
+| `KASE92226` | [Условия преимущественной покупки акций ОАО «Народный Банк Казахстана» пятой эмиссии](https://kase.kz/ru/information/news/show/92226) | ИРБИС / KASE | 2000-12-04 | первичный документ | текст оригинала |
+| `KASE92359` | [ОАО «Народный Банк Казахстана» сообщило на KASE об итогах размещения пятой эмиссии акций](https://kase.kz/ru/information/news/show/92359) | ИРБИС / KASE | 2000-12-11 | первичный документ | текст оригинала |
+| `KASE97664` | [Fitch повысило прогноз рейтинга Казкоммерцбанка (полный английский текст Fitch, 24.09.2001)](https://kase.kz/ru/information/news/show/97664) | Fitch / Reuters (лента KASE) | 2001-09-24 | пресса | текст оригинала |
+| `KASE99274` | [S&P улучшило прогноз рейтингов Казкоммерцбанка (полный английский текст S&P)](https://kase.kz/ru/information/news/show/99274) | Standard & Poor's / Reuters (лента KASE) | 2001-12-20 | пресса | текст оригинала |
+| `KASE100068` | [Итоги внеочередного общего собрания акционеров ОАО «КАЗКОММЕРЦБАНК» 30.11.2001 (изложение протокола)](https://kase.kz/ru/information/news/show/100068) | KASE | 2002-02-04 | первичный документ | текст оригинала |
+| `KASE98338` | [30 ноября состоится внеочередное Общее собрание акционеров ОАО «КАЗКОММЕРЦБАНК» (повестка)](https://kase.kz/ru/information/news/show/98338) | KASE | 2001-10-30 | первичный документ | текст оригинала |
+| `KASE92838` | [ОАО «КАЗКОММЕРЦБАНК»: краткая характеристика (по заключению листинговой комиссии)](https://kase.kz/ru/information/news/show/92838) | ИРБИС / KASE | 2001-01-09 | первичный документ | текст оригинала |
+| `WB6880` | [Kazakstan: Financial Sector Adjustment Loan, President's Report P-6880-KZ](https://documents1.worldbank.org/curated/en/857731468089961125/pdf/multi-page.pdf) | World Bank | 1996-05-31 | обзор госоргана или международной организации | текст оригинала |
+| `WB13553` | [Kazakstan: Financial and Enterprises Development Project, SAR 13553-KZ](https://documents1.worldbank.org/curated/en/773321468752109811/pdf/multi0page.pdf) | World Bank | 1995-03-29 | обзор госоргана или международной организации | текст оригинала |
+| `WB18467` | [Kazakhstan: Joint Private Sector Assessment, Report 18467-KZ](https://documents1.worldbank.org/curated/en/325731468753313146/pdf/multi-page.pdf) | World Bank / IFC | 1998-09-30 | обзор госоргана или международной организации | текст оригинала |
+| `WB21607` | [Kazakhstan: Country Assistance Strategy, Report 21607-KZ](https://documents1.worldbank.org/curated/en/796181468273032901/pdf/multi-page.pdf) | World Bank / IFC | 2001-01-16 | обзор госоргана или международной организации | текст оригинала |
+| `WBPEET01` | [Statement by Philippe Peeters at the Board meeting of February 8, 2001](https://documents1.worldbank.org/curated/en/746851468292883504/pdf/874640EDS0P06700Box385194B00PUBLIC0.pdf) | World Bank, Executive Directors | 2001-02-07 | обзор госоргана или международной организации | текст оригинала |
+| `WB79204` | [Kazakhstan: FSAP Update, Detailed Assessments of Standards and Codes](https://documents1.worldbank.org/curated/en/375971468038345603/pdf/792040WP0Kazak0Box0377369B00Public0.pdf) | World Bank | 2004-08-01 | обзор госоргана или международной организации | текст оригинала |
+| `WB23156` | [Kazakhstan: An Ambitious Pension Reform (Report 23156)](https://documents1.worldbank.org/curated/en/667081468753305985/pdf/multi0page.pdf) | World Bank | 2001-01-31 | обзор госоргана или международной организации | текст оригинала |
+| `WB30873` | [The New Pensions in Kazakhstan (Report 30873)](https://documents1.worldbank.org/curated/en/551321468752389010/pdf/308730KZ0Pensi1ver0P08029901public1.pdf) | World Bank | 2004-05-01 | обзор госоргана или международной организации | текст оригинала |
+| `WB195134` | [IFC Approves First Investment in Kazakhstan: financing for ABN-AMRO Bank](https://documents.worldbank.org/curated/en/099621511262410174/pdf/IDU-f47aba91-ed18-4d62-a04a-42a1c756b838.pdf) | IFC | 1993-10-12 | первичный документ | текст оригинала |
+| `WB201276` | [IFC Assists in Privatization of Kazakhstan Bank (Эксимбанк)](https://documents.worldbank.org/curated/en/099812205082537131/pdf/IDU-07b16198-932a-4798-b7a3-c3620345e8e4.pdf) | IFC | 1997-10-10 | первичный документ | текст оригинала |
+| `WB16509` | [Kazakstan: Structural Adjustment Loan, Implementation Completion Report 16509](https://documents1.worldbank.org/curated/en/648471468089692267/pdf/multi-page.pdf) | World Bank | 1997-04-22 | обзор госоргана или международной организации | текст оригинала |
+| `IFC9271` | [Ramstore, Summary of Project Information 9271](https://disclosures.ifc.org/project-detail/SPI/9271/ramstore) | IFC | 1999-03-09 | первичный документ | текст оригинала |
+| `KASE81723` | [Предложение о слиянии Казкоммерцбанка и Народного банка](https://kase.kz/api/news/81723?language=ru) | KASE / Reuters | 1999-03-29 | пресса | текст оригинала |
+| `KASE82007` | [Аудиторское заключение Народного банка за 1998 год](https://kase.kz/api/news/82007?language=ru) | KASE | 1999-04-20 | первичный документ | текст оригинала |
+| `KASE82235` | [Контрольный пакет Халык-банка может быть продан в 1999–2000 гг.](https://kase.kz/api/news/82235?language=ru) | KASE / Reuters | 1999-05-05 | пресса | текст оригинала |
+| `KASE85266` | [Народный банк размещает четвёртую эмиссию, 10–23 ноября (сообщение банка)](https://kase.kz/api/news/85266?language=ru) | KASE | 1999-11-10 | первичный документ | текст оригинала |
+| `KASE86878` | [Приватизация Халык банка откладывается на два года](https://kase.kz/api/news/86878?language=ru) | KASE / Reuters | 2000-02-14 | пресса | текст оригинала |
+| `KASE87499` | [Итоги деятельности Народного банка за 1999 год](https://kase.kz/api/news/87499?language=ru) | KASE | 2000-03-17 | первичный документ | текст оригинала |
+| `KASE87991` | [Итоги деятельности Казкоммерцбанка в 1999 году (неаудированные)](https://kase.kz/api/news/87991?language=ru) | KASE | 2000-04-12 | первичный документ | текст оригинала |
+| `KASE89883` | [Аудиторское заключение Народного банка за 1999 год](https://kase.kz/api/news/89883?language=ru) | KASE | 2000-07-28 | первичный документ | текст оригинала |
+| `KASE92852` | [НБК: приватизация Халык-банка зависит от развития Казпочты](https://kase.kz/api/news/92852?language=ru) | KASE / Reuters | 2001-01-09 | пресса | текст оригинала |
+| `KASE93832` | [Казахстан ещё не определил сроки продажи госпакета Халык банка](https://kase.kz/api/news/93832?language=ru) | KASE / Reuters | 2001-02-27 | пресса | текст оригинала |
+| `KASE97264` | [Объявление о повторном аукционе по госпакету Народного банка](https://kase.kz/api/news/97264?language=ru) | KASE / Reuters | 2001-09-02 | пресса | текст оригинала |
+| `CHKSS_AA07` | [KazStroyService PLC (№05763326), консолидированная отчётность группы за 2007 год](https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MjAxNjczMDQ5OGFkaXF6a2N4/document?format=pdf&download=0) | KazStroyService PLC / Companies House | 2008-10-29 | первичный документ | текст оригинала |
+| `CHKSS_363_07` | [KazStroyService PLC, годовой возврат (форма 363a) на 30.03.2007 с полным списком участников](https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MTc5MDUwNTc4YWRpcXprY3g/document?format=pdf&download=0) | Companies House | 2007-04-18 | первичный документ | текст оригинала |
+| `CHKSS_363_08` | [KazStroyService Limited, годовой возврат (форма 363a) на 30.03.2008 с полным списком участников](https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MjAxMjc0ODU3MGFkaXF6a2N4/document?format=pdf&download=0) | Companies House | 2008-09-05 | первичный документ | текст оригинала |
+| `CHKSS_OFF` | [KazStroyService Limited (№05763326): карточка компании, должностные лица, история подач](https://find-and-update.company-information.service.gov.uk/company/05763326/officers) | Companies House | 2020-12-10 | первичный документ | текст оригинала |
+| `NOSTPROSP14` | [Nostrum Oil & Gas PLC, Prospectus](https://data.fca.org.uk/artefacts/NSM/data-migration/66598311.pdf) | Nostrum Oil & Gas PLC / FCA NSM | 2014-05-20 | первичный документ | текст оригинала |
+| `NOSTCIRC14` | [Nostrum Oil & Gas PLC, Circular — Proposed Related Party Transaction (GTU3)](https://data.fca.org.uk/artefacts/NSM/data-migration/73397272.pdf) | Nostrum Oil & Gas PLC / FCA NSM | 2014-08-29 | первичный документ | текст оригинала |
+| `HALPROSP11` | [JSC Halyk Bank, Prospectus US$500,000,000 7.25% Notes due 2021](https://data.fca.org.uk/artefacts/NSM/data-migration/21499236.pdf) | JSC Halyk Bank / FCA NSM | 2011-01-26 | первичный документ | текст оригинала |
+| `HALAR10O` | [JSC Halyk Bank, Annual Report 2010 (оригинал в архиве FCA)](https://data.fca.org.uk/artefacts/NSM/data-migration/25170147.pdf) | JSC Halyk Bank / FCA NSM | 2011 | первичный документ | текст оригинала |
+| `KKBPROSP11` | [JSC Kazkommertsbank, Base Prospectus](https://data.fca.org.uk/artefacts/NSM/data-migration/25497591.pdf) | JSC Kazkommertsbank / FCA NSM | 2011 | первичный документ | текст оригинала |
+| `CITICRES07` | [CITIC Resources Holdings Limited, Circular (Karazhanbas, very substantial acquisition)](https://www1.hkexnews.hk/listedco/listconews/sehk/2007/0613/ltn20070613097.pdf) | CITIC Resources / HKEX | 2007-06-13 | первичный документ | текст оригинала |
+| `KASE188409` | [KASE: АО «НГСК КазСтройСервис» — реестр акционеров АО «НГСК КазСтройСервис» на 07.02.2006](https://kase.kz/ru/information/news/show/188409) | KASE (сообщение эмитента) | 2006-02-22 | первичный документ | текст оригинала |
+| `KASE191883` | [KASE: АО «НГСК КазСтройСервис» — решение о возобновляемой линии Народного банка на US$100 млн](https://kase.kz/ru/information/news/show/191883) | KASE (сообщение эмитента) | 2006-04-20 | первичный документ | текст оригинала |
+| `KASE1004923` | [KASE: АО «НГСК КазСтройСервис» — увеличение линии Казкоммерцбанка](https://kase.kz/ru/information/news/show/1004923) | KASE (сообщение эмитента) | 2006-07-28 | первичный документ | текст оригинала |
+| `KASE1016222` | [KASE: АО «НГСК КазСтройСервис» — приобретение 100% акций компанией KazStroyService PLC](https://kase.kz/ru/information/news/show/1016222) | KASE (сообщение эмитента) | 2007-01-29 | первичный документ | текст оригинала |
+| `KVK_CORMOTO` | [KvK Handelsregister, бесплатный поиск: Cormoto B.V. (33278893)](https://www.kvk.nl/zoeken/?source=all&q=33278893) | Kamer van Koophandel (Нидерланды) | 2026-12-22 | первичный документ | текст оригинала |
+| `KVK_FLOODGATE` | [KvK Handelsregister, бесплатный поиск: Floodgate Holding B.V. (33254534)](https://www.kvk.nl/zoeken/?source=all&q=33254534) | Kamer van Koophandel (Нидерланды) | 2026-12-22 | первичный документ | текст оригинала |
+| `KVK_SPARTI` | [KvK Handelsregister, бесплатный поиск: Sparti Investments B.V. (34150886)](https://www.kvk.nl/zoeken/?source=all&q=34150886) | Kamer van Koophandel (Нидерланды) | 2026-12-22 | первичный документ | текст оригинала |
+| `KVK_LOVOU` | [KvK Handelsregister, бесплатный поиск: Lovou B.V. (27276766)](https://www.kvk.nl/zoeken/?source=all&q=27276766) | Kamer van Koophandel (Нидерланды) | 2026-12-22 | первичный документ | текст оригинала |
+| `KVK_PANORPA` | [KvK Handelsregister, бесплатный поиск: Panorpa Holding B.V. (33173162)](https://www.kvk.nl/zoeken/?source=all&q=33173162) | Kamer van Koophandel (Нидерланды) | 2026-12-22 | первичный документ | текст оригинала |
+| `KVK_CAIHBV` | [KvK Handelsregister, бесплатный поиск: Central Asian Industrial Holdings B.V. (24277237)](https://www.kvk.nl/zoeken/?source=all&q=24277237) | Kamer van Koophandel (Нидерланды) | 2026-12-22 | первичный документ | текст оригинала |
+| `KVK_OILEXOLD` | [KvK Handelsregister, бесплатный поиск: OILEX B.V. (33071676)](https://www.kvk.nl/zoeken/?source=all&q=33071676) | Kamer van Koophandel (Нидерланды) | 2026-12-22 | первичный документ | текст оригинала |
+| `STCRT14_9546` | [Staatscourant 2014 nr. 9546: Ontbindingen Kamer van Koophandel](https://zoek.officielebekendmakingen.nl/stcrt-2014-9546.pdf) | Staatscourant (Нидерланды) | 2014-04-04 | первичный документ | автоматическая выписка |
+| `STCRT14_17551` | [Staatscourant 2014 nr. 17551: Ontbindingen Kamer van Koophandel](https://zoek.officielebekendmakingen.nl/stcrt-2014-17551.pdf) | Staatscourant (Нидерланды) | 2014-06-26 | первичный документ | автоматическая выписка |
+| `ZEFIX_RESON` | [Zefix: Reson Holding AG in Liquidation, CHE-100.849.705](https://www.zefix.ch/ZefixREST/api/v1/firm/339657.json) | Eidgenössisches Handelsregisteramt | 2026-12-22 | первичный документ | текст оригинала |
+| `OGJ970721` | [Caspian Reserves Luring Operators](https://www.ogj.com/general-interest/companies/article/17242152/caspian-reserves-luring-operators) | Oil & Gas Journal | 1997-07-21 | пресса | текст оригинала |
+| `RIA080602` | [Kazakhstan's government to regain control over key oil producer (перепечатка РИА Новости)](https://twocircles.net/?p=78515) | TwoCircles.net / RIA Novosti | 2008-06-02 | пресса | текст оригинала |
+| `KASE157755` | [Выписка из реестра акционеров ОАО «Мангистаумунайгаз» на 31.12.2003](https://kase.kz/api/news/157755?language=ru) | KASE | 2004-07-08 | первичный документ | текст оригинала |
+| `MMG06FS` | [АО «Мангистаумунайгаз»: предварительная консолидированная финансовая отчётность за 2006 год (Ernst & Young)](https://kase.kz/files/emitters/MMGZ/mmgzf6_2006.pdf) | АО «Мангистаумунайгаз» / KASE | 2007-09-20 | первичный документ | текст оригинала |
+| `MMG07FS` | [АО «Мангистаумунайгаз»: консолидированная финансовая отчётность за 2007 год (Ernst & Young)](https://kase.kz/files/emitters/MMGZ/mmgzf6_2007.pdf) | АО «Мангистаумунайгаз» / KASE | 2008-05-14 | первичный документ | автоматическая выписка |
+| `MMGAGM08` | [Протокол годового общего собрания акционеров АО «Мангистаумунайгаз» 28.07.2008](https://kase.kz/files/emitters/MMGZ/mmgz_resh_280708.pdf) | АО «Мангистаумунайгаз» / KASE | 2008-07-28 | первичный документ | автоматическая выписка |
+| `MMGRES09` | [Решение владельца всех голосующих акций АО «Мангистаумунайгаз» от 23.09.2009](https://kase.kz/files/emitters/MMGZ/mmgz_resh_230909.pdf) | АО «Мангистаумунайгаз» / KASE | 2009-09-23 | первичный документ | автоматическая выписка |
+| `P970000897` | [Постановление Правительства РК от 28.05.1997 № 897 «О продаже государственного пакета акций ОАО „Мангистаумунайгаз“»](https://old.adilet.zan.kz/rus/docs/P970000897_) | Правительство РК | 1997-05-28 | первичный документ | текст оригинала |
+| `P990000259` | [Постановление Правительства РК от 18.03.1999 № 259 «Некоторые вопросы по договору купли-продажи акций АО „Мангистаумунайгаз“»](https://old.adilet.zan.kz/rus/docs/P990000259_) | Правительство РК | 1999-03-18 | первичный документ | текст оригинала |
+| `P990000802` | [Постановление Правительства РК от 18.06.1999 № 802 (вывод пакетов из ННК «Казахойл»)](https://old.adilet.zan.kz/rus/docs/P990000802_) | Правительство РК | 1999-06-18 | первичный документ | текст оригинала |
+| `U020000867` | [Указ Президента РК от 07.05.2002 № 867: отчёт о формировании и использовании Национального фонда за 2001 год](https://old.adilet.zan.kz/rus/docs/U020000867_) | Президент РК | 2002-05-07 | первичный документ | текст оригинала |
+| `RFERL970325` | [Kazakstani oil company sold // Newsline, 25.03.1997 (по Reuters)](https://www.rferl.org/a/1141375.html) | RFE/RL | 1997-03-25 | пресса | текст оригинала |
+| `KASE88600` | [Добыча нефти Мангистаумунайгаз выросла до 1,313 млн тонн в январе–апреле 2000 года](https://kase.kz/api/news/88600?language=ru) | Reuters / KASE | 2000-05-18 | пресса | текст оригинала |
+| `KASE97750` | [ОАО «Мангистаумунайгаз» увеличивает уставный капитал на 2,55 млрд и выплатит 100 тенге дивидендов на привилегированную акцию за 2000 год](https://kase.kz/api/news/97750?language=ru) | KASE | 2001-09-27 | пресса | текст оригинала |
+| `KASE93679` | [Казахстан получил от приватизации в 2000 году более 22 млрд тенге](https://kase.kz/api/news/93679?language=ru) | Reuters / KASE | 2001-02-20 | пресса | текст оригинала |
+| `KASE93002` | [Казахстан получил от приватизации в январе–ноябре 2000 года 11,9 млрд тенге](https://kase.kz/api/news/93002?language=ru) | Reuters / KASE | 2001-01-17 | пресса | текст оригинала |
+| `KASE95321` | [Казахстан получил от приватизации в I кв. 2001 г. более 9,4 млрд тенге](https://kase.kz/api/news/95321?language=ru) | Reuters / KASE | 2001-05-21 | пресса | текст оригинала |
+| `KASE1036969` | [Акционеры АО «Мангистаумунайгаз» утвердили годовую финансовую отчётность, порядок распределения дохода](https://kase.kz/api/news/1036969?language=ru) | KASE | 2007-11-28 | пресса | текст оригинала |
+| `KASE1048768` | [Казмунайгаз хочет завершить покупку акций Мангистаумунайгаза к осени](https://kase.kz/api/news/1048768?language=ru) | Reuters / KASE | 2008-05-29 | пресса | текст оригинала |
+| `NEWSLINE091126` | [CNPC, KazMunaiGas seal $2.6 Billion MMG Deal](https://newsline.kz/article/591464/) | newsline.kz (со ссылкой на заявление КМГ) | 2009-11-26 | пресса | текст оригинала |
+| `GOG091126` | [CNPC and Kazmunaygas Take Over Mangistaumunaigas](https://www.gulfoilandgas.com/webpro1/main/mainnews.asp?id=9847) | gulfoilandgas.com | 2009-11-26 | пресса | текст оригинала |
+| `P56FUND90` | [Распоряжение СМ КазССР № 1-р «О Фонде культурного, социального и научно-технического развития Казахской ССР»](https://old.adilet.zan.kz/rus/docs/R900000001_) | Совет Министров Казахской ССР | 1990-01-10 | первичный документ | текст оригинала |
+| `P56SAMS92` | [Постановление КМ РК № 614 «О совместном предприятии „Казахстан – Самсунг“»](https://old.adilet.zan.kz/rus/docs/P920000614_) | Кабинет Министров РК | 1992-07-21 | первичный документ | текст оригинала |
+| `P56QUOTA93` | [Постановление КМ РК № 66 «О квотах на экспорт продукции Республики Казахстан в 1993 году»](https://old.adilet.zan.kz/rus/docs/P930000066_) | Кабинет Министров РК | 1993-01-26 | первичный документ | текст оригинала |
+| `P56VEK93` | [Постановление КМ РК № 717 о реализации Указа № 1311 от 30.07.1993 (внешнеэкономическая деятельность)](https://old.adilet.zan.kz/rus/docs/P930000717_) | Кабинет Министров РК | 1993-08-20 | первичный документ | текст оригинала |
+| `P56QUOTA94` | [Постановление КМ РК № 1142 «О квотах на экспорт продукции государственного значения РК в 1994 году»](https://old.adilet.zan.kz/rus/docs/P930001142_) | Кабинет Министров РК | 1993-11-16 | первичный документ | текст оригинала |
+| `P56ALBAR90` | [Постановление СМ КазССР № 472 «Вопросы международного коммерческого банка „Альбарака-Казахстан Банк“»](https://old.adilet.zan.kz/rus/docs/P900000472_) | Совет Министров Казахской ССР | 1990-11-30 | первичный документ | текст оригинала |
+| `P56KASE96481` | [ОАО «Банк Каспийский»: сведения об эмитенте](https://kase.kz/api/news/96481?language=ru) | KASE / ИРБИС | 2001-07-20 | пресса | текст оригинала |
+| `P56EXCL18` | [Статья об истории банка «Альбарака-Казахстан» — Kaspi](https://exclusive.kz/expertiza-smart-114564/) | Exclusive.kz | 2018-08-07 | пресса | текст оригинала |
+| `P56FNN23` | [Статья о Ю. Цхае (Чхве Ю.)](https://www.fnnews.com/news/202309051828338128) | Financial News (Корея) | 2023-09-05 | пресса | текст оригинала |
+| `P56NATE26` | [Интервью/очерк о Ю. Цхае: Caspian Group](https://m.news.nate.com/view/20260921n01120) | Nate News (Корея) | 2026-09-21 | пресса | текст оригинала |
+| `P56HANK25` | [Очерк о Ю. Цхае](https://www.hankyung.com/article/2025051802141) | Hankyung (Корея) | 2025-05-18 | пресса | текст оригинала |
+| `P56KAHAK98` | [Social and Economic Situation in the Republic of Kazakhstan and Korean Diaspora in Transitional Period](http://world.lib.ru/k/kim_o_i/ab1.shtml) | KAHAK (Корейское научно-техническое общество), Алматы; ред. И.Т. Пак | 1998 | аналитический пересказ | текст оригинала |
+| `P56GKIMENC` | [G. Kim. Koreans in Kazakhstan, Uzbekistan and Russia](http://world.lib.ru/k/kim_o_i/a.shtml) | Г. Ким (веб-публикация) | после 2002 | аналитический пересказ | текст оригинала |
+| `P56WBV2` | [Kazakhstan Economic Report, Vol. II: Annexes and Statistical Appendix (12856)](https://documents1.worldbank.org/curated/en/411801468758717943/pdf/multi0page.pdf) | World Bank | 1994-07-07 | обзор госоргана или международной организации | текст оригинала |
+| `P56WBFED` | [Financial and Enterprise Development Project, Staff Appraisal Report](http://documents1.worldbank.org/curated/en/773321468752109811/pdf/multi0page.pdf) | World Bank | 1995-03 | обзор госоргана или международной организации | текст оригинала |
+| `P56OGON11` | [Статья Д. Ашимбаева о Т. Кулибаеве](https://www.kommersant.ru/doc/1689511) | Огонёк, № 31 | 2011-08-08 | пресса | текст оригинала |
+| `P56SCI24` | [Биографическая статья о Т. Кулибаеве](https://www.sciencetimes.com/articles/49994/20240424/kulibaev-timur.htm) | Science Times | 2024-04-24 | пресса | текст оригинала |
+| `P56TECH24` | [Биографическая статья о Т. Кулибаеве](https://www.techtimes.com/articles/304645/20240514/timur-kulibaev.htm) | Tech Times | 2024-05-14 | пресса | текст оригинала |
+| `HSBKQ302BAL` | [Баланс и отчёт о прибылях и убытках Народного банка на 01.10.2002 (скан)](https://kase.kz/files/emitters/HSBK/hsbkfq3_2002.pdf) | ОАО «Народный Банк Казахстана» | 2002-10 | первичный документ | текст оригинала |
+| `HSBKQ202BAL` | [Баланс и отчёт о прибылях и убытках Народного банка на 01.07.2002 (скан)](https://kase.kz/files/emitters/HSBK/hsbkfq2_2002.pdf) | ОАО «Народный Банк Казахстана» | 2002-07 | первичный документ | текст оригинала |
+| `KASE101625` | [Народный банк разместил на спецторгах 11 млн привилегированных акций шестой эмиссии](https://kase.kz/ru/information/news/show/101625) | KASE | 2002-04-26 | первичный документ | автоматическая выписка |
+| `KASE108224` | [Банк Каспийский: выписка из реестра акционеров на 01.03.2003](https://kase.kz/ru/information/news/show/108224) | KASE | 2003-03-21 | первичный документ | автоматическая выписка |
+| `KASE111065` | [Банк Каспийский: список акционеров на 01.07.2003](https://kase.kz/ru/information/news/show/111065) | KASE | 2003-07-18 | первичный документ | автоматическая выписка |
+| `KASE111938` | [Банк Каспийский: условия размещения 7-й эмиссии по 630 ₸](https://kase.kz/ru/information/news/show/111938) | KASE | 2003-08-27 | первичный документ | автоматическая выписка |
+| `KASE161102` | [Банк Каспийский: изменения в составе акционеров (на 01.09.2004)](https://kase.kz/ru/information/news/show/161102) | KASE | 2004-09-15 | первичный документ | автоматическая выписка |
+| `KASE163752` | [Банк Каспийский: изменения в составе акционеров (на 01.11.2004)](https://kase.kz/ru/information/news/show/163752) | KASE | 2004-11-03 | первичный документ | автоматическая выписка |
+| `KASE172747` | [Банк Каспийский: аудиторский отчёт Deloitte & Touche за 2004 год](https://kase.kz/ru/information/news/show/172747) | KASE | 2005-04-28 | первичный документ | автоматическая выписка |
+| `KASE178247` | [Банк Каспийский: выписка из реестра на 01.08.2005](https://kase.kz/ru/information/news/show/178247) | KASE | 2005-08-09 | первичный документ | автоматическая выписка |
+| `KASE180834` | [Банк Каспийский: выписка из реестра на 01.09.2005](https://kase.kz/ru/information/news/show/180834) | KASE | 2005-09-30 | первичный документ | автоматическая выписка |
+| `KASE188486` | [Банк Каспийский: выписка из реестра на 01.01.2006](https://kase.kz/ru/information/news/show/188486) | KASE | 2006-02-23 | первичный документ | автоматическая выписка |
+| `KASE190742` | [Банк Каспийский: выписка из реестра на 01.04.2006](https://kase.kz/ru/information/news/show/190742) | KASE | 2006-04-05 | первичный документ | автоматическая выписка |
+| `KASE1003619` | [Банк Каспийский: выписка из реестра на 01.07.2006](https://kase.kz/ru/information/news/show/1003619) | KASE | 2006-07-06 | первичный документ | автоматическая выписка |
+| `KASE1007103` | [Банк Каспийский: информация о крупных акционерах на 01.09.2006](https://kase.kz/ru/information/news/show/1007103) | KASE | 2006-09-05 | первичный документ | автоматическая выписка |
+| `KASE1009092` | [Банк Каспийский: выписка из реестра на 01.10.2006](https://kase.kz/ru/information/news/show/1009092) | KASE | 2006-10-05 | первичный документ | автоматическая выписка |
+| `KASE1013092` | [Банк Каспийский: более 94% голосующих акций у Caspian Group B.V. на 05.12.2006](https://kase.kz/ru/information/news/show/1013092) | KASE | 2006-12-07 | первичный документ | автоматическая выписка |
+| `KASE1000265` | [Банк Каспийский: пресс-релиз о привлечении Baring Vostok](https://kase.kz/ru/information/news/show/1000265) | KASE | 2006-05-16 | первичный документ | автоматическая выписка |
+| `KASE1009537` | [Fitch присвоило рейтинг «BBB» Caspian Group B.V. и её владельцам (Reuters; приведён английский оригинал сообщения Fitch от 10.10.2006)](https://kase.kz/ru/information/news/show/1009537) | KASE | 2006-10-11 | пресса | автоматическая выписка |
+| `IFC25959` | [IFC, Summary of Proposed Investment 25959: Bank Caspian](https://disclosures.ifc.org/project-detail/SPI/25959/bank-caspian) | International Finance Corporation | 2007-12-05 | первичный документ | автоматическая выписка |
+| `IFCPR0408` | [IFC Loan Supports Small and Medium Businesses in Kazakhstan](https://documents.worldbank.org/curated/en/099745308112631362/text/IDU-bc0a2445-eca8-410e-9cb4-c1b1607b3297.txt) | IFC / World Bank | 2008-04-02 | обзор госоргана или международной организации | текст оригинала |
+| `KASE188632` | [АТФБанк: выписка из реестра на 01.01.2006](https://kase.kz/ru/information/news/show/188632) | KASE | 2006-02-27 | первичный документ | автоматическая выписка |
+| `KASE191414` | [АТФБанк: выписка из реестра на 01.04.2006](https://kase.kz/ru/information/news/show/191414) | KASE | 2006-04-13 | первичный документ | автоматическая выписка |
+| `KASE1004245` | [АТФБанк: выписка из реестра на 01.07.2006](https://kase.kz/ru/information/news/show/1004245) | KASE | 2006-07-17 | первичный документ | автоматическая выписка |
+| `KASE1015071` | [АТФБанк: выписка из реестра на 01.01.2007](https://kase.kz/ru/information/news/show/1015071) | KASE | 2007-01-10 | первичный документ | автоматическая выписка |
+| `KASE1033467` | [АТФБанк: выписка из реестра на 01.10.2007](https://kase.kz/ru/information/news/show/1033467) | KASE | 2007-10-10 | первичный документ | автоматическая выписка |
+| `KASE109777` | [АТФБанк: аудит за 2002 год (Ernst & Young)](https://kase.kz/ru/information/news/show/109777) | KASE | 2003 | первичный документ | автоматическая выписка |
+| `KASE1011631` | [АТФБанк: может продать ЕБРР 20–25% акций (Reuters)](https://kase.kz/ru/information/news/show/1011631) | KASE | 2006-11-13 | пресса | автоматическая выписка |
+| `KASE1036060` | [Bank Austria Creditanstalt купил на спецторгах KASE 29 375 971 акцию АТФБанка](https://kase.kz/en/information/news/show/1036060) | KASE | 2007-11-14 | первичный документ | автоматическая выписка |
+| `KASE1036068` | [Bank Austria Creditanstalt завершил покупку контрольного пакета АТФБанка](https://kase.kz/en/information/news/show/1036068) | KASE | 2007-11-14 | первичный документ | автоматическая выписка |
+| `KASE1026177` | [Fitch о сделке UniCredit — АТФБанк](https://kase.kz/en/information/news/show/1026177) | KASE | 2007-06-25 | пресса | автоматическая выписка |
+| `CHKSS_AA08` | [KazStroyService Limited, консолидированная отчётность группы за 2008 год](https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MzAwMjE5MTExOGFkaXF6a2N4/document?format=pdf&download=0) | KazStroyService Limited / Companies House | 2009-11-05 | первичный документ | текст оригинала |
+| `CHKSS_AA09` | [KazStroyService Limited, консолидированная отчётность группы за 2009 год](https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MzAyMzI4MzAzN2FkaXF6a2N4/document?format=pdf&download=0) | KazStroyService Limited / Companies House | 2010-09-14 | первичный документ | текст оригинала |
+| `CHKSS_AA10` | [KazStroyService Limited, консолидированная отчётность группы за 2010 год](https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MzAzNjcwNjMyNmFkaXF6a2N4/document?format=pdf&download=0) | KazStroyService Limited / Companies House | 2011-05-06 | первичный документ | текст оригинала |
+| `CHKSS_88_3` | [KazStroyService PLC, форма 88(3) — сведения о договоре, по которому размещены акции не за деньги](https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MTkyMjIzOTY4YWRpcXprY3g/document?format=pdf&download=0) | Companies House | 2008-02-12 | первичный документ | текст оригинала |
+| `IFC11574` | [IFC: карточка проекта ABN AMRO Bank Kazakhstan](https://disclosures.ifc.org/project-detail/SPI/11574/) | IFC | дата не указана | обзор госоргана или международной организации | автоматическая выписка |
+| `CHKSS_AA11` | [KazStroyService Limited, отчётность за 2011 год](https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MzA2MTEzNTM2NWFkaXF6a2N4/document?format=pdf&download=0) | KazStroyService Limited / Companies House | 2012-07-20 | первичный документ | текст оригинала |
+| `CHKSS_88_2` | [KazStroyService PLC: форма 88(2), размещение акций](https://find-and-update.company-information.service.gov.uk/company/05763326/filing-history/MTkyMjIzNDE5YWRpcXprY3g/document?format=pdf&download=0) | Companies House | 2007-12-19 | первичный документ | текст оригинала |
+| `KASE81771` | [KASE: официальное уведомление Казкоммерцбанка о слиянии с Народным банком](https://kase.kz/ru/information/news/show/81771) | KASE | 1999-04-01 | пресса | текст оригинала |
+| `KASE81774` | [Reuters / KASE: правительство рассматривает объединение Народного банка и Казкоммерцбанка](https://kase.kz/ru/information/news/show/81774) | KASE | 1999-04-01 | пресса | текст оригинала |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 
