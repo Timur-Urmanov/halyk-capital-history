@@ -864,3 +864,6 @@ def test_step73_fourth_pass():
     R=json.load(open(pathlib.Path(r.__file__).parent/"state"/"round73.json",encoding="utf-8"))
     assert all(u["sources"] for u in R["hyp_updates"])
     mt=next(t for t in L("source_use_tables") if "МунайТасу" in t["title"]); assert "лимит" in mt["rows"][0]["amount"] and "не раскрыта" in mt["rows"][2]["amount"]
+    # вторая граница — условная: все акции не ниже номинала; первая не меняется
+    T=L("almex_origin_map")["target"]; assert T["unexplained_if_all_at_par_kzt_thousand"]==7196878-(5901842-3087774)==4382810 and "не подтверждена" in T["note"]
+    x=next(c for c in L("source_conflicts") if c["field"]=="цена госпакета 2001 года"); assert x["status"]=="разрешено расчётом" and len(x["values"])==2

@@ -16,7 +16,7 @@ How did ownership of Kazakhstan's former state savings bank change, how was cont
 
 ## Published snapshot
 
-Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/7543d002eafec986ea0c5141385b949f0eb2218e). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
+Source: [upstream historical research, exact commit](https://github.com/Timur-Urmanov/kazakhstan-elite-network/tree/7d479b9d76332f7a12644dc4e85e4ae1d70cae65). [Machine-readable provenance](UPSTREAM_SNAPSHOT.json).
 
 The Halyk dashboard presents ownership snapshots and a directed graph of transactions, the 2004 exchange and issuance reconstruction, origins of capital, public support and its repayment, dormant Soviet-era deposits and state compensation, pre-privatization public debt, pension agency, government securities, FX hedges and foreign trade finance, and a searchable evidence register. The historical explorer covers the wider comparative context: banks, industrial assets, privatization, financing, control and hypotheses.
 
