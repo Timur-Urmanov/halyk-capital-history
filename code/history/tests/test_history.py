@@ -1197,9 +1197,21 @@ def test_step87_aliyev_kulibayev_components():
     # заём Казкоммерцбанка 1999 года — утверждение книги, а не факт; альтернатива с займами 2000 года названа
     k=[c for c in C.values() if c["source"]=="KLEPTO01" and c["event_date"]=="1999-12-10"]
     assert len(k)==1 and k[0]["claim_type"]!="факт" and "H2212" in k[0]["note"] and k[0]["stake_pct"] is None and k[0]["evidence"]=="C"
-    assert st["H-AI-KKB-CREDIT-1999"].startswith("открыта") and "без договора" in st["H-AI-KKB-CREDIT-1999"]
+    assert not st["H-AI-KKB-CREDIT-1999"].startswith(("подтвержд","установ")) and "без договора" in st["H-AI-KKB-CREDIT-1999"]
     rows=[r for t in L("source_use_tables") for r in t["rows"] if "KLEPTO01" in r["source"]]
     assert rows and all(r["edge_status"] in ("сценарий","неизвестно") for r in rows)
     assert abs(1387283180/11695659000-0.12)<0.005
     # номера банковского счёта и паспорта из газеты в открытые данные не попадают
     tx=json.dumps([C,d],ensure_ascii=False); assert "35877" not in tx and "0000001" not in tx
+
+
+def test_step88_lender_check():
+    C=L("historical_claims"); st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    num=lambda s:int(s.replace(" ",""))
+    t=[x for x in L("source_use_tables") if x["title"].startswith("Ссуды Казкоммерцбанка")][0]; v=[num(r["amount"]) for r in t["rows"]]
+    # спад в квартале тендера 1999 года, рост в квартале признанных банком кредитов
+    assert v[1]-v[0]==-6280331000 and v[3]-v[2]==16772522000
+    assert abs(1387283180/13374826000-0.104)<0.0005 and 1387283180>0.1*13374826000
+    # довод против — не опровержение: обе версии ослаблены, а не сняты
+    for h in ("H-AI-KKB-CREDIT-1999","H-MMG-1999-HALYK-CREDIT"): assert st[h].startswith("ослаблена") and "не исключ" in st[h]
+    assert not any(c["claim_type"]=="факт по документу" and "оплачен" in (c["note"] or "") and "Казкоммерцбанк" in (c["note"] or "") and c["source"]=="KLEPTO01" for c in C)

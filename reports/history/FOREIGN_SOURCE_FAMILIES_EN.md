@@ -24,7 +24,7 @@ Early capital accumulation in Kazakhstan ran through privatisation and foreign c
 | US government documents released under FOIA; presidential libraries | 5 |
 | ICIJ leak databases and Swiss proceedings | 76 |
 
-Kazakh sources: 1414; foreign: 287.
+Kazakh sources: 1422; foreign: 287.
 
 ## Reading rules
 1. A leak is a pointer, not proof: it guides the search for documents but supports no conclusion about ownership.

@@ -5092,5 +5092,77 @@
   "state": "no_result",
   "reason": "открытых номеров не нашлось; только цитаты в обзорах",
   "next_strategy": "Национальная библиотека РК"
+ },
+ {
+  "agent": "P18_4",
+  "pass": 18,
+  "query": "Полная отчётность Казкоммерцбанка по МСФО за 1999 и 2000 годы",
+  "where": "kase.kz/files/emitters/KKGB (перебор обычных имён файлов), Cbonds, WebSearch",
+  "state": "no_result",
+  "reason": "открытых файлов нет; проспект 2003 года содержит примечания только за 2001–2002 годы",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_4",
+  "pass": 18,
+  "query": "Проспект еврооблигаций Kazkommerts International 2002 года (погашение 2007)",
+  "where": "WebSearch, Cbonds",
+  "state": "no_result",
+  "reason": "файл не найден; пробные адреса Cbonds вернули 502",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_4",
+  "pass": 18,
+  "query": "Казкоммерцбанк в Companies House (FC021949, BR011929)",
+  "where": "find-and-update.company-information.service.gov.uk",
+  "state": "no_result",
+  "reason": "из годов 1999–2000 есть только регистрационный пакет 05.08.1999 (48 с., устав): отчётности за 1999 и 2000 годы не подавали",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_4",
+  "pass": 18,
+  "query": "kkgbf5_2002.pdf, kkgbe5_1e.pdf",
+  "where": "kase.kz",
+  "state": "access_blocked",
+  "reason": "404 при прямом обращении, хотя поиск их показывает; old.kase.kz не ответил",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_4",
+  "pass": 18,
+  "query": "Народный банк / Казкоммерцбанк / «Азия-Инвест» / Жусупова / Масимов / Субханбердин, 09.1999–12.2001",
+  "where": "kase.kz/api/news, русский и английский",
+  "state": "no_result",
+  "reason": "о займе «Азия-Инвест» сообщений нет; первое упоминание кредитов под залог — 19.04.2001. Выдача по частым словам обрезана на 500 записях",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_4",
+  "pass": 18,
+  "query": "«Азия-Инвест» и Казкоммерцбанк; острова Кука и «Мангистаумунайгаз»",
+  "where": "WebSearch, в том числе neweurasia.info, caravan.kz, time.kz, kazpravda.kz",
+  "state": "no_result",
+  "reason": "более раннего печатного источника утверждений книги не найдено; выпуски «Панорамы» и «Деловой недели» 12.1999–04.2001 в поиске отсутствуют",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_4",
+  "pass": 18,
+  "query": "Статьи «Каравана» 2000–2001 годов",
+  "where": "caravan.kz",
+  "state": "access_blocked",
+  "reason": "403 с проверкой браузера; не обходилось",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_4",
+  "pass": 18,
+  "query": "Списки статей neweurasia.info за 1999–2001 годы",
+  "where": "neweurasia.info/archive",
+  "state": "no_result",
+  "reason": "каталоги закрыты заглушкой; доступны только отдельные страницы",
+  "next_strategy": ""
  }
 ]
