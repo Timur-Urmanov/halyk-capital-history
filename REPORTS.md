@@ -50,6 +50,7 @@
 
 Generated from `code/history/state`; hypotheses are open questions, and unverified leads are not evidence.
 
+- [Гипотезы: взгляд сверху](reports/history/HYPOTHESIS_OVERVIEW.md).
 - [Матрица ревизии гипотез](reports/history/HYPOTHESIS_REVISION.md).
 - [Очередь исследования и журнал проходов](reports/history/RESEARCH_QUEUE.md).
 - [Таблицы источников и использования средств](reports/history/SOURCE_USE_TABLES.md).

@@ -183,6 +183,34 @@ def revision_report(M):
     return "\n".join(o) + "\n"
 
 
+def overview(register):
+    """Обзор «взгляд сверху»: каждая гипотеза реестра — ровно в одной теме; вердикт — краткая сводка статуса, а не вероятность."""
+    o = load("overview"); ids = [h["id"] for h in register]; it = [x for t in o["themes"] for x in t["items"]]
+    assert sorted(x["id"] for x in it) == sorted(ids), sorted(set(ids) ^ {x["id"] for x in it})
+    assert all(x["verdict"] in o["verdicts"] and x["line"] for x in it) and all(set(d["resolves"]) <= set(ids) for d in o["documents"])
+    mg = merges()
+    for x in it: x["merged_into"] = mg.get(x["id"], {}).get("into", "")
+    o["counts"] = {k: sum(x["verdict"] == k for x in it) for k in o["verdicts"]}
+    return o
+
+
+def overview_report(o):
+    n = sum(o["counts"].values()); V = o["verdicts"]
+    r = ["# Гипотезы: взгляд сверху", "", f"Состояние на {o['date']}, шаг {o['step']}. Сгенерировано из `code/history/state/overview.json`; подробные карточки — в [HYPOTHESIS_REVISION.md](HYPOTHESIS_REVISION.md). "
+         "Вердикт кратко передаёт статус реестра и не является вероятностью.", "", "## Главное", ""]
+    r += [f"{i}. {x}" for i, x in enumerate(o["findings"], 1)]
+    r += ["", "## Счёт", "", "| Вердикт | Гипотез |", "|---|---|"] + [f"| {V[k]} | {c} |" for k, c in o["counts"].items()] + [f"| всего | {n} |", "",
+          "Звёздочкой отмечены гипотезы, от которых зависит главный вопрос: на какие деньги куплен Народный банк.", "",
+          "## Кто покупал акции банка и что известно о деньгах", "", "| Дата | Покупатель | Акции | Сумма | Что известно о деньгах | Записи |", "|---|---|---|---|---|---|"]
+    r += [f"| {c['date']} | {c['buyer']} | {c['shares']} | {c['amount']} | {c['known']} | {', '.join(c['claims'])} |" for c in o["chain"]]
+    r += ["", "Пятая эмиссия (ноябрь 2000 года, 2 169 млн ₸) в таблицу не вошла: её покупатели не названы.", "", "## Какие документы решат больше всего", "", "| Документ | Где искать | Какие гипотезы решает |", "|---|---|---|"]
+    r += [f"| {d['document']} | {d['where']} | {', '.join(d['resolves'])} |" for d in o["documents"]]
+    for i, t in enumerate(o["themes"], 1):
+        r += ["", f"## {i}. {t['title']}", "", t["conclusion"], "", "| | Гипотеза | Вердикт | Коротко |", "|---|---|---|---|"]
+        r += [f"| {'★' if x['core'] else ''} | {x['id']}{' (часть ' + x['merged_into'] + ')' if x['merged_into'] else ''} | {V[x['verdict']]} | {x['line']} |" for x in t["items"]]
+    return "\n".join(r) + "\n"
+
+
 def queue_report(Q, P):
     o = ["# Очередь исследовательских задач и журнал прогона", "", "Сгенерировано из `code/history/state/research_queue.json`, `progress_log.json`, `search_log.json`. Возобновление: взять открытые задачи с наименьшим номером приоритета.", "",
          "## Открытые задачи", "", "| ID | Приоритет | Задача | Гипотезы | Зачем |", "|---|---|---|---|---|"]

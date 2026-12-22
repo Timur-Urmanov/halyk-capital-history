@@ -3,7 +3,7 @@ import json, pathlib, sys
 from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from data import *
-import finance as FN, banks3 as B3, halyk_state as HS, foreign_sources as FS, report3, dormant as DM, archive_round49, archive_round50, archive_round51, archive_round52, archive_round53, archive_round54, archive_round55, archive_round56, archive_round57, archive_round58, archive_round59, archive_round60, archive_round61, archive_round62, archive_round63, archive_round64, archive_round65, archive_round66, archive_round67, archive_round68, archive_round69, archive_round70, archive_round71, archive_round72, archive_round73, archive_round74, archive_round75, archive_round76, archive_round77, archive_round78, archive_round79, archive_round80, archive_round81, archive_round82, archive_round83
+import finance as FN, banks3 as B3, halyk_state as HS, foreign_sources as FS, report3, dormant as DM, archive_round49, archive_round50, archive_round51, archive_round52, archive_round53, archive_round54, archive_round55, archive_round56, archive_round57, archive_round58, archive_round59, archive_round60, archive_round61, archive_round62, archive_round63, archive_round64, archive_round65, archive_round66, archive_round67, archive_round68, archive_round69, archive_round70, archive_round71, archive_round72, archive_round73, archive_round74, archive_round75, archive_round76, archive_round77, archive_round78, archive_round79, archive_round80, archive_round81, archive_round82, archive_round83, archive_round84
 SRC.update(FN.NEW_SRC); ASSETS.update(FN.NEW_ASSETS); UP.update(FN.NEW_UP); SRC.update(B3.SRC3); ASSETS.update(B3.NEW_ASSETS3); UP.update(B3.UP3)
 R = pathlib.Path(__file__).resolve().parents[2]; D = R/"data/history"; O = R/"reports/history"; L = lambda n: json.loads((D/f"{n}.json").read_text(encoding="utf-8"))
 num = lambda x: "—" if x is None else f"{x:,g}".replace(",", " ").replace(".", ","); lk = lambda s: f"[{SRC[s][1]}]({SRC[s][5].replace(' ', '%20')})" if s in SRC else s
@@ -398,6 +398,7 @@ def dormant_report():
 FILES[O/"DORMANT_DEPOSITS.md"] = dormant_report
 import research_state as RSN
 FILES[O/"HYPOTHESIS_REVISION.md"] = lambda: RSN.revision_report(L("hypothesis_revision_matrix"))
+FILES[O/"HYPOTHESIS_OVERVIEW.md"] = lambda: RSN.overview_report(L("hypothesis_overview"))
 FILES[O/"RESEARCH_QUEUE.md"] = lambda: RSN.queue_report(L("research_queue"), L("research_progress"))
 FILES[O/"UNVERIFIED_LEADS.md"] = lambda: RSN.leads_report(L("unverified_leads"))
 FILES[O/"SOURCE_USE_TABLES.md"] = lambda: RSN.tables_report(L("source_use_tables"))

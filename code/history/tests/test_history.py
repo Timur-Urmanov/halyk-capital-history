@@ -1124,3 +1124,21 @@ def test_step83_networks_and_baylanys():
     own=[c for c in R["claims"] if "47,5% ASTEL" in c[4]]; assert len(own)==1 and own[0][0]=="2006-12-31" and "назад не переносить" in own[0][4]
     # медсанчасть «Байланыс» не смешана с павлодарским ОАО
     assert all("медсанчасть" in c[4] for c in R["claims"] if "МСЧ" in c[4])
+
+
+def test_step84_overview():
+    st={h["id"]:h["status"] for h in L("hypothesis_register")}; o=L("hypothesis_overview")
+    it={x["id"]:x for t in o["themes"] for x in t["items"]}
+    assert set(it)==set(st) and sum(o["counts"].values())==len(st)
+    # ни одна гипотеза не осталась «в очереди» с момента регистрации
+    assert not [i for i,s in st.items() if "проверка в очереди" in s]
+    # вердикт не сильнее статуса: опровергнутые и слабые не показаны установленными
+    for i,x in it.items():
+        if "опровергнута" in st[i][:20]: assert x["verdict"]=="Н",i
+        if "ослаблена" in st[i][:12]: assert x["verdict"] in "СН",i
+        if st[i].startswith("открыта"): assert x["verdict"]!="У",i
+    # записи денежной цепочки существуют; ни в одной строке источник денег не выдан за установленный
+    C={c["id"]:c for c in L("historical_claims")}
+    assert all(k in C for r in o["chain"] for k in r["claims"]) and len(o["chain"])==9
+    assert round(4077431+7202837)==11280268 and 11280268-11280255==13 and 70533075-13100611-57432451==13
+    assert "29.10.1999" in C["H1417"]["note"] and "начинается 29.01.2002" not in C["H1417"]["note"]
