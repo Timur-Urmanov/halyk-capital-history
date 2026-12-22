@@ -16705,6 +16705,105 @@
    "url": "https://kase.kz/ru/information/news/show/96179",
    "locator": "текст сообщения целиком (kase.kz/api/news, id 96179, поле body)",
    "depends_on": []
+  },
+  {
+   "id": "KSLIB_TSK",
+   "title": "ЦХАЙ Юрий Андреевич — страница библиотеки «Корё сарам» (биография, копия персональной справки, перепечатка «Этапы развития АКК»)",
+   "publisher": "Библиотека корё сарам",
+   "published": "не ранее 2020",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://library-koresaram.com/shop/product/chaj-yurij-andreevich-lider-politik-sportsmen-zasluzhennyj-trener",
+   "locator": "разделы «Биография», «Трудовой стаж», «Прочие должности»",
+   "depends_on": []
+  },
+  {
+   "id": "KORI20NI",
+   "title": "«В 80 лет жизнь только продолжается» (о В. Х. Ни), с выдержкой из «Энциклопедии корейцев Казахстана»",
+   "publisher": "Коре ильбо, № 40",
+   "published": "2020-10-16",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.arirang.ru/archive/kore-ilbo/2020/KI.16.10.2020.pdf",
+   "locator": "полоса с юбилейным очерком; врезка «Из Энциклопедии корейцев Казахстана»; тот же очерк: koreilbo.com/news/v_80_let_zhizn_tolko_prodolzhaetsya86/",
+   "depends_on": []
+  },
+  {
+   "id": "GKCHR17",
+   "title": "Ким Г. Н. Хронология истории корейцев Казахстана",
+   "publisher": "КАХАК / Print Express, Алматы",
+   "published": "2017",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://library-koresaram.com/f/kim_gn_chronology-of-the-history-of-kazakhstan-koreans.pdf",
+   "locator": "с. 64–66: 02.12.1995, 12.12.1995, 19.02 (1996)",
+   "depends_on": []
+  },
+  {
+   "id": "IDE445",
+   "title": "German Kim. Ethnic Entrepreneurship of Koreans in the USSR and post Soviet Central Asia (VRF Series, 445)",
+   "publisher": "IDE-JETRO",
+   "published": "2009-02",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://www.ide.go.jp/library/English/Publish/Reports/Vrf/pdf/445.pdf",
+   "locator": "с. 58–63 (разд. 4.4–4.5, табл. 4)",
+   "depends_on": []
+  },
+  {
+   "id": "KORIARCH",
+   "title": "Электронный архив «Ленин кичи» передан Национальной библиотеке РК",
+   "publisher": "Коре ильбо",
+   "published": "2024-05-17",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://koreilbo.com/news/elektronnyy-arkhiv-lenin-kichi-peredan-natsionalnoy-biblioteke-rk/",
+   "locator": "текст целиком",
+   "depends_on": []
+  },
+  {
+   "id": "KSMAG9293",
+   "title": "Журнал «Корё сарам», выпуски 1992 № 3–4 (с приложением) и 1993 № 1–3, 6–7; «Коре ильбо» от 23.09.1995",
+   "publisher": "СПб; Алматы",
+   "published": "1992–1995",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://library-koresaram.com/shop/product/kore-saram-mezhdunarodnyj-korejskij-zhurnal-1992-1993",
+   "locator": "полный просмотр распознанного текста по словам «Достар», «Цхай», «фирма», «спонсор»",
+   "depends_on": []
+  },
+  {
+   "id": "KASE1009754",
+   "title": "Акции АО «Алматинский ликеро-водочный завод» прошли на KASE процедуру листинга по категории «B»",
+   "publisher": "KASE",
+   "published": "2006-10-13",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/news/show/1009754",
+   "locator": "весь текст (через открытый интерфейс новостей KASE)",
+   "depends_on": []
+  },
+  {
+   "id": "P960000347",
+   "title": "Постановление Правительства РК от 25.03.1996 № 347 «О закрытом тендере по продаже государственного пакета акций акционерного общества „Вторма“»",
+   "publisher": "Әділет",
+   "published": "1996-03-25",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P960000347_",
+   "locator": "пп. 1–2",
+   "depends_on": []
+  },
+  {
+   "id": "KASE80324",
+   "title": "НКЦБ приостановлены операции с лицевым счетом «КАВИМПЕКС ГМБХ»",
+   "publisher": "ИРБИС / KASE",
+   "published": "1998-12-01",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/80324",
+   "locator": "весь текст",
+   "depends_on": []
   }
  ],
  "upstream": {

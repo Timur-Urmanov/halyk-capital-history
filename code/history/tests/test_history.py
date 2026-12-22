@@ -1074,3 +1074,20 @@ def test_step80_june_tender():
     assert all(r["edge_status"]=="неизвестно" for r in R["tables"][0]["rows"] if "взноса" in r["operation"])
     # главный довод против: состав «Казахстанского инвестора» сократился к ноябрю
     assert "состав менялся" in R["new_hyps"][0]["evidence_against"][0] and {"Казкоммерцбанк"}<={r["holder"] for r in R["tables"][0]["rows"]}
+
+
+def test_step81_origin_of_almex_money():
+    R=json.load(open(pathlib.Path(__file__).resolve().parents[1]/"state"/"round81.json",encoding="utf-8")); st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    # доля в банке учтена по чистым активам: 41,60% от 14 187 119
+    assert abs(5901842-0.416*14187119)<1
+    # чем дороже вторичные акции, тем меньше бумажный прирост; 17 857 117 акций вне эмиссии
+    for price,paper in((0,4600),(100,2814),(340,-1472)): assert round(5901.842-1302.062-17.857117*price)==paper
+    # прирост исчезает примерно при 258 ₸; при всех обязательствах группы остаток при 100 ₸ исчезает
+    assert round((5901.842-1302.062)/17.857117)==258 and 1302.062+1785.712-263.697-3464.426<0
+    assert 275867-(286580-150000)-round(0.4362*319322)==-1
+    assert "верно" not in st["H-TSKHAI-FUNDED-ALMEX"] and "это одна небольшая фирма" in st["H-TSKHAI-FUNDED-ALMEX"]
+    # версия о группе Цхая не подтверждена и не объявлена опровергнутой
+    assert st["H-TSKHAI-FUNDED-ALMEX"].startswith("не подтверждена, не опровергнута")
+    assert all("слабая" in st[i] for i in("H-KUAT-JUNE2001-TSKHAI","H-DOSTAR-GOSSNAB"))
+    # цены покупок не раскрыты: строки остаются сценарием
+    rows=[r for t in R["tables"] for r in t["rows"] if "12 457 117" in str(r["operation"])]; assert rows and all(r["edge_status"]=="сценарий" for r in rows)
