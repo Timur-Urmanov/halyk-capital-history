@@ -40,6 +40,27 @@ class TestDashboard(unittest.TestCase):
         self.assertAlmostEqual(d["scenario"]["issue_m"], 5862.551)
         self.assertAlmostEqual(d["scenario"]["remainder_m"], 371.8173941)
 
+    def test_purchase_chain_and_register_views(self):
+        d = self.data
+        chain = {x["date"]: x for x in d["chain"]}
+        self.assertEqual(len(chain), 9)
+        ids = {c["id"] for c in d["claims"]}
+        self.assertTrue(all(set(x["claims"]) <= ids for x in d["chain"]))
+        # цена 20.11.2001 известна в долларах; тенге — меньшая из двух версий, помечена как неточная
+        auction = chain["20.11.2001"]
+        self.assertEqual(auction["amount_label"], "$41 млн")
+        self.assertAlmostEqual(auction["amount_m"], 6090.55)
+        self.assertFalse(auction["amount_sure"])
+        self.assertIsNone(chain["12.2001"]["amount_m"])
+        self.assertAlmostEqual(chain["10.12.1999"]["amount_m"], 1387.3)
+        register = {h["id"] for h in d["history"]["hypotheses"]}
+        shown = [i["id"] for t in d["overview"]["themes"] for i in t["items"]]
+        self.assertEqual(len(shown), len(set(shown)))
+        self.assertEqual(set(shown), register)
+        self.assertEqual([c["id"] for c in d["alliance"]["components"]], ["K1", "K2", "K3", "K4", "K5"])
+        valid = {s["id"] for s in d["sources"]}
+        self.assertTrue(all(c["source"] in valid for c in d["alliance"]["components"] if c["source"]))
+
     def test_sources_and_ownership(self):
         d = self.data
         valid = {s["id"] for s in d["sources"]}
@@ -97,7 +118,7 @@ class TestDashboard(unittest.TestCase):
     def test_step60_origin_perimeter(self):
         e=self.data["origins"]["early_capital"]
         c=e["consortium_perimeter"]
-        self.assertEqual(len(self.data["origins"]["hypotheses"]), 104)
+        self.assertEqual(len(self.data["origins"]["hypotheses"]), 127)
         self.assertIsNone(c["bid_payment_source"])
         self.assertIsNone(c["rakhimzhan"]["bidder_bin"])
         a=e["nelson"]["shareholder_advance"]

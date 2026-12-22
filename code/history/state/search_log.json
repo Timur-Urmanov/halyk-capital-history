@@ -4435,5 +4435,662 @@
   "state": "no_result",
   "reason": "403",
   "next_strategy": "не обходить"
+ },
+ {
+  "agent": "P15_1",
+  "pass": 16,
+  "query": "NEOWICE LLP OC304810: участники, отчётность",
+  "where": "find-and-update.company-information.service.gov.uk",
+  "state": "document_absent",
+  "reason": "карточка 404; в поиске ликвидированных только даты и номер, отчёт недоступен",
+  "next_strategy": "запрос в архив Companies House"
+ },
+ {
+  "agent": "P15_1",
+  "pass": 16,
+  "query": "Fleming Holdings Group Inc.",
+  "where": "WebSearch; offshoreleaks.icij.org",
+  "state": "no_result",
+  "reason": "поиск пуст; база ICIJ ответила кодом 202 без данных, проверку не обходили",
+  "next_strategy": "проверить базу ICIJ вручную; реестр BVI (платно)"
+ },
+ {
+  "agent": "P15_1",
+  "pass": 16,
+  "query": "структура портфелей НПФ с акциями HSBK на 01.09–01.11.2004",
+  "where": "сообщения АФН в ленте KASE",
+  "state": "no_result",
+  "reason": "публиковались только общие суммы",
+  "next_strategy": "не приоритетно: пакет объяснён двумя собственниками"
+ },
+ {
+  "agent": "P15_1",
+  "pass": 16,
+  "query": "объяснения регулятора и прессы о ценах 16–21.09.2004",
+  "where": "лента KASE 08.2004–03.2005, WebSearch",
+  "state": "no_result",
+  "reason": "кроме текстов ИРБИС и KASE ничего; Fitch, S&P и Moody’s в ленте о сделках не пишут",
+  "next_strategy": "газеты «Панорама», «Деловая неделя» за 24.09 и 01.10.2004"
+ },
+ {
+  "agent": "P15_1",
+  "pass": 16,
+  "query": "редакция закона о банках на сентябрь 2004 года",
+  "where": "old.adilet.zan.kz (30.12.2003 и без даты)",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": "подобрать дату редакции по списку поправок"
+ },
+ {
+  "agent": "P15_2",
+  "pass": 16,
+  "query": "отчётность АТФБанка: atfbf5_2004, atfbf6_2004, atfbfq2_2004, atfbfq3_2004, atfbp_2004, atfbe2_b4_list",
+  "where": "https://kase.kz/files/emitters/ATFB/",
+  "state": "url_unavailable",
+  "reason": "404 на 22.12.2026; часть файлов есть в поисковой выдаче, содержания выдержки не дают",
+  "next_strategy": "запрос в KASE или правопреемнику банка: портфель на 30.06.2004"
+ },
+ {
+  "agent": "P15_2",
+  "pass": 16,
+  "query": "оферта «Алмэкса» акционерам Народного банка, июль–август 2004",
+  "where": "лента KASE 06.2004–03.2005 (локальный корпус), WebSearch",
+  "state": "no_result",
+  "reason": "сообщений нет",
+  "next_strategy": "подшивки «Казахстанской правды» и «Егемен Қазақстан» за 30.06–31.07.2004"
+ },
+ {
+  "agent": "P15_2",
+  "pass": 16,
+  "query": "согласие АФН «Алмэксу» на рост доли в 2004 году; «Алмэкс» в актах",
+  "where": "old.adilet.zan.kz, поиск по тексту",
+  "state": "no_result",
+  "reason": "в выдаче только акты 2009 года и позже; индивидуальные решения не публиковались",
+  "next_strategy": "запрос в архив АФН / Нацбанка: уведомление по ст. 25 и дело банковского холдинга"
+ },
+ {
+  "agent": "P15_2",
+  "pass": 16,
+  "query": "«Агыс», Dakot, «Карат 24», Tara-Invest — сделки и продажи 2003 – 06.2005",
+  "where": "лента KASE",
+  "state": "no_result",
+  "reason": "только реестры Народного банка и АТФБанка",
+  "next_strategy": "регистрационные дела Минюста"
+ },
+ {
+  "agent": "P15_2",
+  "pass": 16,
+  "query": "кредиты ККБ, БТА, АТФБанка или зарубежных банков «Алмэксу» под $30 млн; дивиденды и продажа активов 2003–2004",
+  "where": "реестр проекта, лента KASE 2004 – 06.2005, документы банка 2004 года",
+  "state": "no_result",
+  "reason": "договоров и сумм нет; «Химфарм» и «Казахинстрах» на 2004–2005 годы ещё у «Алмэкса», КаР-Тел продан в 2002 году за номинальную плату",
+  "next_strategy": "отчётность материнской компании «Алмэкс», отдельно от группы"
+ },
+ {
+  "agent": "P15_3",
+  "pass": 16,
+  "query": "RNS Nelson 2004–2005 (годовые итоги, Holdings, Lukoil Update)",
+  "where": "lse.co.uk, proactiveinvestors.co.uk",
+  "state": "access_blocked",
+  "reason": "403; не обходилось",
+  "next_strategy": "запрос в архив RNS / London Stock Exchange"
+ },
+ {
+  "agent": "P15_3",
+  "pass": 16,
+  "query": "статьи Nelson 2005 года по старым адресам, найденным поиском",
+  "where": "investegate.co.uk",
+  "state": "url_unavailable",
+  "reason": "404 на 22.12.2026",
+  "next_strategy": "искать по новому формату адресов или запросить у Investegate"
+ },
+ {
+  "agent": "P15_3",
+  "pass": 16,
+  "query": "информационные циркуляры и годовые отчёты Nelson 2000–2005 с таблицей крупных акционеров",
+  "where": "WebSearch (6 запросов), EDGAR (карточка CIK 1290358)",
+  "state": "no_result",
+  "reason": "в EDGAR у Nelson только Form 3 от 19.05.2004; SEDAR 2000–2005 не индексируется",
+  "next_strategy": "запрос копий в SEDAR+/Ontario Securities Commission: циркуляр к собранию 10.06.2005 и документ допуска на AIM, 07.2004"
+ },
+ {
+  "agent": "P15_3",
+  "pass": 16,
+  "query": "доля Nelson и акционеры в 13D CAIH 2002, 10-K Chaparral за 2002, заключении BMO",
+  "where": "SEC через WebFetch",
+  "state": "no_result",
+  "reason": "прочитаны первые ≈100 тыс. знаков двух длинных файлов; о владельцах EII/Korinth там ничего",
+  "next_strategy": "дочитать хвосты только при новой наводке"
+ },
+ {
+  "agent": "P15_3",
+  "pass": 16,
+  "query": "иск продавцов акций 2002 года в Высоком суде Лондона",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "решение не найдено",
+  "next_strategy": "Find Case Law, картотека Chancery / Commercial Court 2009–2013"
+ },
+ {
+  "agent": "P15_3",
+  "pass": 16,
+  "query": "учредители ТОО «Дельта», оборот 1998–2002",
+  "where": "KASE API (32 сообщения), WebSearch",
+  "state": "no_result",
+  "reason": "есть только строки реестров акционеров и должности",
+  "next_strategy": "архив Минюста РК / департамента юстиции Алматы"
+ },
+ {
+  "agent": "P15_3",
+  "pass": 16,
+  "query": "преемник М. Абуова в «Дельте» и биография Р. Гаппарова",
+  "where": "KASE API; chfmf9_2003.pdf, kzisf9_2003/2004.pdf",
+  "state": "url_unavailable",
+  "reason": "файлы проспектов отвечают 404; в новостях только совет «Казахинстраха» 2005 года",
+  "next_strategy": "запросить проспект «Химфарма» 2003 года у KASE"
+ },
+ {
+  "agent": "P15_3",
+  "pass": 16,
+  "query": "статья нефтяного обозрения о Nelson и совете банка (2001)",
+  "where": "nefte.ru/oilworld/kazah17.htm",
+  "state": "url_unavailable",
+  "reason": "404; пересказ Лентапедии содержит непроверенные утверждения о частном лице — не использован",
+  "next_strategy": "не продолжать"
+ },
+ {
+  "agent": "P17_A",
+  "pass": 17,
+  "query": "плательщик, кредитор, залог, цена или продавец для любой из девяти покупок акций Народного банка 1998–2004",
+  "where": "5 820 депеш (kz.jsonl) и письма Stratfor",
+  "state": "no_result",
+  "reason": "депеш о Казахстане за 1991–2004 годы в архиве почти нет (около 60, в основном из посольств других стран); письма Stratfor — в основном 2007–2011 годы",
+  "next_strategy": "FOIA-запрос депеш Алматы 1998–2004 о приватизации Народного банка"
+ },
+ {
+  "agent": "P17_A",
+  "pass": 17,
+  "query": "Altyn Alma, Altyn Taraz, Asia Invest, Delta (как покупатели), Korinth, NEOWICE, Fleming (Казахстан), Esenberlin, Tara-Invest",
+  "where": "kz.jsonl",
+  "state": "no_result",
+  "reason": "нулевой результат или посторонние совпадения; это отсутствие сведений, а не довод против",
+  "next_strategy": "FOIA; корпоративные реестры"
+ },
+ {
+  "agent": "P17_A",
+  "pass": 17,
+  "query": "приложения (49 листов) к заявлению М. Аблязова 16.03.2010; три схемы движения денег",
+  "where": "wikileaks.org/gifiles/attach; веб-поиск по Handoxx, Merix, Sparti",
+  "state": "url_unavailable",
+  "reason": "сервер вложений не ответил; веб-поиск совпадений не дал",
+  "next_strategy": "архив «Республики» (публикация 8061), материалы английских процессов БТА"
+ },
+ {
+  "agent": "P17_A",
+  "pass": 17,
+  "query": "ответ Т. Кулибаева на заявление от 16.03.2010 об акциях банка",
+  "where": "веб-поиск, прочитанные письма",
+  "state": "no_result",
+  "reason": "найдено только опровержение CNPC по другой сделке",
+  "next_strategy": "лента Интерфакс-Казахстан и KASE за март–апрель 2010"
+ },
+ {
+  "agent": "P17_A",
+  "pass": 17,
+  "query": "GIF105355, GIF1231656",
+  "where": "wikileaks.org/gifiles",
+  "state": "url_unavailable",
+  "reason": "тайм-аут; HTTP 500",
+  "next_strategy": "повторить"
+ },
+ {
+  "agent": "P17_B",
+  "pass": 17,
+  "query": "CAIH | CAII | EII | Central Asian Industrial | Energy Investments International",
+  "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст)",
+  "state": "no_result",
+  "reason": "0 совпадений",
+  "next_strategy": "документы бирж Торонто и Лондона"
+ },
+ {
+  "agent": "P17_B",
+  "pass": 17,
+  "query": "Ansdell | Korinth",
+  "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст)",
+  "state": "no_result",
+  "reason": "0 совпадений",
+  "next_strategy": "реестр БВО; решение швейцарского суда"
+ },
+ {
+  "agent": "P17_B",
+  "pass": 17,
+  "query": "Tiku",
+  "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст)",
+  "state": "no_result",
+  "reason": "релевантных 0",
+  "next_strategy": "суды и реестры Великобритании"
+ },
+ {
+  "agent": "P17_B",
+  "pass": 17,
+  "query": "Vitol + Казахстан",
+  "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст)",
+  "state": "no_result",
+  "reason": "есть только в депешах Риги и Гааги",
+  "next_strategy": "судебные материалы, отчётность Nelson"
+ },
+ {
+  "agent": "P17_B",
+  "pass": 17,
+  "query": "Visor (компания), Tsarni",
+  "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст)",
+  "state": "no_result",
+  "reason": "0; совпадения — слово advisor",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P17_B",
+  "pass": 17,
+  "query": "депеши Алматы 1998–2004 о нефти",
+  "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст)",
+  "state": "no_result",
+  "reason": "в наборе за 1991–2003 годы депеш из Алматы по теме нет",
+  "next_strategy": "запрос FOIA"
+ },
+ {
+  "agent": "P17_B",
+  "pass": 17,
+  "query": "04ALMATY4843; 05BAKU738; 05ALMATY1121",
+  "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст)",
+  "state": "no_result",
+  "reason": "ссылки в прочитанных депешах, самих текстов в наборе нет",
+  "next_strategy": "запрос FOIA"
+ },
+ {
+  "agent": "P17_B",
+  "pass": 17,
+  "query": "Kazakhoil; Tiku Kazakhstan; Chaparral Resources; KazTransOil Kulibayev; Central Asian Industrial; Kulibayev Subkhanberdin oil",
+  "where": "https://search.wikileaks.org/gifiles/",
+  "state": "no_result",
+  "reason": "сервер не ответил за 25–45 с; отсутствие результата не установлено",
+  "next_strategy": "повторить позже"
+ },
+ {
+  "agent": "P17_B",
+  "pass": 17,
+  "query": "TenizService; Vitol Kulibayev",
+  "where": "https://search.wikileaks.org/gifiles/",
+  "state": "no_result",
+  "reason": "0 строк",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P17_B",
+  "pass": 17,
+  "query": "письма 5488051, 5505609, 1191990, 5529087",
+  "where": "https://wikileaks.org/gifiles/",
+  "state": "no_result",
+  "reason": "сервер не ответил",
+  "next_strategy": "повторить позже"
+ },
+ {
+  "agent": "P17_B",
+  "pass": 17,
+  "query": "William Ramsey Nelson Gold Kazakhstan 1999 2000",
+  "where": "веб-поиск",
+  "state": "no_result",
+  "reason": "подтверждения роли не найдено",
+  "next_strategy": "циркуляры Nelson Gold и Caspian Energy"
+ },
+ {
+  "agent": "P17_B",
+  "pass": 17,
+  "query": "покупатель и цена КазСтройСервиса и доли ТенизСервиса",
+  "where": "веб-поиск",
+  "state": "no_result",
+  "reason": "найдена только карточка долей ТенизСервиса",
+  "next_strategy": "отчётность КазМунайГаза 2003–2005, реестр юрлиц РК"
+ },
+ {
+  "agent": "P17_CF",
+  "pass": 17,
+  "query": "«Достар», Hanwha, «Меркурий», Lovou, Hanbe в депешах",
+  "where": "набор 5 820 депеш",
+  "state": "no_result",
+  "reason": "нет упоминаний; за 1991–2002 годы в наборе около 35 депеш, и местного бизнеса в них нет",
+  "next_strategy": "архив Министерства торговли США (BISNIS) и корейские архивы KOTRA"
+ },
+ {
+  "agent": "P17_CF",
+  "pass": 17,
+  "query": "ASTEL, Transtelecom, Baylanys, Investel, «Родник» в депешах",
+  "where": "набор 5 820 депеш",
+  "state": "no_result",
+  "reason": "ни одного упоминания самих компаний",
+  "next_strategy": "судебное дело ICSID ARB/05/16, отчётность KASE"
+ },
+ {
+  "agent": "P17_CF",
+  "pass": 17,
+  "query": "НПФ Народного банка, «Бирлик», «Казахинстрах»",
+  "where": "депеши и Stratfor",
+  "state": "no_result",
+  "reason": "одно попадание — перечень дочерних компаний банка в 06ALMATY897 ¶5 (2006, известно)",
+  "next_strategy": "архивы регулятора"
+ },
+ {
+  "agent": "P17_CF",
+  "pass": 17,
+  "query": "REF 05ALMATY3173, 05ALMATY1121, 05STATE61018",
+  "where": "набор депеш",
+  "state": "no_result",
+  "reason": "в опубликованном наборе нет",
+  "next_strategy": "запрос FOIA в Госдепартамент"
+ },
+ {
+  "agent": "P17_CF",
+  "pass": 17,
+  "query": "дата назначения С. Буркитбаева министром и конец Казпочтабанка",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "найдено только сообщение Reuters от 29.03.1999, где он назван министром (kase.kz/ru/news/show/81714, по выдаче поиска)",
+  "next_strategy": "adilet.zan.kz: указы 1998 года"
+ },
+ {
+  "agent": "P17_D",
+  "pass": 17,
+  "query": "приватизация, купоны, Народный банк, происхождение капитала",
+  "where": "депеши 1991–2003",
+  "state": "no_result",
+  "reason": "из Казахстана одна — 99ALMATY12359, о Таджикистане; отсутствие сведений в архиве, не довод против",
+  "next_strategy": "депеши Алматы 1993–2004 искать через FOIA и Госдепартамент"
+ },
+ {
+  "agent": "P17_D",
+  "pass": 17,
+  "query": "Rakishev",
+  "where": "депеши Алматы и Астаны",
+  "state": "no_result",
+  "reason": "отсутствие результатов",
+  "next_strategy": "другие написания, деловая пресса"
+ },
+ {
+  "agent": "P17_D",
+  "pass": 17,
+  "query": "avizo|aviso|ruble zone|rouble zone",
+  "where": "весь набор",
+  "state": "no_result",
+  "reason": "отсутствие сведений",
+  "next_strategy": "архивы Нацбанка 1992–1994"
+ },
+ {
+  "agent": "P17_D",
+  "pass": 17,
+  "query": "pledged shares|leveraged buy|loan to buy",
+  "where": "депеши Алматы и Астаны",
+  "state": "no_result",
+  "reason": "отсутствие результатов",
+  "next_strategy": "отчётность Казкоммерцбанка 2000–2001"
+ },
+ {
+  "agent": "P17_D",
+  "pass": 17,
+  "query": "related-party, insider lending, nominee, asset stripping, export licence, barter",
+  "where": "депеши Алматы и Астаны",
+  "state": "no_result",
+  "reason": "отсутствие сведений",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P17_D",
+  "pass": 17,
+  "query": "Trans-World|Reuben|Chernoy",
+  "where": "депеши Алматы и Астаны",
+  "state": "no_result",
+  "reason": "только 07ASTANA1642",
+  "next_strategy": "судебные решения Лондона и Бельгии"
+ },
+ {
+  "agent": "P17_D",
+  "pass": 17,
+  "query": "Mashkevich; Utemuratov; Eurasian Natural Resources trio",
+  "where": "gifiles",
+  "state": "no_result",
+  "reason": "недоступность (истекло время), не отсутствие",
+  "next_strategy": "повторить позже"
+ },
+ {
+  "agent": "P17_D",
+  "pass": 17,
+  "query": "итоги легализации 2001",
+  "where": "caravan.kz, inform.kz",
+  "state": "no_result",
+  "reason": "недоступность; не обходилось",
+  "next_strategy": "подшивка газет в библиотеке"
+ },
+ {
+  "agent": "P17_E",
+  "pass": 17,
+  "query": "девять покупок акций Народного банка 1998–2004; Almex, Altyn-Alma, Abuov, Korinth, Nelson Resources, Sparti, Cormoto, Reson, Kipros, Tara-Invest",
+  "where": "депеши вне Алматы и Астаны, полный набор",
+  "state": "no_result",
+  "reason": "0 депеш",
+  "next_strategy": "искать в судебных и корпоративных документах, а не в депешах этих постов"
+ },
+ {
+  "agent": "P17_E",
+  "pass": 17,
+  "query": "Trans-World Group / Trans World Metals; Чодиев; швейцарские счета; Mercator Corp; KaR-Tel; Telsim в связи с Казахстаном",
+  "where": "депеши вне Алматы и Астаны, полный набор",
+  "state": "no_result",
+  "reason": "0 депеш; набор почти не содержит 1990-х годов",
+  "next_strategy": "рассекреченные депеши Госдепартамента по запросу FOIA"
+ },
+ {
+  "agent": "P17_E",
+  "pass": 17,
+  "query": "'Eronat', '\"Air Astana\" BAE', 'UniCredit ATF Kazakhstan', 'Credit Suisse Kazakhstan Kulibayev', 'Gaidamak Kazakhstan uranium'",
+  "where": "Stratfor (search.wikileaks.org/gifiles)",
+  "state": "url_unavailable",
+  "reason": "сервер не ответил за 25 секунд; это не отрицательный результат",
+  "next_strategy": "повторить позже по одному"
+ },
+ {
+  "agent": "P17_E",
+  "pass": 17,
+  "query": "письма Stratfor 751893 и 1780624",
+  "where": "search.wikileaks.org/gifiles/emailid",
+  "state": "url_unavailable",
+  "reason": "нет ответа за 25 секунд",
+  "next_strategy": "повторить"
+ },
+ {
+  "agent": "P17_E",
+  "pass": 17,
+  "query": "казахстанский партнёр Çukurova в тендере Tüpraş; Балгимбаев и Thrace Development Company; казахстанский счёт в банке «Хапоалим»",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "независимого подтверждения не найдено",
+  "next_strategy": "турецкая пресса 10.2003–01.2004, документы Управления по приватизации Турции"
+ },
+ {
+  "agent": "P17_E",
+  "pass": 17,
+  "query": "страница NTI о KazSabton",
+  "where": "https://www.nti.org/education-center/facilities/kazsabton/",
+  "state": "url_unavailable",
+  "reason": "403",
+  "next_strategy": "открыть вручную; сверить с сообщением KASE 161803"
+ },
+ {
+  "agent": "координатор",
+  "pass": 17,
+  "query": "приложения к заявлению М. Аблязова от 16.03.2010 (файл Prilogenie_Dvijenie_sredstv.pdf)",
+  "where": "сайт «Республики»; веб-архив",
+  "state": "url_unavailable",
+  "reason": "сайт отвечает ошибкой 520, копии в веб-архиве нет",
+  "next_strategy": "Public Eye; Генпрокуратура"
+ },
+ {
+  "agent": "P18_1",
+  "pass": 18,
+  "query": "учредители «Сахарного центра», «РР Казахстан», «Алтын-Алмы», «Акцепта» (полнотекст «Әділет», 1994–1999)",
+  "where": "old.adilet.zan.kz",
+  "state": "no_result",
+  "reason": "акты называют фирмы как управляющих, учредителей не раскрывают",
+  "next_strategy": "архив регистраций Минюста РК"
+ },
+ {
+  "agent": "P18_1",
+  "pass": 18,
+  "query": "слова Р. Алиева о совместных делах с Т. Кулибаевым; текст книги «Крёстный тесть»",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "законно доступного полного текста не найдено; пиратские копии не использовались",
+  "next_strategy": "библиотечный экземпляр, указатель имён"
+ },
+ {
+  "agent": "P18_1",
+  "pass": 18,
+  "query": "Eurasianet «Kazakhstan’s Critical Choice», Jamestown 07.1998, Caravan.kz, IWPR",
+  "where": "прямой запрос",
+  "state": "no_result",
+  "reason": "не обходилось",
+  "next_strategy": "запрос редакции или P18_3"
+ },
+ {
+  "agent": "P18_1",
+  "pass": 18,
+  "query": "Нурбанк: акционеры 1999–2001",
+  "where": "KASE, новости 1998–2001",
+  "state": "no_result",
+  "reason": "банк в листинге позже; первая выписка — на 26.12.2002",
+  "next_strategy": "Нацбанк РК"
+ },
+ {
+  "agent": "P18_2",
+  "pass": 18,
+  "query": "Полный текст статьи Kusainov: EurasiaNet отвечает 403, не обходилось",
+  "where": "",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_2",
+  "pass": 18,
+  "query": "Судебные решения Австрии, Мальты, Германии о происхождении денег: отдельным поиском не проверялись, времени не хватило",
+  "where": "",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_2",
+  "pass": 18,
+  "query": "Судьба «Сахарного центра» и «Канта» после 2007 года: один запрос, по теме ничего",
+  "where": "",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_2",
+  "pass": 18,
+  "query": "Ответы Т. Кулибаева Р. Алиеву о делах или активах: не найдено",
+  "where": "",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_2",
+  "pass": 18,
+  "query": "Реестр Нурбанка на ноябрь 2001 года: на KASE самый ранний найденный — 26.12.2002",
+  "where": "",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_2",
+  "pass": 18,
+  "query": "Umbetalieva 2001 и 2002: текст не найден",
+  "where": "",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_2",
+  "pass": 18,
+  "query": "GIF 960133, 5539802: сервер не ответил, прочитаны только начала (363118 читан по копии S/dl/P17B)",
+  "where": "",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P18_3",
+  "pass": 18,
+  "query": "оглавления архива neweurasia.info 1998–2001",
+  "where": "neweurasia.info",
+  "state": "no_result",
+  "reason": "заглушки; страницы найдены через поиск и ссылки",
+  "next_strategy": "поиск по фамилиям"
+ },
+ {
+  "agent": "P18_3",
+  "pass": 18,
+  "query": "статьи Jamestown о «Караване» 1998–1999; IWPR Kazak Media Battle; EurasiaNet; НГ 21.11.2001",
+  "where": "jamestown.org, iwpr.net, eurasianet.org, ng.ru",
+  "state": "no_result",
+  "reason": "отказ сервера, не обходился",
+  "next_strategy": "читать из библиотеки"
+ },
+ {
+  "agent": "P18_3",
+  "pass": 18,
+  "query": "zonakz.net 2004 и 2009 о Кулибаеве и Алиеве",
+  "where": "zonakz.net",
+  "state": "no_result",
+  "reason": "страницы сняты",
+  "next_strategy": "нет"
+ },
+ {
+  "agent": "P18_3",
+  "pass": 18,
+  "query": "общая фирма, соучредительство, заём или залог между структурами двух зятьёв 1989–2001",
+  "where": "все просмотренные источники",
+  "state": "no_result",
+  "reason": "ни одного утверждения",
+  "next_strategy": "учредительные документы"
+ },
+ {
+  "agent": "P18_3",
+  "pass": 18,
+  "query": "«КазМедИмпорт», ФКСНТР, «РР Казахстан» и Кулибаев вместе",
+  "where": "просмотренные статьи",
+  "state": "no_result",
+  "reason": "«РР Казахстан» и СП «Нур» — только у Алиева; «Алтын-Алма» — только у Кулибаева",
+  "next_strategy": "архив Минюста"
+ },
+ {
+  "agent": "P18_3",
+  "pass": 18,
+  "query": "Olcott, Cummings, Peck, Schatz о двух группах в 1997–2002",
+  "where": "веб-поиск",
+  "state": "no_result",
+  "reason": "полных страниц в открытом доступе не нашлось",
+  "next_strategy": "библиотека"
+ },
+ {
+  "agent": "P18_3",
+  "pass": 18,
+  "query": "«Панорама», «Деловая неделя», «Начнём с понедельника», «Время по» 1998–2001 о группах",
+  "where": "веб-поиск",
+  "state": "no_result",
+  "reason": "открытых номеров не нашлось; только цитаты в обзорах",
+  "next_strategy": "Национальная библиотека РК"
  }
 ]

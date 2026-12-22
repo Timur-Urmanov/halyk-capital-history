@@ -1142,3 +1142,64 @@ def test_step84_overview():
     assert all(k in C for r in o["chain"] for k in r["claims"]) and len(o["chain"])==9
     assert round(4077431+7202837)==11280268 and 11280268-11280255==13 and 70533075-13100611-57432451==13
     assert "29.10.1999" in C["H1417"]["note"] and "начинается 29.01.2002" not in C["H1417"]["note"]
+
+
+def test_step85_deals_2004():
+    C=L("historical_claims"); st={h["id"]:h["status"] for h in L("hypothesis_register")}; tx=" ".join(c["note"] or "" for c in C)
+    # собственники пакета и цена серии 21.09.2004
+    assert 6780000+4500255==11280255 and round((6780000*790.64+4500255*760.92)/11280255,2)==778.78
+    assert 68860770+43941780==10*11280255
+    assert "Fleming" in tx and "NEOWICE" in tx
+    # июньский блок = госпакет 2001 года + акции АТФБанка 7-й эмиссии; «семь пакетов на семь сделок» аудит не подтвердил
+    assert 18075334+6979380==25054714
+    r=json.loads((pathlib.Path(__file__).parents[1]/"state/round85.json").read_text(encoding="utf-8"))
+    assert "не подтверждено" in {u["id"]:u for u in r["hyp_updates"]}["H-ALMEX-2004-JUNE-BLOCK"]["basis_add"]
+    assert "ровно семь слагаемых, как и сделок" not in tx and "предположительно Fleming" in json.dumps(L("source_use_tables"),ensure_ascii=False)
+    # довод о числах не выдан за имена; закон ограничивал размер покупки, а не заёмные деньги
+    assert "не запрещала платить заёмными" in tx
+    # расчёт не выдан за документ: стороны и оплата остаются открытыми
+    assert st["H-ALMEX-2004-RESALE-FUNDING"].startswith("открыта") and "не доказана" in st["H-ALMEX-2004-RESALE-FUNDING"]
+    assert st["H-ALMEX-2004-BUYERS-FLEMING-NEOWICE"].startswith("открыта") and st["H-HALYK-2004-BLOCK-RETURN"].startswith("открыта")
+    assert "ИСПРАВЛЕНО" in {c["id"]:c for c in C}["H472"]["note"]
+
+
+def test_step86_wikileaks():
+    w=L("wikileaks_evidence"); C={c["id"]:c for c in L("historical_claims")}; st={h["id"]:h["status"] for h in L("hypothesis_register")}
+    docs={d["key"]:d for d in w["documents"]}; S={s["id"]:s for s in L("source_dependency")["sources"]}
+    # депеша — свидетельство, а не первичный документ и не раскрытие владения
+    for c in C.values():
+        if c["source"].startswith(("WL","GIF")) and c["source"] in docs:
+            assert S[c["source"]]["doc_class"]=="свидетельство участника" and c["evidence"] in "CD" and c["stake_pct"] is None and c["claim_type"]!="факт",c["id"]
+    for e in w["evidence"]: assert e["claim"] in C and (e["quote"] or S[e["source"]]["read_as"]!="текст оригинала" or e["source"]=="WL09AS147"),e["claim"]
+    # архив не назвал плательщика ни по одной из девяти покупок
+    assert len(w["nine_deals"])==9 and all(x["says"].startswith("Ничего") for x in w["nine_deals"])
+    # обвинение стоит рядом с ответами: отказ финполиции и слова стороны А. Тику
+    src={c["source"] for c in C.values()}
+    assert {"GIF5529087","PRAVO100319","PE_TIKU_REPLY","VITOLPE18"}<=src
+    assert all("обвинение" in (c["note"] or "").lower() or "противник" in (c["note"] or "").lower() for c in C.values() if c["source"]=="GIF5529087")
+    # заём 2007 года моложе пакета у MERIX (01.01.2007) и не выдан за оплату
+    assert "ослаблена датой" in st["H-MERIX-HANDOXX-LOAN"] and C["H2405"]["event_date"]=="2007-01-01"
+    assert 1.59<110e6/68860770<1.61
+    # собеседник, которого депеша просит не раскрывать, не назван
+    tx=json.dumps(w,ensure_ascii=False)+" ".join(c["note"] or "" for c in C.values())
+    assert "Jonagan" not in tx and "Джонаган" not in tx
+
+
+def test_step87_aliyev_kulibayev_components():
+    d=L("alliance_components"); C={c["id"]:c for c in L("historical_claims")}; st={h["id"]:h["status"] for h in L("hypothesis_register")}; K={c["id"]:c for c in d["components"]}
+    # пять частей отдельно; документа об общем владении или финансировании нет — подтверждать их нельзя
+    assert list(K)==["K1","K2","K3","K4","K5"] and K["K3"]["earliest"]==K["K4"]["earliest"]=="не установлено"
+    assert not any(c["verdict"].startswith(("подтвержд","установ")) for c in d["components"])
+    assert st[d["hypothesis"]].startswith("открыта") and "K3 и K4 — документов нет" in st[d["hypothesis"]]
+    # дата события и дата документа различаются, конфликт не позднее 1998/1999 года
+    assert min(x["date"] for x in d["conflict"])=="1998-07" and all(x["doc"]>=x["date"][:4] for x in d["conflict"])
+    for e in d["evidence"]: assert e["claim"] in C and e["limits"],e["claim"]
+    # заём Казкоммерцбанка 1999 года — утверждение книги, а не факт; альтернатива с займами 2000 года названа
+    k=[c for c in C.values() if c["source"]=="KLEPTO01" and c["event_date"]=="1999-12-10"]
+    assert len(k)==1 and k[0]["claim_type"]!="факт" and "H2212" in k[0]["note"] and k[0]["stake_pct"] is None and k[0]["evidence"]=="C"
+    assert st["H-AI-KKB-CREDIT-1999"].startswith("открыта") and "без договора" in st["H-AI-KKB-CREDIT-1999"]
+    rows=[r for t in L("source_use_tables") for r in t["rows"] if "KLEPTO01" in r["source"]]
+    assert rows and all(r["edge_status"] in ("сценарий","неизвестно") for r in rows)
+    assert abs(1387283180/11695659000-0.12)<0.005
+    # номера банковского счёта и паспорта из газеты в открытые данные не попадают
+    tx=json.dumps([C,d],ensure_ascii=False); assert "35877" not in tx and "0000001" not in tx

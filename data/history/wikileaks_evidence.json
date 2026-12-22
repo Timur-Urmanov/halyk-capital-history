@@ -1,0 +1,4409 @@
+{
+ "step": 86,
+ "date": "2026-12-22",
+ "findings": [
+  "Ни одна прочитанная депеша и ни одно письмо Stratfor не называют плательщика, кредитора или источник денег ни по одной из девяти покупок акций Народного банка в 1998–2004 годах.",
+  "Это прежде всего пробел архива. Из 1 871 депеши Алматы и Астаны в наборе только одна раньше 2005 года (декабрь 1999 года), и она о Таджикистане. Всё, что депеши говорят о 1990-х, — поздние рассказы.",
+  "Главная новая нитка — фонд Handoxx и MERIX. Заём $283 млн в 2007 году признала сторона А. Тику. Но акции банка были у MERIX уже на 01.01.2007, и Public Eye называет другую цель займа — недвижимость. Заём получен позже пакета; оплату с отсрочкой или возврат прежнего долга это не исключает. Чем оплачен пакет, остаётся неизвестным.",
+  "М. Аблязов в 2010 году заявлял, что $110 млн из выручки Nelson пошли на акции банка через подставных лиц. Это обвинение не подтверждено: приложения недоступны, финансовая полиция 19.03.2010 отказалась возбудить дело по заявлениям М. Аблязова (об эпизоде с акциями отдельно не сказано), сторона А. Тику отрицает участие Т. Кулибаева в фонде. Даже по этой версии деньги появились с 14.10.2005, после всех девяти покупок.",
+  "О раннем капитале добавлены два общих механизма: легализация около $480 млн летом 2001 года и потери почти $2 млрд по госгарантиям начала 1990-х. С покупателями банка ни один из них не связан ни одним документом.",
+  "Десять новых гипотез внесены как открытые; семь из них слабые, ещё одна ослаблена датой. Ни одна прежняя гипотеза благодаря депешам не подтвердилась."
+ ],
+ "documents": [
+  {
+   "key": "GIF363118",
+   "id": "письмо Stratfor 363118",
+   "title": "[OS] Kazakh Oil Gem Is Ripe for Takeover — пересылка статьи Wall Street Journal (Guy Chazan, 26.09.2007)",
+   "date": "2007-09-26",
+   "origin": "Stratfor, письмо, опубликовано WikiLeaks",
+   "classification": "нет",
+   "read": "полностью",
+   "locator": "весь текст статьи",
+   "refs": "",
+   "url": "https://wikileaks.org/gifiles/docs/36/363118_-os-kazakhstan-ib-kazakh-oil-gem-is-ripe-for-takeover-.html",
+   "alt_url": ""
+  },
+  {
+   "key": "GIF5218867",
+   "id": "письмо Stratfor 5218867",
+   "title": "Re: FOR EDIT - Kazakhstan Interactive Text - Part II (схема групп влияния)",
+   "date": "2011-03-24",
+   "origin": "Stratfor, письмо, опубликовано WikiLeaks",
+   "classification": "нет",
+   "read": "частично",
+   "locator": "разделы «Timur Kulibayev» и «Foreign faction – Korean Group»",
+   "refs": "",
+   "url": "https://search.wikileaks.org/gifiles/emailid/5218867",
+   "alt_url": ""
+  },
+  {
+   "key": "GIF5452468",
+   "id": "письмо Stratfor 5452468",
+   "title": "Kazakhstan Triangle Scandal",
+   "date": "2008-07-16",
+   "origin": "Stratfor, письмо, опубликовано WikiLeaks",
+   "classification": "нет",
+   "read": "полностью",
+   "locator": "пересказ блога Roberts Report и Sunday Times",
+   "refs": "",
+   "url": "https://search.wikileaks.org/gifiles/emailid/5452468",
+   "alt_url": ""
+  },
+  {
+   "key": "GIF5467705",
+   "id": "письмо Stratfor 5467705",
+   "title": "Re: Hey Arman!",
+   "date": "2010-06-30",
+   "origin": "Stratfor, письмо, опубликовано WikiLeaks",
+   "classification": "нет",
+   "read": "частично",
+   "locator": "абзац о «Самрук-Казыне» и Народном банке",
+   "refs": "",
+   "url": "https://search.wikileaks.org/gifiles/emailid/5467705",
+   "alt_url": ""
+  },
+  {
+   "key": "GIF5520859",
+   "id": "письмо Stratfor 5520859",
+   "title": "Re: Hello from Astana",
+   "date": "2009-09-15",
+   "origin": "Stratfor, письмо, опубликовано WikiLeaks",
+   "classification": "нет",
+   "read": "полностью",
+   "locator": "абзац об Aral Petroleum",
+   "refs": "",
+   "url": "https://search.wikileaks.org/gifiles/emailid/5520859",
+   "alt_url": ""
+  },
+  {
+   "key": "GIF5529087",
+   "id": "письмо Stratfor 5529087",
+   "title": "Re: Fw: Fwd: Timur articles (с пересланным машинным переводом заявления М. Аблязова от 16.03.2010)",
+   "date": "2010-03-17",
+   "origin": "Stratfor, письмо, опубликовано WikiLeaks",
+   "classification": "нет",
+   "read": "полностью",
+   "locator": "сводка аналитика; пересланное заявление, пп. 1–4 и перечень приложений 1–8; опровержение CNPC",
+   "refs": "",
+   "url": "https://search.wikileaks.org/gifiles/emailid/5529087",
+   "alt_url": ""
+  },
+  {
+   "key": "ICIJ24VIS",
+   "id": "ICIJ24VIS",
+   "title": "Caspian Cabals",
+   "date": "2024",
+   "origin": "ICIJ",
+   "classification": "не депеша",
+   "read": "полностью",
+   "locator": "весь текст с поправкой от 25.11.2024",
+   "refs": "",
+   "url": "https://www.icij.org/investigations/caspian-cabals/timur-kulibayev-nazarbayev-kazakhstan-oil-riches/",
+   "alt_url": ""
+  },
+  {
+   "key": "ICSID08R",
+   "id": "ICSID08R",
+   "title": "Rumeli Telekom A.S. and Telsim v. Republic of Kazakhstan, ICSID ARB/05/16, Award",
+   "date": "2008-07-29",
+   "origin": "ICSID (копия italaw)",
+   "classification": "нет",
+   "read": "частично",
+   "locator": "§§ 78, 104, 106, 358, 458, 463, 711–712",
+   "refs": "",
+   "url": "https://www.italaw.com/sites/default/files/case-documents/ita0728.pdf",
+   "alt_url": "https://www.italaw.com/cases/942"
+  },
+  {
+   "key": "KARAVAN010717",
+   "id": "KARAVAN010717",
+   "title": "В рамках акции по амнистии капиталов около 3 тысяч человек легализовали более $480 млн",
+   "date": "2001-07-17",
+   "origin": "Караван",
+   "classification": "не депеша",
+   "read": "частично",
+   "locator": "поисковая выдача",
+   "refs": "",
+   "url": "https://www.caravan.kz/news/v-ramkakh-akcii-po-amnistii-kapitalov-v-rk-okolo-3-tysyach-chelovek-legalizovali-bolee-480-mln-predsedatel-nacbanka-167525/",
+   "alt_url": ""
+  },
+  {
+   "key": "KASE96166",
+   "id": "KASE96166",
+   "title": "«В Казахстане на 3 июля легализовано 21,512 млрд тенге»",
+   "date": "2001-07-04",
+   "origin": "Reuters, лента KASE",
+   "classification": "не депеша",
+   "read": "полностью",
+   "locator": "вся заметка",
+   "refs": "",
+   "url": "https://kase.kz/ru/news/show/96166",
+   "alt_url": ""
+  },
+  {
+   "key": "LAW173",
+   "id": "LAW173",
+   "title": "Закон РК от 02.04.2001 № 173 «Об амнистии граждан … в связи с легализацией ими денег»",
+   "date": "2001-04-02",
+   "origin": "Әділет",
+   "classification": "не депеша",
+   "read": "полностью",
+   "locator": "ст. 1–4, 6",
+   "refs": "",
+   "url": "https://old.adilet.zan.kz/rus/docs/Z010000173_",
+   "alt_url": ""
+  },
+  {
+   "key": "NEURAS8061",
+   "id": "NEURAS8061",
+   "title": "«И за „Nelson Resources“ стоял зять президента?!»: русский текст заявления М. Аблязова от 16.03.2010 (перепечатка «Республики»)",
+   "date": "2010-03-16",
+   "origin": "neweurasia.info",
+   "classification": "не депеша",
+   "read": "полностью",
+   "locator": "пп. 1–3 и перечень приложений; сами приложения (49 листов) не открываются",
+   "refs": "",
+   "url": "https://neweurasia.info/korruptsiya/%D0%B8-%D0%B7%D0%B0-nelson-resources-%D1%81%D1%82%D0%BE%D1%8F%D0%BB-%D0%B7%D1%8F%D1%82%D1%8C-%D0%BF%D1%80%D0%B5%D0%B7%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0",
+   "alt_url": ""
+  },
+  {
+   "key": "NTIKAZSAB",
+   "id": "NTIKAZSAB",
+   "title": "KazSabton (справка о предприятии)",
+   "date": "дата не указана",
+   "origin": "Nuclear Threat Initiative",
+   "classification": "нет",
+   "read": "частично",
+   "locator": "только выдержка поисковой выдачи",
+   "refs": "",
+   "url": "https://www.nti.org/education-center/facilities/kazsabton/",
+   "alt_url": ""
+  },
+  {
+   "key": "ORDATEK23B",
+   "id": "ORDATEK23B",
+   "title": "Fuel Bases at Reduced Price: KTZ Calculated Damage from Privatization…",
+   "date": "2023",
+   "origin": "Orda.kz",
+   "classification": "не депеша",
+   "read": "частично",
+   "locator": "цены трёх договоров от 05.11.2001",
+   "refs": "",
+   "url": "https://en.orda.kz/fuel-bases-at-reduced-price-ktz-calculated-damage-from-privatization-of-strategic-facilities-by-kulibayev-3102/",
+   "alt_url": ""
+  },
+  {
+   "key": "P1388_96",
+   "id": "P1388_96",
+   "title": "Постановление Правительства РК от 14.11.1996 № 1388 о продаже госпакета АО «Казпочтабанк»",
+   "date": "1996-11-14",
+   "origin": "Правительство РК",
+   "classification": "нет",
+   "read": "частично",
+   "locator": "пп. 1–4 (через пересказ WebFetch, дословно не сверено)",
+   "refs": "",
+   "url": "https://zakon.uchet.kz/rus/docs/P960001388_",
+   "alt_url": ""
+  },
+  {
+   "key": "PE_TIKU_REPLY",
+   "id": "PE_TIKU_REPLY",
+   "title": "Right of reply: Arvind Tiku and Xena Investments Sàrl (formerly Oilex NV)",
+   "date": "2021-04",
+   "origin": "Public Eye (текст контрзаявления стороны)",
+   "classification": "не депеша",
+   "read": "частично",
+   "locator": "с. 1, п. 2",
+   "refs": "",
+   "url": "https://www.publiceye.ch/fileadmin/doc/Rohstoffe/Right_of_reply_ArvindTiku_E_-_adjusted_April_2021.pdf",
+   "alt_url": ""
+  },
+  {
+   "key": "PRAVO100319",
+   "id": "PRAVO100319",
+   "title": "«Зятя президента Казахстана оставили без дела»",
+   "date": "2010-03-19",
+   "origin": "Право.ru",
+   "classification": "не депеша",
+   "read": "полностью",
+   "locator": "слова председателя финансовой полиции на брифинге",
+   "refs": "",
+   "url": "https://pravo.ru/interpravo/news/view/26567/",
+   "alt_url": ""
+  },
+  {
+   "key": "SKTENIZ22",
+   "id": "SKTENIZ22",
+   "title": "Карточка актива ТОО «ТенизСервис» (предложение доли инвестору)",
+   "date": "2022",
+   "origin": "Фонд «Самрук-Казына»",
+   "classification": "не депеша",
+   "read": "полностью",
+   "locator": "единственная страница; данные на 31.03.2022",
+   "refs": "",
+   "url": "https://ipo.sk.kz/upload/medialibrary/0aa/p4x41e93925azbtba3kspoxdxr14q7tx.pdf",
+   "alt_url": ""
+  },
+  {
+   "key": "TENGRI100616",
+   "id": "TENGRI100616",
+   "title": "«Суд удовлетворил иск Кулибаева к Аблязову»",
+   "date": "2010-06-16",
+   "origin": "Tengrinews",
+   "classification": "не депеша",
+   "read": "частично",
+   "locator": "первый абзац",
+   "refs": "",
+   "url": "https://tengrinews.kz/kazakhstan_news/sud-udovletvoril-isk-kulibaeva-k-abliazovu-54497/",
+   "alt_url": ""
+  },
+  {
+   "key": "VITOLPE18",
+   "id": "VITOLPE18",
+   "title": "Vitol in Kazakhstan",
+   "date": "2018",
+   "origin": "Public Eye",
+   "classification": "не депеша",
+   "read": "частично",
+   "locator": "сообщение о Xena и Ingma, со ссылкой на Vitol; не прямое раскрытие платежей",
+   "refs": "",
+   "url": "https://stories.publiceye.ch/vitolinkazakhstan/",
+   "alt_url": ""
+  },
+  {
+   "key": "WL03AN7051",
+   "id": "03ANKARA7051",
+   "title": "Privatization Update: Update: One Step Forward, Two Steps Back",
+   "date": "2003-11-13",
+   "origin": "Embassy Ankara",
+   "classification": "UNCLASSIFIED",
+   "read": "полностью",
+   "locator": "¶8",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/03ANKARA7051_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_03ANKARA7051"
+  },
+  {
+   "key": "WL04AN3419",
+   "id": "04ANKARA3419",
+   "title": "BOSPHORUS BYPASS PIPELINES -- THE SITUATION IN TURKEY",
+   "date": "2004-06-16",
+   "origin": "Посольство США в Анкаре, депеша, опубликована WikiLeaks",
+   "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+   "read": "частично",
+   "locator": "¶4–5, 7–8",
+   "refs": "04ANKARA2071, 04ISTANBUL262",
+   "url": "https://wikileaks.org/plusd/cables/04ANKARA3419_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_04ANKARA3419"
+  },
+  {
+   "key": "WL04AN5719",
+   "id": "04ANKARA5719",
+   "title": "Turkey As The Hub In The East-West Energy Corridor - Btc On Track",
+   "date": "2004-10-05",
+   "origin": "Embassy Ankara",
+   "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+   "read": "частично",
+   "locator": "¶4",
+   "refs": "04ANKARA4892",
+   "url": "https://wikileaks.org/plusd/cables/04ANKARA5719_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_04ANKARA5719"
+  },
+  {
+   "key": "WL04IS90",
+   "id": "04ISTANBUL90",
+   "title": "Late Offer Muddies Tupras Privatization",
+   "date": "2004-01-14",
+   "origin": "Consulate Istanbul",
+   "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+   "read": "полностью",
+   "locator": "¶1–5",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/04ISTANBUL90_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_04ISTANBUL90"
+  },
+  {
+   "key": "WL05A1203",
+   "id": "05ALMATY1203",
+   "title": "Kazakhstani Oil Patch: Kyrgyz Tulips Won'T Grow Here",
+   "date": "2005-03-31",
+   "origin": "US Office Almaty",
+   "classification": "CONFIDENTIAL",
+   "read": "полностью",
+   "locator": "¶2, ¶6, ¶9",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY1203_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_05ALMATY1203"
+  },
+  {
+   "key": "WL05A1434",
+   "id": "05ALMATY1434",
+   "title": "Chinese Demand Caspian Offshore Bloc For Gas Pipeline",
+   "date": "2005-04-12",
+   "origin": "US Office Almaty",
+   "classification": "CONFIDENTIAL",
+   "read": "частично",
+   "locator": "¶9; сама депеша опубликована как частичная выписка",
+   "refs": "05ALMATY1121 (нет в наборе), 05STATE61018 (нет в наборе)",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY1434_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_05ALMATY1434"
+  },
+  {
+   "key": "WL05A1944",
+   "id": "05ALMATY1944",
+   "title": "Kazakhstan: Scenesetter For Secretary Bodman'S Meeting With President Nazarbayev",
+   "date": "2005-05-23",
+   "origin": "US Office Almaty",
+   "classification": "CONFIDENTIAL",
+   "read": "полностью",
+   "locator": "¶9, ¶10",
+   "refs": "05BAKU738",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY1944_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_05ALMATY1944"
+  },
+  {
+   "key": "WL05A2283",
+   "id": "05ALMATY2283",
+   "title": "Asia Society Kazakhstan Conference",
+   "date": "2005-06-17",
+   "origin": "US Office Almaty",
+   "classification": "CONFIDENTIAL",
+   "read": "полностью",
+   "locator": "¶5",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY2283_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_05ALMATY2283"
+  },
+  {
+   "key": "WL05A24",
+   "id": "05ALMATY24",
+   "title": "Kazakhstan: Death Of Prominent Banker Sparks Rumors",
+   "date": "2005-01-04",
+   "origin": "US Office Almaty",
+   "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+   "read": "полностью",
+   "locator": "¶7",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY24_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_05ALMATY24"
+  },
+  {
+   "key": "WL05A3455",
+   "id": "05ALMATY3455",
+   "title": "Kazakhstan: Presidential Election Rounddup, October 4",
+   "date": "2005-10-05",
+   "origin": "US Office Almaty",
+   "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+   "read": "полностью",
+   "locator": "¶7–8",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY3455_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_05ALMATY3455"
+  },
+  {
+   "key": "WL05A3790",
+   "id": "05ALMATY3790",
+   "title": "Kazakhstan: Presidential Election Rounddup, October 17",
+   "date": "2005-10-17",
+   "origin": "US Office Almaty",
+   "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+   "read": "полностью",
+   "locator": "¶7",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY3790_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_05ALMATY3790"
+  },
+  {
+   "key": "WL05A3857",
+   "id": "05ALMATY3857",
+   "title": "Kazakhstan: New Subsoil Amendments Broaden State'S Preemptive Rights",
+   "date": "2005-10-21",
+   "origin": "US Office Almaty",
+   "classification": "CONFIDENTIAL",
+   "read": "полностью",
+   "locator": "¶11",
+   "refs": "04ALMATY4843, 05ALMATY3075, 05ALMATY3143, 05ALMATY3296",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY3857_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_05ALMATY3857"
+  },
+  {
+   "key": "WL05AN247",
+   "id": "05ANKARA247",
+   "title": "Turkey'S Thrace Development Company And Bosphorus Bypass - Advocacy Question",
+   "date": "2005-01-15",
+   "origin": "Embassy Ankara",
+   "classification": "CONFIDENTIAL",
+   "read": "полностью",
+   "locator": "¶¶1, 3; депеша опубликована как частичная выписка",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/05ANKARA247_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_05ANKARA247"
+  },
+  {
+   "key": "WL06",
+   "id": "06ALMATY282",
+   "title": "2006 Investment Climate Statement -- Kazakhstan",
+   "date": "2006-01-25",
+   "origin": "US Office Almaty",
+   "classification": "UNCLASSIFIED",
+   "read": "частично",
+   "locator": "разделы об амнистии капитала и крупных инвесторах (п. 4–6)",
+   "refs": "05STATE201904",
+   "url": "https://wikileaks.org/plusd/cables/06ALMATY282_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_06ALMATY282"
+  },
+  {
+   "key": "WL06A1444",
+   "id": "06ALMATY1444",
+   "title": "Kazakhstan Economic And Energy Update; April 2 - 15, 2006",
+   "date": "2006-04-20",
+   "origin": "US Office Almaty",
+   "classification": "UNCLASSIFIED",
+   "read": "частично",
+   "locator": "¶2",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/06ALMATY1444_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_06ALMATY1444"
+  },
+  {
+   "key": "WL06A256",
+   "id": "06ALMATY256",
+   "title": "Kazakhstan: Court Refuses To Enforce Byelkamit Arbitration Award",
+   "date": "2006-01-24",
+   "origin": "US Office Almaty",
+   "classification": "UNCLASSIFIED//FOUO",
+   "read": "полностью",
+   "locator": "¶¶2–3, 8",
+   "refs": "05ALMATY3173 (нет в наборе)",
+   "url": "https://wikileaks.org/plusd/cables/06ALMATY256_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_06ALMATY256"
+  },
+  {
+   "key": "WL06A603",
+   "id": "06ALMATY603",
+   "title": "Kazakhstan: Lukoil, Chinese Bidding For \"Nations Energy\"",
+   "date": "2006-02-14",
+   "origin": "US Office Almaty",
+   "classification": "CONFIDENTIAL",
+   "read": "полностью",
+   "locator": "¶4",
+   "refs": "05ALMATY3075",
+   "url": "https://wikileaks.org/plusd/cables/06ALMATY603_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_06ALMATY603"
+  },
+  {
+   "key": "WL06A886",
+   "id": "06ALMATY886",
+   "title": "Chevron'S Eurasia Manager Offers Insight Into Cpc Deadlock",
+   "date": "2006-03-07",
+   "origin": "US Office Almaty",
+   "classification": "CONFIDENTIAL",
+   "read": "полностью",
+   "locator": "¶6",
+   "refs": "06ALMATY4264, 06ALMATY886, 06MOSCOW1931",
+   "url": "https://wikileaks.org/plusd/cables/06ALMATY886_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_06ALMATY886"
+  },
+  {
+   "key": "WL06AS585",
+   "id": "06ASTANA585",
+   "title": "Kazakhstan: Another Opposition Leader Faces Criminal Charges",
+   "date": "2006-11-16",
+   "origin": "Embassy Astana",
+   "classification": "CONFIDENTIAL",
+   "read": "полностью",
+   "locator": "¶2–5, 10",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/06ASTANA585_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_06ASTANA585"
+  },
+  {
+   "key": "WL06AS919",
+   "id": "06ASTANA919",
+   "title": "Kazakhstan: Almaty Notes, December 2006",
+   "date": "2006-12-22",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED",
+   "read": "полностью",
+   "locator": "¶9–13",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/06ASTANA919_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_06ASTANA919"
+  },
+  {
+   "key": "WL07AS1104",
+   "id": "07ASTANA1104",
+   "title": "Kazakhstan: Another Delay In Passing Aml Law",
+   "date": "2007-04-26",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED",
+   "read": "полностью",
+   "locator": "¶3–4, 7",
+   "refs": "06ALMATY1437",
+   "url": "https://wikileaks.org/plusd/cables/07ASTANA1104_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_07ASTANA1104"
+  },
+  {
+   "key": "WL07AS1122",
+   "id": "07ASTANA1122",
+   "title": "Kazakhstanis Tell Holbrooke Of Plans To Improve Competitiveness",
+   "date": "2007-04-27",
+   "origin": "Embassy Astana",
+   "classification": "CONFIDENTIAL",
+   "read": "полностью",
+   "locator": "¶¶6–7",
+   "refs": "06ALMATY1153, 06ALMATY256, 06ASTANA573",
+   "url": "https://wikileaks.org/plusd/cables/07ASTANA1122_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_07ASTANA1122"
+  },
+  {
+   "key": "WL07AS1512",
+   "id": "07ASTANA1512",
+   "title": "Kazakhstan,S Financial Sector: A Danger To Itself (And Others)?",
+   "date": "2007-06-03",
+   "origin": "Embassy Astana",
+   "classification": "CONFIDENTIAL",
+   "read": "частично",
+   "locator": "¶12",
+   "refs": "07ASTANA1122, 07ASTANA1234, 07ASTANA1240, 07ASTANA1243, 07ASTANA1512",
+   "url": "https://wikileaks.org/plusd/cables/07ASTANA1512_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_07ASTANA1512"
+  },
+  {
+   "key": "WL07AS1642",
+   "id": "07ASTANA1642",
+   "title": "Kazakhstan: Money Laundering Accusations Complicate Efforts To Take Eurasia Group Public",
+   "date": "2007-06-15",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED",
+   "read": "полностью",
+   "locator": "¶1–8",
+   "refs": "07ASTANA1642",
+   "url": "https://wikileaks.org/plusd/cables/07ASTANA1642_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_07ASTANA1642"
+  },
+  {
+   "key": "WL07AS1851",
+   "id": "07ASTANA1851",
+   "title": "Kazakhstan Economic And Energy Update, June 10 - 23, 2007",
+   "date": "2007-07-09",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED",
+   "read": "частично",
+   "locator": "¶5 (примечание)",
+   "refs": "07ASTANA1851",
+   "url": "https://wikileaks.org/plusd/cables/07ASTANA1851_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_07ASTANA1851"
+  },
+  {
+   "key": "WL07AS2323",
+   "id": "07ASTANA2323",
+   "title": "Kazakhstan Completes Property Legalization Campaign",
+   "date": "2007-08-27",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED",
+   "read": "полностью",
+   "locator": "¶2–4",
+   "refs": "05ALMATY4353, 06ALMATY1437, 06ASTANA689",
+   "url": "https://wikileaks.org/plusd/cables/07ASTANA2323_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_07ASTANA2323"
+  },
+  {
+   "key": "WL07AS293",
+   "id": "07ASTANA293",
+   "title": "Kazakhstan Economic And Energy Update, January 15 - 28, 2007",
+   "date": "2007-02-04",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED",
+   "read": "полностью",
+   "locator": "¶2",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/07ASTANA293_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_07ASTANA293"
+  },
+  {
+   "key": "WL07AS86",
+   "id": "07ASTANA86",
+   "title": "Kazakhstan: Karim Masimov Named Next Prime Minister",
+   "date": "2007-01-10",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+   "read": "частично",
+   "locator": "¶7",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/07ASTANA86_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_07ASTANA86"
+  },
+  {
+   "key": "WL07PA830",
+   "id": "07PARIS830",
+   "title": "Oecd: Report Of January 16-18, 2007 Meeting Of The Working Group On Bribery",
+   "date": "2007-03-05",
+   "origin": "Embassy Paris",
+   "classification": "CONFIDENTIAL",
+   "read": "частично",
+   "locator": "¶11",
+   "refs": "07PARIS829",
+   "url": "https://wikileaks.org/plusd/cables/07PARIS830_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_07PARIS830"
+  },
+  {
+   "key": "WL07TA3087",
+   "id": "07TELAVIV3087",
+   "title": "Israel Media Reaction",
+   "date": "2007-10-25",
+   "origin": "Embassy Tel Aviv",
+   "classification": "UNCLASSIFIED",
+   "read": "частично",
+   "locator": "обзор прессы",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/07TELAVIV3087_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_07TELAVIV3087"
+  },
+  {
+   "key": "WL08A618",
+   "id": "08ASTANA618",
+   "title": "Kazakhstan Economic And Energy Update, February 23 - March 7, 2008",
+   "date": "2008-03",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED",
+   "read": "полностью",
+   "locator": "¶4–5",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/08ASTANA618_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_08ASTANA618"
+  },
+  {
+   "key": "WL08AS1121",
+   "id": "08ASTANA1121",
+   "title": "Timur Kulibayev Visits The Embassy",
+   "date": "2008-06-16",
+   "origin": "Embassy Astana",
+   "classification": "CONFIDENTIAL",
+   "read": "частично",
+   "locator": "¶2",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/08ASTANA1121_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_08ASTANA1121"
+  },
+  {
+   "key": "WL08AS1210",
+   "id": "08ASTANA1210",
+   "title": "Asset Structure Of Kazakhstan'S National Oil And Gas Company Kazmunaygas",
+   "date": "2008-07-03",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED",
+   "read": "полностью",
+   "locator": "¶5",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/08ASTANA1210_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_08ASTANA1210"
+  },
+  {
+   "key": "WL08AS1309",
+   "id": "08ASTANA1309",
+   "title": "Kazakhstan - Burkitbayev Surprise Choice As New Kmg Head",
+   "date": "2008-07-21",
+   "origin": "Embassy Astana",
+   "classification": "CONFIDENTIAL",
+   "read": "полностью",
+   "locator": "¶3",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/08ASTANA1309_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_08ASTANA1309"
+  },
+  {
+   "key": "WL08AS2095",
+   "id": "08ASTANA2095",
+   "title": "Kazakhstan: World Bank Country Manager Discusses Economic Situation, Bota Foundation",
+   "date": "2008-10-22",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+   "read": "полностью",
+   "locator": "¶7",
+   "refs": "08ASTANA2070",
+   "url": "https://wikileaks.org/plusd/cables/08ASTANA2095_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_08ASTANA2095"
+  },
+  {
+   "key": "WL08AS2291",
+   "id": "08ASTANA2291",
+   "title": "Kazakhstan: Kulibayev On The State Of The Economy, Hydrocarbon Transportation",
+   "date": "2008-11-21",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+   "read": "полностью",
+   "locator": "¶5 (примечание)",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/08ASTANA2291_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_08ASTANA2291"
+  },
+  {
+   "key": "WL08AS2320",
+   "id": "08ASTANA2320",
+   "title": "Kazakhstan: Government Moves Swiftly To Stabilize Banking Sector (Part 1 Of 3)",
+   "date": "2008-11-24",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+   "read": "полностью",
+   "locator": "¶11 (примечание)",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/08ASTANA2320_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_08ASTANA2320"
+  },
+  {
+   "key": "WL08AS282",
+   "id": "08ASTANA282",
+   "title": "Kazakhstani Koreans Wield Disproportionate Influence",
+   "date": "2008-02-08",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED//FOUO",
+   "read": "полностью",
+   "locator": "¶¶5, 7",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/08ASTANA282_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_08ASTANA282"
+  },
+  {
+   "key": "WL08VI1848",
+   "id": "08VIENNA1848",
+   "title": "Banking In Central/Eastern Europe: Austrians To Stay The Course, But Say Risks Abound",
+   "date": "2008-12-16",
+   "origin": "Embassy Vienna",
+   "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+   "read": "частично",
+   "locator": "¶11",
+   "refs": "08VIENNA1751",
+   "url": "https://wikileaks.org/plusd/cables/08VIENNA1848_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_08VIENNA1848"
+  },
+  {
+   "key": "WL09AS1432",
+   "id": "09ASTANA1432",
+   "title": "Kazakhstan: Aes Files For Arbitration, But Willing To Compromise",
+   "date": "2009-08-26",
+   "origin": "Embassy Astana",
+   "classification": "CONFIDENTIAL",
+   "read": "полностью",
+   "locator": "¶7",
+   "refs": "09ASTANA555, 09ASTANA837",
+   "url": "https://wikileaks.org/plusd/cables/09ASTANA1432_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_09ASTANA1432"
+  },
+  {
+   "key": "WL09AS2099",
+   "id": "09ASTANA2099",
+   "title": "Биографические справки (Н. Каппаров)",
+   "date": "2009-11-30",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED",
+   "read": "частично",
+   "locator": "¶7F",
+   "refs": "09STATE112495",
+   "url": "https://wikileaks.org/plusd/cables/09ASTANA2099_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_09ASTANA2099"
+  },
+  {
+   "key": "WL09AS1626",
+   "id": "09ASTANA1626",
+   "title": "Kazakhstan: The Government'S Evolving Approach To Bta Trade Finance Debt",
+   "date": "2009-09-28",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+   "read": "полностью",
+   "locator": "¶6",
+   "refs": "09ASTANA1509, 09ASTANA1613",
+   "url": "https://wikileaks.org/plusd/cables/09ASTANA1626_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_09ASTANA1626"
+  },
+  {
+   "key": "WL09AS169",
+   "id": "09ASTANA169",
+   "title": "Kazakhstan: South Koreans Seeking Investments, But Global Financial Crisis Slows Down Business",
+   "date": "2009-01-28",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED//FOUO",
+   "read": "полностью",
+   "locator": "¶¶4–5",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/09ASTANA169_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_09ASTANA169"
+  },
+  {
+   "key": "WL09AS170",
+   "id": "09ASTANA170",
+   "title": "Kazakhstan Economic And Energy Update, January 4 - January 17, 2009",
+   "date": "2009-01-28",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED",
+   "read": "частично",
+   "locator": "¶10",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/09ASTANA170_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_09ASTANA170"
+  },
+  {
+   "key": "WL09AS173",
+   "id": "09ASTANA173",
+   "title": "Kazakhstan: Koreans Share U.S. Views On Madrid Commitment Laws, Concerned About Religion Legislation",
+   "date": "2009-01-29",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED//FOUO",
+   "read": "полностью",
+   "locator": "¶5",
+   "refs": "08ASTANA282, 09ASTANA169",
+   "url": "https://wikileaks.org/plusd/cables/09ASTANA173_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_09ASTANA173"
+  },
+  {
+   "key": "WL09AS1762",
+   "id": "09ASTANA1762",
+   "title": "Kazakhstan: The Ablyazov Factor",
+   "date": "2009-10-02",
+   "origin": "Embassy Astana",
+   "classification": "CONFIDENTIAL",
+   "read": "полностью",
+   "locator": "¶5–8",
+   "refs": "09ASTANA1626, 09ASTANA386",
+   "url": "https://wikileaks.org/plusd/cables/09ASTANA1762_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_09ASTANA1762"
+  },
+  {
+   "key": "WL09AS2264",
+   "id": "09ASTANA2264",
+   "title": "Kazakhstan: Bad Summer For Banking Becomes A Winter Of Discontent",
+   "date": "2009-12-30",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+   "read": "полностью",
+   "locator": "¶4–5, 17",
+   "refs": "09ASTANA1762, 09ASTANA1915, 09ASTANA2197, 09ASTANA2258",
+   "url": "https://wikileaks.org/plusd/cables/09ASTANA2264_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_09ASTANA2264"
+  },
+  {
+   "key": "WL09AS430",
+   "id": "09ASTANA430",
+   "title": "Kazakhstan: The High-Flying Marabayev Brothers Are A Force In The Energy Industry",
+   "date": "2009-03-11",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+   "read": "полностью",
+   "locator": "¶11–12",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/09ASTANA430_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_09ASTANA430"
+  },
+  {
+   "key": "WL09AS675",
+   "id": "09ASTANA675",
+   "title": "Kazakhstan Caspian Transportation System Infrastructure Investments",
+   "date": "2009-04-22",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED",
+   "read": "полностью",
+   "locator": "¶4, ¶5, ¶9, ¶13",
+   "refs": "09ASTANA283, 09ASTANA530, 09ASTANA578, 09BAKU314",
+   "url": "https://wikileaks.org/plusd/cables/09ASTANA675_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_09ASTANA675"
+  },
+  {
+   "key": "WL09AS678",
+   "id": "09ASTANA678",
+   "title": "Kazakhstan: China National Petroleum Corporation Acquires 50 Percent Stake In Mangistaumunaigas",
+   "date": "2009-04-23",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED",
+   "read": "полностью",
+   "locator": "¶6",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/09ASTANA678_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_09ASTANA678"
+  },
+  {
+   "key": "WL09LO712",
+   "id": "09LONDON712",
+   "title": "(C) Kazakhstan: Ousted Bta Bank Head Ablyazov Seeks Regime Change From London",
+   "date": "2009-03-23",
+   "origin": "Embassy London",
+   "classification": "CONFIDENTIAL",
+   "read": "полностью",
+   "locator": "¶1–9",
+   "refs": "09ASTANA204, 09ASTANA250, 09ASTANA286, 09ASTANA386",
+   "url": "https://wikileaks.org/plusd/cables/09LONDON712_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_09LONDON712"
+  },
+  {
+   "key": "WL09TB529",
+   "id": "09TBILISI529",
+   "title": "Georgia: Gog Takes Over Kaztransgaz, Overwhelming Debts Mean Bankruptcy Likely",
+   "date": "2009-03-20",
+   "origin": "Embassy Tbilisi",
+   "classification": "CONFIDENTIAL",
+   "read": "полностью",
+   "locator": "¶1–5",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/09TBILISI529_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_09TBILISI529"
+  },
+  {
+   "key": "WL10AS119",
+   "id": "10ASTANA119",
+   "title": "Kazakhstan: U.S. Oil Executives Discuss Corruption, Competition, And The Investment Climate",
+   "date": "2010-01-29",
+   "origin": "Embassy Astana",
+   "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+   "read": "полностью",
+   "locator": "¶3–6",
+   "refs": "09ASTANA2027, 10ASTANA61",
+   "url": "https://wikileaks.org/plusd/cables/10ASTANA119_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_10ASTANA119"
+  },
+  {
+   "key": "WL10AS72",
+   "id": "10ASTANA72",
+   "title": "Kazakhstan: Money And Power",
+   "date": "2010-01-25",
+   "origin": "Embassy Astana",
+   "classification": "SECRET",
+   "read": "полностью",
+   "locator": "¶8",
+   "refs": "10ASTANA61",
+   "url": "https://wikileaks.org/plusd/cables/10ASTANA72_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_10ASTANA72"
+  },
+  {
+   "key": "WL215",
+   "id": "05ALMATY215",
+   "title": "Independent Media Outlets Coveted By Nazarbayev Family Empire",
+   "date": "2005-01-21",
+   "origin": "US Office Almaty",
+   "classification": "UNCLASSIFIED//FOR OFFICIAL USE ONLY",
+   "read": "полностью",
+   "locator": "¶4",
+   "refs": "05Almaty109, 05Almaty83",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY215_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_05ALMATY215"
+  },
+  {
+   "key": "WL2407",
+   "id": "05ALMATY2407",
+   "title": "Gok Announces Purchase Of Almaty Power Consolidated (Apk)",
+   "date": "2005-06-28",
+   "origin": "US Office Almaty",
+   "classification": "UNCLASSIFIED",
+   "read": "полностью",
+   "locator": "¶2, ¶4",
+   "refs": "",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY2407_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_05ALMATY2407"
+  },
+  {
+   "key": "WL2637",
+   "id": "05ALMATY2637",
+   "title": "Marchenko Believes Elections To Be Early, Calls Opposition &Pathetic,8 Doubts Fiscal Direction Of Gok",
+   "date": "2005-07-18",
+   "origin": "US Office Almaty",
+   "classification": "CONFIDENTIAL",
+   "read": "полностью",
+   "locator": "¶13",
+   "refs": "04ALMATY4168",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY2637_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_05ALMATY2637"
+  },
+  {
+   "key": "WL3912",
+   "id": "05ALMATY3912",
+   "title": "Kazakhstan: President'S Son-In-Law Resigns From State Oil And Gas Company",
+   "date": "2005-10-31",
+   "origin": "US Office Almaty",
+   "classification": "CONFIDENTIAL",
+   "read": "полностью",
+   "locator": "¶3",
+   "refs": "05ALMATY3857",
+   "url": "https://wikileaks.org/plusd/cables/05ALMATY3912_a.html",
+   "alt_url": "https://wikileaks.jcvignoli.com/cable_05ALMATY3912"
+  }
+ ],
+ "evidence": [
+  {
+   "source": "GIF5529087",
+   "event_date": "2006",
+   "statement": "По неподтверждённому сообщению (заявление М. Аблязова от 16.03.2010 в пересылке Stratfor), $110 млн, полученных от продажи Nelson Resources и доли в «СНПС-Актобемунайгаз», в течение года пошли на покупку акций Народного банка через АО «Halyk Finance» с оформлением на подставных лиц и без уведомления регулятора.",
+   "quote": "$ 110 million been spent on purchasing through JSC Halyk Finance \"shares of\" People's Savings Bank of Kazakhstan \", which were designed to\" fake \"people.",
+   "paragraph": "п. 3.2",
+   "speaker": "М. Аблязов (заявитель, противник стороны)",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "110 000 000 USD",
+   "hypotheses": [
+    "H-NELSON-EII-TRACE",
+    "H-HALYK-2004-BLOCK-RETURN"
+   ],
+   "claim": "H2457"
+  },
+  {
+   "source": "GIF5529087",
+   "event_date": "2006",
+   "statement": "По описи приложений к тому же заявлению, приложен договор займа с дополнением: заимодавец — Handoxx Investments Ltd., заёмщик — MERIX International Ventures Ltd., всего $300 млн. Это первый найденный указатель на возможный источник денег MERIX.",
+   "quote": "The contract of loan and its supplement between the company <<Handoxx Investments Ltd.>> As a money lender and <<Merix International Ventures Ltd.>> A borrower totaling $ 300 million.",
+   "paragraph": "приложение 8",
+   "speaker": "М. Аблязов (опись приложений)",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "300 000 000 USD",
+   "hypotheses": [
+    "H-HALYK-2004-BLOCK-RETURN",
+    "H-NELSON-EII-TRACE",
+    "H-XENA-SPARTI"
+   ],
+   "claim": "H2458"
+  },
+  {
+   "source": "GIF5529087",
+   "event_date": "2005-10-14",
+   "statement": "По тому же заявлению, все деньги этой цепочки поступили не раньше 14.10.2005: $525,7 млн за 28,5% Nelson и $140 млн за 5,02% «СНПС-Актобемунайгаз» (октябрь 2005), переводы в Handoxx — май–август 2006. Значит, даже по версии обвинителя эти деньги не могли оплатить девять покупок 1998–2004 годов.",
+   "quote": "October 14, 2005 was 525.7 Kulibayev T. millions of dollars from selling off its 28,5% of the company <<Nelson Resources Limited>>.",
+   "paragraph": "пп. 1, 2, 4",
+   "speaker": "М. Аблязов",
+   "class": "D5",
+   "relation": "ослабляет",
+   "amount": "525 700 000 USD",
+   "hypotheses": [
+    "H-NELSON-EII-TRACE",
+    "H-NELSON-HSBK"
+   ],
+   "claim": "H2459"
+  },
+  {
+   "source": "GIF5529087",
+   "event_date": "2006",
+   "statement": "По описи приложений, EU Guardline LLP принадлежит Sparti Investments BV и Oilex NV, а выписка амстердамской торговой палаты называет АО «Алмэкс» единственным акционером Sparti. Совпадает с уже известными реестрами; нового факта нет, но указан вид документа.",
+   "quote": "Extract from the Chamber of Commerce Amsterdam on the company <<Sparti Investments BV>> indicating AO Almeks \"as the sole shareholder.",
+   "paragraph": "приложения 1–3",
+   "speaker": "М. Аблязов (опись приложений)",
+   "class": "D5",
+   "relation": "подтверждает",
+   "amount": "",
+   "hypotheses": [
+    "H-SPARTI",
+    "H-XENA-SPARTI",
+    "H-GUARDLINE-COMPASS"
+   ],
+   "claim": "H2460"
+  },
+  {
+   "source": "GIF5467705",
+   "event_date": "2005",
+   "statement": "По письму сотрудника нефтяного консорциума NCOC корреспонденту Stratfor, BNP когда-то предлагал купить Народный банк по цене в четыре раза ниже стоимости, полученной при размещении в Лондоне. Дата предложения не названа; вероятно, речь о поиске стратегического инвестора в 2005 году.",
+   "quote": "unless a good offer comes to him, which once was a case with an offer from BNP (offer price was 4 time lower than the value that the bank obtained once went public in London).",
+   "paragraph": "абзац о Народном банке",
+   "speaker": "сотрудник NCOC, корреспондент Stratfor; источник его сведений не назван",
+   "class": "D5",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2461"
+  },
+  {
+   "source": "GIF5520859",
+   "event_date": "1999",
+   "statement": "По письму того же корреспондента, У. Рэмзи, один из первых крупных инвесторов Nelson Resources, в конце 1990-х пытался работать в этом проекте с финансовыми группами Казкоммерцбанка (Субханбердин) и Народного банка (Кулибаев), но их интересы разошлись.",
+   "quote": "In the end of 90s he tried to work with the financial groups of KazKommertsBank (Subkhanberdin) and Halyk Bank (Kulibayev) in that project, but seems their interests did not go along..",
+   "paragraph": "абзац об Aral Petroleum",
+   "speaker": "сотрудник NCOC, корреспондент Stratfor",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "H-KORINTH-2000",
+    "H-NELSON-CAII-STAGE"
+   ],
+   "claim": "H2462"
+  },
+  {
+   "source": "WL2637",
+   "event_date": "2005-06-14",
+   "statement": "По депеше, председатель правления Народного банка Г. Марченко сказал послу 14.06.2005, что осталось только главному владельцу банка «определиться», какого стратегического партнёра выбрать, и что владелец не спешит. Имя не названо.",
+   "quote": "the only remaining step was for the bank's principal owner to \"make up his mind\" on which strategic partner to select.",
+   "paragraph": "¶13",
+   "speaker": "Г. Марченко, руководитель Народного банка",
+   "class": "D2",
+   "relation": "подтверждает",
+   "amount": "",
+   "hypotheses": [
+    "H-CAP-CONTROL"
+   ],
+   "claim": "H2463"
+  },
+  {
+   "source": "WL2637",
+   "event_date": "2005-07",
+   "statement": "По депеше, банкир ЕБРР в Алматы сообщил, что срок выбора партнёра сдвигался с марта на июнь и затем на октябрь 2005 года, интерес проявляли 5–6 иностранных банков, вероятнее всего — «французский банк»; российских не было.",
+   "quote": "with \"a French bank\" (NFI) the most likely suitor. Apparently no Russian banks are interested, and Halyk is specifically seeking a Western partner.",
+   "paragraph": "¶13",
+   "speaker": "банкир ЕБРР в Алматы",
+   "class": "D2",
+   "relation": "подтверждает",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H450"
+  },
+  {
+   "source": "WL08AS2320",
+   "event_date": "2008-11",
+   "statement": "По депеше, ЕБРР не работает ни с Нурбанком, ни с Народным банком из-за их политической уязвимости (political exposure). Внешний институциональный кредитор отказывался от банка по признаку владельцев.",
+   "quote": "The EBRD will not work with either Nurbank or Halyk Bank because of their political exposure.",
+   "paragraph": "¶11 (примечание)",
+   "speaker": "примечание посольства по итогам беседы с сотрудниками ЕБРР",
+   "class": "D3",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2464"
+  },
+  {
+   "source": "WL2407",
+   "event_date": "2005-06-27",
+   "statement": "По депеше, Народный банк взыскивал кредиты, выданные акимату Алматы — владельцу «Алматы Пауэр Консолидейтед»; стартовая цена 8 млрд ₸ (около $60 млн); гостиницы «Алматы» и «Казахстан», по сообщениям, были заложены по кредитам АПК.",
+   "quote": "The Akimat reportedly collateralized the hotels against loans to APK.",
+   "paragraph": "¶2",
+   "speaker": "посольство по открытым сообщениям",
+   "class": "D4",
+   "relation": "подтверждает",
+   "amount": "8 000 000 000 KZT",
+   "hypotheses": [],
+   "claim": "H449"
+  },
+  {
+   "source": "WL2407",
+   "event_date": "2005-06-27",
+   "statement": "По депеше, государственный «КазТрансГаз» (дочерняя компания КМГ) должен был купить АПК по стартовой цене $60 млн, то есть проблемный кредит Народного банка мог быть погашен деньгами квазигосударственной группы, вице-президентом которой тогда был Т. Кулибаев.",
+   "quote": "State-owned KazTransGas, the KMG subsidiary that runs the natural gas pipeline infrastructure, will buy APK for the starting price of $60 million.",
+   "paragraph": "¶4",
+   "speaker": "посольство, пересказ заявления премьер-министра",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "60 000 000 USD",
+   "hypotheses": [],
+   "claim": "H2465"
+  },
+  {
+   "source": "WL3912",
+   "event_date": "2005-10-31",
+   "statement": "По депеше, А. Павлов — председатель совета директоров Народного банка, крупным акционером которого, как считается, является Т. Кулибаев.",
+   "quote": "Pavlov is Chairman of the Board of Directors of Halyk Bank, of which Kulibayev is believed to be a major shareholder.",
+   "paragraph": "¶3",
+   "speaker": "посольство, «is believed»",
+   "class": "D5",
+   "relation": "подтверждает",
+   "amount": "",
+   "hypotheses": [
+    "H-CAP-CONTROL"
+   ],
+   "claim": "H464"
+  },
+  {
+   "source": "WL05A3857",
+   "event_date": "2005-10-14",
+   "statement": "По депеше, со слов уходящего операционного директора Nelson С. Гилла, мажоритарные владельцы компании, среди которых зять президента, успели закрыть продажу акций ЛУКОЙЛу 14.10.2005. Это свидетельство менеджера Nelson, независимое от заявления 2010 года.",
+   "quote": "Nelson's well-connected majority owners (which include the President's son-in-law) managed to finalize sale of their shares to Lukoil on October 14, thereby narrowly escaping application of the new law.",
+   "paragraph": "¶11",
+   "speaker": "С. Гилл, операционный директор Nelson; уточнение в скобках может принадлежать автору депеши",
+   "class": "D2",
+   "relation": "подтверждает",
+   "amount": "",
+   "hypotheses": [
+    "H-NELSON-EII-TRACE",
+    "H-NELSON-HSBK"
+   ],
+   "claim": "H2466"
+  },
+  {
+   "source": "WL07AS293",
+   "event_date": "2007-01-26",
+   "statement": "По депеше со ссылкой на Respublika Business Review, после размещения в декабре 2006 года MERIX International Ventures Ltd держит 6,4% Народного банка, «Алмэкс» — 58,05%, депозитарий Deutsche Bank Trust — 17,38%, пенсионный фонд банка — 5,28%.",
+   "quote": "Deutsche Bank Trust Company Americas and Merix International Ventures Ltd hold 17.38% and 6.4% respectively; and Halyk Bank's Pension Savings Fund, 5.28%.",
+   "paragraph": "¶2",
+   "speaker": "Respublika Business Review в пересказе посольства",
+   "class": "D4",
+   "relation": "подтверждает",
+   "amount": "",
+   "hypotheses": [
+    "H-HALYK-2004-BLOCK-RETURN"
+   ],
+   "claim": "H2467"
+  },
+  {
+   "source": "WL08AS2291",
+   "event_date": "2008-11",
+   "statement": "По депеше, Т. и Д. Кулибаевы, как сообщается, владеют по 50% холдинговой группы «Алмэкс», которой принадлежит Народный банк.",
+   "quote": "Timur and Dinara Kulibayev reportedly each own 50% of the Almex holding group, which in turn owns Halyk Bank",
+   "paragraph": "¶5 (примечание)",
+   "speaker": "примечание посольства, «reportedly»",
+   "class": "D4",
+   "relation": "подтверждает",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2468"
+  },
+  {
+   "source": "WL08A618",
+   "event_date": "2008-03",
+   "statement": "По депеше (пересказ прессы), Troika Dialog покупает 100% Almex Asset Management у группы «Алмэкс», цена не раскрыта; А. Елемесов, глава этой компании, и К. Сатылганов избраны в совет Народного банка как представители «Алмэкса».",
+   "quote": "Yelemessov and Satylganov were elected as non-executive Directors, representing the interests of the Almex Holding Group.",
+   "paragraph": "¶4–5",
+   "speaker": "местная пресса в пересказе посольства",
+   "class": "D4",
+   "relation": "подтверждает",
+   "amount": "",
+   "hypotheses": [
+    "H-MGMT"
+   ],
+   "claim": "H547"
+  },
+  {
+   "source": "WL06A1444",
+   "event_date": "2006-04-07",
+   "statement": "По депеше, в апреле 2006 года в совет холдинга «Самрук» вошли заместитель министра финансов А. Елемесов и председатель совета Народного банка А. Павлов. Через два года человек с тем же именем возглавляет Almex Asset Management и представляет «Алмэкс» в банке.",
+   "quote": "Deputy Minister of Finance Askar Yelemessov, former Minister of Industry and Trade Sauat Mynbayev (named Samruk Executive Director), and current Halyk Bank Board Chair Alexander Pavlov",
+   "paragraph": "¶2",
+   "speaker": "посольство, пересказ постановления",
+   "class": "D4",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "H-MGMT"
+   ],
+   "claim": "H2469"
+  },
+  {
+   "source": "WL07AS86",
+   "event_date": "2000-08",
+   "statement": "По биографической справке посольства, К. Масимов работал в банках в 1995–2000 годах и закончил председателем правления Народного банка; в августе 2000 года назначен министром. То есть обе декабрьские сделки 1999 года, вероятно, прошли при его руководстве.",
+   "quote": "Masimov worked in the banking sector from 1995-2000, finishing as Head of the Board of Halyk Savings Bank.",
+   "paragraph": "¶7",
+   "speaker": "посольство, биография",
+   "class": "D3",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [
+    "H-MGMT"
+   ],
+   "claim": "H2470"
+  },
+  {
+   "source": "WL10AS72",
+   "event_date": "2010-01",
+   "statement": "По депеше, со слов первого вице-президента КМГ М. Иденова, состояние министра С. Мынбаева отчасти происходит от прежнего владения Казкоммерцбанком. Период и доля не названы.",
+   "quote": "His great wealth derives, in part, from his former ownership of KazKommerzBank",
+   "paragraph": "¶8",
+   "speaker": "М. Иденов, первый вице-президент КМГ (частная беседа)",
+   "class": "D2",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2471"
+  },
+  {
+   "source": "WL05A24",
+   "event_date": "2004-12",
+   "statement": "По депеше, на пресс-конференции БТА (24% акций Е. Татишева переходят наследникам) представитель банка сказал, что пакетом, вероятно, будет по доверенности распоряжаться руководство банка.",
+   "quote": "there are some juridical nuances, and probably it will be handled via proxy by the bank's management.",
+   "paragraph": "¶7",
+   "speaker": "представитель БТА Уалиев, пресс-конференция",
+   "class": "D2",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2472"
+  },
+  {
+   "source": "WL07AS1512",
+   "event_date": "2006-12",
+   "statement": "По депеше, представитель Centras объяснял крах Валют-Транзит Банка тем, что банк выдавал много кредитов на проекты собственных акционеров; Г. Марченко говорил, что регулятор практически не мог распутать многослойную схему займов.",
+   "quote": "the bank, he said, issued a lot of credit to finance its own stockholders' projects.",
+   "paragraph": "¶12",
+   "speaker": "Балгарин (Centras); Г. Марченко",
+   "class": "D2",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "H-RP-LOANS-2002",
+    "H-RP-LATE-2001"
+   ],
+   "claim": "H2473"
+  },
+  {
+   "source": "WL07AS1851",
+   "event_date": "2007-06",
+   "statement": "По депеше, Б. Утемуратов с сыновьями владели около 33% простых акций АТФБанка; менеджеры АТФ называли цену сделки с UniCredit $2,3 млрд.",
+   "quote": "Bulat Utemuratov and his sons were known to be major shareholders of the ATF Bank, collectively owning about 33% of the common stock.",
+   "paragraph": "¶5 (примечание)",
+   "speaker": "посольство; менеджеры АТФБанка (цена)",
+   "class": "D3",
+   "relation": "новое",
+   "amount": "2 300 000 000 USD",
+   "hypotheses": [
+    "H-ATF"
+   ],
+   "claim": "H2474"
+  },
+  {
+   "source": "WL215",
+   "event_date": "2005-01",
+   "statement": "По депеше, источник Deutsche Welle утверждал, что администрация решила сделать Народный банк новым «спонсором» газеты «Время», а Н. Субханбердина вынуждали продать часть пакета газеты. По неподтверждённому сообщению.",
+   "quote": "the administration had already determined that the Halyk (Narodnyi) Savings Bank would become Vremya's new \"sponsor.\"",
+   "paragraph": "¶4",
+   "speaker": "источник Deutsche Welle",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H465"
+  },
+  {
+   "source": "WL3912",
+   "event_date": "2005-10",
+   "statement": "По депеше 05ALMATY3912, оппозиционный политик О. Жандосов в статье от 26.10.2005 упоминал крупную долю Т. Кулибаева в Nelson до продажи, а посольство передаёт разговоры о состоянии, полученном от этой продажи; по слуху в отрасли, доля продана, чтобы высвободить деньги для покупки акций добывающей «дочки» КазМунайГаза.",
+   "quote": "sold his share of Nelson Resources in order to free his cash",
+   "paragraph": "¶3–5",
+   "speaker": "О. Жандосов (статья 26.10.2005); слух в нефтяной отрасли",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "H-NELSON-EII-TRACE"
+   ],
+   "claim": "H2475"
+  },
+  {
+   "source": "WL05A1944",
+   "event_date": "2005-05",
+   "statement": "По депеше 05ALMATY1944, неназванные нефтяные компании сообщали посольству, что за трейдерами, берущими чрезмерные надбавки за перевалку нефти в Актау, стоит вице-президент КазМунайГаза Т. Кулибаев.",
+   "quote": "report that KMG VP Timur Kulibayev is behind traders who charge exorbitant premiums to transship oil",
+   "paragraph": "¶9",
+   "speaker": "нефтяные компании, не названы",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "H-OIL"
+   ],
+   "claim": "H2476"
+  },
+  {
+   "source": "WL05A1944",
+   "event_date": "2005-05",
+   "statement": "По депеше 05ALMATY1944, «большинство нефтяных аналитиков» в Алматы считали Nelson Resources связанной с Т. Кулибаевым; депеша 05ALMATY3232 повторяет ту же фразу.",
+   "quote": "Nelson Resources is believed by most oil analysts here to be linked to Kulibayev",
+   "paragraph": "¶10; 05ALMATY3232 ¶8",
+   "speaker": "автор депеши",
+   "class": "D3",
+   "relation": "подтверждает",
+   "amount": "",
+   "hypotheses": [
+    "H-NELSON-EII-TRACE"
+   ],
+   "claim": "H2477"
+  },
+  {
+   "source": "WL05A1203",
+   "event_date": "2005-03",
+   "statement": "По депеше 05ALMATY1203, один из восьми опрошенных, сотрудник канадской независимой нефтяной компании, не видел минусов в смене режима — единственный с таким мнением. Он резко критиковал коррупцию элиты, в том числе упоминал обвинения в адрес Т. Кулибаева; факты не приведены. Это и есть «фокус-группа» марта 2005 года из статьи ICIJ.",
+   "quote": "He was bitterly critical of elite corruption such as allegations concerning Timur Kulibayev",
+   "paragraph": "¶2, ¶6",
+   "speaker": "неназванный сотрудник канадской независимой компании",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2478"
+  },
+  {
+   "source": "WL08AS1210",
+   "event_date": "2002",
+   "statement": "По депеше 08ASTANA1210, в 2002–2006 годах КазМунайГаз продал непрофильные активы, в том числе KazTransCom, КазСтройСервис, KarakudukMunay и KazakhstanCaspiShelf.",
+   "quote": "In 2002-2006, KMG sold some of its non-core assets such as KazTransCom, KazStroyService, KarakudukMunay, KazakhstanCaspiShelf",
+   "paragraph": "¶5",
+   "speaker": "обзор посольства по открытым данным КазМунайГаза",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [
+    "H-KSS-HALYK",
+    "H-KTC-VISOR",
+    "H-NELSON-HSBK"
+   ],
+   "claim": "H2479"
+  },
+  {
+   "source": "SKTENIZ22",
+   "event_date": "2003-12",
+   "statement": "По карточке «Самрук-Казыны», ТОО «ТенизСервис» создано в 2003 году; владельцы — КазМунайГаз 49%, Waterford International Holdings Ltd 51%. БИН 031240001508 указывает на регистрацию в декабре 2003 года (расчёт по структуре номера).",
+   "quote": "АО «НК «КазМунайГаз» (49%), Waterford International Holdings Ltd (51%)",
+   "paragraph": "с. 1",
+   "speaker": "документ фонда-владельца (не депеша)",
+   "class": "DOC",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2480"
+  },
+  {
+   "source": "WL10AS119",
+   "event_date": "2010-01",
+   "statement": "По депеше 10ASTANA119, КазМунайГазу принадлежало 49% ТенизСервиса; компания не выполнила инвестиционных обязательств перед McDermott.",
+   "quote": "TenizService, in which national oil company KazMunaiGas (KMG) owns 49%, failed to meet its investment obligations",
+   "paragraph": "¶4",
+   "speaker": "Роберт Дизон, McDermott (доля — пояснение посольства)",
+   "class": "D2",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2481"
+  },
+  {
+   "source": "ICIJ24VIS",
+   "event_date": "2003",
+   "statement": "По статье ICIJ, ТенизСервис частично приватизирован в 2003 году при участии А. Карибжанова; юристы Кулибаева (Schillings) отвечают, что роли в приватизации у того не было, а косвенная миноритарная доля существовала до 2010 года.",
+   "quote": "Partly privatized by the government in 2003",
+   "paragraph": "раздел о TenizService",
+   "speaker": "ICIJ; возражение — Schillings",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [
+    "H-KTC-VISOR"
+   ],
+   "claim": "H2482"
+  },
+  {
+   "source": "ICIJ24VIS",
+   "event_date": "2007-06",
+   "statement": "По статье ICIJ, юристы Кулибаева датируют приобретение им 50% КазСтройСервиса июнем 2007 года; в управлении компанией он, по их словам, не участвовал.",
+   "quote": "Kulibayev acquired a 50% stake in KazStroyService in June 2007",
+   "paragraph": "раздел о КазСтройСервисе; поправка 25.11.2024",
+   "speaker": "представители Т. Кулибаева",
+   "class": "D1",
+   "relation": "ослабляет",
+   "amount": "",
+   "hypotheses": [
+    "H-KSS-HALYK"
+   ],
+   "claim": "H2483"
+  },
+  {
+   "source": "WL06",
+   "event_date": "2003",
+   "statement": "По депеше 06ALMATY282, CNPC в 1997 году купила 60,2% Актобемунайгаза, в 2003 году — ещё 25,12% за $150 млн; Nations Energy в 1997 году купила 94,64% Каражанбасмуная за $45 млн.",
+   "quote": "in 2003 CNPC purchased a further 25.12% stake for $150 million",
+   "paragraph": "без номеров абзацев",
+   "speaker": "обзор посольства",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "150 000 000 USD",
+   "hypotheses": [],
+   "claim": "H2484"
+  },
+  {
+   "source": "WL09AS678",
+   "event_date": "1995",
+   "statement": "По депеше 09ASTANA678, Мангистаумунайгаз, как сообщалось, контролировал Р. Алиев через Central Asia Petroleum (БВО) до разрыва с президентом в 2007 году.",
+   "quote": "was reportedly controlled by President Nazarbayev's then-son-in-law, Rakhat Aliyev, through the Central Asia Petroleum Company",
+   "paragraph": "¶6",
+   "speaker": "автор депеши, «reportedly»",
+   "class": "D3",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "H-CAP-CONTROL",
+    "H-MMG-CASH"
+   ],
+   "claim": "H2485"
+  },
+  {
+   "source": "GIF363118",
+   "event_date": "2007-09",
+   "statement": "По статье WSJ в архиве Stratfor, казахстанские нефтяники и западные банкиры считали Р. Алиева основным акционером Мангистаумунайгаза; представитель зарегистрированной в Джакарте Central Asia Petroleum это отрицала.",
+   "quote": "A spokeswoman for that company said MMG isn't for sale and Mr. Aliyev has nothing to do with the company",
+   "paragraph": "середина статьи",
+   "speaker": "анонимные собеседники WSJ; представитель CAP",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "H-CAP-CONTROL"
+   ],
+   "claim": "H2486"
+  },
+  {
+   "source": "WL09AS675",
+   "event_date": "2009-04",
+   "statement": "По депеше 09ASTANA675, со слов заместителя директора Мангистаумунайгаза Курбанбаева, компания не продаёт нефть Ирану напрямую: частные трейдеры берут её в Актау, смешивают и везут в Неку, а объёмы распределяет Минэнерго «наверху».",
+   "quote": "private oil traders buy oil from MMG, pick it up at the port in Aktau",
+   "paragraph": "¶4–5",
+   "speaker": "Курбанбаев, заместитель генерального директора ММГ",
+   "class": "D2",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "H-OIL"
+   ],
+   "claim": "H2487"
+  },
+  {
+   "source": "WL09AS430",
+   "event_date": "1995",
+   "statement": "По депеше 09ASTANA430, Ермек Марабаев в 1995–1997 годах в Лондоне продавал казахстанскую нефть для Kazakhstan Trading House.",
+   "quote": "he marketed and traded Kazakhstani crude for Kazakhstan Trading House until 1997",
+   "paragraph": "¶11",
+   "speaker": "биографическая справка посольства",
+   "class": "D3",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [
+    "H-OIL",
+    "H-1990"
+   ],
+   "claim": "H2488"
+  },
+  {
+   "source": "ORDATEK23B",
+   "event_date": "2001-11-05",
+   "statement": "По публикациям Orda.kz, 05.11.2001 КТЖ продала топливные базы ТОО «ТЭК-Алматы» (91 млн ₸), «ТЭК-Астана» (96 млн ₸) и «ТЭК-Батыс» (43 млн ₸), всего 230 млн ₸; иск прокуратуры 2002 года суды отклонили. В 2023 году суды решили иначе: 13 июля Верховный суд удовлетворил протест по «ТЭК-Алматы», 4 сентября экономический суд Астаны признал сделки с «ТЭК-Астана» и «ТЭК-Батыс» и залог имущества Народному банку недействительными. Покупатели с иском не соглашались.",
+   "quote": "\"TEK-Almaty\" (sold for 91 million tenge), \"TEK-Astana\" (sold for 96 million tenge) and \"TEK-Batys\" (sold for 43 million tenge)",
+   "paragraph": "о договорах 05.11.2001",
+   "speaker": "Orda.kz по судебным и ведомственным материалам (не депеша)",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "230 000 000 KZT",
+   "hypotheses": [
+    "H-OIL"
+   ],
+   "claim": "H2489"
+  },
+  {
+   "source": "WL09AS2099",
+   "event_date": "1997",
+   "statement": "По депеше 09ASTANA2099 (¶7F), Нурлан Каппаров основал Accept Corporation в 1990 году, руководил КазТрансОйлом в 1997–1998 и Казахойлом в 1998–1999 годах.",
+   "quote": "In 1990, Mr. Kapparov founded Accept Corporation",
+   "paragraph": "¶7F",
+   "speaker": "биографические справки посольства",
+   "class": "D3",
+   "relation": "подтверждает",
+   "amount": "",
+   "hypotheses": [
+    "H-CAREER-NET"
+   ],
+   "claim": "H2490"
+  },
+  {
+   "source": "WL06A886",
+   "event_date": "1996",
+   "statement": "По депеше 06ALMATY886, со слов Холлингсворта (Chevron), в 1996 году правительство хотело отправлять в Иран нефть, полученную от ТШО натурой, и США после долгого согласования дали согласие.",
+   "quote": "after a long process, \"the USG signed off.\"",
+   "paragraph": "¶6",
+   "speaker": "Холлингсворт, Chevron",
+   "class": "D2",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "H-OIL"
+   ],
+   "claim": "H2491"
+  },
+  {
+   "source": "WL08AS1309",
+   "event_date": "1996",
+   "statement": "По депеше 08ASTANA1309 (биографическая справка автора, источник не назван), в 1996 году «Казахтелеком» перевёл все свои счета из Казпочтабанка в Казкоммерцбанк; тогдашний президент компании С. Буркитбаев публично объявил Казпочтабанк несостоятельным, что, по словам депеши, не соответствовало действительности.",
+   "quote": "he ordered all Kazakhtelekom accounts transferred to Kazcommertsbank and publicly declared Kazpochtabank insolvent -- a charge that was not true",
+   "paragraph": "¶3",
+   "speaker": "автор депеши",
+   "class": "D3",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2492"
+  },
+  {
+   "source": "WL08AS1309",
+   "event_date": "1996",
+   "statement": "По депеше 08ASTANA1309, комментарий посольства: действия против Казпочтабанка начал тогдашний премьер-министр А. Кажегельдин.",
+   "quote": "The move against Kazpochtabank was initiated by then Prime Minister Kazhegeldin",
+   "paragraph": "¶3",
+   "speaker": "автор депеши, основание не названо",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2493"
+  },
+  {
+   "source": "P1388_96",
+   "event_date": "1996-11-14",
+   "statement": "Постановление № 1388: госпакет Казпочтабанка передавался Госкомитету по приватизации для продажи на фондовой бирже, выручка — на счёт Казначейства; с 1997 года почтовое предприятие должно было получить собственную расчётную службу.",
+   "quote": "",
+   "paragraph": "пп. 1–4",
+   "speaker": "Правительство РК",
+   "class": "DOC",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2494"
+  },
+  {
+   "source": "WL08AS1309",
+   "event_date": "1997",
+   "statement": "По депеше 08ASTANA1309, в 1997 году «Казахтелеком» расторг контракт с Deutsche Telekom, а 40% компании были проданы Daewoo; затем компания покупала у Daewoo оборудование на заёмные деньги, и для возврата займов подняли тарифы.",
+   "quote": "In order to repay the loans necessary to purchase the equipment, telephone tariffs were raised",
+   "paragraph": "¶4",
+   "speaker": "автор депеши",
+   "class": "D3",
+   "relation": "подтверждает",
+   "amount": "",
+   "hypotheses": [
+    "C6"
+   ],
+   "claim": "H2495"
+  },
+  {
+   "source": "WL08AS1309",
+   "event_date": "1998",
+   "statement": "По неподтверждённому сообщению депеши 08ASTANA1309, в 1998 году расходы самого «Казахтелекома» на оборудование Daewoo были показаны правительству как инвестиции Daewoo.",
+   "quote": "reporting Kazakhtelecom's expenses acquiring Daewoo equipment as Daewoo investments in Kazakhtelecom",
+   "paragraph": "¶4",
+   "speaker": "автор депеши, основание не названо",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "C6"
+   ],
+   "claim": "H2496"
+  },
+  {
+   "source": "WL08AS1309",
+   "event_date": "1998",
+   "statement": "По депеше 08ASTANA1309, со ссылкой на местные газеты, министра транспорта и коммуникаций С. Буркитбаева (1998–2000) обвиняли в продвижении Rumeli Telekom и Telsim, купивших 60% второго сотового оператора.",
+   "quote": "was accused by local newspapers of creating artificial obstacles to thwart potential competitors of Kazakhtelecom and of lobbying for two Turkish companies",
+   "paragraph": "¶5",
+   "speaker": "местные газеты в пересказе депеши",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "H-ACCESS-FOR-EQUITY"
+   ],
+   "claim": "H2497"
+  },
+  {
+   "source": "ICSID08R",
+   "event_date": "1998-02-11",
+   "statement": "По решению ICSID (§ 358, позиция истцов), турецкой стороне говорили, что кроме «Алмэкса» акционером Investel был и тогдашний министр транспорта и коммуникаций. По § 78 учредители Investel — «Алмэкс» (51%) и ТОО «Гирамат» (49%); кто стоял за «Гираматом», решение не говорит.",
+   "quote": "Claimants were also told that, in addition to Almex, the Minister of Transportation and Telecommunications ... was also a shareholder in Investel",
+   "paragraph": "§ 358; § 78",
+   "speaker": "истцы (Rumeli, Telsim), с чужих слов",
+   "class": "D5",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [
+    "H-ACCESS-FOR-EQUITY",
+    "H-KARTEL"
+   ],
+   "claim": "H2498"
+  },
+  {
+   "source": "WL08AS1309",
+   "event_date": "1999",
+   "statement": "По депеше 08ASTANA1309, в 1999 году государственный антикоррупционный комитет проверял, как одна частная компания получила контроль над всеми телекоммуникационными услугами для правительства; обвинений не последовало.",
+   "quote": "allowing a single private company to control all of the government's telecommunications services",
+   "paragraph": "¶6",
+   "speaker": "автор депеши",
+   "class": "D3",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "H-ASTEL-STATE-SHARE"
+   ],
+   "claim": "H2499"
+  },
+  {
+   "source": "WL09AS1432",
+   "event_date": "2002",
+   "statement": "По депеше 09ASTANA1432, со слов собеседника, имя которого депеша просит не раскрывать: во время спора вокруг K-Mobile Т. Кулибаев якобы получил компанию за $1 000 и продал её Beeline за $350 млн. Это неподтверждённое обвинение.",
+   "quote": "during that dispute, Kulibayev \"stole the company\" for $1,000, then sold it to Russian mobile phone operator Beeline for $350 million",
+   "paragraph": "¶7",
+   "speaker": "собеседник посольства, имя защищено; не участник сделки",
+   "class": "D5",
+   "relation": "противоречит",
+   "amount": "350 000 000 USD",
+   "hypotheses": [
+    "H-KARTEL"
+   ],
+   "claim": "H2500"
+  },
+  {
+   "source": "WL08AS282",
+   "event_date": "2008-02",
+   "statement": "По депеше 08ASTANA282, Ю. Цхай (в тексте Tckhay) — президент Банка Каспийский и прежний председатель «Куата», которого сменил О. Нам.",
+   "quote": "The previous Kuat chairman, Yuriy Tckhay, is also a Kazakhstani Korean. Tckhay is currently the President of Caspian Bank",
+   "paragraph": "¶5",
+   "speaker": "автор депеши",
+   "class": "D3",
+   "relation": "подтверждает",
+   "amount": "",
+   "hypotheses": [
+    "H-KUAT-CREDIT",
+    "H-KUAT-JUNE2001-TSKHAI",
+    "H-TSKHAI-CASPIAN"
+   ],
+   "claim": "H2501"
+  },
+  {
+   "source": "WL08AS282",
+   "event_date": "1999",
+   "statement": "По депеше 08ASTANA282, Ю. Цхай с 1999 года возглавлял политсовет партии «Отан».",
+   "quote": "since 1999 as been the Chairman of the Political Council of the ruling Nur Otan (previously Otan) party",
+   "paragraph": "¶5",
+   "speaker": "автор депеши",
+   "class": "D3",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2502"
+  },
+  {
+   "source": "WL08AS282",
+   "event_date": "1990",
+   "statement": "По депеше 08ASTANA282, со слов второго секретаря посольства Южной Кореи, в начале 1990-х южнокорейские компании опирались на местных корейцев, а многие транснациональные корейские фирмы завели деловые отношения с компаниями казахстанских корейцев, что помогло тем пережить 1990-е.",
+   "quote": "many South Korean multinationals developed business relationships with local Kazakhstani Korean-owned companies, assisting the survival and development of those firms",
+   "paragraph": "¶7",
+   "speaker": "дипломат посольства Южной Кореи",
+   "class": "D2",
+   "relation": "подтверждает",
+   "amount": "",
+   "hypotheses": [
+    "H-DOSTAR-HANWHA",
+    "H-DOSTAR-SOCIAL-CAPITAL"
+   ],
+   "claim": "H2503"
+  },
+  {
+   "source": "WL09AS173",
+   "event_date": "2009-01",
+   "statement": "По депеше 09ASTANA173, со слов сотрудника посольства Южной Кореи, большинство известных предпринимателей-корейцев Казахстана не продвигают южнокорейский бизнес.",
+   "quote": "most of these ethnic Korean businessmen are not actively promoting South Korean business interests in Kazakhstan",
+   "paragraph": "¶5",
+   "speaker": "дипломат посольства Южной Кореи",
+   "class": "D2",
+   "relation": "ослабляет",
+   "amount": "",
+   "hypotheses": [
+    "H-TSKHAI-CASPIAN",
+    "H-DOSTAR-SOCIAL-CAPITAL"
+   ],
+   "claim": "H2504"
+  },
+  {
+   "source": "WL09AS169",
+   "event_date": "2001",
+   "statement": "По депеше 09ASTANA169, со слов дипломата Южной Кореи, правительство Казахстана давило на Samsung, чтобы та вышла из «Казахмыса», так как предпочитало местных владельцев.",
+   "quote": "the Kazakhstani government pressured Samsung to withdraw from Kazakhmys because of its preference for domestic ownership",
+   "paragraph": "¶5 (примечание)",
+   "speaker": "дипломат посольства Южной Кореи, не участник сделки",
+   "class": "D2",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [
+    "C6",
+    "C1"
+   ],
+   "claim": "H2505"
+  },
+  {
+   "source": "WL09AS169",
+   "event_date": "1995",
+   "statement": "По депеше 09ASTANA169, в 1995 году Samsung получила 75% «Казахмыса», а к 2005 году полностью вышла.",
+   "quote": "In 1995, Samsung acquired 75 percent of the shares of Kazakhmys ... by 2005, Samsung had divested itself from its entire stake",
+   "paragraph": "¶5 (примечание)",
+   "speaker": "автор депеши",
+   "class": "D3",
+   "relation": "противоречит",
+   "amount": "",
+   "hypotheses": [
+    "C6"
+   ],
+   "claim": "H2506"
+  },
+  {
+   "source": "WL06",
+   "event_date": "1993",
+   "statement": "По депеше 06ALMATY282 (официальная статистика), валовые прямые инвестиции из Южной Кореи в 1993–2003 годах — $1 750,8 млн, в 2004 году — $72,5 млн.",
+   "quote": "South Korea 1750.8 72.5 40.5 1863.8",
+   "paragraph": "без номеров абзацев",
+   "speaker": "статистика в пересказе посольства",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "1 750,8 млн USD",
+   "hypotheses": [
+    "H-DOSTAR-HANWHA"
+   ],
+   "claim": "H2507"
+  },
+  {
+   "source": "WL06",
+   "event_date": "2006-01",
+   "statement": "По депеше 06ALMATY282, посольство считало, что на практике инвестору может понадобиться СП с местным партнёром, имеющим связи.",
+   "quote": "a joint venture with a well-connected local partner is a prerequisite to navigating the legal and political complexities of operating in Kazakhstan",
+   "paragraph": "без номеров абзацев",
+   "speaker": "автор депеши",
+   "class": "D3",
+   "relation": "подтверждает",
+   "amount": "",
+   "hypotheses": [
+    "H-ACCESS-FOR-EQUITY"
+   ],
+   "claim": "H2508"
+  },
+  {
+   "source": "WL07AS1122",
+   "event_date": "2007-04",
+   "statement": "По депеше 07ASTANA1122, со слов представителя создаваемого холдинга «Самгау», холдингу передадут государственные доли в KazTransCom, «Кателко», «Казтелерадио» и Казпочте.",
+   "quote": "Samgau will also control the GOK's shares in KazTransCom, KaTelCo, KazTeleRadio, and KazPost",
+   "paragraph": "¶7",
+   "speaker": "представитель холдинга «Самгау»",
+   "class": "D2",
+   "relation": "противоречит",
+   "amount": "",
+   "hypotheses": [
+    "H-KTC-SPLIT",
+    "H-KTC-PRIV"
+   ],
+   "claim": "H2509"
+  },
+  {
+   "source": "WL06A1444",
+   "event_date": "2006-04",
+   "statement": "По депеше 06ALMATY1444 (пересказ «Интерфакса» от 07.04.2006), акционеры «Казахтелекома» одобрили покупку 100% Mobile Telecom Service, ещё 50% «Алтела» и 54% «Нурсата» за $220 млн; вторую половину «Алтела» держала Wireless Technology Corporation.",
+   "quote": "while Wireless Technology Corporation owned the other 50%",
+   "paragraph": "¶6",
+   "speaker": "«Интерфакс-Казахстан»",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "220 000 000 USD",
+   "hypotheses": [
+    "H-TELECOM"
+   ],
+   "claim": "H2510"
+  },
+  {
+   "source": "WL05A1434",
+   "event_date": "2005",
+   "statement": "По депеше 05ALMATY1434, три казахстанские фирмы, действовавшие, по словам посольства, в интересах С. Буркитбаева, договорились купить 65,5% СП «Белкамит» у американской BSI за $5,5 млн и получили акции до уплаты согласованной цены.",
+   "quote": "the three firms, acting on Burkitbayev's behalf, managed to gain control of the shares without paying BSI the agreed price",
+   "paragraph": "¶9",
+   "speaker": "автор депеши",
+   "class": "D3",
+   "relation": "новое",
+   "amount": "5 500 000 USD",
+   "hypotheses": [],
+   "claim": "H2511"
+  },
+  {
+   "source": "WL06A256",
+   "event_date": "2005-11-22",
+   "statement": "По депеше 06ALMATY256, Лондонский арбитраж 22.11.2005 решил спор о «Белкамите» в пользу BSI; ответчики — Kulan Group, Giprosvyaz, Web.KZ; 07.11.2005 акции двух из них проданы Giprosvyaz, 13.12.2005 её акции и имущество перешли к Gidromash Group.",
+   "quote": "defendants Kulan Group, Giprosvyaz, and Web.KZ",
+   "paragraph": "¶¶2–3",
+   "speaker": "юрист BSI (о выводе активов); решение арбитража",
+   "class": "D2",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2512"
+  },
+  {
+   "source": "WL08AS1121",
+   "event_date": "2003",
+   "statement": "По депеше 08ASTANA1121, Т. Кулибаев сказал послу, что сам привёл С. Буркитбаева в КазМунайГаз (в Институт нефти и газа, 2003–2007).",
+   "quote": "he first brought new KazMunayGas Chairman Serik Burkitbayev in to the company",
+   "paragraph": "¶2",
+   "speaker": "Т. Кулибаев",
+   "class": "D1",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [
+    "H-CAREER-NET",
+    "H-ACCESS-FOR-EQUITY"
+   ],
+   "claim": "H2513"
+  },
+  {
+   "source": "GIF5218867",
+   "event_date": "2011-03",
+   "statement": "По письму Stratfor (схема групп влияния), «Казахтелеком» и Народный банк отнесены к сфере Т. Кулибаева, а Ю. Цхай (в тексте Yuri Tashai) — к «корейской группе» как акционер Kaspi Bank, связанный с южнокорейскими инвесторами.",
+   "quote": "Communications (KazakhTelecom) ... Shareholder of Kaspi Bank JSC. Tied into South Korea and its foreign investment circles",
+   "paragraph": "разделы «Timur Kulibayev», «Korean Group»",
+   "speaker": "аналитик Stratfor, источник не назван",
+   "class": "D3",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "H-TSKHAI-CASPIAN"
+   ],
+   "claim": "H2514"
+  },
+  {
+   "source": "WL06",
+   "event_date": "2001",
+   "statement": "По обзору инвестиционного климата посольства, в 2001 году граждане за 30-дневный срок легализовали $480 млн без налога; почти 90% — наличными, внесёнными в банки; после срока деньги поступили в распоряжение владельцев.",
+   "quote": "Kazakhstan is repatriated $480 million under this amnesty, of which almost 90% was brought to banks in the form of cash.",
+   "paragraph": "без номеров абзацев",
+   "speaker": "посольство США, источник не назван",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "480 000 000 USD",
+   "hypotheses": [
+    "H-LATE-GROWTH",
+    "H-ALTYN-TARAZ",
+    "H-AMNESTY-2001"
+   ],
+   "claim": "H2515"
+  },
+  {
+   "source": "WL06",
+   "event_date": "1999-11",
+   "statement": "По тому же обзору, Нацбанк в 1999 году оценивал наличные на руках у населения почти в $1 млрд; частные вклады в ноябре 1999 года были меньше $300 млн.",
+   "quote": "the nearly $1 billion in cash it estimated people were hoarding at home",
+   "paragraph": "без номеров абзацев",
+   "speaker": "посольство США со ссылкой на оценку Нацбанка",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "1 000 000 000 USD",
+   "hypotheses": [
+    "H-LATE-GROWTH"
+   ],
+   "claim": "H2516"
+  },
+  {
+   "source": "KARAVAN010717",
+   "event_date": "2001-07-17",
+   "statement": "По сообщению «Каравана» (поисковая выдача), председатель Нацбанка назвал итог 70 447,834 млн ₸ ($480 217 001): 2 928 человек; более 82% — наличные доллары, 6% — наличные тенге, 11,4% — переводы из-за рубежа; около 94% пришлось на девять банков.",
+   "quote": "",
+   "paragraph": "",
+   "speaker": "председатель Нацбанка в пересказе газеты",
+   "class": "D4",
+   "relation": "подтверждает",
+   "amount": "480 217 001 USD",
+   "hypotheses": [
+    "H-LATE-GROWTH",
+    "H-AMNESTY-2001"
+   ],
+   "claim": "H2517"
+  },
+  {
+   "source": "LAW173",
+   "event_date": "2001-04-02",
+   "statement": "По закону № 173 деньги граждан зачислялись на специальные счета в банках; сведения о счетах не разглашаются, суммы не облагаются налогом, распоряжаться ими можно на следующий день после срока. Закон не распространяется на деньги от коррупционных правонарушений и ряда преступлений, а также на чужие и полученные в кредит.",
+   "quote": "денег, принадлежащих другим лицам или полученных в качестве кредитов",
+   "paragraph": "ст. 1–4, 6",
+   "speaker": "текст закона",
+   "class": "DOC",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [
+    "H-AMNESTY-2001"
+   ],
+   "claim": "H2518"
+  },
+  {
+   "source": "WL10AS72",
+   "event_date": "",
+   "statement": "По примечанию автора депеши, С. Калмурзаев в 1990-х годах ведал приватизацией.",
+   "quote": "in the 1990s, in charge of privatization",
+   "paragraph": "3",
+   "speaker": "автор депеши",
+   "class": "D3",
+   "relation": "подтверждает",
+   "amount": "",
+   "hypotheses": [
+    "H-MGMT"
+   ],
+   "claim": "H2519"
+  },
+  {
+   "source": "WL09AS1626",
+   "event_date": "",
+   "statement": "По депеше, со слов председателя Нацбанка Г. Марченко, плохие сделки под государственные гарантии начала 1990-х обошлись Казахстану почти в $2 млрд.",
+   "quote": "bad deals backed by sovereign guarantees in the early 1990s cost Kazakhstan nearly $2 billion",
+   "paragraph": "6",
+   "speaker": "Григорий Марченко",
+   "class": "D2",
+   "relation": "новое",
+   "amount": "2 000 000 000 USD",
+   "hypotheses": [
+    "H-1990",
+    "H-TRADE-FUND",
+    "H-RESTRUCT"
+   ],
+   "claim": "H2520"
+  },
+  {
+   "source": "WL06AS585",
+   "event_date": "2004-12",
+   "statement": "По депеше, со слов исполнительного директора «Бутя-Капитал» Б. Карабекова, при ликвидации фонда 1,2 млрд ₸ ($9,4 млн) распределены между 500 тыс. акционеров; это единственный из 167 фондов, что-либо выплативший.",
+   "quote": "1.2 billion tenge ($9.4 million) was distributed to its 500,000 shareholders, making it the only one of",
+   "paragraph": "4",
+   "speaker": "Бауржан Карабеков (сторона дела)",
+   "class": "D1",
+   "relation": "подтверждает",
+   "amount": "1 200 000 000 KZT",
+   "hypotheses": [
+    "H-IPF-EXIT",
+    "C1",
+    "C4"
+   ],
+   "claim": "H2521"
+  },
+  {
+   "source": "WL06AS919",
+   "event_date": "1996",
+   "statement": "По депеше, обвинение против Б. Абилова, Б. Карабекова и У. Бекбосына касалось 1996–1998 годов, когда Абилов возглавлял наблюдательный совет фонда «Бутя-Капитал»; все трое вину не признали (07ASTANA522).",
+   "quote": "during the period from 1996 to 1998 when Abilov was the chairman of the Butya-Capital Investment Fund (BCIF) Supervising Board",
+   "paragraph": "10",
+   "speaker": "обвинение в пересказе посольства",
+   "class": "D4",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "H-IPF-EXIT",
+    "C4"
+   ],
+   "claim": "H2522"
+  },
+  {
+   "source": "WL05A3790",
+   "event_date": "2002",
+   "statement": "По открытому письму Ж. Туякбая от 4.10.2005 в пересказе депеши, в 2002 году Samsung продала акции «Казахмыса» трём управляющим: В. Киму (47%), Ён Гу Ча (38,1%), О. Новачуку (12,5%).",
+   "quote": "In 2002 Samsung sold its shares to three managers of the enterprise: president Vladimir Kim (47%), general manager Yong Ku Cha (38.1%), and Oleg Novachuk (12.5%).",
+   "paragraph": "7",
+   "speaker": "Жармахан Туякбай (кандидат оппозиции)",
+   "class": "D5",
+   "relation": "противоречит",
+   "amount": "",
+   "hypotheses": [
+    "C6"
+   ],
+   "claim": "H2523"
+  },
+  {
+   "source": "WL07AS1642",
+   "event_date": "2007-06",
+   "statement": "По депеше, основанной на прессе, 18,8% ENRC в 2007 году принадлежало председателю «Казахмыса» В. Киму, 56,4% — Шодиеву, Ибрагимову и Машкевичу, 24,8% — государству.",
+   "quote": "the Kazakhstani government owns 24.8%, with 18.8% held by Vladimir Kim, chairman of Kazakhmys",
+   "paragraph": "3",
+   "speaker": "пресса в пересказе посольства",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [
+    "C6"
+   ],
+   "claim": "H2524"
+  },
+  {
+   "source": "WL07AS1642",
+   "event_date": "1997",
+   "statement": "По депеше, со ссылкой на прессу, в 1997 году троих акционеров ENRC проверяли в Бельгии по подозрению в отмывании денег, а в государственной проверке группы Tractebel они были свидетелями; спор с Trans-World к уголовному преследованию не привёл.",
+   "quote": "were witnesses in a government audit of Belgian industrial group Tractabel",
+   "paragraph": "7",
+   "speaker": "пресса в пересказе посольства",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "C1"
+   ],
+   "claim": "H2525"
+  },
+  {
+   "source": "WL05A2283",
+   "event_date": "",
+   "statement": "По депеше, Дж. Сорос передал послу слова президента: деньги, полученные от Гиффена, законно вошли в нефтяной фонд.",
+   "quote": "the money that had been received from Giffen had become part of the oil fund in accordance with the law",
+   "paragraph": "5",
+   "speaker": "Джордж Сорос, пересказ слов Н. Назарбаева",
+   "class": "D2",
+   "relation": "ослабляет",
+   "amount": "",
+   "hypotheses": [
+    "C1"
+   ],
+   "claim": "H2526"
+  },
+  {
+   "source": "WL08AS2095",
+   "event_date": "2008-10",
+   "statement": "По депеше, $84 млн, замороженные в связи с делом Гиффена, переданы для благотворительных выплат фонду «Бота».",
+   "quote": "$84 million in frozen bank funds linked to the James Giffen bribery case",
+   "paragraph": "7",
+   "speaker": "представитель Всемирного банка Шаталов",
+   "class": "D2",
+   "relation": "ослабляет",
+   "amount": "84 000 000 USD",
+   "hypotheses": [
+    "C1"
+   ],
+   "claim": "H2527"
+  },
+  {
+   "source": "WL09AS2264",
+   "event_date": "",
+   "statement": "По депеше, со ссылкой на прессу, М. Сейсембаев признал направление заёмных средств на увеличение капитала банка «Альянс».",
+   "quote": "the disbursement of borrowed funds to increase the bank's equity",
+   "paragraph": "5",
+   "speaker": "Маргулан Сейсембаев в пересказе прессы",
+   "class": "D4",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "H-DELTA",
+    "H-RAKHIMZHAN-ID"
+   ],
+   "claim": "H2528"
+  },
+  {
+   "source": "WL07AS2323",
+   "event_date": "2007-08",
+   "statement": "По депеше, легализация 2006–2007 годов дала 844 млрд ₸ (около $6,9 млрд), в том числе 538,4 млрд ₸ наличными и 29,5 млрд ₸ ценными бумагами.",
+   "quote": "cash accounted for 63.7% or 538.4 billion tenge ($4.3 billion)",
+   "paragraph": "2–3",
+   "speaker": "официальное сообщение в пересказе посольства",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "844 000 000 000 KZT",
+   "hypotheses": [],
+   "claim": "H2529"
+  },
+  {
+   "source": "WL07AS1104",
+   "event_date": "2001",
+   "statement": "По депеше, легализованное к апрелю 2007 года вчетверо превысило первую волну 2001 года; активы, по распространённому мнению, приобретены незаконно в период приватизации.",
+   "quote": "widely believed to have been acquired illegally during the privatization period",
+   "paragraph": "3–4",
+   "speaker": "автор депеши",
+   "class": "D3",
+   "relation": "новое",
+   "amount": "2 000 000 000 USD",
+   "hypotheses": [],
+   "claim": "H2530"
+  },
+  {
+   "source": "WL05A3455",
+   "event_date": "1997",
+   "statement": "По депеше, на пресс-конференции оппозиции 22.09.2005 среди незаконно приватизированных в 1997 году названы «Балхашмыс» и энергопредприятие Жезказгана.",
+   "quote": "enterprises illegally privatized in 1997 included the major copper giant \"Balkhashmys\"",
+   "paragraph": "8",
+   "speaker": "представители оппозиции",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "C6"
+   ],
+   "claim": "H2531"
+  },
+  {
+   "source": "WL09AS1762",
+   "event_date": "2005",
+   "statement": "По неподтверждённому сообщению Ж. Туякбая, условием назначения М. Аблязова в БТА была передача 60% акций президенту.",
+   "quote": "transfer 60% of BTA's shares to Nazarbayev",
+   "paragraph": "6",
+   "speaker": "Жармахан Туякбай",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2532"
+  },
+  {
+   "source": "WL05AN247",
+   "event_date": "2005-01-12",
+   "statement": "По депеше посольства США в Анкаре, со слов местного консультанта компании, в числе участников Thrace Development Company (проект нефтепровода в обход Босфора) — бывший премьер-министр Казахстана Н. Балгимбаев и председатель строительной компании Fintraco С. Харуноглу.",
+   "quote": "revealed that the other TDC partners included former Kazakh Prime Minister Nurlan Balgimbaev and Servet Harunoglu, Fintraco Construction Chairman",
+   "paragraph": "¶3",
+   "speaker": "юрист и местный консультант Thrace Development Company Й. Оз",
+   "class": "D2",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2533"
+  },
+  {
+   "source": "WL04AN5719",
+   "event_date": "2003-06",
+   "statement": "По депешам посольства США в Анкаре, Thrace Development Company подала заявку на разрешение в июне 2003 года; уже в августе и октябре 2004 года посольство отмечало в ней казахстанские интересы, не называя лиц.",
+   "quote": "Thrace Development Company (American Howard Lowe advocacy request; Kazakh interests) applied June 2003",
+   "paragraph": "¶4",
+   "speaker": "посольство США в Анкаре",
+   "class": "D3",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2534"
+  },
+  {
+   "source": "WL04AN3419",
+   "event_date": "2004-06",
+   "statement": "По депеше посольства США в Анкаре, со слов председателя Thrace Development Company Х. Лоу, у проекта есть финансирование и обязательства нефтяных компаний по прокачке; стоимость трубы — около 615 млн долларов.",
+   "quote": "Thrace Chairman Lowe told us that he has financial banking for the project and adequate throughput commitments from several oil companies",
+   "paragraph": "¶5",
+   "speaker": "Х. Лоу, председатель компании",
+   "class": "D1",
+   "relation": "указатель",
+   "amount": "615 000 000 USD",
+   "hypotheses": [],
+   "claim": "H2535"
+  },
+  {
+   "source": "WL05AN247",
+   "event_date": "2004-12-08",
+   "statement": "По депеше посольства США в Анкаре, со слов Х. Лоу, 16–17% Thrace Development Company принадлежит М. Карамехмету, главе группы Çukurova.",
+   "quote": "noting that Karamehmet's share constituted 16-17 %",
+   "paragraph": "¶1",
+   "speaker": "Х. Лоу, председатель компании",
+   "class": "D2",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2536"
+  },
+  {
+   "source": "WL03AN7051",
+   "event_date": "2003-11",
+   "statement": "По депеше посольства США в Анкаре, со ссылкой на турецкую прессу, за турецкий нефтепереработчик Tüpraş боролись «Татнефть» и совместная заявка группы Çukurova с казахстанской нефтяной компанией, имя которой не названо.",
+   "quote": "only two companies bid on Tupras: Tataristan National Petroleum Company (TatarNeft) and a joint venture between Cukurova Holdings and a Kazakh oil company",
+   "paragraph": "¶8",
+   "speaker": "турецкая пресса",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2537"
+  },
+  {
+   "source": "WL04IS90",
+   "event_date": "2004-01-14",
+   "statement": "По депеше генконсульства США в Стамбуле, проигравший тендер консорциум «Анадолу» (Çukurova и казахстанский партнёр) 14 января 2004 года объявил, что готов дать за две трети Tüpraş больше 1,3 млрд долларов; повышение цены не приняли.",
+   "quote": "The losing bidder, Anadolu Consortium, which includes Cukurova Holding and a Kazakh partner, briefly muddied the waters on January 14 by announcing it would raise its bid above 1.3 billion USD",
+   "paragraph": "¶1, 3",
+   "speaker": "объявление консорциума в пересказе консульства",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "1 300 000 000 USD",
+   "hypotheses": [],
+   "claim": "H2538"
+  },
+  {
+   "source": "WL09LO712",
+   "event_date": "2005",
+   "statement": "По депеше посольства США в Лондоне, со слов М. Аблязова, в 2005 году президент лично попросил его вернуться из Москвы, возглавить БТА и собрать воедино его акции — при условии, что он не будет заниматься политикой.",
+   "quote": "Ablyazov was charged with consolidating BTA's shares and increasing the bank's performance as long as Ablyazov promised to remain politically inactive",
+   "paragraph": "¶5",
+   "speaker": "М. Аблязов",
+   "class": "D1",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2539"
+  },
+  {
+   "source": "WL09LO712",
+   "event_date": "2009-03-20",
+   "statement": "По депеше посольства США в Лондоне, со слов М. Аблязова, президент прямо или косвенно контролирует более 80% финансового сектора Казахстана, а многие активы записаны на членов семьи.",
+   "quote": "Ablyazov estimated that the President either directly or indirectly controls over 80 percent of the Kazakh financial sector, with many assets cloaked under family members' names",
+   "paragraph": "¶3",
+   "speaker": "М. Аблязов",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2540"
+  },
+  {
+   "source": "WL09LO712",
+   "event_date": "2007",
+   "statement": "По депеше посольства США в Лондоне, со слов М. Аблязова, в 2007 году он продал личные активы, а в ноябре 2008 года получил от государства лицензию на вывоз этих денег за границу.",
+   "quote": "the Government's issuance in November 2008 of a license to allow Ablyazov to export the money as part of his official income",
+   "paragraph": "¶7",
+   "speaker": "М. Аблязов",
+   "class": "D1",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2541"
+  },
+  {
+   "source": "WL08VI1848",
+   "event_date": "2007",
+   "statement": "По депеше посольства США в Вене, Bank Austria купил АТФБанк в 2007 году за 1,45 млрд евро.",
+   "quote": "Also in 2007, BA bought ATF-Bank (the third largest bank in Kazakhstan) for EUR 1.45 billion",
+   "paragraph": "¶11",
+   "speaker": "посольство США в Вене по встречам с австрийскими банками",
+   "class": "D4",
+   "relation": "подтверждает",
+   "amount": "1 450 000 000 EUR",
+   "hypotheses": [
+    "H-ATF"
+   ],
+   "claim": "H2542"
+  },
+  {
+   "source": "WL07TA3087",
+   "event_date": "1999",
+   "statement": "По депеше посольства США в Тель-Авиве, со ссылкой на газету «Едиот ахронот», А. Гайдамак в 1999–2004 годах вложил крупную сумму в казахстанскую компанию по добыче и продаже урана.",
+   "quote": "from 1999 to 2004 oligarch Arkady Gaidamak ... invested a large sum in a Kazakh company mining and selling uranium",
+   "paragraph": "обзор прессы",
+   "speaker": "газета «Едиот ахронот»",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2543"
+  },
+  {
+   "source": "NTIKAZSAB",
+   "event_date": "1999-04-16",
+   "statement": "По справке NTI (прочитана только в поисковой выдержке), 16.04.1999 Sabton Ltd., кипрская дочерняя компания израильской Africa Israel Investment, купила Целинный горно-химический комбинат за 36 млн тенге.",
+   "quote": "on 16 April 1999 Sabton Limited, a Cyprus-registered subsidiary of the Israeli-owned Africa Israel Investment Ltd., bought the Combine for 36 million tenge",
+   "paragraph": "выдержка",
+   "speaker": "NTI",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "36 000 000 KZT",
+   "hypotheses": [],
+   "claim": "H2544"
+  },
+  {
+   "source": "WL09TB529",
+   "event_date": "2006",
+   "statement": "По депеше посольства США в Тбилиси, со слов местного заместителя директора, «КазТрансГаз» купил газовые сети Тбилиси в 2006 году за 12 млн долларов, а долг компании вырос до 167 млн, из них 50 млн — банку Credit Suisse и 57 млн — «КазМунайГазу».",
+   "quote": "it must also repay USD 10.3 million to the Bank of Georgia and USD 50 million to Credit Suisse",
+   "paragraph": "¶2, 4",
+   "speaker": "заместитель генерального директора «КазТрансГаз-Тбилиси»",
+   "class": "D2",
+   "relation": "новое",
+   "amount": "12 000 000 USD",
+   "hypotheses": [],
+   "claim": "H2545"
+  },
+  {
+   "source": "GIF5452468",
+   "event_date": "2005",
+   "statement": "По неподтверждённому сообщению в письме Stratfor (пересказ блога), Е. Досмухамедов утверждал, что «КазМунайГаз» перевёл около 2 млн долларов американской лоббистской фирме Worldwide Strategic Partners при подготовке визита Р. Чейни.",
+   "quote": "some $2 million were transferred from Kazmunaigas ... to Payne's firm \"Worldwide Strategic Partners.\"",
+   "paragraph": "абзац 4",
+   "speaker": "Е. Досмухамедов через блог Roberts Report",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "2 000 000 USD",
+   "hypotheses": [],
+   "claim": "H2546"
+  },
+  {
+   "source": "WL07PA830",
+   "event_date": "2007-03",
+   "statement": "По депеше посольства США в Париже, на рабочей группе ОЭСР по подкупу США сообщили, что дело Гиффена после решения апелляционного суда вернулось в суд первой инстанции из-за спора о доступе к секретным документам.",
+   "quote": "reported that Second Circuit decision had been received and the case will be further litigated in the trial court regarding access to classified documents",
+   "paragraph": "¶11",
+   "speaker": "делегация США в ОЭСР",
+   "class": "D1",
+   "relation": "подтверждает",
+   "amount": "",
+   "hypotheses": [],
+   "claim": "H2547"
+  },
+  {
+   "source": "PE_TIKU_REPLY",
+   "event_date": "2007",
+   "statement": "Сторона А. Тику подтверждает: фонд Handoxx выдал MERIX International Ventures заём 283 млн долларов в 2007 году; сначала беспроцентный, позже под 6,5% годовых.",
+   "quote": "the loan of USD 283 million granted by Handoxx Fund to Merix International Ventures in 2007",
+   "paragraph": "п. 4",
+   "speaker": "А. Тику и Xena Investments (бывшая Oilex NV)",
+   "class": "D1",
+   "relation": "ослабляет",
+   "amount": "283 000 000 USD",
+   "hypotheses": [
+    "H-MERIX-HANDOXX-LOAN",
+    "H-HALYK-2004-BLOCK-RETURN",
+    "H-NELSON-EII-TRACE"
+   ],
+   "claim": "H2548"
+  },
+  {
+   "source": "PE_TIKU_REPLY",
+   "event_date": "2006",
+   "statement": "Сторона А. Тику утверждает: в фонд Handoxx вкладывал только А. Тику через Oilex NV и Energy Investments International; ни Т. Кулибаев, ни его компании в фонд не вкладывали.",
+   "quote": "Neither Mr. Kulibayev nor any of his companies invested in this Fund.",
+   "paragraph": "п. 2",
+   "speaker": "А. Тику и Xena Investments (бывшая Oilex NV)",
+   "class": "D1",
+   "relation": "противоречит",
+   "amount": "",
+   "hypotheses": [
+    "H-MERIX-HANDOXX-LOAN",
+    "H-NELSON-EII-TRACE",
+    "H-XENA-SPARTI"
+   ],
+   "claim": "H2549"
+  },
+  {
+   "source": "VITOLPE18",
+   "event_date": "2007",
+   "statement": "Public Eye по имеющимся у него документам: в 2007 году из траста Credit Suisse 283 млн долларов ушли MERIX как заём, и на эти деньги, в частности, куплена недвижимость в Великобритании; ещё около 101 млн долларов MERIX заняла у Oilex (в тексте буквально «US$101 dollars», слово «млн» восстановлено по смыслу).",
+   "quote": "In 2007, $ 283 million were withdrawn from the trust and transferred to Merix International Ventures",
+   "paragraph": "раздел «Generous transfers»",
+   "speaker": "редакция Public Eye",
+   "class": "D4",
+   "relation": "ослабляет",
+   "amount": "283 000 000 и 101 000 000 USD",
+   "hypotheses": [
+    "H-MERIX-HANDOXX-LOAN",
+    "H-HALYK-2004-BLOCK-RETURN"
+   ],
+   "claim": "H2550"
+  },
+  {
+   "source": "NEURAS8061",
+   "event_date": "2006",
+   "statement": "Русский текст того же заявления совпадает с пересказом Stratfor: 110 млн долларов на акции Народного банка через «Халык Финанс» на «подставных» лиц; приложение 8 — договор займа Handoxx и MERIX на 300 млн долларов.",
+   "quote": "110 миллионов долларов США были израсходованы на покупку через АО «Халык Финанс» акций АО «Народный сберегательный банк Казахстана»",
+   "paragraph": "п. 3.2; приложение 8",
+   "speaker": "М. Аблязов",
+   "class": "D5",
+   "relation": "указатель",
+   "amount": "110 000 000 USD; 300 000 000 USD",
+   "hypotheses": [
+    "H-MERIX-HANDOXX-LOAN",
+    "H-NELSON-EII-TRACE",
+    "H-HALYK-2004-BLOCK-RETURN"
+   ],
+   "claim": "H2551"
+  },
+  {
+   "source": "PRAVO100319",
+   "event_date": "2010-03-19",
+   "statement": "Финансовая полиция 19.03.2010 отказалась возбудить дело по заявлениям М. Аблязова: её председатель сообщил, что ни один указанный в них факт не подтвердился.",
+   "quote": "ни один факт, указанный в заявлениях Аблязова, в ходе проверки не нашел своего подтверждения",
+   "paragraph": "слова на брифинге",
+   "speaker": "председатель финансовой полиции",
+   "class": "D1",
+   "relation": "ослабляет",
+   "amount": "",
+   "hypotheses": [
+    "H-MERIX-HANDOXX-LOAN",
+    "H-NELSON-EII-TRACE"
+   ],
+   "claim": "H2552"
+  },
+  {
+   "source": "TENGRI100616",
+   "event_date": "2010-06-16",
+   "statement": "Медеуский районный суд Алматы удовлетворил гражданский иск Т. Кулибаева к М. Аблязову (сообщение от 16.06.2010).",
+   "quote": "Медеуский районный суд Алматы удовлетворил гражданский иск",
+   "paragraph": "первый абзац",
+   "speaker": "Tengrinews",
+   "class": "D4",
+   "relation": "ослабляет",
+   "amount": "",
+   "hypotheses": [
+    "H-MERIX-HANDOXX-LOAN"
+   ],
+   "claim": "H2553"
+  },
+  {
+   "source": "KASE96166",
+   "event_date": "2001-07-03",
+   "statement": "На 3 июля 2001 года легализовано 21,512 млрд ₸ (около 147 млн долларов); основная часть пришла в семь банков, в их числе Казкоммерцбанк и Народный банк; около 55% — наличные доллары, около 30% — переводы из-за рубежа.",
+   "quote": "Основная доля легализованных денег, по его словам, приходится на семь крупнейших казахстанских банков",
+   "paragraph": "полный текст",
+   "speaker": "председатель Нацбанка Г. Марченко",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "21 512 000 000 KZT",
+   "hypotheses": [
+    "H-AMNESTY-2001"
+   ],
+   "claim": "H2554"
+  },
+  {
+   "source": "VITOLPE18",
+   "event_date": "2008-10-23",
+   "statement": "По Public Eye, 23.10.2008 финансовый советник А. Тику просил банкира Credit Suisse отсрочить возврат займа, выданного MERIX, и обещал погасить остаток дивидендами или займами от операционных компаний.",
+   "quote": "push back the deadline for repaying a loan granted to Merix International Venture Limited",
+   "paragraph": "раздел «An explosive document»",
+   "speaker": "редакция Public Eye",
+   "class": "D4",
+   "relation": "новое",
+   "amount": "",
+   "hypotheses": [
+    "H-MERIX-HANDOXX-LOAN",
+    "H-HALYK-2004-BLOCK-RETURN"
+   ],
+   "claim": "H2557"
+  },
+  {
+   "source": "WL06A603",
+   "event_date": "2006-02",
+   "statement": "По депеше 06ALMATY603, собеседник посольства предсказал продажу месторождения Каламкас; в той же фразе сказано, что оно «в значительной части» принадлежит Д. Назарбаевой. Это может быть пояснение автора депеши, а не слова собеседника.",
+   "quote": "MangistauMunaiGaz's onshore Kalamkas field, owned in large part by Dariga Nazarbayeva",
+   "paragraph": "¶4",
+   "speaker": "автор депеши или собеседник, неясно",
+   "class": "D3",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "H-CAP-CONTROL"
+   ],
+   "claim": "H2555"
+  },
+  {
+   "source": "WL09AS170",
+   "event_date": "2009-01",
+   "statement": "По депеше 09ASTANA170, 12.01.2009 КазМунайГаз подписал договор о покупке 50% плюс двух голосующих акций Мангистаумунайгаза у индонезийской Central Asia Petroleum.",
+   "quote": "signed a contract to buy a 50% stake plus two voting shares in MangistauMunayGas (MMG) from the Indonesian-based Central Asia Petroleum Ltd.",
+   "paragraph": "¶10",
+   "speaker": "посольство по открытым сведениям",
+   "class": "D4",
+   "relation": "указатель",
+   "amount": "",
+   "hypotheses": [
+    "H-CAP-CONTROL"
+   ],
+   "claim": "H2556"
+  }
+ ],
+ "edges": [
+  {
+   "from": "BNP",
+   "to": "Народный банк",
+   "type": "предложение о покупке",
+   "date": "2005?",
+   "class": "D5",
+   "source": "GIF5467705"
+  },
+  {
+   "from": "У. Рэмзи",
+   "to": "группы Казкоммерцбанка и Народного банка",
+   "type": "пытался работать вместе в проекте Nelson, интересы разошлись",
+   "date": "конец 1990-х",
+   "class": "D5",
+   "source": "GIF5520859"
+  },
+  {
+   "from": "А. Елемесов",
+   "to": "группа «Алмэкс»",
+   "type": "представитель в совете банка",
+   "date": "2008-03",
+   "class": "D4",
+   "source": "WL08A618"
+  },
+  {
+   "from": "КазТрансГаз",
+   "to": "Народный банк",
+   "type": "объявленная покупка АПК, долг банку",
+   "date": "2005-06-27",
+   "class": "D4",
+   "source": "WL2407"
+  },
+  {
+   "from": "Казахтелеком",
+   "to": "Казкоммерцбанк",
+   "type": "перевод счетов из Казпочтабанка",
+   "date": "1996",
+   "class": "D3",
+   "source": "WL08AS1309"
+  },
+  {
+   "from": "С. Мынбаев",
+   "to": "Казкоммерцбанк",
+   "type": "бывший совладелец (по словам собеседника)",
+   "date": "",
+   "class": "D2",
+   "source": "WL10AS72"
+  },
+  {
+   "from": "У. Рэмзи",
+   "to": "Nelson Resources",
+   "type": "инвестор (по письму)",
+   "date": "1990-е",
+   "class": "D5",
+   "source": "GIF5520859"
+  },
+  {
+   "from": "Зять президента РК",
+   "to": "Nelson Resources",
+   "type": "среди мажоритарных владельцев",
+   "date": "2005-10",
+   "class": "D2",
+   "source": "WL05A3857"
+  },
+  {
+   "from": "КазМунайГаз",
+   "to": "ТенизСервис",
+   "type": "49%",
+   "date": "2010-01",
+   "class": "D2",
+   "source": "WL10AS119"
+  },
+  {
+   "from": "Waterford International Holdings Ltd",
+   "to": "ТенизСервис",
+   "type": "51%",
+   "date": "2022",
+   "class": "DOC",
+   "source": "SKTENIZ22"
+  },
+  {
+   "from": "КТЖ",
+   "to": "ТЭК-Алматы; ТЭК-Астана; ТЭК-Батыс",
+   "type": "продажа топливных баз",
+   "date": "2001-11-05",
+   "class": "D4",
+   "source": "ORDATEK23B"
+  },
+  {
+   "from": "Т. Кулибаев",
+   "to": "КазСтройСервис",
+   "type": "50% (позиция юристов)",
+   "date": "2007-06",
+   "class": "D1",
+   "source": "ICIJ24VIS"
+  },
+  {
+   "from": "ТОО «Гирамат»",
+   "to": "Investel",
+   "type": "учредитель 49%",
+   "date": "1998-02-11",
+   "class": "DOC",
+   "source": "ICSID08R"
+  },
+  {
+   "from": "Т. Кулибаев",
+   "to": "С. Буркитбаев",
+   "type": "привёл в КМГ (по его словам)",
+   "date": "2003",
+   "class": "D1",
+   "source": "WL08AS1121"
+  },
+  {
+   "from": "Ю. А. Цхай",
+   "to": "«Куат»",
+   "type": "прежний председатель (даты не указаны)",
+   "date": "до 2008-02",
+   "class": "D3",
+   "source": "WL08AS282"
+  },
+  {
+   "from": "Wireless Technology Corporation",
+   "to": "«Алтел»",
+   "type": "доля 50%",
+   "date": "до 2006-04",
+   "class": "D4",
+   "source": "WL06A1444"
+  },
+  {
+   "from": "Правительство РК",
+   "to": "Samsung",
+   "type": "давление с целью выхода из «Казахмыса» (по рассказу)",
+   "date": "до 2005",
+   "class": "D2",
+   "source": "WL09AS169"
+  },
+  {
+   "from": "Владимир Ким",
+   "to": "ENRC",
+   "type": "держатель 18,8%",
+   "date": "2007-06",
+   "class": "D4",
+   "source": "WL07AS1642"
+  },
+  {
+   "from": "Бауржан Карабеков",
+   "to": "Бутя-Капитал",
+   "type": "исполнительный директор",
+   "date": "1996/1998",
+   "class": "D4",
+   "source": "WL06AS919"
+  },
+  {
+   "from": "Нурлан Балгимбаев",
+   "to": "Thrace Development Company",
+   "type": "партнёр (со слов юриста)",
+   "date": "2005-01",
+   "class": "D2",
+   "source": "WL05AN247"
+  },
+  {
+   "from": "казахстанская нефтяная компания (не названа)",
+   "to": "консорциум «Анадолу»",
+   "type": "участник заявки",
+   "date": "2003-11",
+   "class": "D4",
+   "source": "WL03AN7051"
+  },
+  {
+   "from": "Çukurova Holding",
+   "to": "консорциум «Анадолу»",
+   "type": "участник заявки",
+   "date": "2004-01",
+   "class": "D4",
+   "source": "WL04IS90"
+  },
+  {
+   "from": "Credit Suisse",
+   "to": "КазТрансГаз-Тбилиси",
+   "type": "заём 50 млн USD",
+   "date": "2009-03",
+   "class": "D2",
+   "source": "WL09TB529"
+  },
+  {
+   "from": "Bank Austria",
+   "to": "АТФБанк",
+   "type": "покупка за 1,45 млрд EUR",
+   "date": "2007",
+   "class": "D4",
+   "source": "WL08VI1848"
+  },
+  {
+   "from": "А. Гайдамак",
+   "to": "урановая компания Казахстана (не названа)",
+   "type": "вложение",
+   "date": "1999/2004",
+   "class": "D4",
+   "source": "WL07TA3087"
+  },
+  {
+   "from": "фонд Handoxx",
+   "to": "MERIX International Ventures Ltd",
+   "type": "заём $283 млн (признан стороной А. Тику)",
+   "date": "2007",
+   "class": "D1",
+   "source": "PE_TIKU_REPLY"
+  }
+ ],
+ "actors": [
+  {
+   "name": "Handoxx Investments Ltd. (в реестре назван только в H1122)",
+   "role": "по описи приложений — заимодавец MERIX на $300 млн",
+   "why": "возможный источник денег для пакета банка 2006 года",
+   "source": "GIF5529087"
+  },
+  {
+   "name": "BNP",
+   "role": "по письму — автор предложения о покупке банка по цене в 4 раза ниже оценки IPO",
+   "why": "возможные материалы проверки владельцев",
+   "source": "GIF5467705"
+  },
+  {
+   "name": "А. Елемесов",
+   "role": "глава Almex Asset Management, представитель «Алмэкса» в совете банка (2008)",
+   "why": "возможен переход из Минфина",
+   "source": "WL08A618"
+  },
+  {
+   "name": "С. Мынбаев (как бывший совладелец Казкоммерцбанка)",
+   "role": "по словам первого вице-президента КМГ",
+   "why": "новый возможный владелец ККБ 1990-х",
+   "source": "WL10AS72"
+  },
+  {
+   "name": "Казпочтабанк",
+   "role": "банк, потерявший счета «Казахтелекома» в 1996 году",
+   "why": "механизм переноса государственных остатков в частный банк",
+   "source": "WL08AS1309"
+  },
+  {
+   "name": "Уильям Рэмзи",
+   "role": "один из первых крупных инвесторов Nelson; председатель Caspian Energy (по письму 2009 года)",
+   "why": "возможный свидетель переговоров с двумя банковскими группами до 2000 года",
+   "source": "GIF5520859"
+  },
+  {
+   "name": "Саймон Гилл",
+   "role": "операционный директор Nelson до октября 2005",
+   "why": "назвал зятя президента среди владельцев",
+   "source": "WL05A3857"
+  },
+  {
+   "name": "Waterford International Holdings Ltd",
+   "role": "владелец 51% ТенизСервиса",
+   "why": "партнёр КазМунайГаза; владельцы не раскрыты",
+   "source": "SKTENIZ22"
+  },
+  {
+   "name": "Kazakhstan Trading House",
+   "role": "лондонский продавец казахстанской нефти, 1995–1997",
+   "why": "возможный ранний нефтяной посредник; владельцы неизвестны",
+   "source": "WL09AS430"
+  },
+  {
+   "name": "Жахип и Ермек Марабаевы",
+   "role": "руководитель в Казахойле и КазТрансОйле 1998–2001; торговля нефтью в Лондоне 1995–1997",
+   "why": "возможные свидетели раннего проектного финансирования",
+   "source": "WL09AS430"
+  },
+  {
+   "name": "ТЭК-Алматы, ТЭК-Астана, ТЭК-Батыс",
+   "role": "покупатели топливных баз КТЖ 05.11.2001",
+   "why": "в реестре есть без цен; добавлены суммы",
+   "source": "ORDATEK23B"
+  },
+  {
+   "name": "Серик Буркитбаев",
+   "role": "президент «Казахтелекома» (1996–1998 по депеше), министр транспорта и коммуникаций (1998–2000), директор Института нефти и газа КМГ (2003–2007), глава КМГ (2008)",
+   "why": "в реестре не найден; стоял на стыке телекома, выдачи лицензии KaR-Tel и КМГ",
+   "source": "WL08AS1309"
+  },
+  {
+   "name": "Wireless Technology Corporation",
+   "role": "держатель 50% «Алтела» до 2006 года",
+   "why": "владельцы неизвестны",
+   "source": "WL06A1444"
+  },
+  {
+   "name": "Giprosvyaz, Web.KZ, Kulan Group, Gidromash Group",
+   "role": "фирмы-покупатели «Белкамита»; посольство связывало первые три с С. Буркитбаевым",
+   "why": "новые фирмы, 2005 год; к банкам не привязаны",
+   "source": "WL06A256"
+  },
+  {
+   "name": "Thrace Development Company; Fintraco Construction",
+   "role": "проект обхода Босфора; среди партнёров назван Н. Балгимбаев",
+   "why": "указатель для нефтяного направления",
+   "source": "WL05AN247"
+  },
+  {
+   "name": "Бауржан Карабеков",
+   "role": "исполнительный директор «Бутя-Капитал», 1996–1998",
+   "why": "сторона дела о фонде",
+   "source": "WL06AS919"
+  },
+  {
+   "name": "Уалихан Бекбосын (в 07ASTANA522 — Baybosyn)",
+   "role": "исполнительный директор «Бутя-Капитал», 1996–1998",
+   "why": "то же",
+   "source": "WL06AS919"
+  },
+  {
+   "name": "Йоханнес Ситтард",
+   "role": "приглашён в 2001 году упорядочить отчётность ENRC",
+   "why": "мог знать структуру собственности",
+   "source": "WL07AS1642"
+  },
+  {
+   "name": "Сервет Харуноглу",
+   "role": "председатель Fintraco Construction",
+   "why": "назван партнёром Н. Балгимбаева в Thrace Development Company, 2005; вне периода",
+   "source": "WL05AN247"
+  },
+  {
+   "name": "Говард Лоу",
+   "role": "председатель Thrace Development Company; по депеше имел нефтяной бизнес в Казахстане",
+   "why": "то же",
+   "source": "WL05AN247"
+  },
+  {
+   "name": "Н. Балгимбаев",
+   "role": "бывший премьер-министр, до 2002 года президент «Казахойла»; назван участником Thrace Development Company",
+   "why": "в реестре отсутствует; должности — по депеше 10ASTANA198, ¶3",
+   "source": "WL05AN247"
+  },
+  {
+   "name": "М. Карамехмет / Çukurova Holding",
+   "role": "турецкий партнёр двух проектов с казахстанским участием",
+   "why": "общий узел",
+   "source": "WL05AN247"
+  },
+  {
+   "name": "А. Гайдамак",
+   "role": "по прессе, вложил деньги в урановую компанию Казахстана в 1999–2004 годах",
+   "why": "новый инвестор",
+   "source": "WL07TA3087"
+  },
+  {
+   "name": "Sabton Ltd. / Africa Israel Investment",
+   "role": "покупатель Целинного горно-химического комбината, 1999",
+   "why": "сделки нет в реестре",
+   "source": "NTIKAZSAB"
+  }
+ ],
+ "wanted": [
+  {
+   "document": "Документы о трасте Credit Suisse и займе Handoxx — MERIX",
+   "where": "Public Eye (редакция пишет, что они у неё есть)",
+   "why": "дата, назначение и обеспечение займа; связан ли он с акциями банка"
+  },
+  {
+   "document": "Депеши посольства США в Алма-Ате 1993–2004 годов о Народном банке, Казкоммерцбанке, Nelson, Казахойле и «Казахтелекоме»",
+   "where": "Госдепартамент США, запрос FOIA",
+   "why": "в опубликованном наборе их почти нет"
+  },
+  {
+   "document": "Приложения 1–8 (49 листов) к заявлению М. Аблязова от 16.03.2010, особенно договор Handoxx–MERIX",
+   "where": "«Республика», публикация 8061; Генпрокуратура РК; дела БТА в Высоком суде Лондона",
+   "why": "проверка источника денег MERIX"
+  },
+  {
+   "document": "Депеша 04ALMATY4168",
+   "where": "Госдепартамент США, FOIA",
+   "why": "ссылка A в 05ALMATY2637: назначение Г. Марченко и поиск партнёра; в массиве отсутствует"
+  },
+  {
+   "document": "Материалы проверки Народного банка стратегическим инвестором, 2004–2005",
+   "where": "BNP Paribas, советник по сделке",
+   "why": "данные о конечном владельце"
+  },
+  {
+   "document": "Документы ЕБРР о проверке владельцев Народного банка, 2004–2008",
+   "where": "ЕБРР, запрос о доступе к информации",
+   "why": "причина и дата отказа"
+  },
+  {
+   "document": "Протокол торгов АПК 27.06.2005 и отчётность КазТрансГаза за 2005 год",
+   "where": "КТГ, акимат Алматы",
+   "why": "кто и как погасил кредит банка"
+  },
+  {
+   "document": "Решение Нацбанка о Казпочтабанке, 1996–1997",
+   "where": "архив НБРК",
+   "why": "проверка эпизода с переводом счетов"
+  },
+  {
+   "document": "04ALMATY4843",
+   "where": "FOIA Госдепартамента",
+   "why": "ссылка в 05ALMATY3857; предыстория закона о преимущественном праве"
+  },
+  {
+   "document": "05BAKU738",
+   "where": "FOIA Госдепартамента",
+   "why": "ссылка в 05ALMATY1944"
+  },
+  {
+   "document": "Информационный циркуляр Nelson Gold, 2000",
+   "where": "SEDAR; Торонтская биржа",
+   "why": "состав подписчиков и переговоры до сделки"
+  },
+  {
+   "document": "Решение апелляции Алматинского горсуда от 07.08.2002 по ТЭК-Алматы",
+   "where": "архив суда",
+   "why": "стороны и условия покупки 05.11.2001"
+  },
+  {
+   "document": "Регистрационное дело ТОО «Гирамат» и ЗАО Investel, 1998–2000",
+   "where": "НАО «Правительство для граждан», архив юстиции Алматы",
+   "why": "состав участников второй половины Investel"
+  },
+  {
+   "document": "Приложения и протоколы слушаний ICSID ARB/05/16",
+   "where": "ICSID; стороны дела",
+   "why": "основание § 358"
+  },
+  {
+   "document": "Депеши 05ALMATY3173 и предыдущие о «Белкамите»",
+   "where": "FOIA, Госдепартамент США",
+   "why": "кто владел фирмами-покупателями"
+  },
+  {
+   "document": "Аудит Казкоммерцбанка за 1996–1997 годы и дело Нацбанка о Казпочтабанке",
+   "where": "архив Нацбанка; проспект ККБ 1997 года",
+   "why": "объём остатков «Казахтелекома»"
+  },
+  {
+   "document": "Отчёт Нацбанка и Минфина об акции легализации 2001 года",
+   "where": "архив Нацбанка",
+   "why": "распределение по банкам"
+  },
+  {
+   "document": "«Караван» от 17.07.2001",
+   "where": "библиотечная подшивка",
+   "why": "проверка числа людей и долей"
+  },
+  {
+   "document": "Ликвидационный баланс ОАО «Бутя-Капитал», 2004",
+   "where": "материалы дела, регистратор",
+   "why": "источник 1,2 млрд ₸"
+  },
+  {
+   "document": "Перечень должников по госгарантиям 1992–1996",
+   "where": "Минфин РК",
+   "why": "получатели"
+  },
+  {
+   "document": "Итоги проверки договоров приватизации 2007 года",
+   "where": "правительство РК",
+   "why": "07ASTANA1240 ¶4–5 говорит о намерении проверить"
+  },
+  {
+   "document": "Решения бельгийского суда по делу с группой Tractebel",
+   "where": "суд Брюсселя",
+   "why": "суммы и счета"
+  },
+  {
+   "document": "Депеши 04ALMATY4821 и 04ALMATY4769",
+   "where": "FOIA",
+   "why": "упоминаются в ссылках, в наборе отсутствуют"
+  },
+  {
+   "document": "Заявка и состав Anadolu Ortak Girişim Grubu на Tüpraş, 2003",
+   "where": "Управление по приватизации Турции (ÖİB)",
+   "why": "имя казахстанской компании и источник денег"
+  },
+  {
+   "document": "Обращение Thrace Development Company за поддержкой, 2003–2004",
+   "where": "Advocacy Center Минторга США, запрос FOIA",
+   "why": "такая анкета обычно требует раскрыть участников"
+  },
+  {
+   "document": "Полный текст ANKARA 247, 15.01.2005",
+   "where": "Госдепартамент США, запрос FOIA",
+   "why": "в опубликованном наборе только выдержка"
+  },
+  {
+   "document": "«Едиот ахронот», 25.10.2007, об А. Гайдамаке",
+   "where": "архив газеты",
+   "why": "имя урановой компании и сумма"
+  }
+ ],
+ "nine_deals": [
+  {
+   "deal": "1998, тендер: «Дельта», 10%",
+   "says": "Ничего. Казахстанских депеш за этот год в наборе нет; поздние депеши и письма покупку не описывают.",
+   "claims": [
+    "H1388"
+   ]
+  },
+  {
+   "deal": "01.12.1999: «Дельта», 5 311 324",
+   "says": "Ничего. За этот год в наборе одна депеша из Алматы (99ALMATY12359, 21.12.1999), и она о Таджикистане; поздние депеши и письма покупку не описывают.",
+   "claims": [
+    "H1096",
+    "H382"
+   ]
+  },
+  {
+   "deal": "10.12.1999: «Азия-Инвест» (заявка вместе с двумя банками), 6 031 666",
+   "says": "Ничего. За этот год в наборе одна депеша из Алматы (99ALMATY12359, 21.12.1999), и она о Таджикистане; поздние депеши и письма покупку не описывают.",
+   "claims": [
+    "H378",
+    "H1232"
+   ]
+  },
+  {
+   "deal": "20.11.2001: консорциум во главе с «Мангистаумунайгазом», 18 075 334 (33,33%)",
+   "says": "Ничего. Казахстанских депеш за этот год в наборе нет; поздние депеши и письма покупку не описывают.",
+   "claims": [
+    "H284"
+   ]
+  },
+  {
+   "deal": "12.2001: «Алмэкс», 5 400 000 (9,96%)",
+   "says": "Ничего. Казахстанских депеш за этот год в наборе нет; поздние депеши и письма покупку не описывают.",
+   "claims": [
+    "H1106"
+   ]
+  },
+  {
+   "deal": "31.01–26.06.2002: «Алмэкс», ≈12,45 млн",
+   "says": "Ничего. Казахстанских депеш за этот год в наборе нет; поздние депеши и письма покупку не описывают.",
+   "claims": [
+    "H188",
+    "H1314"
+   ]
+  },
+  {
+   "deal": "11.12.2002: «Алмэкс», 13 020 620",
+   "says": "Ничего. Казахстанских депеш за этот год в наборе нет; поздние депеши и письма покупку не описывают.",
+   "claims": [
+    "H2208"
+   ]
+  },
+  {
+   "deal": "29.06.2004: «Алмэкс» (назван в проспекте банка), 25 054 714",
+   "says": "Ничего. Депеш из Алматы за 2004 год в наборе нет; депеши 2005 года называют владельца только со словами «считается».",
+   "claims": [
+    "H425"
+   ]
+  },
+  {
+   "deal": "27.09.2004: «Алмэкс», 13 100 611",
+   "says": "Ничего. Депеш из Алматы за 2004 год в наборе нет; депеши 2005 года называют владельца только со словами «считается».",
+   "claims": [
+    "H409",
+    "H456"
+   ]
+  }
+ ],
+ "coverage": {
+  "summary": [
+   "Просмотрен полный набор: 251 287 депеш. Отобраны 5 820 с упоминанием Казахстана, из них 1 871 из Алматы и Астаны: 1999 год — 1, 2005 — 250, 2006 — 316, 2007 — 259, 2008 — 404, 2009 — 560, 2010 — 81.",
+   "За 1991–2003 годы Казахстан упоминают 65 депеш, почти все из других столиц: Афганистан, трубопроводы, визиты. О банках и приватизации среди них ничего не найдено; прочитаны абзацы, целиком — только 99ALMATY12359.",
+   "Отбор шёл по словам. Депеша, где сделка описана без знакомых имён, могла быть пропущена.",
+   "Все 250 депеш Алматы 2005 года опубликованы с пометкой «partial extract»: полного текста нет и на WikiLeaks.",
+   "Письма Stratfor: по имени каждого участника просмотрены начала писем (первые ≈1 000 знаков), целиком прочитаны только отмеченные ниже. Сервер отвечал с перебоями; письма 105355, 1231656, 751893 и 1780624 не открылись.",
+   "Не упомянуты ни разу: «Достар», Hanwha, «Дельта», «Азия-Инвест», Korinth, NEOWICE. «Нет в архиве» не значит «не было».",
+   "Собеседник, которого депеша просит не раскрывать, здесь не назван.",
+   "Прочитаны, но к капиталу не относятся: депеши о Petkim, Rompetrol, Mažeikių Nafta, PKN Orlen, банках Армении, Киргизии и Таджикистана, Mabetex, банке «Хапоалим»."
+  ],
+  "queries": [
+   {
+    "query": "halyk|khalyk",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "47",
+    "read": "31"
+   },
+   {
+    "query": "people.s (savings )?bank|savings bank",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "20",
+    "read": "6"
+   },
+   {
+    "query": "national savings",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "1",
+    "read": "0"
+   },
+   {
+    "query": "almex|almeks",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "4",
+    "read": "4"
+   },
+   {
+    "query": "altyn[ -]?alma|altyn[ -]?taraz|asia[ -]invest",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "1",
+    "read": "0"
+   },
+   {
+    "query": "abuov|abouov|abuyev",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "1",
+    "read": "0"
+   },
+   {
+    "query": "kulibaye?v|koulibaye?v",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "97",
+    "read": "25"
+   },
+   {
+    "query": "kazkommerts|\\bKKB\\b",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "36",
+    "read": "22"
+   },
+   {
+    "query": "subkhanberdin|subhanberdin",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "10",
+    "read": "10"
+   },
+   {
+    "query": "\\bATF\\b|komirbank",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "22",
+    "read": "8"
+   },
+   {
+    "query": "turan ?alem|\\bBTA\\b",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "122",
+    "read": "25"
+   },
+   {
+    "query": "ablyazov",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "61",
+    "read": "15"
+   },
+   {
+    "query": "marchenko",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "30",
+    "read": "14"
+   },
+   {
+    "query": "pledged|nominee|beneficial owner|front company",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "317",
+    "read": "8"
+   },
+   {
+    "query": "\\bvisor\\b|karibzhanov",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "11",
+    "read": "2"
+   },
+   {
+    "query": "fleming|neowice|merix|kipros",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "9",
+    "read": "1"
+   },
+   {
+    "query": "troika",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "99",
+    "read": "1"
+   },
+   {
+    "query": "esenberlin|yesenberlin",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "tatishev",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "3",
+    "read": "2"
+   },
+   {
+    "query": "korinth",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "offshore",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "351",
+    "read": "9"
+   },
+   {
+    "query": "kazpochtabank",
+    "where": "kz.jsonl (5 820 депеш, регулярное выражение) [A]",
+    "hits": "1",
+    "read": "1"
+   },
+   {
+    "query": "Halyk Bank",
+    "where": "Stratfor GI Files [A]",
+    "hits": "144",
+    "read": "a: 100 просмотрено"
+   },
+   {
+    "query": "Halyk",
+    "where": "Stratfor GI Files [A]",
+    "hits": "149",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "Almex",
+    "where": "Stratfor GI Files [A]",
+    "hits": "0",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "Kulibayev",
+    "where": "Stratfor GI Files [A]",
+    "hits": "447",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "Kulibaev",
+    "where": "Stratfor GI Files [A]",
+    "hits": "44",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "Abuov",
+    "where": "Stratfor GI Files [A]",
+    "hits": "0",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "Subkhanberdin",
+    "where": "Stratfor GI Files [A]",
+    "hits": "23",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "Kazkommertsbank",
+    "where": "Stratfor GI Files [A]",
+    "hits": "126",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "ATF Bank",
+    "where": "Stratfor GI Files [A]",
+    "hits": "226",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "\"Bank TuranAlem\"",
+    "where": "Stratfor GI Files [A]",
+    "hits": "3",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "Ablyazov",
+    "where": "Stratfor GI Files [A]",
+    "hits": "227",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "Utemuratov",
+    "where": "Stratfor GI Files [A]",
+    "hits": "21",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "\"Nelson Resources\"",
+    "where": "Stratfor GI Files [A]",
+    "hits": "10",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "Tiku",
+    "where": "Stratfor GI Files [A]",
+    "hits": "1",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "Tskhai / Tskhay",
+    "where": "Stratfor GI Files [A]",
+    "hits": "0",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "KazStroyService",
+    "where": "Stratfor GI Files [A]",
+    "hits": "28",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "Karibzhanov",
+    "where": "Stratfor GI Files [A]",
+    "hits": "не отражено",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "BNP Paribas Halyk",
+    "where": "Stratfor GI Files [A]",
+    "hits": "выдача без писем",
+    "read": "просмотрены заголовки и первые ~900 знаков (index_b)"
+   },
+   {
+    "query": "Nelson Resources",
+    "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст) [B]",
+    "hits": "29",
+    "read": "6"
+   },
+   {
+    "query": "Mangistaumunai|MMG",
+    "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст) [B]",
+    "hits": "24",
+    "read": "8"
+   },
+   {
+    "query": "Central Asia Petroleum",
+    "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст) [B]",
+    "hits": "4",
+    "read": "4"
+   },
+   {
+    "query": "Kazakhoil",
+    "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст) [B]",
+    "hits": "9",
+    "read": "5"
+   },
+   {
+    "query": "KazTransOil|KTO",
+    "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст) [B]",
+    "hits": "24",
+    "read": "7"
+   },
+   {
+    "query": "KazStroyService и варианты",
+    "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст) [B]",
+    "hits": "7",
+    "read": "4"
+   },
+   {
+    "query": "TenizService",
+    "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст) [B]",
+    "hits": "4",
+    "read": "4"
+   },
+   {
+    "query": "Chaparral|Bekem|Caspian Services",
+    "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст) [B]",
+    "hits": "6",
+    "read": "1"
+   },
+   {
+    "query": "Karibzhanov",
+    "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст) [B]",
+    "hits": "5",
+    "read": "2"
+   },
+   {
+    "query": "Karazhanbas|Buzachi|Alibekmola",
+    "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст) [B]",
+    "hits": "16",
+    "read": "4"
+   },
+   {
+    "query": "swap (нефть)",
+    "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст) [B]",
+    "hits": "74",
+    "read": "4"
+   },
+   {
+    "query": "export quota|licence",
+    "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст) [B]",
+    "hits": "36",
+    "read": "2"
+   },
+   {
+    "query": "Aktobemunaigas",
+    "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст) [B]",
+    "hits": "9",
+    "read": "3"
+   },
+   {
+    "query": "Balgimbayev",
+    "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст) [B]",
+    "hits": "7",
+    "read": "2"
+   },
+   {
+    "query": "Lancaster|Kapparov",
+    "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст) [B]",
+    "hits": "14",
+    "read": "4"
+   },
+   {
+    "query": "amnesty (capital)",
+    "where": "выгрузка депеш WikiLeaks (kz.jsonl, полный текст) [B]",
+    "hits": "11",
+    "read": "3"
+   },
+   {
+    "query": "MangistauMunaiGas",
+    "where": "https://search.wikileaks.org/gifiles/ [B]",
+    "hits": "50",
+    "read": "1"
+   },
+   {
+    "query": "Central Asia Petroleum",
+    "where": "https://search.wikileaks.org/gifiles/ [B]",
+    "hits": "27",
+    "read": "1"
+   },
+   {
+    "query": "KazStroyService",
+    "where": "https://search.wikileaks.org/gifiles/ [B]",
+    "hits": "29",
+    "read": "0"
+   },
+   {
+    "query": "Nelson Resources",
+    "where": "https://search.wikileaks.org/gifiles/ [B]",
+    "hits": "10",
+    "read": "2"
+   },
+   {
+    "query": "Ramsey Nelson Resources",
+    "where": "https://search.wikileaks.org/gifiles/ [B]",
+    "hits": "6",
+    "read": "2"
+   },
+   {
+    "query": "Ts?khai|Tskhay|Tshai|Tchai|Chai|Tsoi|Tsoy",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "9",
+    "read": "9"
+   },
+   {
+    "query": "Tckh|Tchk (Tckhay, Tchkay)",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "2",
+    "read": "2"
+   },
+   {
+    "query": "Dostar",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Mercury|Merkur (фирма)",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "8",
+    "read": "8"
+   },
+   {
+    "query": "Caspian Bank|Bank Caspian|Kaspi",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "3",
+    "read": "3"
+   },
+   {
+    "query": "Temirbank",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "4",
+    "read": "4"
+   },
+   {
+    "query": "Hanwha",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Samsung",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "13",
+    "read": "6"
+   },
+   {
+    "query": "\\bLG\\b",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "14",
+    "read": "2"
+   },
+   {
+    "query": "\\bKuat\\b",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "16",
+    "read": "16"
+   },
+   {
+    "query": "Gelios|Helios",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "2",
+    "read": "2"
+   },
+   {
+    "query": "Seven Rivers|Semirech|Zhetysu",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "6",
+    "read": "6"
+   },
+   {
+    "query": "Agromash",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "1",
+    "read": "1"
+   },
+   {
+    "query": "Korea + invest/company/bank/business",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "30",
+    "read": "8"
+   },
+   {
+    "query": "ASTEL (кроме Castellaneta и т. п.)",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "KazTransCom",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "3",
+    "read": "3"
+   },
+   {
+    "query": "Kazakhtelecom",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "25",
+    "read": "25"
+   },
+   {
+    "query": "Transtelecom",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Baylanys|Bailanys",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Kar-?Tel|K-?Mobile|Beeline",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "10",
+    "read": "5"
+   },
+   {
+    "query": "K-Cell|GSM Kazakhstan (без РПК)",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "1",
+    "read": "1"
+   },
+   {
+    "query": "Telsim|Rumeli|Uzan",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "4",
+    "read": "2"
+   },
+   {
+    "query": "Fintur|Turkcell|TeliaSonera",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "9",
+    "read": "4"
+   },
+   {
+    "query": "VimpelCom",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "4",
+    "read": "1"
+   },
+   {
+    "query": "Kazakhinstrakh|Kazinstrakh",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "1",
+    "read": "1"
+   },
+   {
+    "query": "pension fund (Алматы, Астана)",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "≈40",
+    "read": "3"
+   },
+   {
+    "query": "Birlik (НПФ; найдена узбекская партия)",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "3",
+    "read": "0"
+   },
+   {
+    "query": "Abdrakhmanov (только однофамильцы, отбор по абзацам; связиста нет)",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "73",
+    "read": "0"
+   },
+   {
+    "query": "Investel|Telecom Invest|Rodnik|Lyakh",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Altel|Nursat|Dalacom|Katelco",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "6",
+    "read": "4"
+   },
+   {
+    "query": "Giprosvyaz|Kulan Group|Byelkamit|BSI",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "5",
+    "read": "4"
+   },
+   {
+    "query": "Kazpochtabank",
+    "where": "cab.py/k.py, 5 820 депеш [CF]",
+    "hits": "1",
+    "read": "1"
+   },
+   {
+    "query": "Kazakhtelecom",
+    "where": "search.wikileaks.org/gifiles (прочитаны заголовки и доступные выдержки, целиком — три письма) [CF]",
+    "hits": "28",
+    "read": "28"
+   },
+   {
+    "query": "Kar-Tel Kazakhstan",
+    "where": "search.wikileaks.org/gifiles (прочитаны заголовки и доступные выдержки, целиком — три письма) [CF]",
+    "hits": "10",
+    "read": "10"
+   },
+   {
+    "query": "KazTransCom",
+    "where": "search.wikileaks.org/gifiles (прочитаны заголовки и доступные выдержки, целиком — три письма) [CF]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "\"Caspian Bank\"",
+    "where": "search.wikileaks.org/gifiles (прочитаны заголовки и доступные выдержки, целиком — три письма) [CF]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "\"Kaspi Bank\"",
+    "where": "search.wikileaks.org/gifiles (прочитаны заголовки и доступные выдержки, целиком — три письма) [CF]",
+    "hits": "5",
+    "read": "5"
+   },
+   {
+    "query": "Tskhay",
+    "where": "search.wikileaks.org/gifiles (прочитаны заголовки и доступные выдержки, целиком — три письма) [CF]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Tskhai",
+    "where": "search.wikileaks.org/gifiles (прочитаны заголовки и доступные выдержки, целиком — три письма) [CF]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Burkitbayev",
+    "where": "search.wikileaks.org/gifiles (прочитаны заголовки и доступные выдержки, целиком — три письма) [CF]",
+    "hits": "9",
+    "read": "9"
+   },
+   {
+    "query": "Kazpochtabank",
+    "where": "search.wikileaks.org/gifiles (прочитаны заголовки и доступные выдержки, целиком — три письма) [CF]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "\"Halyk Pension\"",
+    "where": "search.wikileaks.org/gifiles (прочитаны заголовки и доступные выдержки, целиком — три письма) [CF]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Kazakhinstrakh",
+    "where": "search.wikileaks.org/gifiles (прочитаны заголовки и доступные выдержки, целиком — три письма) [CF]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Transtelecom Kazakhstan",
+    "where": "search.wikileaks.org/gifiles (прочитаны заголовки и доступные выдержки, целиком — три письма) [CF]",
+    "hits": "8",
+    "read": "8"
+   },
+   {
+    "query": "Samsung Kazakhmys",
+    "where": "search.wikileaks.org/gifiles (прочитаны заголовки и доступные выдержки, целиком — три письма) [CF]",
+    "hits": "10",
+    "read": "10"
+   },
+   {
+    "query": "Beeline Kazakhstan Kulibayev",
+    "where": "search.wikileaks.org/gifiles (прочитаны заголовки и доступные выдержки, целиком — три письма) [CF]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "TeliaSonera Kazakhstan",
+    "where": "search.wikileaks.org/gifiles (прочитаны заголовки и доступные выдержки, целиком — три письма) [CF]",
+    "hits": "14",
+    "read": "14"
+   },
+   {
+    "query": "Dostar Kazakhstan",
+    "where": "search.wikileaks.org/gifiles (прочитаны заголовки и доступные выдержки, целиком — три письма) [CF]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Rumeli Telekom Telsim v. Kazakhstan ICSID award",
+    "where": "WebSearch [CF]",
+    "hits": "18",
+    "read": "1"
+   },
+   {
+    "query": "Буркитбаев биография Казахтелеком министр",
+    "where": "WebSearch [CF]",
+    "hits": "9",
+    "read": "0"
+   },
+   {
+    "query": "Казпочтабанк банкротство 1996 Казахтелеком Казкоммерцбанк",
+    "where": "WebSearch [CF]",
+    "hits": "10",
+    "read": "1"
+   },
+   {
+    "query": "Kazakhtelecom Altel Wireless Technology Corporation",
+    "where": "WebSearch [CF]",
+    "hits": "18",
+    "read": "0"
+   },
+   {
+    "query": "Указ назначить Буркитбаев министр транспорта 1998",
+    "where": "WebSearch [CF]",
+    "hits": "9",
+    "read": "0"
+   },
+   {
+    "query": "Казпочтабанк ликвидация лицензия Нацбанк",
+    "where": "WebSearch [CF]",
+    "hits": "10",
+    "read": "0"
+   },
+   {
+    "query": "поле date 1991–2003",
+    "where": "весь набор [D]",
+    "hits": "65",
+    "read": "не указано"
+   },
+   {
+    "query": "Giffen|Mercator|Kazakhgate",
+    "where": "набор депеш, Алматы и Астана [D]",
+    "hits": "25",
+    "read": "не указано"
+   },
+   {
+    "query": "Mashkevich",
+    "where": "набор депеш, Алматы и Астана [D]",
+    "hits": "18",
+    "read": "не указано"
+   },
+   {
+    "query": "Kazakhmys|Vladimir Kim",
+    "where": "набор депеш, Алматы и Астана [D]",
+    "hits": "39",
+    "read": "не указано"
+   },
+   {
+    "query": "Kazhegeldin",
+    "where": "набор депеш, Алматы и Астана [D]",
+    "hits": "16",
+    "read": "не указано"
+   },
+   {
+    "query": "Balgimbayev",
+    "where": "набор депеш, Алматы и Астана [D]",
+    "hits": "7",
+    "read": "не указано"
+   },
+   {
+    "query": "Utemuratov",
+    "where": "набор депеш, Алматы и Астана [D]",
+    "hits": "34",
+    "read": "не указано"
+   },
+   {
+    "query": "Seisembayev",
+    "where": "набор депеш, Алматы и Астана [D]",
+    "hits": "6",
+    "read": "не указано"
+   },
+   {
+    "query": "Baiseitov",
+    "where": "набор депеш, Алматы и Астана [D]",
+    "hits": "3",
+    "read": "не указано"
+   },
+   {
+    "query": "management contract",
+    "where": "набор депеш, Алматы и Астана [D]",
+    "hits": "5",
+    "read": "не указано"
+   },
+   {
+    "query": "Kazkommerts|Subkhanberdin",
+    "where": "набор депеш, Алматы и Астана [D]",
+    "hits": "36",
+    "read": "не указано"
+   },
+   {
+    "query": "Halyk",
+    "where": "набор депеш, Алматы и Астана [D]",
+    "hits": "41",
+    "read": "не указано"
+   },
+   {
+    "query": "oligarch",
+    "where": "набор депеш, Алматы и Астана [D]",
+    "hits": "20",
+    "read": "не указано"
+   },
+   {
+    "query": "privatiz (абзацы)",
+    "where": "набор депеш, Алматы и Астана [D]",
+    "hits": "88",
+    "read": "не указано"
+   },
+   {
+    "query": "Kalmurzayev",
+    "where": "набор депеш, Алматы и Астана [D]",
+    "hits": "11",
+    "read": "не указано"
+   },
+   {
+    "query": "Rakishev",
+    "where": "набор депеш, Алматы и Астана [D]",
+    "hits": "0",
+    "read": "не указано"
+   },
+   {
+    "query": "Trans-World|Reuben|Chernoy",
+    "where": "набор депеш, Алматы и Астана [D]",
+    "hits": "1",
+    "read": "не указано"
+   },
+   {
+    "query": "Kazakhgate",
+    "where": "gifiles [D]",
+    "hits": "1",
+    "read": "1"
+   },
+   {
+    "query": "Giffen Kazakhstan",
+    "where": "gifiles [D]",
+    "hits": "2",
+    "read": "не указано"
+   },
+   {
+    "query": "Kazhegeldin",
+    "where": "gifiles [D]",
+    "hits": "7",
+    "read": "не указано"
+   },
+   {
+    "query": "Kazakhmys Kim",
+    "where": "gifiles [D]",
+    "hits": "17",
+    "read": "не указано"
+   },
+   {
+    "query": "Kazakhstan oligarchs clans privatization",
+    "where": "gifiles [D]",
+    "hits": "37",
+    "read": "не указано"
+   },
+   {
+    "query": "Halyk",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "3",
+    "read": "3"
+   },
+   {
+    "query": "Almex",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Altyn.?Alma",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Abuov|Abouov",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Korinth",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Nelson Resources",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Sparti",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Cormoto",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Reson Holding",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Kipros",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Tara.?Invest",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Kazkommerts|Kazcommer|Kazkom\\b",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "4",
+    "read": "4"
+   },
+   {
+    "query": "TuranAlem|Turan Alem|BTA Bank",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "7",
+    "read": "7"
+   },
+   {
+    "query": "ATF.?Bank|\\bATF\\b",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "7",
+    "read": "7"
+   },
+   {
+    "query": "Ablyazov",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "1",
+    "read": "1"
+   },
+   {
+    "query": "Kulib|Kulamb",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "3",
+    "read": "3"
+   },
+   {
+    "query": "Giffen",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "2",
+    "read": "2"
+   },
+   {
+    "query": "Mercator Corp",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Trans.?World (Group|Metals)",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Mashk[ei]|Mask[ei]y",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "10",
+    "read": "10"
+   },
+   {
+    "query": "Chodiev",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "KazTransGas|KazTransGaz",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "6",
+    "read": "6"
+   },
+   {
+    "query": "Rompetrol",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "7",
+    "read": "7"
+   },
+   {
+    "query": "Kar-?Tel",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Telsim",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Air Astana",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "2",
+    "read": "2"
+   },
+   {
+    "query": "Mabetex",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "2",
+    "read": "2"
+   },
+   {
+    "query": "Vitol",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "2",
+    "read": "2"
+   },
+   {
+    "query": "Glencore",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "1",
+    "read": "1"
+   },
+   {
+    "query": "Balgimba",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "1",
+    "read": "1"
+   },
+   {
+    "query": "Thrace Development",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "15",
+    "read": "15"
+   },
+   {
+    "query": "Transmeridian|Transcentral|Trans-Central Asia Petro",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "3",
+    "read": "3"
+   },
+   {
+    "query": "Swiss (bank )?account",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Subkhanberdin",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Utemuratov",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Rakishev",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Tskhai|Tskhay",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Credit Suisse",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "3",
+    "read": "3"
+   },
+   {
+    "query": "Nazarbay?ev.{0,150}account",
+    "where": "полный набор депеш 251 287, посты вне Алматы и Астаны (3 959 депеш с упоминанием Казахстана или по теме) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "\"Trans-World Group\" Kazakhstan",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "нет ответа сервера",
+    "read": "0"
+   },
+   {
+    "query": "Giffen Swiss accounts",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "нет ответа сервера",
+    "read": "0"
+   },
+   {
+    "query": "Kazakhstan Swiss accounts Nazarbayev",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "92",
+    "read": "50"
+   },
+   {
+    "query": "KazTransGas Tbilisi",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "нет ответа сервера",
+    "read": "0"
+   },
+   {
+    "query": "Rompetrol KazMunaiGas Patriciu",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "\"Trans-World Group\"",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "нет ответа сервера",
+    "read": "0"
+   },
+   {
+    "query": "Giffen Swiss",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "1",
+    "read": "1"
+   },
+   {
+    "query": "KazTransGas Tbilisi",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "1",
+    "read": "1"
+   },
+   {
+    "query": "Rompetrol KazMunaiGas",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "10",
+    "read": "10"
+   },
+   {
+    "query": "Balgimbayev",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "7",
+    "read": "7"
+   },
+   {
+    "query": "Cukurova Kazakhstan",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "7",
+    "read": "7"
+   },
+   {
+    "query": "\"Thrace Development\"",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Petkim Transcentral",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "1",
+    "read": "1"
+   },
+   {
+    "query": "Eronat",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "нет ответа сервера",
+    "read": "0"
+   },
+   {
+    "query": "Hapoalim Kazakhstan",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "7",
+    "read": "7"
+   },
+   {
+    "query": "\"Air Astana\" BAE",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "нет ответа сервера",
+    "read": "0"
+   },
+   {
+    "query": "Uzan Telsim Kazakhstan",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Kar-Tel",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "34",
+    "read": "34"
+   },
+   {
+    "query": "Berlanga Kazakhstan",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "UniCredit ATF Kazakhstan",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "нет ответа сервера",
+    "read": "0"
+   },
+   {
+    "query": "Kazakh oligarch London Kulibayev",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "2",
+    "read": "2"
+   },
+   {
+    "query": "Kazakhgate",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "1",
+    "read": "1"
+   },
+   {
+    "query": "Chernoy Kazakhstan",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Mashkevich Chodiev",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Kazkommertsbank Kyrgyzstan",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "16",
+    "read": "16"
+   },
+   {
+    "query": "KazMunaiGas Mazeikiu",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "0",
+    "read": "0"
+   },
+   {
+    "query": "Credit Suisse Kazakhstan Kulibayev",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "нет ответа сервера",
+    "read": "0"
+   },
+   {
+    "query": "Gaidamak Kazakhstan uranium",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "нет ответа сервера",
+    "read": "0"
+   },
+   {
+    "query": "\"Trans-World Group\"",
+    "where": "Stratfor (search.wikileaks.org/gifiles) [E]",
+    "hits": "0",
+    "read": "0"
+   }
+  ]
+ },
+ "class_labels": {
+  "D1": "слова участника события",
+  "D2": "названный осведомлённый источник",
+  "D3": "оценка автора депеши",
+  "D4": "пересказ открытых источников",
+  "D5": "слух или источник не установлен",
+  "DOC": "документ, а не депеша"
+ },
+ "counts": {
+  "D1": 10,
+  "D2": 20,
+  "D3": 20,
+  "D4": 29,
+  "D5": 24,
+  "DOC": 3
+ }
+}

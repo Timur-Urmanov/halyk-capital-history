@@ -312,7 +312,7 @@
 | Народный банк | 2009-01-30 | соглашение о вложениях | Самрук-Казына | Народный банк | — | — | [Казинформ](https://www.inform.kz/ru/narodnyy-bank-poluchil-dva-srochnyh-depozita-ot-fnb-samruk-kazyna-na-obschuyu-summu-120-mlrd-tenge-press-konferenciya-v-almaty_a227395) |
 | Народный банк | 2009-03-27 | допэмиссия |  | Самрук-Казына | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf6m9_2009_cons_e.pdf) |
 | Народный банк | 2009-03-27 | допэмиссия | Народный банк | Самрук-Казына | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2008_cons.pdf) |
-| Народный банк | 2009-04 | снимок долей |  |  | — | — | [WikiLeaks](https://wikileakskz.wordpress.com/category/unclassifiedfor-official-use-only/page/9/) |
+| Народный банк | 2009-04 | снимок долей |  |  | — | — | [WikiLeaks](https://wikileaks.org/plusd/cables/09ASTANA662_a.html) |
 | Народный банк | 2009-04-01 | снимок долей | Родник Инк | KazTransCom | — | — | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf7b2_2009.pdf) |
 | Народный банк | 2009-06-01 | снимок долей | НПФ Народного банка | Народный банк | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf7b15_16_17_2009.pdf#page=22) |
 | Народный банк | 2009-06-01 | снимок долей | НПФ Народного банка | Народный банк | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf7b15_16_17_2009.pdf#page=22) |

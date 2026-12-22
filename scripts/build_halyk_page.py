@@ -25,11 +25,27 @@ def extract(pattern, note):
     return match
 
 
+def chain_rows(overview, origins):
+    """Nine purchases with a numeric amount for the chart; a dollar price uses the lower documented tenge version and is marked as unsure."""
+    rows = []
+    for x in overview["chain"]:
+        match = re.search(r"(\d[\d \u00a0]*(?:,\d+)?) млн ₸", x["amount"])
+        amount, sure = (float(match[1].replace(" ", "").replace("\u00a0", "").replace(",", ".")), "расчёт" not in x["amount"]) if match else (None, False)
+        label = x["amount"].split(" (")[0]
+        if x["date"] == "20.11.2001":
+            amount = min(origins["early_capital"]["auction"]["price_kzt_candidates"]) / 1_000_000
+        rows.append(dict(x, buyer=x["buyer"][0].upper() + x["buyer"][1:], amount_m=amount, amount_sure=sure, amount_label=label))
+    return rows
+
+
 def build_data():
     ownership = load("halyk_ownership_graph")
     state = load("halyk_state_relations")
     origins = load("almex_origin_map")
     dormant = load("dormant_hypotheses")
+    overview = load("hypothesis_overview")
+    alliance = load("alliance_components")
+    wiki = load("wikileaks_evidence")
     claims = [c for c in load("historical_claims") if c["asset"] in {"halyk", "almex"}]
     byid = {c["id"]: c for c in claims}
 
@@ -84,6 +100,7 @@ def build_data():
     refs.update(x["source"] for x in state["ledger"]+state["before_support"]+state["after_support"])
     for x in state["options"]+conflicts+origins["hypotheses"]+dormant["hypotheses"]:
         refs.update(x.get("sources", []))
+    refs.update(x["source"] for x in alliance["components"] + alliance["conflict"] if x["source"])
     sources = [s for s in load("source_dependency")["sources"] if s["id"] in refs]
     missing = refs - {s["id"] for s in sources}
     if missing:
@@ -98,7 +115,9 @@ def build_data():
                 share_count=share_count, earnings=earnings, contributed_m=capital,
                 scenario=dict(gross_m=scenario, issue_m=issue_amount, remainder_m=scenario-issue_amount,
                               share_difference=deals[1]["shares"]-deals[2]["shares"]),
-                state_groups=groups)
+                state_groups=groups, overview=overview, chain=chain_rows(overview, origins),
+                alliance={k: alliance[k] for k in ("components", "conflict", "findings", "buyers", "independence")},
+                wikileaks=dict(findings=wiki["findings"], counts=wiki["counts"]))
 
 
 def render():
