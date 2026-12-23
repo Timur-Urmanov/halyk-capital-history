@@ -26,11 +26,13 @@ def extract(pattern, note):
 
 
 def chain_rows(overview, origins):
-    """Nine purchases with a numeric amount for the chart; a dollar price uses the lower documented tenge version and is marked as unsure."""
+    """Purchases with a numeric amount for the chart; a dollar price uses the lower documented tenge version and is marked as unsure."""
     rows = []
     for x in overview["chain"]:
-        match = re.search(r"(\d[\d \u00a0]*(?:,\d+)?) млн ₸", x["amount"])
-        amount, sure = (float(match[1].replace(" ", "").replace("\u00a0", "").replace(",", ".")), "расчёт" not in x["amount"]) if match else (None, False)
+        # two sums joined by «и» (two buyers of one issue) are added; «млрд» is turned into millions
+        found = re.search(r"((?:\d[\d \u00a0]*(?:,\d+)?(?: и )?)+) (млн|млрд) ₸", x["amount"])
+        parts = [float(re.sub(r"[ \u00a0]", "", p).replace(",", ".")) for p in found[1].split(" и ")] if found else []
+        amount, sure = (round(sum(parts) * (1000 if found[2] == "млрд" else 1), 4), "расчёт" not in x["amount"]) if found else (None, False)
         label = x["amount"].split(" (")[0]
         if x["date"] == "20.11.2001":
             amount = min(origins["early_capital"]["auction"]["price_kzt_candidates"]) / 1_000_000
@@ -47,7 +49,8 @@ def build_data():
     alliance = load("alliance_components")
     joint = load("joint_share")
     wiki = load("wikileaks_evidence")
-    claims = [c for c in load("historical_claims") if c["asset"] in {"halyk", "almex"}]
+    cited = {i for k in ("answers", "chain", "timeline", "rivals") for x in overview[k] for i in x["claims"]}
+    claims = [c for c in load("historical_claims") if c["asset"] in {"halyk", "almex"} or c["id"] in cited]
     byid = {c["id"]: c for c in claims}
 
     deals = []
@@ -116,7 +119,7 @@ def build_data():
                 share_count=share_count, earnings=earnings, contributed_m=capital,
                 scenario=dict(gross_m=scenario, issue_m=issue_amount, remainder_m=scenario-issue_amount,
                               share_difference=deals[1]["shares"]-deals[2]["shares"]),
-                state_groups=groups, overview=overview, chain=chain_rows(overview, origins),
+                state_groups=groups, overview={k: v for k, v in overview.items() if k != "archive"}, chain=chain_rows(overview, origins),
                 joint=[dict(date=x["date"], pct=x["pct"], all=x["all"], refs=x["refs"]) for x in joint["register"]],
                 alliance={k: alliance[k] for k in ("components", "conflict", "findings", "buyers", "independence")},
                 wikileaks=dict(findings=wiki["findings"], counts=wiki["counts"]))

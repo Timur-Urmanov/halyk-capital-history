@@ -43,7 +43,7 @@ class TestDashboard(unittest.TestCase):
     def test_purchase_chain_and_register_views(self):
         d = self.data
         chain = {x["date"]: x for x in d["chain"]}
-        self.assertEqual(len(chain), 9)
+        self.assertEqual(len(d["chain"]), 14)
         ids = {c["id"] for c in d["claims"]}
         self.assertTrue(all(set(x["claims"]) <= ids for x in d["chain"]))
         # цена 20.11.2001 известна в долларах; тенге — меньшая из двух версий, помечена как неточная
@@ -53,6 +53,10 @@ class TestDashboard(unittest.TestCase):
         self.assertFalse(auction["amount_sure"])
         self.assertIsNone(chain["12.2001"]["amount_m"])
         self.assertAlmostEqual(chain["10.12.1999"]["amount_m"], 1387.3)
+        # два покупателя одного выпуска складываются; миллиарды переведены в миллионы
+        self.assertAlmostEqual(chain["11.12.2002"]["amount_m"], 2000.0)
+        self.assertAlmostEqual(chain["27.09.2004"]["amount_m"], 5900.0)
+        self.assertIn("не названы", chain["11–12.2000"]["buyer"].lower())
         register = {h["id"] for h in d["history"]["hypotheses"]}
         shown = [i["id"] for t in d["overview"]["themes"] for i in t["items"]]
         self.assertEqual(len(shown), len(set(shown)))
@@ -118,7 +122,7 @@ class TestDashboard(unittest.TestCase):
     def test_step60_origin_perimeter(self):
         e=self.data["origins"]["early_capital"]
         c=e["consortium_perimeter"]
-        self.assertEqual(len(self.data["origins"]["hypotheses"]), 153)
+        self.assertEqual(len(self.data["origins"]["hypotheses"]), 154)
         self.assertIsNone(c["bid_payment_source"])
         self.assertIsNone(c["rakhimzhan"]["bidder_bin"])
         a=e["nelson"]["shareholder_advance"]

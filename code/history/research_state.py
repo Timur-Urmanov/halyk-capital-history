@@ -183,32 +183,61 @@ def revision_report(M):
     return "\n".join(o) + "\n"
 
 
+PLACES = {"main": "главный вопрос", "with": "часть вопроса", "closed": "закрыта", "side": "отложена"}
+
+
 def overview(register):
-    """Обзор «взгляд сверху»: каждая гипотеза реестра — ровно в одной теме; вердикт — краткая сводка статуса, а не вероятность."""
+    """Обзор «взгляд сверху»: каждая гипотеза реестра — ровно в одной теме и на одном месте; вердикт — краткая сводка статуса, а не вероятность."""
     o = load("overview"); ids = [h["id"] for h in register]; it = [x for t in o["themes"] for x in t["items"]]
     assert sorted(x["id"] for x in it) == sorted(ids), sorted(set(ids) ^ {x["id"] for x in it})
     assert all(x["verdict"] in o["verdicts"] and x["line"] for x in it) and all(set(d["resolves"]) <= set(ids) for d in o["documents"])
+    P = o["places"]; assert set(P) == set(ids), sorted(set(P) ^ set(ids))
+    assert all(p["place"] in PLACES and (p["place"] != "with" or P[p["under"]]["place"] != "with") for p in P.values())
     mg = merges()
-    for x in it: x["merged_into"] = mg.get(x["id"], {}).get("into", "")
+    for x in it: x["merged_into"] = mg.get(x["id"], {}).get("into", ""); x["place"] = P[x["id"]]["place"]
     o["counts"] = {k: sum(x["verdict"] == k for x in it) for k in o["verdicts"]}
+    o["place_counts"] = {k: sum(x["place"] == k for x in it) for k in PLACES}
     return o
 
 
 def overview_report(o):
-    n = sum(o["counts"].values()); V = o["verdicts"]
-    r = ["# Гипотезы: взгляд сверху", "", f"Состояние на {o['date']}, шаг {o['step']}. Сгенерировано из `code/history/state/overview.json`; подробные карточки — в [HYPOTHESIS_REVISION.md](HYPOTHESIS_REVISION.md). "
-         "Вердикт кратко передаёт статус реестра и не является вероятностью.", "", "## Главное", ""]
-    r += [f"{i}. {x}" for i, x in enumerate(o["findings"], 1)]
-    r += ["", "## Счёт", "", "| Вердикт | Гипотез |", "|---|---|"] + [f"| {V[k]} | {c} |" for k, c in o["counts"].items()] + [f"| всего | {n} |", "",
-          "Звёздочкой отмечены гипотезы, от которых зависит главный вопрос: на какие деньги куплен Народный банк.", "",
-          "## Кто покупал акции банка и что известно о деньгах", "", "| Дата | Покупатель | Акции | Сумма | Что известно о деньгах | Записи |", "|---|---|---|---|---|---|"]
-    r += [f"| {c['date']} | {c['buyer']} | {c['shares']} | {c['amount']} | {c['known']} | {', '.join(c['claims'])} |" for c in o["chain"]]
-    r += ["", "Пятая эмиссия (ноябрь 2000 года, 2 169 млн ₸) в таблицу не вошла: её покупатели не названы.", "", "## Какие документы решат больше всего", "", "| Документ | Где искать | Какие гипотезы решает |", "|---|---|---|"]
-    r += [f"| {d['document']} | {d['where']} | {', '.join(d['resolves'])} |" for d in o["documents"]]
+    n = sum(o["counts"].values()); V = o["verdicts"]; P = o["places"]; X = {x["id"]: x for t in o["themes"] for x in t["items"]}; J = ", ".join
+    r = ["# Гипотезы: взгляд сверху", "", f"Состояние на {o['date']}, шаг {o['step']}. Сгенерировано из `code/history/state/overview.json`; подробные карточки — в [HYPOTHESIS_REVISION.md](HYPOTHESIS_REVISION.md), "
+         "прежние выводы — в [HYPOTHESIS_OVERVIEW_ARCHIVE.md](HYPOTHESIS_OVERVIEW_ARCHIVE.md). Отметка у гипотезы кратко передаёт статус реестра и не является вероятностью.", "", "## Коротко", ""]
+    r += [f"{i}. {x}" for i, x in enumerate(o["summary"], 1)]
+    r += ["", "## Главные вопросы", ""]
+    for i, x in enumerate(o["answers"], 1): r += [f"### {i}. {x['q']}", "", x["a"], "", f"На чём держится: {x['level']}. Записи: {J(x['claims'])}. Что изменит ответ: {x['refute']}.", ""]
+    r += ["## Кто покупал акции банка и что известно о деньгах", "", "| Дата | Покупатель | Акции | Сумма | Кому деньги | Что известно о деньгах | Записи |", "|---|---|---|---|---|---|---|"]
+    r += [f"| {c['date']} | {c['buyer']} | {c['shares']} | {c['amount']} | {c['money_to']} | {c['known']} | {J(c['claims'])} |" for c in o["chain"]]
+    r += ["", "## Т. Кулибаев и акции банка: что и когда раскрыто", "", "Первый столбец — дата события, предпоследний — когда о нём стало известно. Позднее раскрытие назад не переносится.", "",
+          "| Событие | Что показывает источник | Чего не показывает | Чем подтверждено | Раскрыто | Записи |", "|---|---|---|---|---|---|"]
+    r += [f"| {c['date']} | {c['shows']} | {c['not_shows']} | {c['level']} | {c['disclosed']} | {J(c['claims'])} |" for c in o["timeline"]]
+    r += ["", "## Откуда могли взяться деньги: соперничающие объяснения", "", "Ни одно не доказано. Объяснения не исключают друг друга: разные покупки могли оплатить по-разному.", "", "| Объяснение | За | Против | Какой документ решит | Записи |", "|---|---|---|---|---|"]
+    r += [f"| {c['title']} | {' '.join(c['pro'])} | {' '.join(c['con'])} | {c['document']} | {J(c['claims'])} |" for c in o["rivals"]]
+    r += ["", "## Какие документы решат больше всего", "", "| Документ | Где искать | Какие гипотезы решает |", "|---|---|---|"] + [f"| {d['document']} | {d['where']} | {J(d['resolves'])} |" for d in o["documents"]]
+    r += ["", "## Где больше не искать", "", "| Направление | Почему |", "|---|---|"] + [f"| {a} | {b} |" for a, b in o["stop"]]
+    r += ["", "## Слабые места самой работы", ""] + [f"- {x}" for x in o["weak"]]
+    r += ["", "## Что исправлено в этом обзоре", ""] + [f"- {x}" for x in o["corrected"]] + ["", "С чем рецензент предлагал пойти дальше, но мы не согласились:", ""] + [f"- {x}" for x in o["not_taken"]]
+    c = o["place_counts"]
+    r += ["", "## Гипотезы по местам", "", f"Всего {n}: главных вопросов {c['main']}, частей других вопросов {c['with']}, закрыто {c['closed']}, отложено {c['side']}. Это порядок чтения. Ни одна гипотеза не удалена, каждую проверяем отдельно.", "",
+          "### Главные вопросы", "", "| Гипотеза | Вопрос | Отметка | Коротко | Что входит |", "|---|---|---|---|---|"]
+    under = lambda i: J(f"{k} ({V[X[k]['verdict']]})" for k, p in P.items() if p.get("under") == i) or "—"
+    r += [f"| {i} | {p['question']} | {V[X[i]['verdict']]} | {X[i]['line']} | {under(i)} |" for i, p in P.items() if p["place"] == "main"]
+    r += ["", "### Закрытые", "", "| Гипотеза | Почему | Отметка |", "|---|---|---|"] + [f"| {i} | {p['why']} | {V[X[i]['verdict']]} |" for i, p in P.items() if p["place"] == "closed"]
+    keep = {}
+    for i, p in P.items():
+        if p.get("keep"): keep.setdefault(p["keep"], []).append(i)
+    r += ["", "### Отложено, но помнить надо", "", "Эти гипотезы не отвечают на вопрос о деньгах, но в них есть факты, которые нельзя терять, в том числе доводы против наших версий.", "", "| Факт | Гипотезы |", "|---|---|"] + [f"| {k} | {J(v)} |" for k, v in keep.items()]
+    r += ["", "## Счёт", "", "| Отметка | Гипотез |", "|---|---|"] + [f"| {V[k]} | {v} |" for k, v in o["counts"].items()] + [f"| всего | {n} |", "", "# Все гипотезы по темам", "", "Звёздочкой отмечены главные вопросы."]
     for i, t in enumerate(o["themes"], 1):
-        r += ["", f"## {i}. {t['title']}", "", t["conclusion"], "", "| | Гипотеза | Вердикт | Коротко |", "|---|---|---|---|"]
-        r += [f"| {'★' if x['core'] else ''} | {x['id']}{' (часть ' + x['merged_into'] + ')' if x['merged_into'] else ''} | {V[x['verdict']]} | {x['line']} |" for x in t["items"]]
+        r += ["", f"## {i}. {t['title']}", "", t["conclusion"], "", "| | Гипотеза | Отметка | Место | Коротко |", "|---|---|---|---|---|"]
+        r += [f"| {'★' if x['core'] else ''} | {x['id']}{' (часть ' + x['merged_into'] + ')' if x['merged_into'] else ''} | {V[x['verdict']]} | {PLACES[x['place']]}{': ' + P[x['id']]['under'] if x['place'] == 'with' else ''} | {x['line']} |" for x in t["items"]]
     return "\n".join(r) + "\n"
+
+
+def overview_archive(o):
+    return "\n".join(["# Прежние выводы обзора", "", f"Это выводы, накопленные до шага {o['step']}. Они сохранены дословно для истории; действующие ответы — в [HYPOTHESIS_OVERVIEW.md](HYPOTHESIS_OVERVIEW.md). Часть формулировок там исправлена: выводы 1, 2, 3, 8, 12 и 18 были сильнее документов или устарели.", ""]
+                     + [f"{i}. {x}" for i, x in enumerate(o["archive"], 1)]) + "\n"
 
 
 def queue_report(Q, P):

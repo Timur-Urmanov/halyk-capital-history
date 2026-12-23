@@ -1139,7 +1139,7 @@ def test_step84_overview():
         if st[i].startswith("открыта"): assert x["verdict"]!="У",i
     # записи денежной цепочки существуют; ни в одной строке источник денег не выдан за установленный
     C={c["id"]:c for c in L("historical_claims")}
-    assert all(k in C for r in o["chain"] for k in r["claims"]) and len(o["chain"])==9
+    assert all(k in C for r in o["chain"] for k in r["claims"]) and len(o["chain"])==14
     assert round(4077431+7202837)==11280268 and 11280268-11280255==13 and 70533075-13100611-57432451==13
     assert "29.10.1999" in C["H1417"]["note"] and "начинается 29.01.2002" not in C["H1417"]["note"]
 
@@ -1644,3 +1644,41 @@ def test_step108_open_tasks_eleventh_pass():
     # вкладчики владели частью банка до июля 1998 года
     assert round(2999990/17000000*100,1)==17.6
     assert "не найдено" in H["H-DELTA"]["status"] and "не установлено" in H["H-AI"]["status"]
+
+
+def test_step109_open_tasks_twelfth_pass():
+    import datetime as _dt
+    H={h["id"]:h for h in L("hypothesis_register")}; C=L("historical_claims"); N={c["id"]:c["note"] or "" for c in C}
+    new=[c for c in C if 3888<int(c["id"][1:])<=3888+22]; assert len(new)==22
+    # общее правило не выдаётся за именную льготу, причина освобождения не додумана
+    x=next(c["note"] for c in new if "№ 914" in c["note"] and "20%" in c["note"]); assert "Причина исключения в тексте не названа" in x
+    assert (_dt.date(1994,2,21)-_dt.date(1993,12,13)).days==70 and any("70 дней" in c["note"] for c in new)
+    # какой абзац отменил указ № 1792, не установлено
+    y=next(c["note"] for c in new if "№ 1792" in c["note"].split("Ограничение")[0]); assert "не установлено" in y
+    assert "это и есть запрет льгот" not in N["H3732"] and "Списка компаний в нём нет" in N["H3734"] and "не прочитаны" not in N["H3734"]
+    # две разные фразы двух отчётов не смешаны
+    a=next(c for c in new if "политическом покровительстве" in c["note"]); b=next(c for c in new if "считали непрозрачной" in c["note"])
+    assert a["source"]!=b["source"] and "не к победителю" not in b["note"] and "чужого мнения" in b["note"]
+    assert round(5.6+2.6+20.0,1)==28.2 and round(35/280*100,1)==12.5
+    # воспоминание 2026 года не внесено
+    assert not [c for c in new if "SAWIKIN" in c["source"]]
+    assert "не подтверждена" in H["H-HALYK-STRATEGIC-TARGET"]["status"]
+
+def test_step110_overview_from_above():
+    st={h["id"]:h["status"] for h in L("hypothesis_register")}; o=L("hypothesis_overview"); C={c["id"]:c for c in L("historical_claims")}; P=o["places"]
+    # у каждой гипотезы одно место; части не висят на частях; главных вопросов немного
+    assert set(P)==set(st) and o["place_counts"]=={k:sum(p["place"]==k for p in P.values()) for k in ("main","with","closed","side")} and 10<=o["place_counts"]["main"]<=15
+    assert all(P[p["under"]]["place"]!="with" for p in P.values() if p["place"]=="with")
+    # порядок чтения не сливает гипотезы: в реестре новых слияний нет
+    assert "merged_into" not in next(h for h in L("hypothesis_register") if h["id"]=="H-MMG-CASH")
+    assert len(o["answers"])==8 and all(x["claims"] and x["refute"] and set(x["claims"])<=set(C) for x in o["answers"]) and "findings" not in o and len(o["archive"])==32
+    # первый документ с именем Т. Кулибаева в «Алмэксе» — 26.05.2003; раньше только пресса, сторона спора или документ о фирме
+    first=[x for x in o["timeline"] if "первый с именем" in x["level"]]; assert len(first)==1 and first[0]["date"]=="26.05.2003" and C["H400"]["event_date"]=="2003-05-26" and "Кулибаев" in C["H400"]["buyer"]
+    # выпуск конца 2000 года в таблице есть, покупатели не выдуманы; число акций 2002 года точное
+    y=next(x for x in o["chain"] if x["date"].startswith("11–12.2000")); assert "не названы" in y["buyer"] and 30877737-13020620-5400000==12457117 and "12 457 117" in json.dumps(o["chain"],ensure_ascii=False)
+    assert round(15.6+13.2,1)==28.8 and "28,8%" in json.dumps(o["answers"],ensure_ascii=False)
+    # расчёты, предположения и слова сторон не помечены как факт по документу
+    assert not [i for i,c in C.items() if re.match(r"^(?:\[[^\]]*\]\s*)*(РАСЧЁТ|Расчёт|ГИПОТЕЗ)",c["note"] or "") and c["claim_type"]=="факт по документу"]
+    assert C["H2410"]["claim_type"]=="расчёт" and C["H456"]["claim_type"]=="предположение" and C["H2272"]["claim_type"]==C["H2434"]["claim_type"]=="утверждение стороны"
+    # залог бумаг США: связь с акциями не выдана за установленную
+    assert st["H-HALYK-UST-PLEDGE-2004"].startswith("открыта") and "не показана" in st["H-HALYK-UST-PLEDGE-2004"]

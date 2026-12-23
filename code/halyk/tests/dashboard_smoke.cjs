@@ -36,16 +36,18 @@ assert.equal(ids.ledgerRows.children.length,34);
 // один список гипотез вместо трёх: полнота по реестру и по выводам
 const total=page('D.history.hypotheses.length');
 assert.equal(page('HYP.length'),total);assert.equal(page('new Set(HYP.map(h=>h.id)).size'),total);
-assert.equal(page('HYP.filter(h=>h.module==="origins").length'),153);
+assert.equal(page('HYP.filter(h=>h.module==="origins").length'),154); // шаг 110: гипотеза о залоге 2004 года
 assert.equal(page('HYP.filter(h=>h.module==="dormant").length'),40);
 assert.equal(ids.hypotheses.children.length,10);
 for(const [k,n] of Object.entries(page('D.overview.counts'))){ids.hypVerdict.value=k;ids.hypVerdict.onchange();assert.equal(ids.hypCount.textContent.split(' ')[0],String(n));}
 ids.hypVerdict.value='all';ids.hypSearch.value='H-DORMANT';ids.hypSearch.oninput();assert.equal(ids.hypotheses.children.length,1);
 ids.hypSearch.value='';ids.hypSearch.oninput();
-// цепочка покупок и инфографика: девять строк, все записи есть в реестре, фигуры рисуются на телефоне и на листе
-assert.equal(ids.chainDetails.children.length,9);
+// цепочка покупок и инфографика: четырнадцать строк (шаг 110 добавил пять пропущенных покупок), все записи есть в реестре, фигуры рисуются на телефоне и на листе
+assert.equal(ids.chainDetails.children.length,14);
 assert.ok(page('D.chain.every(x=>x.claims.every(c=>C.has(c)))'));
-assert.ok(ids.findings.children.length>=8&&ids.wanted.children.length>=5&&ids.wikiFindings.children.length>=5);
+assert.equal(ids.answers.children.length,8);assert.equal(ids.timelineRows.children.length,page('D.overview.timeline.length'));assert.equal(ids.rivals.children.length,5);assert.ok(ids.stopSearch.children.length>=8&&ids.weak.children.length>=8);
+assert.ok(page('[...D.overview.answers,...D.overview.timeline,...D.overview.rivals].every(x=>x.claims.every(c=>C.has(c)))'));
+assert.ok(ids.findings.children.length>=6&&ids.wanted.children.length>=5&&ids.wikiFindings.children.length>=5);
 assert.equal(ids.allianceParts.children.length,5);
 for(const id of page('Object.keys(FIGS)'))for(const w of [330,1200]){
  const s=page(`figSheet(${JSON.stringify(id)},${w}).svg`);
@@ -53,7 +55,7 @@ for(const id of page('Object.keys(FIGS)'))for(const w of [330,1200]){
  assert.ok(!/<script|href=|<style|class=/.test(s),id+': лист должен быть самостоятельным');
  for(const m of s.matchAll(/url\(#([^)]+)\)/g))assert.ok(s.includes('id="'+m[1]+'"'),id+': нет узора');
 }
-assert.equal(page('FIGS.chain.csv().length'),10);
+assert.equal(page('FIGS.chain.csv().length'),15);
 assert.ok(page('csvText([["a",1.5],["=x",";"]])').includes("'=x"));
 assert.ok(ids.earlyCapital.children.length>10);
 assert.ok(ids.nelsonCapital.children.length>15);
