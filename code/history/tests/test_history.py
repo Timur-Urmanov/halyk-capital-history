@@ -1363,3 +1363,22 @@ def test_step95_network():
     assert "КомирБанк" in C["H3005"]["note"]
     # выбор модели не сделан
     assert {m["model"] for m in d["models"]}=={"M1","M2","M3","M4","M5"} and "не доказан и не опровергнут" in d["answer"].lower()
+
+
+def test_step96_asia_invest_owner():
+    C=[c for c in L("historical_claims") if c["source"] in json.loads((R/"code/history/state/round96.json").read_text(encoding="utf-8"))["sources"]]
+    st={x["id"]:x["status"] for x in L("hypothesis_register")}
+    # поздний владелец не перенесён назад: на 1999–2004 годы владельца нет, вопрос открыт
+    assert st["H-ASIA-INVEST-UBO"].startswith("открыта: владелец на 12.1999–09.2004 не назван") and st["H-AI-ABUOV-1999"].startswith("открыта")
+    own=[c for c in C if "50%" in (c["seller"] or "") or "100%" in (c["seller"] or "")]
+    assert own and all(c["event_date"]>="2007" for c in own)
+    # обе компании-участницы созданы после продажи акций банка
+    assert any("08.04.2005" in c["note"] and "30.01.2007" in c["note"] for c in C)
+    # тождество двух фирм не выдано за доказанное; соперничающая версия сохранена
+    assert "не доказана" in st["H-AI-IDENTITY"] and st["H-AI-ACCESS-1999"].startswith("открыта")
+    # руководитель 1999 года не назван владельцем
+    s=next(c for c in C if "Семенова" in c["note"]); assert "Руководитель — не владелец" in s["note"]
+    # арифметика: капитал и цена пакета
+    assert 725*1000==725_000 and round(1_387_283_180/725_000)==1913
+    # налоговые и банковские номера не попали в реестр
+    text=json.dumps(C,ensure_ascii=False); assert "6009001" not in text and "0230-" not in text and "82585" not in text

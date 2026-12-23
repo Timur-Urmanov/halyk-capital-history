@@ -7477,5 +7477,482 @@
   "state": "document_absent",
   "reason": "местная лента начинается позже; файл на 01.08.1998 пустой",
   "next_strategy": ""
+ },
+ {
+  "agent": "P26_1",
+  "pass": 26,
+  "query": "учредители и доли 1999–2006 годов",
+  "where": "15 файлов учредительных документов и аудитов на opi.dfo.kz",
+  "state": "document_absent",
+  "reason": "самый ранний устав — 14.09.2007; аудитор поставил прочерк в графе «Учредитель» 1999 года",
+  "next_strategy": "регистрационное дело: перешло в Актюбинскую область при перерегистрации 17.10.2007"
+ },
+ {
+  "agent": "P26_1",
+  "pass": 26,
+  "query": "старая карточка opi-old.dfo.kz № 26052 (ExtraData)",
+  "where": "opi-old.dfo.kz",
+  "state": "url_unavailable",
+  "reason": "сервер сбрасывает соединение",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P26_1",
+  "pass": 26,
+  "query": "история операций и разрешения в карточке",
+  "where": "opi.dfo.kz card-ops-history, card-permits",
+  "state": "access_blocked",
+  "reason": "401: нужен вход",
+  "next_strategy": "не обходить"
+ },
+ {
+  "agent": "P26_1",
+  "pass": 26,
+  "query": "Кошиков, Якута, Оразбаев, Утегалиев, Семенова — другие роли",
+  "where": "WebSearch; локальный корпус (часть папок)",
+  "state": "no_result",
+  "reason": "в поиске только посторонние; поисковик часто отбрасывал имена",
+  "next_strategy": "справка об участии физлица — только самому лицу; искать в проспектах и списках аффилированных"
+ },
+ {
+  "agent": "P26_1",
+  "pass": 26,
+  "query": "владелец Latimer Assets Inc.",
+  "where": "SEC, ICIJ (локальные таблицы), WebSearch",
+  "state": "no_result",
+  "reason": "в SEC — только директор; в ICIJ чужие «Latimer»",
+  "next_strategy": "реестр БВО по № 1383333"
+ },
+ {
+  "agent": "P26_1",
+  "pass": 26,
+  "query": "имя «общего акционера» в отчётах и письмах Bekem",
+  "where": "отчёты SEC 2008–2010, переписка с SEC",
+  "state": "no_result",
+  "reason": "имя не названо",
+  "next_strategy": "закрытые реквизиты — запрос FOIA в SEC"
+ },
+ {
+  "agent": "P26_1",
+  "pass": 26,
+  "query": "список аффилированных ATKT 2016",
+  "where": "kase.kz/files/emitters/ATKT/atktf7_2016.pdf",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": "не нужно: покупатель установлен по аудиту"
+ },
+ {
+  "agent": "P26_1",
+  "pass": 26,
+  "query": "тексты договоров Bekem на Justia; презентация 2015 года",
+  "where": "contracts.justia.com; jp-kz.org",
+  "state": "url_unavailable",
+  "reason": "403; 404",
+  "next_strategy": "договоры прочитаны на sec.gov"
+ },
+ {
+  "agent": "P26_1",
+  "pass": 26,
+  "query": "списки КГД, госзакупки, суды, ecoportal, отчёты по ЛКУ, ИПДО по годам, data.egov.kz",
+  "where": "—",
+  "state": "no_result",
+  "reason": "НЕ ВЫПОЛНЕНО: после находки учредительных документов очередь до них не дошла; ИПДО за 2017 год пуст ещё с шага 95",
+  "next_strategy": "для владельцев 1999 года эти списки мало что дадут"
+ },
+ {
+  "agent": "P26_2",
+  "pass": 26,
+  "query": "биографии и резюме с работой в «Азия-Инвест» (русский, казахский, английский; директор, вице-президент, главбух, юрист)",
+  "where": "веб-поиск, 12 запросов, в том числе по prg.kz, zakon.kz, kapital.kz, finance.kz, kase.kz, raexpert.ru",
+  "state": "no_result",
+  "reason": "только чужие «Азия-Инвест»: Уфа, Москва, Караганда, Бишкек (там А. Мокенов, 1992–1994)",
+  "next_strategy": "искать не фирму, а А. Б. Кошикова в кадровых и налоговых делах"
+ },
+ {
+  "agent": "P26_2",
+  "pass": 26,
+  "query": "«Азия-Инвест» во всех написаниях, биографии",
+  "where": "местный корпус dl/ (13 ГБ, текстовые файлы)",
+  "state": "no_result",
+  "reason": "кроме списков акционеров — только купонный фонд 1995 года и чужие имена",
+  "next_strategy": "распознать сканы без текстового слоя (делает другой помощник)"
+ },
+ {
+  "agent": "P26_2",
+  "pass": 26,
+  "query": "Азия Инвест / АзияИнвест / Aziya / Asia-Invest",
+  "where": "https://kase.kz/api/news, по 265 и 500 записей",
+  "state": "no_result",
+  "reason": "только известные списки акционеров и московский банк",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P26_2",
+  "pass": 26,
+  "query": "Азербаева, 58; Чайковского, 95; Azerbaev; Tchaikovsky",
+  "where": "https://kase.kz/api/news",
+  "state": "no_result",
+  "reason": "записи только с 2012 года: АО «Региональное» (Азербаева, 60), KazPetroDrilling (Чайковского, 95)",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P26_2",
+  "pass": 26,
+  "query": "Кошиков, Койтас, Логвин, Танжарикович",
+  "where": "https://kase.kz/api/news и местный корпус",
+  "state": "no_result",
+  "reason": "0 записей",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P26_2",
+  "pass": 26,
+  "query": "Кошиков Арман Болбакович: места работы",
+  "where": "веб-поиск, 6 запросов",
+  "state": "no_result",
+  "reason": "кроме диссертации 2002 года — ничего",
+  "next_strategy": "карточка диссертации в Национальной библиотеке: место работы соискателя"
+ },
+ {
+  "agent": "P26_2",
+  "pass": 26,
+  "query": "Абуов + Койтас / Азия-Инвест / Latimer / Friedlander",
+  "where": "веб-поиск, ICIJ (местная копия)",
+  "state": "no_result",
+  "reason": "прямой связи не найдено; Latimer Assets в базе ICIJ нет",
+  "next_strategy": "регистр BVI/Панамы"
+ },
+ {
+  "agent": "P26_2",
+  "pass": 26,
+  "query": "кто общий акционер Bekem, GRK и AI",
+  "where": "отчёты Bekem за I–III кв. 2008, 2008 и 2009 годы, II кв. 2010",
+  "state": "no_result",
+  "reason": "везде одна фраза «common stockholder» без имени; Item 13 через WebFetch целиком не виден",
+  "next_strategy": "прочитать Item 13 годовых отчётов и письма SEC вручную"
+ },
+ {
+  "agent": "P26_2",
+  "pass": 26,
+  "query": "atktf7_2016.pdf, mnzhf7_2018.pdf (аффилированные лица «Казцинка»)",
+  "where": "kase.kz/files",
+  "state": "url_unavailable",
+  "reason": "404; old.kase.kz из этой среды не открывается",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P26_2",
+  "pass": 26,
+  "query": "карточка «Корпорация Азия-Инвест»",
+  "where": "info.geology.gov.kz",
+  "state": "access_blocked",
+  "reason": "узел недоступен из среды; известна только выдержка",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P26_2",
+  "pass": 26,
+  "query": "список аффилированных лиц «Казцинка»",
+  "where": "opi.dfo.kz, записи 26050 и 18836687",
+  "state": "access_blocked",
+  "reason": "перебрасывает на справочную страницу",
+  "next_strategy": "открыть вручную через карточку «Казцинка»"
+ },
+ {
+  "agent": "P26_2",
+  "pass": 26,
+  "query": "справочники 1999–2004 («Жёлтые страницы», Kompass), телефоны и факсы",
+  "where": "веб-поиск; телефоны «Алмэкса» по местному корпусу",
+  "state": "no_result",
+  "reason": "старых справочников в открытом индексе нет; совпадений служебных номеров нет. Поиск номеров по ленте KASE прервался по времени",
+  "next_strategy": "бумажные справочники в Национальной библиотеке (Алматы)"
+ },
+ {
+  "agent": "P26_2",
+  "pass": 26,
+  "query": "товарный знак «Азия-Инвест»; лицензии; импорт и экспорт 1998–2001",
+  "where": "веб-поиск",
+  "state": "no_result",
+  "reason": "только тексты законов; реестр Казпатента по форме не проверен",
+  "next_strategy": "реестр Казпатента вручную"
+ },
+ {
+  "agent": "P26_2",
+  "pass": 26,
+  "query": "Азия Темир Инжиниринг АПГ (Азербаева, 58; регистрация 26.12.2006)",
+  "where": "statsnet.co",
+  "state": "access_blocked",
+  "reason": "защита от роботов; данные из выдержки, на 2006 год и позже",
+  "next_strategy": "не нужно для 1999–2004"
+ },
+ {
+  "agent": "P26_3",
+  "pass": 26,
+  "query": "Комирбанк: акционеры, «третьи фирмы» Access на 12.1999",
+  "where": "поиск по новостям KASE 1999–2010, страница эмитента KOMB (раздел акционеров пуст), «Панорама»",
+  "state": "no_result",
+  "reason": "есть совет 30.05.2000 и слова Нацбанка; имён держателей акций нет",
+  "next_strategy": "реестр у Центрального депозитария, проспект 6-й эмиссии в KASE"
+ },
+ {
+  "agent": "P26_3",
+  "pass": 26,
+  "query": "Komirbank / Комирбанк и Access Industries в судах США и Англии",
+  "where": "WebSearch, 3 запроса",
+  "state": "no_result",
+  "reason": "дела Norex, Lebedev, JPMorgan в выдаче есть, Комирбанка в них нет; тексты исков не читались",
+  "next_strategy": "поиск по материалам Norex v. Access (SDNY) на PACER вручную"
+ },
+ {
+  "agent": "P26_3",
+  "pass": 26,
+  "query": "поздние интервью руководителей Комирбанка и Алматинского коммерческого банка о тендере 1999 года",
+  "where": "WebSearch, 3 запроса",
+  "state": "no_result",
+  "reason": "ничего",
+  "next_strategy": "прямая беседа с бывшими руководителями — решение заказчика"
+ },
+ {
+  "agent": "P26_3",
+  "pass": 26,
+  "query": "судьба Алматинского коммерческого банка после 07.2001; версии КазИнвестБанк, Наурыз Банк, Абидбанк",
+  "where": "WebSearch, KASE, отчёты Нацбанка 2000–2002, «Панорама»",
+  "state": "no_result",
+  "reason": "по каждой версии подтверждений нет, у этих банков другая известная история; переименование или слияние не найдено",
+  "next_strategy": "запрос в Нацбанк о правопреемнике"
+ },
+ {
+  "agent": "P26_3",
+  "pass": 26,
+  "query": "ADB / IFC и Almaty Commercial Bank: проект, RRP, TA",
+  "where": "WebSearch с фильтром adb.org, ifc.org, worldbank.org; годовые отчёты АБР 2001, 2002",
+  "state": "no_result",
+  "reason": "проекта с таким именем нет; в 2001 году вложений в Казахстан не утверждено",
+  "next_strategy": "запрос о раскрытии в АБР и МФК"
+ },
+ {
+  "agent": "P26_3",
+  "pass": 26,
+  "query": "17 приглашённых на тендер 10.12.1999, состав тендерной комиссии",
+  "where": "постановления № 1382 и № 1680, KASE, «Панорама»",
+  "state": "document_absent",
+  "reason": "в опубликованных бумагах только число 17",
+  "next_strategy": "дело комитета госимущества"
+ },
+ {
+  "agent": "P26_3",
+  "pass": 26,
+  "query": "Счётный комитет или депутаты о продаже 16,7% Народного банка",
+  "where": "«Панорама» 1999–2002",
+  "state": "no_result",
+  "reason": "упоминания комитета не касаются этой сделки",
+  "next_strategy": "запрос в Высшую аудиторскую палату"
+ },
+ {
+  "agent": "P26_3",
+  "pass": 26,
+  "query": "«Азия-Инвест» рядом с Щербовичем, Бектуровым, Карпуховичем, Access Industries",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "только одноимённые фирмы",
+  "next_strategy": "реестр акционеров Комирбанка"
+ },
+ {
+  "agent": "P26_3",
+  "pass": 26,
+  "query": "old.adilet.zan.kz, adilet.zan.kz: постановления № 1680, 1382, 634",
+  "where": "curl, WebFetch",
+  "state": "url_unavailable",
+  "reason": "соединение обрывается, 503",
+  "next_strategy": "прочитано на zakon.uchet.kz"
+ },
+ {
+  "agent": "P26_3",
+  "pass": 26,
+  "query": "«Золотые развалы», «Эксперт Казахстан» № 13 за 2004 год",
+  "where": "expert.ru",
+  "state": "url_unavailable",
+  "reason": "404; в выдаче поиска (SNIP) — Комирбанк в пятёрке крупнейших ликвидируемых банков, расходы комиссии 4,6 млн ₸ в месяц",
+  "next_strategy": "проверить вручную"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "«Азия-Инвест», Народный банк, газеты 1991–2013",
+  "where": "kazneb.kz",
+  "state": "no_result",
+  "reason": "Газет за 1991–2013 годы 20 единиц (с широким фильтром 84), нужных деловых газет на просмотренных первых страницах нет. Простой поиск по каталогу — 0. Полнотекстовая форма на два разных слова отдаёт одни и те же 84 831 запись, то есть запрос не применяет",
+  "next_strategy": "заказать подшивки в читальном зале"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "электронный каталог и подшивки",
+  "where": "nlrk.kz, nabrk.kz",
+  "state": "access_blocked",
+  "reason": "Страницы работают только на скриптах; содержимое не прочитано",
+  "next_strategy": "открыть браузером"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "«Казахстанская правда» 1999–2004",
+  "where": "kazpravda.kz/archive",
+  "state": "document_absent",
+  "reason": "Указатель по дате 20.12.2001 — 404; старых номеров в открытом архиве не видно",
+  "next_strategy": "читальный зал"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "объявления о ликвидации, реорганизации, утере печати 1999–2007",
+  "where": "gazety.kz/archive",
+  "state": "document_absent",
+  "reason": "Архив номеров только с июня 2022 года",
+  "next_strategy": "«Юридическая газета» и «Заң газеті» на бумаге"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "тендер 10.12.1999",
+  "where": "egemen.kz, time.kz, express-k.kz, dn.kz, dknews.kz, interfax.kz, expert.ru, vedomosti.ru, kommersant.ru",
+  "state": "no_result",
+  "reason": "Доменный веб-поиск ничего не дал. У «Коммерсанта», «Времени» и «Ведомостей» внутренний поиск закрыт robots.txt; interfax.kz и полные тексты платные",
+  "next_strategy": "подписка в библиотеке"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "«Азия-Инвест»",
+  "where": "archive.np.kz («Новое поколение»)",
+  "state": "no_result",
+  "reason": "Просмотренные карточки архива — 2008 год и позже. Один запрос поиска отправлен по ошибке: такой адрес закрыт robots.txt; ответ не использован",
+  "next_strategy": "не повторять"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "поиск по тексту газет",
+  "where": "dlib.eastview.com, Integrum",
+  "state": "access_blocked",
+  "reason": "Eastview — 403; Integrum не открывался: платная база",
+  "next_strategy": "доступ через библиотеку"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "Nefte Compass, Central Asia Monitor, «Начнём с понедельника», «СолДат», «Республика»",
+  "where": "—",
+  "state": "no_result",
+  "reason": "Отдельно не проверялись; respublika-kaz.info не отвечает",
+  "next_strategy": "проверить вручную"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "сканы без текстового слоя",
+  "where": "локальный корпус dl/, 144 PDF, 4 493 страницы",
+  "state": "no_result",
+  "reason": "Распознано около 930 страниц 43 файлов: все отобранные отчёты Народного банка 2000–2003 годов, отчёты для реестра компаний, часть чужих эмитентов. «Азия-Инвест» — 4 страницы, все известного рода. Остальные файлы (МВФ, «Казахтелеком», КазМунайГаз, газета «Корё ильбо») не распознаны",
+  "next_strategy": "сканов Комирбанка и АТФБанка 1999–2004 годов в корпусе нет"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "фирма как учредитель за рубежом",
+  "where": "register.minjust.gov.kg; osoo.kg",
+  "state": "access_blocked",
+  "reason": "Реестр Кыргызстана открыт только с территории страны; osoo.kg — 403",
+  "next_strategy": "запрос из Кыргызстана"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "Asia Invest / Азия-Инвест / Aziya-Invest",
+  "where": "GLEIF",
+  "state": "no_result",
+  "reason": "В KZ, KG, UZ — 0; есть только московский банк-однофамилец",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "Asia Invest, Latimer, Central Asian Metals",
+  "where": "Companies House, zefix.ch",
+  "state": "no_result",
+  "reason": "Только посторонние фирмы",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "Latimer Assets, Central Asian Metals, White Hill Trust, Abuov",
+  "where": "ICIJ, выгрузка 07.12.2026",
+  "state": "no_result",
+  "reason": "Самих компаний нет. Есть Munivac Global Ventures — другая компания траста White Hill: акционер Condesa Pacific 27.07.2006–28.02.2008 (узел 12220854)",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "Азия-Инвест",
+  "where": "Aleph OCCRP, orginfo.uz",
+  "state": "access_blocked",
+  "reason": "Aleph — ошибка 400/404 без входа; orginfo.uz отдаёт общую страницу, список не разобран",
+  "next_strategy": "ручной поиск"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "российские выписки, Кипр, Латвия, ОАЭ, OpenCorporates",
+  "where": "egrul.nalog.ru, i-cis.com.cy, lursoft.lv, opencorporates.com",
+  "state": "access_blocked",
+  "reason": "egrul и Кипр не отвечают; Lursoft — 403; поиск OpenCorporates закрыт robots.txt; реестр ОАЭ не проверялся",
+  "next_strategy": "ручной поиск"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "Halyk, Asia Invest, Kulibaev",
+  "where": "uitspraken.rechtspraak.nl",
+  "state": "no_result",
+  "reason": "0 решений по Halyk, Kulibayev и Kulibaev; один посторонний результат по Asia Invest",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "швейцарское дело SV.10.0128",
+  "where": "entscheidsuche.ch",
+  "state": "no_result",
+  "reason": "8 решений Bundesstrafgericht 2011–2013. Прочитан раздел фактов BB.2011.132; BB.2013.35 и BB.2013.28 проверены поиском слов. Народного банка и его акций в них нет; имена скрыты",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "британские дела БТА, Храпунова, Хоффманна",
+  "where": "bailii.org, caselaw.nationalarchives.gov.uk",
+  "state": "access_blocked",
+  "reason": "Закрыто для автоматических программ (robots.txt); не читалось",
+  "next_strategy": "ручной поиск"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "Caratube, Stati, Гиффен, Rumeli",
+  "where": "italaw.com, courtlistener.com, веб-поиск",
+  "state": "no_result",
+  "reason": "italaw и CourtListener — 403. Веб-поиск об «Азия-Инвест» в этих делах ничего не дал; сами решения Caratube и Stati не прочитаны",
+  "next_strategy": "ручной поиск по PDF"
+ },
+ {
+  "agent": "P26_4",
+  "pass": 26,
+  "query": "кого называют хозяином «Азия-Инвест»",
+  "where": "веб-поиск: OCCRP, Global Witness, FT, RFE/RL, «Крёстный тесть», Junisbai, Peyrouse",
+  "state": "no_result",
+  "reason": "Ни один открытый текст после 2004 года, найденный поиском, хозяина не называет. Остаётся только книга 2001 года (уже в реестре). Полные тексты книг не читались",
+  "next_strategy": "книги в библиотеке"
  }
 ]
