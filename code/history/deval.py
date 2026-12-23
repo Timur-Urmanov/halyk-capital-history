@@ -10,7 +10,7 @@ from finance import AGR, BAL, FACT, PARTY, PRESSR
 
 B3.SRC3.update({
 "MT97MMG": ("«Oil Barons Fear Kazakh Sell-Off» // The Moscow Times, 06.02.1997 (интервью руководителя Мангистаумунайгаза агентству «Панорама»)", "The Moscow Times", "1997-02-06", PRESS, EXTR, "https://www.themoscowtimes.com/1997/02/06/oil-barons-fear-kazakh-sell-off-a312241", "слова руководителя предприятия о добыче 1991–1996 годов"),
-"KASE99MMG": ("Итоги годового общего собрания акционеров ОАО «Мангистаумунайгаз» (по итогам 1998 года) // KASE, 29.09.1999", "KASE", "1999-09-29", PRIM, SNIP, "https://kase.kz/ru/news/show/84496", "решение не начислять дивиденды на простые акции"),
+"KASE99MMG": ("Итоги годового общего собрания акционеров ОАО «Мангистаумунайгаз» (по итогам 1998 года) // KASE, 29.09.1999", "KASE", "1999-09-29", PRIM, ORIG, "https://kase.kz/ru/news/show/84496", "решение не начислять дивиденды на простые акции; собрание 29.08.1999; состав совета"),
 "KASE00MMGB": ("Results of annual General Meeting of OJSC «Mangistaumunajgaz» shareholders // KASE", "KASE", "1999", PRIM, SNIP, "https://kase.kz/en/news/show/119118", "поставки нефти 1998 года и состав совета директоров"),
 "EIA01MMG": ("U.S. Energy Information Administration: Kazakhstan Country Analysis Brief (копия в корпусе govdocs1)", "EIA / Министерство энергетики США", "2001", OFF, SNIP, "https://corpora.tika.apache.org/base/docs/govdocs1/473/473612.html", "абзац о Мангистаумунайгазе и Актюбинскмунайгазе"),
 "MMGP05": ("Проспект выпуска акций АО «Мангистаумунайгаз» (Актау, данные на 01.10.2005)", "Мангистаумунайгаз / KASE", "2006", PRIM, EXTR, "https://kase.kz/files/emitters/MMGZ/mmgzf9_2006.pdf", "пункты 12–16, 20, 24, 44"),

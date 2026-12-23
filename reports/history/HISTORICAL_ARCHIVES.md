@@ -1,6 +1,6 @@
 # Зарубежные архивы: каталог источников
 
-Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 2313, утверждений: 3627.
+Второй проход, 18.12.2026. Предварительно. Факты, расчёты и гипотезы помечены отдельно. Источников: 2360, утверждений: 3698.
 
 ## Сверка первого прохода
 Из 100 записей первого прохода:
@@ -15,9 +15,9 @@
 «Цитата» здесь — точные слова документа, которые выдала программа чтения. Сам PDF глазами не просмотрен.
 
 ## Как прочитаны все утверждения
-- Текст оригинала: 2067.
-- Автоматическая выписка: 1236.
-- Выдержка в поиске: 324.
+- Текст оригинала: 2124.
+- Автоматическая выписка: 1247.
+- Выдержка в поиске: 327.
 
 ## Источники
 | Код | Документ | Издатель | Дата публикации | Вид | Как прочитано |
@@ -91,10 +91,10 @@
 | `HAL02P` | [Проспект шестой эмиссии акций Народного банка (привилегированные, 18 млн штук)](https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf) | Народный банк / KASE | 2002 | первичный документ | текст оригинала |
 | `HAL04B` | [Проспект облигационной программы Народного банка на 35 млрд ₸](https://kase.kz/files/emitters/HSBK/hsbkf4_2004_01.pdf) | Народный банк / KASE | 2004 | первичный документ | автоматическая выписка |
 | `HAL04M` | [Инвестиционный меморандум Народного банка](https://kase.kz/files/emitters/HSBK/hsbkf7b4_2004.pdf) | Народный банк / KASE | 2004 | первичный документ | автоматическая выписка |
-| `HAL05P` | [Проспект выпуска акций Народного банка](https://kase.kz/files/emitters/HSBK/hsbnf7p9_2005.pdf) | Народный банк / KASE | 2005 | первичный документ | выдержка в поиске |
+| `HAL05P` | [Проспект выпуска акций Народного банка](https://kase.kz/files/emitters/HSBK/hsbnf7p9_2005.pdf) | Народный банк / KASE | 2005 | первичный документ | текст оригинала |
 | `KZIS04` | [Проспект эмиссии акций «Казахинстраха»](https://kase.kz/files/emitters/KZIS/kzisf9_2004.pdf) | Казахинстрах / KASE | 2004 | первичный документ | выдержка в поиске |
 | `ATF03` | [Пояснительная записка к консолидированной отчётности АТФ Банка за 2003 год](https://kase.kz/files/emitters/ATFB/atfbf5_2003.pdf) | АТФ Банк / KASE | 2004 | первичный документ | автоматическая выписка |
-| `ATF07` | [Инвестиционный меморандум АТФ Банка](https://kase.kz/files/emitters/ATFB/atfbf7b6_2007.pdf) | АТФ Банк / KASE | 2007 | первичный документ | автоматическая выписка |
+| `ATF07` | [Инвестиционный меморандум АТФ Банка](https://kase.kz/files/emitters/ATFB/atfbf7b6_2007.pdf) | АТФ Банк / KASE | 2007 | первичный документ | выдержка в поиске |
 | `KAZB` | [История АО «АТФБанк»](https://kaz-bank.kz/iatf.php) | kaz-bank.kz | дата не указана | энциклопедия или справочник | выдержка в поиске |
 | `WHAL` | [Народный банк Казахстана](https://dic.academic.ru/dic.nsf/ruwiki/193470) | Академик, копия Википедии | дата не указана | энциклопедия или справочник | выдержка в поиске |
 | `CONT` | [Развитие финансово-промышленной ассоциации (со ссылкой на Д. Ашимбаева, «Континент»)](https://bizzteams.ru/25702-razvitie-finansovo-promyshlennoj-associacii.html) | bizzteams.ru | дата не указана | энциклопедия или справочник | выдержка в поиске |
@@ -378,7 +378,7 @@
 | `NOMAD20` | [«Страсти по золоту»](https://nomad.su/?a=3-202004200035) | nomad.su | 2020-04-20 | пресса | выдержка в поиске |
 | `KURSIV24` | [Kursiv: «Под какие проценты привлекает деньги Алтыналмас»](https://kz.kursiv.media/2024-12-26/zhnb-altynalmasbondsplans/) | Kursiv | 2024-12-26 | пресса | выдержка в поиске |
 | `KASEATF00` | [KASE / IRBIS: «AMB CJSC (Kazakhstan): brief outline» (допуск облигаций в категорию «А»)](https://kase.kz/en/news/show/126058/) | KASE | 2000-09-27 | обзор госоргана или международной организации | автоматическая выписка |
-| `ATFFS03` | [АО «АТФБанк»: пояснительная записка к консолидированной отчётности за 2003 год](https://kase.kz/files/emitters/ATFB/atfbf5_2003.pdf) | АТФБанк / KASE | 2004 | первичный документ | автоматическая выписка |
+| `ATFFS03` | [АО «АТФБанк»: пояснительная записка к консолидированной отчётности за 2003 год](https://kase.kz/files/emitters/ATFB/atfbf5_2003.pdf) | АТФБанк / KASE | 2004 | первичный документ | выдержка в поиске |
 | `ATFIM07` | [АО «АТФБанк»: инвестиционный меморандум 2007 года, раздел «Краткая история»](https://kase.kz/files/emitters/ATFB/atfbf7b6_2007.pdf) | АТФБанк / KASE | 2007 | первичный документ | выдержка в поиске |
 | `CAMEDIA13` | [CentralAsia.media: «Кому принадлежит „Казахмыс“, добывающий золото на месторождении Бозымчак в Кыргызстане?»](https://centralasia.media/news:1066935) | CentralAsia.media | 2014 | пресса | выдержка в поиске |
 | `BBGUTEM` | [Bloomberg (перепечатка): «Kazakh billionaire says he’s got nothing to hide»](https://azh.kz/en/news/view/2591) | Bloomberg / Ак Жайык | 2013 | пресса | выдержка в поиске |
@@ -441,7 +441,7 @@
 | `MYRT92` | [«Чеченские авизо» // Читальный зал Мирта (компиляция без автора и даты)](http://myrt.ru/public/892-chechenskie-avizo.html) | myrt.ru | 2010 | пресса | выдержка в поиске |
 | `EVI127107` | [Firmenbuch Австрии: GS Finanz- und Vermögensverwaltung GmbH. in Liqu., Вена, FN 127107y](https://www.evi.gv.at/f/127107y) | evi.gv.at (Федеральная платформа публикаций Австрии) | 2026 | обзор госоргана или международной организации | текст оригинала |
 | `MT97MMG` | [«Oil Barons Fear Kazakh Sell-Off» // The Moscow Times, 06.02.1997 (интервью руководителя Мангистаумунайгаза агентству «Панорама»)](https://www.themoscowtimes.com/1997/02/06/oil-barons-fear-kazakh-sell-off-a312241) | The Moscow Times | 1997-02-06 | пресса | автоматическая выписка |
-| `KASE99MMG` | [Итоги годового общего собрания акционеров ОАО «Мангистаумунайгаз» (по итогам 1998 года) // KASE, 29.09.1999](https://kase.kz/ru/news/show/84496) | KASE | 1999-09-29 | первичный документ | выдержка в поиске |
+| `KASE99MMG` | [Итоги годового общего собрания акционеров ОАО «Мангистаумунайгаз» (по итогам 1998 года) // KASE, 29.09.1999](https://kase.kz/ru/news/show/84496) | KASE | 1999-09-29 | первичный документ | текст оригинала |
 | `KASE00MMGB` | [Results of annual General Meeting of OJSC «Mangistaumunajgaz» shareholders // KASE](https://kase.kz/en/news/show/119118) | KASE | 1999 | первичный документ | выдержка в поиске |
 | `EIA01MMG` | [U.S. Energy Information Administration: Kazakhstan Country Analysis Brief (копия в корпусе govdocs1)](https://corpora.tika.apache.org/base/docs/govdocs1/473/473612.html) | EIA / Министерство энергетики США | 2001 | обзор госоргана или международной организации | выдержка в поиске |
 | `MMGP05` | [Проспект выпуска акций АО «Мангистаумунайгаз» (Актау, данные на 01.10.2005)](https://kase.kz/files/emitters/MMGZ/mmgzf9_2006.pdf) | Мангистаумунайгаз / KASE | 2006 | первичный документ | автоматическая выписка |
@@ -2335,6 +2335,53 @@
 | `Q5_NBK313` | [Постановление Правления Нацбанка РК от 29.08.1997 № 313 «О перечне оффшорных зон для целей банковской деятельности» — карточка документа](https://prg.kz/document?doc_id=1008417) | Нацбанк РК; правовая база «Параграф» | 1997-08-29 | обзор госоргана или международной организации | автоматическая выписка |
 | `Q5_NOMAD040915` | [K-Mobile и Excess перекочевали в руки россиян](https://nomad.su/?a=4-200409150209) | Kazakhstan Today, перепечатка nomad.su | 2004-09-15 | пресса | текст оригинала |
 | `Q5_RFERL04` | [Central Asia Report: September 14, 2004](https://www.rferl.org/a/1342180.html) | RFE/RL | 2004-09-14 | пресса | текст оригинала |
+| `KASE92984` | [Итоги годового Общего собрания акционеров ОАО «Мангистаумунайгаз» за 1999 год](https://kase.kz/ru/news/show/92984) | KASE | 2001-01-16 | первичный документ | текст оригинала |
+| `R1_BP920529` | [Kazakhs taste freedom in U.S. exchange visit; Kazakh officials learn about American democracy](http://media.sbhla.org.s3.amazonaws.com/7455,29-May-1992.pdf) | Baptist Press; архив Southern Baptist Historical Library and Archives | 1992-05-29 | пресса | текст оригинала |
+| `R1_COMMISSION91` | [Perestroika “Kazakh-style” (M. Chute)](https://religiousfreedomandbusiness.org/wp-content/uploads/2023/02/Perestroika-Kazakh-Style-reduced-size.pdf) | The Commission, журнал совета зарубежных миссий Южных баптистов США | 1991-12 | пресса | текст оригинала |
+| `R1_DAZ890808` | [Musik für jeden Geschmack](https://archiv.daz.asia/media/DAZ_1989-08-08_%E2%84%96151.pdf) | газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров | 1989-08-08 | пресса | текст оригинала |
+| `R1_DAZ890829` | [Сообщение КазТАГ о старт-концерте конкурса «Голос Азии»](https://archiv.daz.asia/media/DAZ_1989-08-29_%E2%84%96166.pdf) | газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров | 1989-08-29 | пресса | текст оригинала |
+| `R1_DAZ920118` | [Заметка КазТАГ о камерном оркестре при центре «Altyn Alma» (описание, не заголовок)](https://archiv.daz.asia/media/DAZ_1992-01-18_%E2%84%963.pdf) | газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров | 1992-01-18 | пресса | текст оригинала |
+| `R1_DAZ920815` | [Der Sängerwettbewerb „Asia dauyssy“ nennt neue Namen](https://archiv.daz.asia/media/DAZ_1992-08-15_%E2%84%9633.pdf) | газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров | 1992-08-15 | пресса | текст оригинала |
+| `R1_DAZ930807` | [„Samsung“ möchte die Geschäftsbeziehungen ausbauen](https://archiv.daz.asia/media/DAZ_1993-08-07_%E2%84%9632.pdf) | газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров | 1993-08-07 | пресса | текст оригинала |
+| `R1_DAZ931120` | [Fruchtsäfte, die wir nicht so bald konsumieren werden (W. Nabokow)](https://archiv.daz.asia/media/DAZ_1993-11-20_%E2%84%9647.pdf) | газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров | 1993-11-20 | пресса | текст оригинала |
+| `R1_DAZ970531` | [Der Goldene Apfel ganz heiß](https://archiv.daz.asia/media/DAZ_1997-05-31_%E2%84%9619.pdf) | «Deutsche Allgemeine Zeitung» / «Freundschaft», открытый архив номеров | 1997-05-31 | пресса | текст оригинала |
+| `R2_EUG_AA06` | [EU Guardline LLP: отчётность недействующей организации за период по 30.06.2006](https://find-and-update.company-information.service.gov.uk/company/OC308407/filing-history/MTg0NjgzMzQ1YWRpcXprY3g/document?format=pdf&download=0) | Companies House | 2007-09-01 | первичный документ | текст оригинала |
+| `R2_EUG_AA12` | [EU Guardline LLP: отчётность за год по 30.06.2012](https://find-and-update.company-information.service.gov.uk/company/OC308407/filing-history/MzA3NTE5NjY0NmFkaXF6a2N4/document?format=pdf&download=0) | Companies House | 2013-03-26 | первичный документ | текст оригинала |
+| `R2_EUG_FIN` | [EU Guardline LLP: отчёт ликвидаторов о последнем собрании](https://find-and-update.company-information.service.gov.uk/company/OC308407/filing-history/MzEyMTc5MTI3MGFkaXF6a2N4/document?format=pdf&download=0) | Companies House | 2015-04-23 | первичный документ | текст оригинала |
+| `R2_KASEW060412` | [Недельные обзоры рынка негосударственных ценных бумаг за 2006 год (47 обзоров)](https://kase.kz/files/weekly_reports/ru/2006/nbfr04060412.pdf) | KASE / ИРБИС | 2006-12-27 | пресса | текст оригинала |
+| `R2_KASEW061227` | [Недельный обзор рынка негосударственных ценных бумаг, 14–27.12.2006](https://kase.kz/files/weekly_reports/ru/2006/nbfr12141227.pdf) | KASE / ИРБИС | 2006-12 | пресса | текст оригинала |
+| `R2_KASEW070314` | [Недельный обзор рынка негосударственных ценных бумаг, 01–14.03.2007](https://kase.kz/files/weekly_reports/ru/2007/nbfr03010314.pdf) | KASE / ИРБИС | 2007-03 | пресса | текст оригинала |
+| `R2_KASE_AUG05` | [Ежедневные «Результаты торгов НЦБ на KASE», 01.06–05.09.2005](https://kase.kz/api/news/179592) | KASE / ИРБИС | 2005-09-05 | пресса | текст оригинала |
+| `R2_KASE_DAILY07` | [Ежедневные сообщения «объем сделок с акциями на KASE составил…», 03.01–30.03.2007](https://kase.kz/api/news/1016409) | KASE / ИРБИС | 2007-03-30 | пресса | текст оригинала |
+| `R2_KASE_TAX06` | [Приняты поправки в законодательные акты Казахстана по вопросам лицензирования и консолидированного надзора](https://kase.kz/ru/news/show/186012) | KASE | 2006-01-06 | первичный документ | текст оригинала |
+| `R2_KERTEAN` | [KERTEAN LLP, OC305500: строка в поиске ликвидированных организаций](https://find-and-update.company-information.service.gov.uk/dissolved-search/get-results?companyName=kertean) | Companies House | 2026-12-23 | обзор госоргана или международной организации | текст оригинала |
+| `R3_KASE104388` | [ОАО «Казкоммерцбанк» комментирует повышение рейтинга агентством Moody's](https://kase.kz/ru/information/news/show/104388/) | Казкоммерцбанк / KASE | 2002-09-26 | пресса | автоматическая выписка |
+| `R3_KASE115674` | [Fitch подтвердило рейтинги Халык-банка](https://kase.kz/ru/information/news/show/115674/) | Fitch / KASE | 2004-01-30 | аналитический пересказ | автоматическая выписка |
+| `R3_KASE157046` | [Результаты деятельности АО «АТФБанк» за I квартал 2004 года](https://kase.kz/ru/information/news/show/157046/) | ИРБИС / KASE | 2004-06-25 | пресса | автоматическая выписка |
+| `R3_KASE160973` | [Fitch повысило индивидуальный рейтинг Халык банка до "D"](https://kase.kz/ru/information/news/show/160973/) | Fitch / KASE | 2004-09-13 | аналитический пересказ | автоматическая выписка |
+| `R3_KASE162087` | [АФН утвердило отчёт об итогах размещения акций АО «АТФБанк»](https://kase.kz/ru/information/news/show/162087/) | KASE | 2004-10-04 | пресса | автоматическая выписка |
+| `R3_KASE163213` | [АТФ-Банк — краткое обоснование кредитного рейтинга](https://kase.kz/ru/information/news/show/163213/) | Standard & Poor's / KASE | 2004-10-22 | аналитический пересказ | автоматическая выписка |
+| `R3_KASE97517` | [Зарубежные банки предоставили ОАО «АТФБ» заём на $20 млн](https://kase.kz/ru/information/news/show/97517/) | «Панорама» / KASE | 2001-09-17 | пресса | автоматическая выписка |
+| `R4_CITYVIEW02` | [CityView Corporation Ltd, форма 20-F за 2001 год](https://www.sec.gov/Archives/edgar/data/1023130/000101576902000300/0001015769-02-000300.txt) | CityView / SEC | 2002-06-28 | первичный документ | автоматическая выписка |
+| `R4_FORBES11` | [«Повелитель бензина»](https://forbes.kz/articles/povelitel_benzina) | Forbes Kazakhstan | 2011-11-28 | пресса | текст оригинала |
+| `R4_KASE115644` | [Аудиторский отчёт по финансовой отчётности ОАО «Мангистаумунайгаз» за 2002 год](https://kase.kz/ru/news/show/115644) | KASE | 2004-01-29 | первичный документ | текст оригинала |
+| `R4_KASE160931` | [ОАО «Мангистаумунайгаз» за 2003 год выплатит 100 тенге дивидендов на каждую привилегированную акцию](https://kase.kz/ru/news/show/160931) | KASE | 2004-09-13 | первичный документ | текст оригинала |
+| `R4_NOVGAZ13` | [«„Гелиос“ светит не всем»](https://novgaz.com/index.php/component/content/article/2-news/975-%C2%AB%D0%B3%D0%B5%D0%BB%D0%B8%D0%BE%D1%81%C2%BB-%D1%81%D0%B2%D0%B5%D1%82%D0%B8%D1%82-%D0%BD%D0%B5-%D0%B2%D1%81%D0%B5%D0%BC) | Новая газета — Казахстан | 2013-10 | пресса | текст оригинала |
+| `R4_RFERL01` | [Kazakhstan: Struggle To Control Canadian Firm May Signal New Policy (М. Лелевельд)](https://www.rferl.org/a/1096270.html) | RFE/RL | 2001-04-23 | пресса | текст оригинала |
+| `R4_SGCA41` | [PT Asuransi Jasa Indonesia (Persero) v Dexia Bank SA [2006] SGCA 41](https://www.elitigation.sg/gd/s/2006_SGCA_41) | Апелляционный суд Сингапура | 2006-12-01 | первичный документ | текст оригинала |
+| `R4_SGHC197` | [PT Asuransi Jasa Indonesia (Persero) v Dexia Bank SA [2005] SGHC 197](https://www.elitigation.sg/gd/s/2005_SGHC_197) | Высокий суд Сингапура | 2005-10-20 | первичный документ | текст оригинала |
+| `R4_SGHC81` | [Credit Agricole Indosuez and Others v Rekasaran BI Limited and Another [2001] SGHC 81](https://www.elitigation.sg/gd/s/2001_SGHC_81) | Высокий суд Сингапура | 2001-04-26 | первичный документ | текст оригинала |
+| `R5_ICIJ_MLT` | [Карточки мальтийских фирм Panorama, Swift Bright, Delta в базе Offshore Leaks (реестр компаний Мальты, Paradise Papers)](https://offshoreleaks.icij.org/nodes/55029120) | ICIJ | 2018-02 | обзор госоргана или международной организации | текст оригинала |
+| `R5_MEIOC02` | [MEI Euro Finance Limited, US$100,000,000 notes: Offering Circular (12.03.2002), с отчётностью Medco Energi на 30.09.2001](https://www.medcoenergi.com/uploads/offerings/69/mei_euro_2002-100.pdf) | MEI Euro Finance / P.T. Medco Energi Internasional Tbk | 2002-03-12 | первичный документ | текст оригинала |
+| `R5_MEIOC03` | [MEI Euro Finance Limited, US$250,000,000 notes: Offering Circular (15.05.2003)](https://www.medcoenergi.com/uploads/offerings/68/mei_euro_finance_limited-250.pdf) | MEI Euro Finance / P.T. Medco Energi Internasional Tbk | 2003-05-15 | первичный документ | текст оригинала |
+| `R5_UII02` | [S. Anisah. Personal Guarantee dan Corporate Guarantee dalam Putusan Peradilan Niaga — Jurnal Hukum No. 19, vol. 9](https://journal.uii.ac.id/IUSTUM/article/download/4902/4340/8023) | Universitas Islam Indonesia | 2002-02 | аналитический пересказ | текст оригинала |
+| `R6A_FBIS950724` | [«Alem Bank: Break the Bank?» (В. Дудкова), перевод статьи «Экспресс-К» от 13.07.1995](https://archive.org/details/micro_IA1176916_0559) | FBIS Daily Report: Central Eurasia, № 95-141-S | 1995-07-24 | пресса | текст оригинала |
+| `R6A_PANOR00_14` | [Включение акций ОАО «Алматы Кус» в список биржи — «Панорама» № 14 за 2000 год](https://panoramakz.com/archiv/2000/14.htm) | «Панорама» (Алматы) | 2000-04-07 | пресса | текст оригинала |
+| `R6_DAZ930116` | [Bank beginnt Devisengeschäfte (КазТАГ)](https://archiv.daz.asia/media/DAZ_1993-01-16_%E2%84%963.pdf) | газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров | 1993-01-16 | пресса | текст оригинала |
+| `R6_DAZ931106` | [Пересказ выступления председателя КНБ о преступности и банках (E. Schnapp)](https://archiv.daz.asia/media/DAZ_1993-11-06_%E2%84%9645.pdf) | газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров | 1993-11-06 | пресса | текст оригинала |
+| `R6_DAZ940514S` | [Ein Beispiel des Unternehmertums (КазТАГ)](https://archiv.daz.asia/media/DAZ_1994-05-14_%E2%84%9620.pdf) | газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров | 1994-05-14 | пресса | текст оригинала |
+| `R6_DAZ940625` | [Kasachstan muß eigene hochwertige Landtechnik produzieren; сообщение КазТАГ о переговорах с Саксонией](https://archiv.daz.asia/media/DAZ_1994-06-25_%E2%84%9626.pdf) | газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров | 1994-06-25 | пресса | текст оригинала |
+| `R6_DAZ950318` | [Промышленные метаморфозы. Беседа с министром промышленности и торговли Г. Штойком (И. Корецкий)](https://archiv.daz.asia/media/DAZ_1995-03-18_%E2%84%9611.pdf) | газета «Freundschaft» / Deutsche Allgemeine Zeitung (Алма-Ата), открытый архив номеров | 1995-03-18 | пресса | текст оригинала |
 
 Справки KASE пересказывают документы самих эмитентов: это первичные сведения, но от заинтересованной стороны. Энциклопедии используются только там, где нет другого источника, и помечены.
 

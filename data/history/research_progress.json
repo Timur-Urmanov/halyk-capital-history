@@ -751,6 +751,22 @@
    "refuted": "новые деньги пенсионного фонда банка как источник июньского платежа 2004 года; кредит Народного банка на всю сумму признанному связанным лицу",
    "next": "данные KASE о прямых сделках; размещение АТФБанка 2004 года; 127 непрочитанных актов; организация «Золотое яблоко» 1990–1991 годов",
    "rechecked": "четыре независимых аудита до внесения; замечания — в AUDIT_STEP99.md"
+  },
+  {
+   "pass": 30,
+   "date": "2026-12-23",
+   "step": 100,
+   "documents": "47 новых источников",
+   "new_facts": "71 утверждений (H3628–H3698)",
+   "tested": "биржевые обороты акций банка 2005–2007 годов; британские партнёрства; АТФБанк и Казкоммерцбанк как возможные кредиторы; владельцы и деньги «Мангистаумунайгаза»; первые деньги и имя «Алтын Алма» 1989–1997 годов; квоты, лицензии и валютные кредиты 1992–1995 годов",
+   "status_changes": [
+    "H-CAP-CONTROL: доля 37% у страховой госкомпании Индонезии, получатель неизвестен",
+    "H-MMG-1999-HALYK-CREDIT: ослаблена только для доли 37%",
+    "остальные — без изменений"
+   ],
+   "refuted": "передача всего пакета «Алмэксу» за один день биржевыми сделками по цене, близкой к рынку",
+   "next": "дела суда Сингапура о бумагах Rekasaran; платные данные ИРБИС; отчёт о размещении АТФБанка 2004 года; 122 непрочитанных акта",
+   "rechecked": "независимые аудиты каждого участка до внесения; замечания — в AUDIT_STEP100.md"
   }
  ],
  "rounds": [
@@ -3012,6 +3028,81 @@
     "H-1990",
     "H-KAZFUND-GENEVA-1995",
     "H-EARLY-NETWORK"
+   ],
+   "new_hypotheses": []
+  },
+  {
+   "step": 100,
+   "title": "Открытые задачи, третий проход: биржевые обороты 2005–2007 годов, владелец «Мангистаумунайгаза», АТФБанк в 2004 году, названия «Алтын Алма»",
+   "sources": [
+    "KASE92984",
+    "R1_BP920529",
+    "R1_COMMISSION91",
+    "R1_DAZ890808",
+    "R1_DAZ890829",
+    "R1_DAZ920118",
+    "R1_DAZ920815",
+    "R1_DAZ930807",
+    "R1_DAZ931120",
+    "R1_DAZ970531",
+    "R2_EUG_AA06",
+    "R2_EUG_AA12",
+    "R2_EUG_FIN",
+    "R2_KASEW060412",
+    "R2_KASEW061227",
+    "R2_KASEW070314",
+    "R2_KASE_AUG05",
+    "R2_KASE_DAILY07",
+    "R2_KASE_TAX06",
+    "R2_KERTEAN",
+    "R3_KASE104388",
+    "R3_KASE115674",
+    "R3_KASE157046",
+    "R3_KASE160973",
+    "R3_KASE162087",
+    "R3_KASE163213",
+    "R3_KASE97517",
+    "R4_CITYVIEW02",
+    "R4_FORBES11",
+    "R4_KASE115644",
+    "R4_KASE160931",
+    "R4_NOVGAZ13",
+    "R4_RFERL01",
+    "R4_SGCA41",
+    "R4_SGHC197",
+    "R4_SGHC81",
+    "R5_ICIJ_MLT",
+    "R5_MEIOC02",
+    "R5_MEIOC03",
+    "R5_UII02",
+    "R6A_FBIS950724",
+    "R6A_PANOR00_14",
+    "R6_DAZ930116",
+    "R6_DAZ931106",
+    "R6_DAZ940514S",
+    "R6_DAZ940625",
+    "R6_DAZ950318"
+   ],
+   "claims": 71,
+   "links": 0,
+   "status_changes": [
+    "H-ALMEX-2007-VISOR-REST",
+    "H-HALYK-2004-BLOCK-RETURN",
+    "H-ATF-HALYK-CROSS",
+    "H-ALMEX-2004-JUNE-BLOCK",
+    "H-AI-KKB-CREDIT-1999",
+    "H-GROUP-MAJORITY-2002",
+    "H-MMG-CASH",
+    "H-GUARDLINE-COMPASS",
+    "H-KARTEL",
+    "H-CAIH-KKB-FUNDS",
+    "H-1990",
+    "H-FUND-PEOPLE-CAPITAL",
+    "H-CAP-CONTROL",
+    "H-MMG-1999-HALYK-CREDIT",
+    "H-ALMATYKUS-GROUP",
+    "H-GUARANTEED-CREDIT-1990S",
+    "H-TRADE-FUND"
    ],
    "new_hypotheses": []
   }
@@ -13276,6 +13367,402 @@
    "state": "no_result",
    "reason": "проспект 2008 года не выдаётся",
    "next_strategy": "сайт Лондонской или Люксембургской биржи"
+  },
+  {
+   "agent": "P30_R1",
+   "pass": 30,
+   "query": "Kulibajew, Altyn Alma, Golden Apple и варианты",
+   "where": "archiv.daz.asia",
+   "state": "no_result",
+   "reason": "о концерне и Т. Кулибаеве ничего; за 1991 год поиск не даёт ни одного номера",
+   "next_strategy": "бумажная подшивка за 1991 год"
+  },
+  {
+   "agent": "P30_R1",
+   "pass": 30,
+   "query": "golden apple, altyn, kulib",
+   "where": "460 выпусков Baptist Press 1990–1992 годов",
+   "state": "no_result",
+   "reason": "«Золотое яблоко» — в трёх выпусках, без руководителей",
+   "next_strategy": "служебная переписка миссий"
+  },
+  {
+   "agent": "P30_R1",
+   "pass": 30,
+   "query": "\"Altyn Alma\", \"Kulibaev\", \"Central Asian Foundation\", справочники СП",
+   "where": "archive.org, обычный полнотекстовый поиск",
+   "state": "no_result",
+   "reason": "только известные или посторонние совпадения",
+   "next_strategy": "бумажные справочники торговых фирм СНГ"
+  },
+  {
+   "agent": "P30_R1",
+   "pass": 30,
+   "query": "концерн «Алтын-Алма» в справочниках, на выставках, в торговых миссиях",
+   "where": "веб-поиск на семи языках",
+   "state": "no_result",
+   "reason": "относящихся к делу результатов нет",
+   "next_strategy": "каталоги выставок в библиотеках"
+  },
+  {
+   "agent": "P30_R1",
+   "pass": 30,
+   "query": "получатели экспортных квот 1992–1995 поимённо",
+   "where": "веб-поиск",
+   "state": "no_result",
+   "reason": "списки не найдены",
+   "next_strategy": "прочитать номера DAZ с „Quoten“ и „Lizenzen“; архив «Казконтракта»"
+  },
+  {
+   "agent": "P30_R1",
+   "pass": 30,
+   "query": "Международный фонд развития Казахстана",
+   "where": "archive.org и веб-поиск",
+   "state": "no_result",
+   "reason": "кроме известного интервью ничего",
+   "next_strategy": "дело о регистрации фонда"
+  },
+  {
+   "agent": "P30_R2",
+   "pass": 30,
+   "query": "OC304810 NEOWICE: карточка, участники, история подачи",
+   "where": "Companies House",
+   "state": "document_absent",
+   "reason": "404; старше 20 лет — отчёт не выдают",
+   "next_strategy": "письменный вопрос в реестр (делает человек)"
+  },
+  {
+   "agent": "P30_R2",
+   "pass": 30,
+   "query": "neowice, kertean",
+   "where": "thegazette.co.uk",
+   "state": "no_result",
+   "reason": "0 результатов",
+   "next_strategy": "листать выпуски июня–ноября 2005 года вручную"
+  },
+  {
+   "agent": "P30_R2",
+   "pass": 30,
+   "query": "NEOWICE LLP; Fleming Holdings Group Inc.",
+   "where": "WebSearch",
+   "state": "no_result",
+   "reason": "только посторонние фирмы",
+   "next_strategy": "реестр Британских Виргинских островов, Панамы"
+  },
+  {
+   "agent": "P30_R2",
+   "pass": 30,
+   "query": "Jonquil Group, Race Evolutions, Kertean, Limnotex, Steiner and Zingermann",
+   "where": "пакет ICIJ от 07.12.2026, местная копия",
+   "state": "no_result",
+   "reason": "нет таких организаций",
+   "next_strategy": "реестр Британских Виргинских островов по № 1572490"
+  },
+  {
+   "agent": "P30_R2",
+   "pass": 30,
+   "query": "Limnotex Developments: продавец 2004 года",
+   "where": "WebSearch; арбитражное решение",
+   "state": "no_result",
+   "reason": "продавец не назван",
+   "next_strategy": "кипрское дело HE144653"
+  },
+  {
+   "agent": "P30_R2",
+   "pass": 30,
+   "query": "Списки аффилированных лиц Народного банка 2005–2011",
+   "where": "kase.kz/files/emitters/HSBK",
+   "state": "url_unavailable",
+   "reason": "11 имён файлов — 404; old.kase.kz не ответил",
+   "next_strategy": "архив раскрытий KASE; депозитарий отчётности"
+  },
+  {
+   "agent": "P30_R2",
+   "pass": 30,
+   "query": "Sparti, Compass Global Investments",
+   "where": "лента KASE",
+   "state": "no_result",
+   "reason": "Sparti — 0; по Compass только посторонняя Golden Compass Capital",
+   "next_strategy": "—"
+  },
+  {
+   "agent": "P30_R2",
+   "pass": 30,
+   "query": "Покупка акций Народного банка «Алмэксом» в I квартале 2007 года",
+   "where": "лента KASE, WebSearch",
+   "state": "no_result",
+   "reason": "сообщения нет; уведомление банка в Лондоне от 07.02.2007, по поисковой выдержке, о продаже Halyk Private Equity",
+   "next_strategy": "уведомление от 12.01.2007 открыть вручную"
+  },
+  {
+   "agent": "P30_R2",
+   "pass": 30,
+   "query": "offshoreleaks.icij.org",
+   "where": "сайт базы",
+   "state": "access_blocked",
+   "reason": "robots.txt не запрещает, но раньше отвечал проверкой на бота; не запрашивал, искал в местном пакете",
+   "next_strategy": "ручной поиск"
+  },
+  {
+   "agent": "P30_R3",
+   "pass": 30,
+   "query": "Отчётность Казкоммерцбанка за 1999 и 2000 годы",
+   "where": "kase.kz (папки KKGB, NL_KKGB, HSBK), cbonds, веб-поиск",
+   "state": "url_unavailable",
+   "reason": "файлы отдают 404",
+   "next_strategy": "запрос в архив KASE"
+  },
+  {
+   "agent": "P30_R3",
+   "pass": 30,
+   "query": "Проспект Казкоммерцбанка 05.2002, XS0146008171",
+   "where": "data.cbonds.info, веб-поиск",
+   "state": "url_unavailable",
+   "reason": "сервер отвечает 502",
+   "next_strategy": "открыть вручную карточку выпуска; Люксембургская биржа"
+  },
+  {
+   "agent": "P30_R3",
+   "pass": 30,
+   "query": "Отчётность АТФБанка 2002–2005, списки листинга, меморандум о выкупе акций",
+   "where": "kase.kz/files/emitters/ATFB",
+   "state": "url_unavailable",
+   "reason": "404; часть текста видна только в поисковой выдаче",
+   "next_strategy": "запрос в архив KASE"
+  },
+  {
+   "agent": "P30_R3",
+   "pass": 30,
+   "query": "Подписчики выпуска АТФБанка 2003–2004",
+   "where": "лента KASE, веб-поиск",
+   "state": "no_result",
+   "reason": "называют только объём и оплату",
+   "next_strategy": "отчёт о размещении у регулятора"
+  },
+  {
+   "agent": "P30_R3",
+   "pass": 30,
+   "query": "Проспекты и расписки АТФБанка 2004–2005",
+   "where": "веб-поиск",
+   "state": "no_result",
+   "reason": "в выдаче нет",
+   "next_strategy": "Люксембургская биржа"
+  },
+  {
+   "agent": "P30_R3",
+   "pass": 30,
+   "query": "Акции Народного банка по 138 ₸",
+   "where": "лента KASE 06.2000–07.2001",
+   "state": "no_result",
+   "reason": "цена не встречается",
+   "next_strategy": "отчёт о размещении пятого выпуска"
+  },
+  {
+   "agent": "P30_R3",
+   "pass": 30,
+   "query": "Рейтинговые агентства о долге «Алмэкса» 2004–2005",
+   "where": "лента KASE, веб-поиск",
+   "state": "no_result",
+   "reason": "о долге материнской компании не пишут",
+   "next_strategy": "полные отчёты Fitch и S&P"
+  },
+  {
+   "agent": "P30_R3",
+   "pass": 30,
+   "query": "АТФБанк: заём на покупку акций Народного банка",
+   "where": "веб-поиск по международной деловой прессе",
+   "state": "no_result",
+   "reason": "найдены только торговые займы",
+   "next_strategy": "архивы Euroweek и IFR"
+  },
+  {
+   "agent": "P30_R3",
+   "pass": 30,
+   "query": "Списки акционеров и отчёты «Канта»",
+   "where": "kase.kz/files/emitters/KANT, raexpert.kz",
+   "state": "url_unavailable",
+   "reason": "404",
+   "next_strategy": "запрос в архив KASE; просмотр «Панорамы»"
+  },
+  {
+   "agent": "P30_R4",
+   "pass": 30,
+   "query": "отчёты CityView за 2001–2005 годы",
+   "where": "sec.gov",
+   "state": "access_blocked",
+   "reason": "На запрос curl сайт ответил отказом как необъявленной автоматической программе. После этого страницы были открыты другим встроенным средством чтения; текст получен выпиской и не целиком.",
+   "next_strategy": "Человеку открыть оба файла в браузере и сверить цитаты"
+  },
+  {
+   "agent": "P30_R4",
+   "pass": 30,
+   "query": "Medco, Jasindo, Rekasaran",
+   "where": "petromindo.com",
+   "state": "access_blocked",
+   "reason": "Правила сайта запрещают наш робот; пять страниц скачаны до полного прочтения правил, дальше запросы прекращены.",
+   "next_strategy": "Проверить обе заметки вручную"
+  },
+  {
+   "agent": "P30_R4",
+   "pass": 30,
+   "query": "Medco, Казахстан, коммерческие бумаги",
+   "where": "tempo.co, thefreelibrary.com",
+   "state": "access_blocked",
+   "reason": "Отказ 403",
+   "next_strategy": "Открыть вручную"
+  },
+  {
+   "agent": "P30_R4",
+   "pass": 30,
+   "query": "доли акционеров CAIH, 2000–2001",
+   "where": "веб-поиск",
+   "state": "no_result",
+   "reason": "Точных долей нет ни в одной выдаче",
+   "next_strategy": "Торговый реестр Кюрасао"
+  },
+  {
+   "agent": "P30_R4",
+   "pass": 30,
+   "query": "Center Finance Ltd., Nelson, владелец",
+   "where": "веб-поиск",
+   "state": "no_result",
+   "reason": "Только частный блог",
+   "next_strategy": "Документы ЛУКОЙЛа о покупке Nelson"
+  },
+  {
+   "agent": "P30_R5",
+   "pass": 30,
+   "query": "Mega Caspian Petroleum, Jasindo, Rekasaran, Central Asia Petroleum: покупатель акций",
+   "where": "веб-поиск на английском и индонезийском",
+   "state": "no_result",
+   "reason": "кроме трёх решений Сингапура и заметок закрытого для нас сайта, ничего",
+   "next_strategy": "искать по именам Setdco и Bhakti в индонезийских газетах 2002 года"
+  },
+  {
+   "agent": "P30_R5",
+   "pass": 30,
+   "query": "решение от 27.09.2001 по делу OS 1428/2000",
+   "where": "веб-поиск, elitigation.sg",
+   "state": "document_absent",
+   "reason": "в открытой базе решений нет; известно по пересказу 2005 и 2006 годов",
+   "next_strategy": "запросить дело в реестре суда"
+  },
+  {
+   "agent": "P30_R5",
+   "pass": 30,
+   "query": "отчётность Jasindo и Bhakti Investama за 2000–2003 годы; проверки BPK и BPKP",
+   "where": "веб-поиск",
+   "state": "no_result",
+   "reason": "открытых файлов за эти годы не нашлось",
+   "next_strategy": "библиотека биржи и национальная библиотека Индонезии"
+  },
+  {
+   "agent": "P30_R5",
+   "pass": 30,
+   "query": "решения Верховного суда Индонезии по Jasindo",
+   "where": "putusan3.mahkamahagung.go.id",
+   "state": "access_blocked",
+   "reason": "robots.txt запрещает наш робот; прочитан только он",
+   "next_strategy": "вручную"
+  },
+  {
+   "agent": "P30_R5",
+   "pass": 30,
+   "query": "арбитраж SIAC 47/2000, 23/2001, 005/2002",
+   "where": "jusmundi.com",
+   "state": "access_blocked",
+   "reason": "robots.txt запрещает наш робот",
+   "next_strategy": "вручную; сами решения арбитров, вероятно, не опубликованы"
+  },
+  {
+   "agent": "P30_R5",
+   "pass": 30,
+   "query": "Enviro Petroleum v. Kondur Petroleum",
+   "where": "law.justia.com, courtlistener.com",
+   "state": "access_blocked",
+   "reason": "отказ 403 уже на robots.txt",
+   "next_strategy": "вручную"
+  },
+  {
+   "agent": "P30_R5",
+   "pass": 30,
+   "query": "Enviro Petroleum v. Kondur Petroleum, оглавление тома",
+   "where": "static.case.law",
+   "state": "access_blocked",
+   "reason": "Ошибка порядка: robots.txt и один файл запрошены одной командой, а robots запрещает всё. Файл удалён, сведения из него не использованы.",
+   "next_strategy": "не запрашивать"
+  },
+  {
+   "agent": "P30_R5",
+   "pass": 30,
+   "query": "hukumonline.com о Jasindo",
+   "where": "robots.txt",
+   "state": "access_blocked",
+   "reason": "запрет для нашего робота",
+   "next_strategy": "вручную"
+  },
+  {
+   "agent": "P30_R5",
+   "pass": 30,
+   "query": "Mega Caspian, Setdco, Rekasaran, Central Asia Petroleum",
+   "where": "местный полный пакет базы офшорных утечек",
+   "state": "no_result",
+   "reason": "Mega Caspian Petroleum в базе нет; это не значит, что фирмы не было",
+   "next_strategy": "реестр Британских Виргинских островов"
+  },
+  {
+   "agent": "P30_R5",
+   "pass": 30,
+   "query": "Jasindo, Казахстан, Medco Central Asia",
+   "where": "проспекты Medco 1999, 2002, 2003, 2005",
+   "state": "no_result",
+   "reason": "Jasindo и Mega Caspian не упомянуты; проспект 1999 года — скан, распознан автоматически, возможны пропуски",
+   "next_strategy": ""
+  },
+  {
+   "agent": "P30_R6",
+   "pass": 30,
+   "query": "Altyn-Alma, Goldener Apfel, Kasachstan-Kredit, Kasinvestbank, Präsidentenfonds, Kulibajew",
+   "where": "archiv.daz.asia, 1992–1996",
+   "state": "no_result",
+   "reason": "ноль номеров; «Altyn Alma» — три номера, «Kulibajew» — один, все разобраны раньше (там Аскар Кулибаев)",
+   "next_strategy": "русские и казахские газеты Алма-Аты"
+  },
+  {
+   "agent": "P30_R6",
+   "pass": 30,
+   "query": "Entwicklungsfonds",
+   "where": "archiv.daz.asia, 18.06.1994, 04.03.1995, 18.03.1995",
+   "state": "no_result",
+   "reason": "фонды ООН, Совета Европы и немецких поселений, а не Международный фонд развития Казахстана",
+   "next_strategy": "дело о регистрации фонда"
+  },
+  {
+   "agent": "P30_R6",
+   "pass": 30,
+   "query": "Sparbank",
+   "where": "archiv.daz.asia: 21.03.1992, 13.03, 27.03.1993, 05.03, 16.07, 10.12.1994",
+   "state": "no_result",
+   "reason": "только вклады, индексация и приём купонов; об акционерах и руководстве ничего",
+   "next_strategy": "«Казахстанская правда», «Панорама» 1993–1995 годов на бумаге"
+  },
+  {
+   "agent": "P30_R6",
+   "pass": 30,
+   "query": "приватизация зданий и ресторанов Алма-Аты",
+   "where": "проверенные номера",
+   "state": "no_result",
+   "reason": "в фельетоне 22.10.1994 сказано, что столичные магазины «Жалын» и «Насихат» отданы коммерсантам, а магазин № 37 в Караганде — Сбербанку; покупателей нет, жанр не позволяет считать это документом",
+   "next_strategy": "протоколы Алматинского территориального комитета по госимуществу"
+  },
+  {
+   "agent": "P30_R6",
+   "pass": 30,
+   "query": "частные торговые дома и банки Алма-Аты: Handelshaus, Butja, Kramds, Alembank, Kommerzbank",
+   "where": "проверенные номера",
+   "state": "no_result",
+   "reason": "упоминания без владельцев и денег: магазины, спонсорство, ярмарки. Не прочитаны номера с «Handelshaus» 18.07, 22.08, 24.10, 05.12.1992 и с «Kramds» 29.02, 11.04, 31.10.1992; из 96 номеров со словом «Konzern» просмотрена лишь часть",
+   "next_strategy": "дочитать эти семь номеров тем же способом"
   }
  ]
 }

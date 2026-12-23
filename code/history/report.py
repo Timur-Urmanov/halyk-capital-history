@@ -3,7 +3,7 @@ import json, pathlib, sys
 from collections import Counter
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from data import *
-import finance as FN, banks3 as B3, halyk_state as HS, foreign_sources as FS, report3, dormant as DM, archive_round49, archive_round50, archive_round51, archive_round52, archive_round53, archive_round54, archive_round55, archive_round56, archive_round57, archive_round58, archive_round59, archive_round60, archive_round61, archive_round62, archive_round63, archive_round64, archive_round65, archive_round66, archive_round67, archive_round68, archive_round69, archive_round70, archive_round71, archive_round72, archive_round73, archive_round74, archive_round75, archive_round76, archive_round77, archive_round78, archive_round79, archive_round80, archive_round81, archive_round82, archive_round83, archive_round84, archive_round85, archive_round86, archive_round87, archive_round88, archive_round89, archive_round90, archive_round91, archive_round92, archive_round93, strategic as SG93, archive_round94, joint_share as JS94, archive_round95, archive_round96, archive_round97, archive_round98, archive_round99, kramds as KR97, network as NW95, wikileaks as WL, alliance as AL
+import finance as FN, banks3 as B3, halyk_state as HS, foreign_sources as FS, report3, dormant as DM, archive_round49, archive_round50, archive_round51, archive_round52, archive_round53, archive_round54, archive_round55, archive_round56, archive_round57, archive_round58, archive_round59, archive_round60, archive_round61, archive_round62, archive_round63, archive_round64, archive_round65, archive_round66, archive_round67, archive_round68, archive_round69, archive_round70, archive_round71, archive_round72, archive_round73, archive_round74, archive_round75, archive_round76, archive_round77, archive_round78, archive_round79, archive_round80, archive_round81, archive_round82, archive_round83, archive_round84, archive_round85, archive_round86, archive_round87, archive_round88, archive_round89, archive_round90, archive_round91, archive_round92, archive_round93, strategic as SG93, archive_round94, joint_share as JS94, archive_round95, archive_round96, archive_round97, archive_round98, archive_round99, archive_round100, kramds as KR97, network as NW95, wikileaks as WL, alliance as AL
 SRC.update(FN.NEW_SRC); ASSETS.update(FN.NEW_ASSETS); UP.update(FN.NEW_UP); SRC.update(B3.SRC3); ASSETS.update(B3.NEW_ASSETS3); UP.update(B3.UP3)
 R = pathlib.Path(__file__).resolve().parents[2]; D = R/"data/history"; O = R/"reports/history"; L = lambda n: json.loads((D/f"{n}.json").read_text(encoding="utf-8"))
 num = lambda x: "—" if x is None else f"{x:,g}".replace(",", " ").replace(".", ","); lk = lambda s: f"[{SRC[s][1]}]({SRC[s][5].replace(' ', '%20')})" if s in SRC else s
@@ -411,6 +411,8 @@ for _n, _f in (("KRAMDS", KR97.report), ("KRAMDS_ASSETS", KR97.report_assets), (
 FILES[R/"docs"/"history"/"kramds.svg"] = lambda: KR97.infographic(KD97)
 FILES[R/"docs"/"history"/"kramds.html"] = lambda: KR97.page(KD97)
 FILES[O/"AUDIT_STEP97.md"] = lambda: __import__("asia").report_audit(RSN.load("audit97"))
+FILES[O/"OPEN_TASKS_100.md"] = lambda: __import__("pass30").report(RSN.load("pass30"), SRC)
+FILES[O/"AUDIT_STEP100.md"] = lambda: __import__("asia").report_audit(RSN.load("audit100"))
 FILES[O/"OPEN_TASKS_99.md"] = lambda: __import__("pass29").report(RSN.load("pass29"), SRC)
 FILES[O/"AUDIT_STEP99.md"] = lambda: __import__("asia").report_audit(RSN.load("audit99"))
 FILES[O/"OPEN_TASKS_98.md"] = lambda: __import__("pass28").report(RSN.load("pass28"), SRC)

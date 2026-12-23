@@ -1465,3 +1465,26 @@ def test_step99_open_tasks_second_pass():
     # слова стороны спора и слова самой фирмы помечены
     assert all("ейтрально" not in c["note"] for c in new)
     v=next(c for c in new if c["source"]=="Q3_TUR13D07")["note"]; assert "Собственные слова фирмы" in v and "не переносится" in v
+
+
+def test_step100_open_tasks_third_pass():
+    d=json.loads((R/"code/history/state/pass30.json").read_text(encoding="utf-8")); H={h["id"]:h for h in L("hypothesis_register")}; C=L("historical_claims"); N={c["id"]:c["note"] or "" for c in C}; new=[c for c in C if 3627<int(c["id"][1:])<=3627+71]
+    assert len(new)==71
+    # предельные цены: пакет помещается в прямые сделки только ниже рынка
+    assert round(5047.7e6/39941780)==126 and round(9740.7e6/68860770)==141 and round(10898.5e6/68860770)==158 and round(10898.5e6/43941780)==248 and 248<555
+    assert round(39941780*511.92/1e6)==20447 and 11571.9-6940.8>4631 and 9690761-4339523==5351238
+    # авансы и прочий долг «Мангистаумунайгаза» даны вместе
+    assert 10154329-8904047==1250282 and 42135949+108687-2465==42242171 and "42,2" in H["H-MMG-CASH"]["status"].split("шаг 100")[1]
+    # уход доли 37% не отнесён ни к 2001, ни к 2002 году
+    s=H["H-CAP-CONTROL"]["status"].split("шаг 100")[1]; assert "неизвестно" in s and "2007 году" in s and "вероятнее" not in s
+    assert "неизвестно" in N["H3679"] and "истцов" in N["H3666"]
+    # дата собрания исправлена, прежняя сохранена как дата сообщения
+    c=next(c for c in C if c["id"]=="H1691"); assert c["event_date"]=="1999-08-29" and "29.09.1999 — день сообщения" in c["note"]
+    assert not any("избранном 29.09.1999" in v or "ММГ 29.09.1999" in v for v in N.values())
+    # одноимённые «Алтын Алма» не слиты
+    assert "не доказана" in next(t for t in d["tables"] if "Алтын Алма" in t["title"])["note"]
+    # закрытый сайт не служит источником новых записей
+    S=json.loads((R/"code/history/state/round100.json").read_text(encoding="utf-8"))["sources"]; assert not any(x in v[5] for v in S.values() for x in ("petromindo","energyintel","tempo.co","case.law"))
+    # «Сеймар» 1994 и 2001 годов не слит в одно лицо, лицензия не выдана за прибыль
+    assert "не проверено" in N["H3690"] and "не квота" in N["H3690"] and "85,90%" in N["H2226"] and "Соперник ККБ" not in N["H3058"]
+    assert "С. К. Нуркадилов" not in json.dumps(new,ensure_ascii=False) and "1993 года (№ 27)" in N["H3630"]

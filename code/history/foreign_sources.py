@@ -823,7 +823,7 @@ for _i, _c in enumerate(B3.NEW_C3):
 # ══ Шаг 30: АТФБанк 1995–2001 — акционеры, размер капитала и граница гипотезы H-ATF ══
 B3.SRC3.update({
 "KASEATF00": ("KASE / IRBIS: «AMB CJSC (Kazakhstan): brief outline» (допуск облигаций в категорию «А»)","KASE","2000-09-27",OFF,EXTR,"https://kase.kz/en/news/show/126058/","разделы «Capital and shareholders», финансовые показатели"),
-"ATFFS03": ("АО «АТФБанк»: пояснительная записка к консолидированной отчётности за 2003 год","АТФБанк / KASE","2004",PRIM,EXTR,"https://kase.kz/files/emitters/ATFB/atfbf5_2003.pdf","примечание 1"),
+"ATFFS03": ("АО «АТФБанк»: пояснительная записка к консолидированной отчётности за 2003 год","АТФБанк / KASE","2004",PRIM,SNIP,"https://kase.kz/files/emitters/ATFB/atfbf5_2003.pdf","примечание 1"),
 "ATFIM07": ("АО «АТФБанк»: инвестиционный меморандум 2007 года, раздел «Краткая история»","АТФБанк / KASE","2007",PRIM,SNIP,"https://kase.kz/files/emitters/ATFB/atfbf7b6_2007.pdf","раздел 2"),
 "CAMEDIA13": ("CentralAsia.media: «Кому принадлежит „Казахмыс“, добывающий золото на месторождении Бозымчак в Кыргызстане?»","CentralAsia.media","2014",PRESS,SNIP,"https://centralasia.media/news:1066935","абзац о покупке Казпромбанка в 2001 году"),
 "BBGUTEM": ("Bloomberg (перепечатка): «Kazakh billionaire says he’s got nothing to hide»","Bloomberg / Ак Жайык","2013",PRESS,SNIP,"https://azh.kz/en/news/view/2591","интервью Б. Утемуратова"),
