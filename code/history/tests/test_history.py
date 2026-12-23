@@ -1488,3 +1488,5 @@ def test_step100_open_tasks_third_pass():
     # «Сеймар» 1994 и 2001 годов не слит в одно лицо, лицензия не выдана за прибыль
     assert "не проверено" in N["H3690"] and "не квота" in N["H3690"] and "85,90%" in N["H2226"] and "Соперник ККБ" not in N["H3058"]
     assert "С. К. Нуркадилов" not in json.dumps(new,ensure_ascii=False) and "1993 года (№ 27)" in N["H3630"]
+    # снятый аудитом вывод о 2002 годе не остался в очереди
+    q=next(t for t in L("research_queue") if t["id"]=="T248"); assert "январь–ноябрь 2002" not in q["result"] and "неизвестно" in q["result"]

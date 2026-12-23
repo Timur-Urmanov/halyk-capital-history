@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "https://github.com/Timur-Urmanov/kazakhstan-elite-network",
   "branch": "research/privatization-archives",
-  "commit": "5325edce0172acf5092a1e5f69e2bf604c975123",
+  "commit": "f53de80348e5e15643a1120cacb04859a2d1a281",
   "files": [
     {
       "path": ".gitignore",
@@ -541,8 +541,8 @@
     },
     {
       "path": "code/history/state/research_queue.json",
-      "sha": "64ed3f075e5450040aa48fc373e315816d71bd30",
-      "size": 272091
+      "sha": "4c1e2d17be3860c21917a54f0989fd9790c7ca72",
+      "size": 272168
     },
     {
       "path": "code/history/state/revision_matrix.json",
@@ -736,8 +736,8 @@
     },
     {
       "path": "code/history/tests/test_history.py",
-      "sha": "ad1cc8d142d6c57dfe4f85ebe69ca43424655310",
-      "size": 136523
+      "sha": "1bfab28444f4eac184a413898e4b58417451d809",
+      "size": 136789
     },
     {
       "path": "code/history/wikileaks.py",
@@ -951,8 +951,8 @@
     },
     {
       "path": "data/history/research_queue.json",
-      "sha": "64ed3f075e5450040aa48fc373e315816d71bd30",
-      "size": 272091
+      "sha": "4c1e2d17be3860c21917a54f0989fd9790c7ca72",
+      "size": 272168
     },
     {
       "path": "data/history/restruct_hypothesis.json",
