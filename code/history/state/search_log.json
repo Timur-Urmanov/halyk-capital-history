@@ -6523,5 +6523,482 @@
   "state": "url_unavailable",
   "reason": "текст двух выпусков из 1 598 не загрузился",
   "next_strategy": "повторить отдельно"
+ },
+ {
+  "agent": "P23_1",
+  "pass": 23,
+  "query": "постановление Президента № 736 от 05.05.1992",
+  "where": "old.adilet.zan.kz (U920000736_, N920000736_, K920000736_), WebSearch",
+  "state": "document_absent",
+  "reason": "страниц нет; поиск даёт российский одноимённый фонд",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_1",
+  "pass": 23,
+  "query": "постановления № 544 от 19.05.1994 и № 809 от 09.06.1995",
+  "where": "old.adilet.zan.kz",
+  "state": "document_absent",
+  "reason": "отдельных страниц нет; правка № 544 видна в тексте № 505; по prg.kz № 505 отменено актом № 809",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_1",
+  "pass": 23,
+  "query": "полнотекстовый поиск по названиям фондов",
+  "where": "old.adilet.zan.kz/rus/search",
+  "state": "access_blocked",
+  "reason": "раздел закрыт в robots.txt; использованы локальный указатель заголовков 1992–1999 и прямые страницы. Акты, где фонд упомянут не в заголовке, могли быть пропущены",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_1",
+  "pass": 23,
+  "query": "руководитель Фонда поддержки предпринимательства; руководитель молодёжного фонда",
+  "where": "WebSearch (рус.), биографические справочники",
+  "state": "no_result",
+  "reason": "имён нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_1",
+  "pass": 23,
+  "query": "entrepreneurship support fund, youth entrepreneurship, antimonopoly",
+  "where": "fs.py jp (1991–1996), rf (1995–2003)",
+  "state": "no_result",
+  "reason": "только бюджетные указы 1995 года; получателей нет (FBIS переводил выборочно)",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_1",
+  "pass": 23,
+  "query": "Entrepreneurship Fund Kazakhstan",
+  "where": "Всемирный банк, ЕБРР, USAID, ОЭСР через WebSearch",
+  "state": "no_result",
+  "reason": "одно упоминание в отчёте 12856-KZ, том II; том I не открыт",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_1",
+  "pass": 23,
+  "query": "«Бутя», «Раимбек», «Акцепт» + фонд поддержки предпринимательства",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "связей не найдено",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_1",
+  "pass": 23,
+  "query": "фонд «Жаксылык», фонд «Жастар» 1992",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "второго источника нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_2",
+  "pass": 23,
+  "query": "Кулибаев + Народный банк, рус./англ./каз., до мая 1999",
+  "where": "открытый веб-поиск",
+  "state": "no_result",
+  "reason": "Только поздние биографии и обзоры",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_2",
+  "pass": 23,
+  "query": "Кулибаев",
+  "where": "«Панорама» 1996–1998, локальный полный текст",
+  "state": "no_result",
+  "reason": "0 мест; 1999 — 8 мест",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_2",
+  "pass": 23,
+  "query": "Кулибаев рядом с Народный банк / НСБК",
+  "where": "«Панорама» 1996–2003",
+  "state": "no_result",
+  "reason": "Вблизи друг от друга не встречаются (окно 900 знаков)",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_2",
+  "pass": 23,
+  "query": "Кулибаев; Kulibayev; Казахойл Народный банк",
+  "where": "лента KASE 1996–06.1999",
+  "state": "no_result",
+  "reason": "Два сообщения о Т. Кулибаеве, оба не о банке",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_2",
+  "pass": 23,
+  "query": "Народный банк / Halyk / АТФБ",
+  "where": "FBIS 1994–1996",
+  "state": "no_result",
+  "reason": "Только строка таблицы от 06.1996",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_2",
+  "pass": 23,
+  "query": "счета и кредиты «Казахойла» и «КазТрансОйла» в Народном банке 1997–1999",
+  "where": "«Панорама», KASE, «Әділет»",
+  "state": "no_result",
+  "reason": "Банк счетов нигде не назван",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_2",
+  "pass": 23,
+  "query": "учредители и доли АТФБ 1995–1999; доля Т. Кулибаева",
+  "where": "KASE, «Панорама», «Әділет»",
+  "state": "document_absent",
+  "reason": "Реестр известен только с 04.08.2000",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_2",
+  "pass": 23,
+  "query": "оклад, премии, декларация о доходах Т. Кулибаева 1997–2001",
+  "where": "открытый веб-поиск, акты правительства",
+  "state": "document_absent",
+  "reason": "Не раскрыты",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_2",
+  "pass": 23,
+  "query": "досье и интервью на kapital.kz",
+  "where": "kapital.kz",
+  "state": "access_blocked",
+  "reason": "Отказ 403, не обходили",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_2",
+  "pass": 23,
+  "query": "каталоги 1997–1998 годов",
+  "where": "neweurasia.info",
+  "state": "url_unavailable",
+  "reason": "404 или пустые указатели",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_3",
+  "pass": 23,
+  "query": "«Алмэкс» в «Панораме» 1996–2002",
+  "where": "архив panoramakz.com",
+  "state": "no_result",
+  "reason": "10 упоминаний, все с 06.1999; первые участники, капитал, займы и поручительства не названы",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_3",
+  "pass": 23,
+  "query": "«АЛМЕКС» и «АЛМЭКС» в ленте биржи 1998–2002",
+  "where": "открытый поиск kase.kz",
+  "state": "no_result",
+  "reason": "«АЛМЕКС» — одна запись (94687), «АЛМЭКС» — семь с 10.01.2002; продолжения заявки на 35% нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_3",
+  "pass": 23,
+  "query": "«Алмекс» 35% Казкоммерцбанк, согласие Нацбанка",
+  "where": "веб-поиск",
+  "state": "no_result",
+  "reason": "нет ни согласия, ни отказа",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_3",
+  "pass": 23,
+  "query": "акционеры АТФБанка в 1997 году: MeesPierson, FMO, Народный банк",
+  "where": "веб-поиск, два запроса",
+  "state": "no_result",
+  "reason": "долей нет; известна только фраза газеты",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_3",
+  "pass": 23,
+  "query": "вложение Народного банка в АТФБанк",
+  "where": "аудит Народного банка за 2000 год (сохранённая копия)",
+  "state": "no_result",
+  "reason": "упоминания доли не найдено; отчётность за 1996–1999 годы не открывали",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_3",
+  "pass": 23,
+  "query": "учредители «Фирмы Алмэкс» 1996 года",
+  "where": "веб-поиск",
+  "state": "no_result",
+  "reason": "выдача о других фирмах",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_3",
+  "pass": 23,
+  "query": "досье на руководителей «Алмэкса»",
+  "where": "kapital.kz/dossier",
+  "state": "access_blocked",
+  "reason": "ответ 403, не обходили",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_3",
+  "pass": 23,
+  "query": "соглашения акционеров, опционы, обратный выкуп по акциям банка 1998–2004",
+  "where": "реестр утверждений проекта",
+  "state": "no_result",
+  "reason": "есть только опционы фонда 2009–2012 годов",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_3",
+  "pass": 23,
+  "query": "ЕБРР среди акционеров Народного банка 1996–2004",
+  "where": "реестр утверждений проекта",
+  "state": "no_result",
+  "reason": "найден только как кредитор АТФБанка",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_3",
+  "pass": 23,
+  "query": "акт о назначении К. Масимова главой Народного банка, осень 1997",
+  "where": "old.adilet.zan.kz и «Панорама» 1997 года",
+  "state": "no_result",
+  "reason": "найдено только упоминание должности в номере от 07.11.1997",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_4",
+  "pass": 23,
+  "query": "постановления № 402 и № 487 (1998)",
+  "where": "old.adilet.zan.kz/rus/docs/P980000402_, P980000487_",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_4",
+  "pass": 23,
+  "query": "полный исходный текст ст. 17 п. 3 закона о банках (1995–2001)",
+  "where": "old.adilet.zan.kz, prg.kz, continent-online",
+  "state": "access_blocked",
+  "reason": "старые редакции лежат в /rus/archive/, закрытом robots; в открытых страницах пункт уже помечен «исключён»",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_4",
+  "pass": 23,
+  "query": "Country Commercial Guide FY2000, правило 25%",
+  "where": "state.gov",
+  "state": "access_blocked",
+  "reason": "403 на прямой запрос; видна только выдержка поиска",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_4",
+  "pass": 23,
+  "query": "условия тендера 1999 года, список 17 приглашённых, условия ЕБРР",
+  "where": "old.adilet, Панорама, KASE, реестр",
+  "state": "no_result",
+  "reason": "№ 1680 отсылает к рекомендациям советника, текста нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_4",
+  "pass": 23,
+  "query": "просьба покупателя изменить условия продажи (1998–2001)",
+  "where": "постановления, KASE, Панорама 1997–2001, реестр",
+  "state": "no_result",
+  "reason": "документ не найден; архивы правительства не открыты",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_4",
+  "pass": 23,
+  "query": "доля АТФБ во вкладах населения",
+  "where": "Панорама 1998–2001, реестр",
+  "state": "no_result",
+  "reason": "показатель не встретился",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_4",
+  "pass": 23,
+  "query": "№ 1274 (1993), № 1910 (1999) и Z980000072_",
+  "where": "old.adilet.zan.kz",
+  "state": "url_unavailable",
+  "reason": "404; № 1274 взят из реестра",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_5",
+  "pass": 23,
+  "query": "Bulbank 2000: капитал к цене EUR 360 млн",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "цена есть, капитала нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_5",
+  "pass": 23,
+  "query": "Slovenská sporiteľňa: цена к балансу",
+  "where": "icfb.pdf",
+  "state": "url_unavailable",
+  "reason": "скачался не PDF; есть только отрывок поиска ≈1,78",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_5",
+  "pass": 23,
+  "query": "капитал Эксимбанка Казахстан 2003",
+  "where": "лента KASE",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_5",
+  "pass": 23,
+  "query": "цена 58,57% Темирбанка, 06.2002",
+  "where": "лента KASE, реестр",
+  "state": "no_result",
+  "reason": "есть только сделка KASE на 119 000 акций",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_5",
+  "pass": 23,
+  "query": "покупки «Алмэкса» помимо банка с ценой",
+  "where": "лента KASE 2001–2004",
+  "state": "no_result",
+  "reason": "14 совпадений, цен нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_5",
+  "pass": 23,
+  "query": "решение о дивиденде по простым акциям за 2003 год",
+  "where": "лента KASE 2004",
+  "state": "no_result",
+  "reason": "найдены только привилегированные",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_5",
+  "pass": 23,
+  "query": "порог квалифицированного большинства в законе об АО 2003",
+  "where": "реестр",
+  "state": "no_result",
+  "reason": "сам закон не открывался",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_6",
+  "pass": 23,
+  "query": "участники закрытого тендера ТуранАлем март 1998",
+  "where": "KASE, Әділет, поиск",
+  "state": "no_result",
+  "reason": "в открытом доступе лишь победитель и цена",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_6",
+  "pass": 23,
+  "query": "Кулибаев / Алмэкс в тендере ТуранАлема",
+  "where": "реестр, поиск",
+  "state": "no_result",
+  "reason": "упоминаний нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_6",
+  "pass": 23,
+  "query": "условия и цена продажи Эксимбанка 2001–2004",
+  "where": "поиск",
+  "state": "no_result",
+  "reason": "только покупатель",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_6",
+  "pass": 23,
+  "query": "продажа крупных пакетов Цеснабанка и Валют-Транзит 1995–2004",
+  "where": "реестр",
+  "state": "no_result",
+  "reason": "сведений нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_6",
+  "pass": 23,
+  "query": "состояние Т. Кулибаева в мировом Forbes 2007–2011 с методом",
+  "where": "поиск",
+  "state": "no_result",
+  "reason": "единый ряд не найден",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_6",
+  "pass": 23,
+  "query": "история дивидендов",
+  "where": "halykbank.com",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_7",
+  "pass": 23,
+  "query": "слова самого Т. Кулибаева о том, как и зачем куплен банк",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "только поздние сведения о продаже части доли",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_7",
+  "pass": 23,
+  "query": "план продать Халык стратегическому или иностранному инвестору 1998–2001",
+  "where": "WebSearch; «Панорама» 1997–1998 (поиск по словам)",
+  "state": "no_result",
+  "reason": "найдены только программные слова и позиция министра; имени инвестора нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_7",
+  "pass": 23,
+  "query": "владелец «Дельты» 1998; «Новая инвестиционная компания»",
+  "where": "WebSearch; «Панорама» 1998",
+  "state": "no_result",
+  "reason": "кроме уже известных в реестре версий ничего",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_7",
+  "pass": 23,
+  "query": "Halyk / Народный банк в переводах 1993–1996",
+  "where": "корпус jp",
+  "state": "no_result",
+  "reason": "заметок о приватизации банка нет",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P23_7",
+  "pass": 23,
+  "query": "Kazakh FinMin reveals bank sell-off plan",
+  "where": "globalcapital.com",
+  "state": "url_unavailable",
+  "reason": "страница отдала только заголовок, без даты и текста; причина не выяснялась",
+  "next_strategy": ""
  }
 ]

@@ -1284,3 +1284,34 @@ def test_step92_guarantees_and_reviews():
     # торговый долг «Казконтракта» не стоит в таблице кредитов под гарантии; медь задержали, а не вывезли
     assert all(x.get("source")!="U984184" for t in json.loads((R/"code/history/state/round92.json").read_text(encoding="utf-8"))["tables"] for x in t["rows"])
     assert "пытались вывезти" in G("FBIS_941122")
+
+
+def test_step93_strategic_target():
+    import json, pathlib, hashlib
+    d=L("strategic_target"); st={x["id"]:x["status"] for x in L("hypothesis_register")}; C={c["id"]:c for c in L("historical_claims")}
+    # условия опровержения записаны до поиска и с тех пор не менялись
+    p=pathlib.Path(__file__).parents[1]/"state"/"strategic_prereg.json"
+    assert hashlib.sha256(p.read_bytes()).hexdigest()==PREREG93
+    # гипотеза не выдана за факт, возможность не выдана за намерение
+    assert "не подтверждена" in st["H-HALYK-STRATEGIC-TARGET"] and st["H-HALYK-STRATEGIC-PRIORITY"].startswith("слабая")
+    assert {m["id"] for m in d["models"]}=={"M0","M1","M2","M3","M4","M5","M6"} and "не результат" in next(m for m in d["models"] if m["id"]=="M4")["verdict"]
+    # ранние покупатели не приписаны Т. Кулибаеву
+    assert all(x["kulibayev_link"]=="не показана" for x in d["deals"] if x["date"]<"2001-12")
+    # правки аудита: снятые доводы не вернулись, должность не выдана за владение, вывод не сильнее данных
+    assert "не подтверждена и не опровергнута" in next(m for m in d["models"] if m["id"]=="M2")["verdict"] and "H541" not in {x["ref"] for x in d["matrix"]}
+    assert "ни одна не называет обе должности сразу" in d["findings"][1] and "110 ₸" in d["findings"][5] and "≈53%" in d["findings"][2]
+    assert {n["id"] for n in d["nodes"] if n["critical"]=="необходимо"}=={"DILUTE","NBK337"}
+    # расчёты: цена к балансу и упущенная доля
+    pb={(x["date"],x["buyer"]):x["pb_nsbu"] for x in d["deals"]}
+    assert pb[("2002-12-11","«Алмэкс»")]==0.61 and pb[("2001-11-20","консорциум Мангистаумунайгаза")]==2.25 and pb[("2001-12","«Алмэкс»")] is None
+    assert (d["dilution"][0]["before_pct"],d["dilution"][0]["after_pct"])==(41.68,29.23)
+    # граф без циклов и без висячих узлов
+    N={n["id"] for n in d["nodes"]}; E=[(e["from"],e["to"]) for e in d["edges"]]; assert all(a in N and b in N for a,b in E) and N=={x for e in E for x in e}
+    left=set(N); 
+    while left:
+        free={n for n in left if not any(b==n and a in left for a,b in E)}; assert free, "цикл"; left-=free
+    # исправленный капитал АТФБанка
+    assert "≈1,92 млрд ₸" in C["H527"]["note"] and "≈1,92 млрд ₸" in C["H523"]["note"] and round(303.98/0.158/1000,2)==1.92
+
+
+PREREG93="aee5f39d9612aadff0ddffb9b6df23311111234e73b6ecb884c95782a7e721f4"
