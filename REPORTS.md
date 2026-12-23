@@ -61,6 +61,7 @@ Generated from `code/history/state`; hypotheses are open questions, and unverifi
 - [Проход по открытым вопросам: что закрыто, что нет и где искать ответ](reports/history/OPEN_TASKS_98.md), [аудит шага 98](reports/history/AUDIT_STEP98.md).
 - [Второй проход по открытым вопросам: акции 2006–2007 годов, деньги 2004 года, суды](reports/history/OPEN_TASKS_99.md), [аудит шага 99](reports/history/AUDIT_STEP99.md).
 - [Третий проход по открытым вопросам: обороты биржи, владелец «Мангистаумунайгаза», квоты](reports/history/OPEN_TASKS_100.md), [аудит шага 100](reports/history/AUDIT_STEP100.md).
+- [Четвёртый проход: долги «Мангистаумунайгаза», доля 37%, вывоз сырья через биржи](reports/history/OPEN_TASKS_101.md), [аудит шага 101](reports/history/AUDIT_STEP101.md).
 - [Матрица ревизии гипотез](reports/history/HYPOTHESIS_REVISION.md).
 - [Очередь исследования и журнал проходов](reports/history/RESEARCH_QUEUE.md).
 - [Таблицы источников и использования средств](reports/history/SOURCE_USE_TABLES.md).

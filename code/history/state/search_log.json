@@ -10654,5 +10654,239 @@
   "state": "no_result",
   "reason": "упоминания без владельцев и денег: магазины, спонсорство, ярмарки. Не прочитаны номера с «Handelshaus» 18.07, 22.08, 24.10, 05.12.1992 и с «Kramds» 29.02, 11.04, 31.10.1992; из 96 номеров со словом «Konzern» просмотрена лишь часть",
   "next_strategy": "дочитать эти семь номеров тем же способом"
+ },
+ {
+  "agent": "P31_R1",
+  "pass": 31,
+  "query": "примечания Ernst & Young к отчётности группы за 2001 год",
+  "where": "веб-поиск; файлы компании на KASE, местные копии",
+  "state": "document_absent",
+  "reason": "есть только пересказ биржи № 104906; самый ранний полный файл — за 2003 год",
+  "next_strategy": "заказать у биржи приложение к сообщению № 104906"
+ },
+ {
+  "agent": "P31_R1",
+  "pass": 31,
+  "query": "заём акционера «Мангистаумунайгазу» 23,6 млрд ₸; долг перед Central Asia Petroleum",
+  "where": "веб-поиск на русском и английском",
+  "state": "no_result",
+  "reason": "вне проспекта 2006 года не упоминается",
+  "next_strategy": "решение наблюдательного совета от 17.07.1997, договор займа"
+ },
+ {
+  "agent": "P31_R1",
+  "pass": 31,
+  "query": "долг, кредит, предоплата «Мангистаумунайгаза» 2000–2004",
+  "where": "«Панорама», местные тексты",
+  "state": "no_result",
+  "reason": "повторы сообщений биржи, спор о Култуке и Павлодарском заводе; кредиторы не названы",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P31_R1",
+  "pass": 31,
+  "query": "Mega Caspian Petroleum, Setdco, Jasindo, Rekasaran и Казахстан",
+  "where": "веб-поиск, один стандартный и два расширенных запроса",
+  "state": "no_result",
+  "reason": "найден только закрытый для робота tempo.co, известный раньше",
+  "next_strategy": "вручную"
+ },
+ {
+  "agent": "P31_R1",
+  "pass": 31,
+  "query": "Setdco, Medco, Mega Caspian, директора Central Asia Petroleum",
+  "where": "«Панорама» 1996–2001, местные тексты",
+  "state": "no_result",
+  "reason": "Setdco и Mega Caspian не упомянуты ни разу",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P31_R1",
+  "pass": 31,
+  "query": "проспекты облигаций и отчёты рейтинговых агентств о «Мангистаумунайгазе» 2001–2003",
+  "where": "веб-поиск",
+  "state": "document_absent",
+  "reason": "по проспекту 2006 года компания облигаций не выпускала; рейтингового отчёта в выдаче нет; отдельно по сайтам агентств не искали",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P31_R1",
+  "pass": 31,
+  "query": "сайт Госдепартамента, обзор 1998–2000 годов",
+  "where": "1997-2001.state.gov/robots.txt",
+  "state": "access_blocked",
+  "reason": "ответ 403 уже на robots.txt, страницы не запрашивались",
+  "next_strategy": "вручную"
+ },
+ {
+  "agent": "P31_R2",
+  "pass": 31,
+  "query": "покупатели экспортных квот, аукционы 1994–1995",
+  "where": "FBIS 1994–1995, «Панорама» 1996–2002, около десяти веб-поисков, отчёты Всемирного банка",
+  "state": "no_result",
+  "reason": "описан только порядок",
+  "next_strategy": "журналы и протоколы биржи; «Панорама» и «Казахстанская правда» 1994 года на бумаге"
+ },
+ {
+  "agent": "P31_R2",
+  "pass": 31,
+  "query": "учредители агропромышленной биржи",
+  "where": "веб-поиск, FBIS, DAZ",
+  "state": "no_result",
+  "reason": "назван только первый президент",
+  "next_strategy": "регистрационное дело 1991–1992 годов"
+ },
+ {
+  "agent": "P31_R2",
+  "pass": 31,
+  "query": "отчёт КНБ 27.10.1993",
+  "where": "FBIS октябрь–декабрь 1993, веб",
+  "state": "no_result",
+  "reason": "статья tengrinews.kz 2021 года упоминает выступление Б. Баекенова в комитете Верховного Совета в октябре 1993 года без сумм",
+  "next_strategy": "стенограмма; «Казахстанская правда» 28–30.10.1993"
+ },
+ {
+  "agent": "P31_R2",
+  "pass": 31,
+  "query": "тексты актов 1994 года об аукционах",
+  "where": "tengrinews.kz/zakon",
+  "state": "url_unavailable",
+  "reason": "шесть адресов ведут на главную страницу",
+  "next_strategy": "медленная загрузка базы законов"
+ },
+ {
+  "agent": "P31_R2",
+  "pass": 31,
+  "query": "МВФ, Background Paper 1995 (аукционы квот и спрос)",
+  "where": "elibrary.imf.org",
+  "state": "access_blocked",
+  "reason": "403 и напрямую, и через средство чтения страниц",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P31_R2",
+  "pass": 31,
+  "query": "USAID PDABK509",
+  "where": "pdf.usaid.gov",
+  "state": "access_blocked",
+  "reason": "соединение не установлено",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P31_R2",
+  "pass": 31,
+  "query": "Cargill Set to Sell Kazakhstan Grain in Joint Venture, 30.06.1993",
+  "where": "joc.com",
+  "state": "document_absent",
+  "reason": "страница открывается без текста статьи",
+  "next_strategy": "печатный номер Journal of Commerce"
+ },
+ {
+  "agent": "P31_R2",
+  "pass": 31,
+  "query": "Handelshaus, Kramds, Quoten, Lizenzen — 11 непрочитанных номеров",
+  "where": "archiv.daz.asia: 29.02, 11.04, 18.07, 22.08, 24.10, 31.10, 05.12.1992; 13.04, 07.09, 02.11, 28.12.1996",
+  "state": "no_result",
+  "reason": "кроме подписи о КРАМДС-банке — выставка Singer в АО «Алма-Атинский торговый дом» (22.08.1992) и отказ КРАМДС спонсировать выставку (31.10.1992); в номерах 11.04, 18.07, 24.10 и 05.12.1992 искомого слова текст не показал",
+  "next_strategy": "искать совпадения этих четырёх номеров глазами, если понадобится"
+ },
+ {
+  "agent": "P31_R3",
+  "pass": 31,
+  "query": "Jasindo Rekasaran; penjaminan obligasi Rekasaran; Jasindo saham Kazakhstan; Mangistaumunaigaz Jasindo; Jasindo Central Asia Petroleum",
+  "where": "веб-поиск на индонезийском, восемь запросов",
+  "state": "no_result",
+  "reason": "только известные решения Сингапура, книга основателя Medco и заметка закрытого для нас сайта",
+  "next_strategy": "газеты Bisnis Indonesia и Kompas за 2001–2002 годы в национальной библиотеке"
+ },
+ {
+  "agent": "P31_R3",
+  "pass": 31,
+  "query": "годовые отчёты Jasindo за 2000–2004 годы",
+  "where": "jasindo.co.id",
+  "state": "access_blocked",
+  "reason": "robots.txt прямо запрещает нашего робота; прочитан только он",
+  "next_strategy": "открыть раздел отчётов вручную; в поиске видны отчёты лишь с 2018 года"
+ },
+ {
+  "agent": "P31_R3",
+  "pass": 31,
+  "query": "проверки BPK о поручительстве Jasindo за 1999–2004 годы",
+  "where": "веб-поиск по bpk.go.id, dpr.go.id, bpkp.go.id, kemenkeu.go.id",
+  "state": "no_result",
+  "reason": "находятся только проверки 2011–2026 годов",
+  "next_strategy": "запрос в открытую службу документов BPK"
+ },
+ {
+  "agent": "P31_R3",
+  "pass": 31,
+  "query": "ответы министерства госпредприятий в парламенте о Rekasaran",
+  "where": "веб-поиск",
+  "state": "no_result",
+  "reason": "протоколы 2001–2002 годов в поиске не видны",
+  "next_strategy": "архив парламента Индонезии"
+ },
+ {
+  "agent": "P31_R3",
+  "pass": 31,
+  "query": "Bhakti Investama: отчёты 2000–2003, проспект облигаций II 2002 года, вложения в Rekasaran",
+  "where": "веб-поиск",
+  "state": "no_result",
+  "reason": "открыты отчёты только с 2012 года",
+  "next_strategy": "индонезийская биржа; центр данных TICMI (платно)"
+ },
+ {
+  "agent": "P31_R3",
+  "pass": 31,
+  "query": "другие решения о бумагах Rekasaran и Tripatria: Гонконг, Нидерланды, Нью-Йорк; споры о Mega Caspian",
+  "where": "веб-поиск, elitigation.sg",
+  "state": "no_result",
+  "reason": "найдены только три известных решения Сингапура",
+  "next_strategy": "вручную, по номерам дел"
+ },
+ {
+  "agent": "P31_R3",
+  "pass": 31,
+  "query": "Arifin Panigoro расплатился с Jasindo продажей акций «JS Corporation»",
+  "where": "putu-anggreni.blogspot.com",
+  "state": "document_absent",
+  "reason": "поисковая выдержка приписывает это блогу 2006 года; сам блог удалён, текст не прочитан, в факты не внесено",
+  "next_strategy": "искать первоисточник блога — вероятно, газетную биографию"
+ },
+ {
+  "agent": "P31_R3",
+  "pass": 31,
+  "query": "дело о долге Medco перед Jasindo: чем кончилось",
+  "where": "hukumonline.com, icw.or.id, otomotif.bisnis.com",
+  "state": "access_blocked",
+  "reason": "robots.txt запрещает нашего робота",
+  "next_strategy": "вручную"
+ },
+ {
+  "agent": "P31_R3",
+  "pass": 31,
+  "query": "Setdco: продажа доли в Казахстане в 2001–2002 годах",
+  "where": "веб-поиск",
+  "state": "no_result",
+  "reason": "есть лишь общие слова о казахстанском активе вместе с Medco",
+  "next_strategy": "вручную по ссылкам"
+ },
+ {
+  "agent": "P31_R3",
+  "pass": 31,
+  "query": "смена владельцев Central Asia Petroleum в 2001–2004 годах",
+  "where": "местные «Панорама» и лента KASE",
+  "state": "no_result",
+  "reason": "везде «индонезийская компания», новых владельцев никто не назвал",
+  "next_strategy": ""
+ },
+ {
+  "agent": "P31_R3",
+  "pass": 31,
+  "query": "Bainsford Limited",
+  "where": "веб-поиск, местная лента KASE",
+  "state": "no_result",
+  "reason": "ничего, кроме отчётов CityView",
+  "next_strategy": "реестр Виргинских островов и других юрисдикций"
  }
 ]

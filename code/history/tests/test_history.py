@@ -1490,3 +1490,22 @@ def test_step100_open_tasks_third_pass():
     assert "С. К. Нуркадилов" not in json.dumps(new,ensure_ascii=False) and "1993 года (№ 27)" in N["H3630"]
     # снятый аудитом вывод о 2002 годе не остался в очереди
     q=next(t for t in L("research_queue") if t["id"]=="T248"); assert "январь–ноябрь 2002" not in q["result"] and "неизвестно" in q["result"]
+
+
+def test_step101_open_tasks_fourth_pass():
+    d=json.loads((R/"code/history/state/pass31.json").read_text(encoding="utf-8")); H={h["id"]:h for h in L("hypothesis_register")}; C=L("historical_claims"); N={c["id"]:c["note"] or "" for c in C}
+    assert len([c for c in C if 3698<int(c["id"][1:])<=3698+30])==30
+    # рост долга отсчитан от низкой точки, похожие подъёмы были раньше
+    assert 43344705-24871154==18473551 and 43344705-40863975==2480730 and 37414899+39040198==76455097
+    rows=next(t for t in d["tables"] if "по кварталам" in t["title"])["rows"]; f=lambda s: float(s.replace(",","."))
+    assert all(abs(f(r[3])-f(r[2])-f(r[4]))<0.11 for r in rows) and all(f(r[2])<f(r[1]) for r in rows)
+    s=H["H-MMG-CASH"]["status"].split("шаг 101")[1]; assert "не указывает" in s and "не исключает" in s and "не установлено" in s
+    # долг владельцу целиком не помещался в баланс осени 1999 года
+    assert 45956257-31417413==14538844<23543081 and 12512876-6017209==6495667 and "+6 496" in N["H1283"]
+    assert 53068518+29395496+4623095==87087109 and round(1910383/87087109*100,1)==2.2
+    # даты ухода 37%: твёрдая поздняя граница и осторожный вывод
+    assert "5 декабря 2003" in N["H3679"] and "вероятнее всего" in N["H3679"] and "неизвестно" in N["H3679"] and "уже рассталась" not in N["H3679"]
+    assert "устарела, а" not in N["H3686"] and "не решено" in N["H3686"]
+    # о металлах в перечне и о сумме КНБ не сказано больше, чем в источнике
+    x=next(v for v in N.values() if "только через открытые товарные биржи" in v); assert "не видно" in x and "неизвестно" in x
+    assert "4 197" in N["H3691"] and "неправдоподоб" not in N["H3691"] and "МКАБ" in N["H3694"]
