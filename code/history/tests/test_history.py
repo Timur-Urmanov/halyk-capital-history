@@ -1594,3 +1594,27 @@ def test_step106_open_tasks_ninth_pass():
     assert "не отменён и остался в тексте" in N["H1091"] and "расхождения между документами нет" in N["H376"]
     x=next(c for c in L("source_conflicts") if c["field"]=="Кто купил 10% Народного банка на тендере 1998 года"); assert x["resolution"].startswith("не разрешено") and "догадка" in x["resolution"]
     assert "неизвестны" in H["H-DELTA"]["status"]
+
+
+def test_step107_open_tasks_tenth_pass():
+    H={h["id"]:h for h in L("hypothesis_register")}; C=L("historical_claims"); N={c["id"]:c["note"] or "" for c in C}
+    assert len([c for c in C if 3839<int(c["id"][1:])<=3839+27])==27
+    # цена пакета в учёте банка за III квартал 1998 года; запись в капитале — не платёж
+    assert round(1311.9-1010.7+298.8,1)==600.0
+    x=next(v for v in N.values() if "уже отразил третий выпуск в капитале" in v); assert "не доказывает, что деньги уже пришли" in x
+    # пределы ссуды одному заёмщику: возможность, а не ссуда
+    assert 0.25*1015.5<600<0.25*3700<0.25*7000 and 0.10*3700<600
+    x=next(v for v in N.values() if "укладывалась в предел для Казкоммерцбанка" in v); assert "Возможность дать ссуду — не ссуда" in x
+    # «Дельта» на 100 акций больше десяти процентов
+    assert 3012000-30119000//10==100
+    # проценты и дивиденды сравниваются за одинаковый срок
+    assert round(600*0.22/(3012000*18/1e6),1)==2.4
+    # связанные стороны в отчёте — вклады государственных организаций
+    assert 6105667+16432==6122099 and 5198600+1155721==6354321
+    assert "она ничего не говорит" in N["H1112"] and "вероятно, в строку включали только их" in N["H646"]
+    # исправленные записи
+    assert "23.03.1998 (по поправке № 158" in N["H350"] and "приостановило продажу его акций" in N["H373"]
+    assert "приостановили (№ 1588)" in N["H362"] and "не раньше 21.07.1998" in N["H3088"]
+    assert sum("приостановили (№ 1588)" in v for v in N.values())==1
+    x=next(c for c in L("source_conflicts") if c["field"].startswith("Кому в 1998 году собирались продать")); assert "не разрешено" in x["resolution"] and "один автор" in x["resolution"]
+    assert "Плательщик" in H["H-DELTA"]["status"] or "не найдено" in H["H-DELTA"]["status"]
