@@ -1315,3 +1315,14 @@ def test_step93_strategic_target():
 
 
 PREREG93="aee5f39d9612aadff0ddffb9b6df23311111234e73b6ecb884c95782a7e721f4"
+
+
+def test_step94_joint_share():
+    d=L("joint_share"); r={x["date"]:x for x in d["register"]}; st={x["id"]:x["status"] for x in L("hypothesis_register")}
+    # доли пересчитываются из числа акций
+    assert (r["2000-01-25"]["all"],r["2000-12-31"]["all"],r["2002-01-01"]["all"],r["2002-06-26"]["all"])==(41.68,28.8,39.18,62.18)
+    # до седьмой эмиссии большинство дают только все три фирмы, после — «Алмэкс» с любой из двух
+    assert r["2002-06-26"]["majority"]==["delta+asia+almex"] and set(r["2003-01-01"]["majority"])=={"delta+almex","asia+almex","delta+asia+almex"}
+    # сложение долей не выдано за доказанный общий контроль
+    assert st["H-GROUP-MAJORITY-2002"].startswith("открыта") and "документом не показан" in st["H-GROUP-MAJORITY-2002"]
+    assert not any(x["firm"]=="asia" and x["strength"].startswith("документ") for x in d["links"])

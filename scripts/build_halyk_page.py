@@ -45,6 +45,7 @@ def build_data():
     dormant = load("dormant_hypotheses")
     overview = load("hypothesis_overview")
     alliance = load("alliance_components")
+    joint = load("joint_share")
     wiki = load("wikileaks_evidence")
     claims = [c for c in load("historical_claims") if c["asset"] in {"halyk", "almex"}]
     byid = {c["id"]: c for c in claims}
@@ -116,6 +117,7 @@ def build_data():
                 scenario=dict(gross_m=scenario, issue_m=issue_amount, remainder_m=scenario-issue_amount,
                               share_difference=deals[1]["shares"]-deals[2]["shares"]),
                 state_groups=groups, overview=overview, chain=chain_rows(overview, origins),
+                joint=[dict(date=x["date"], pct=x["pct"], all=x["all"], refs=x["refs"]) for x in joint["register"]],
                 alliance={k: alliance[k] for k in ("components", "conflict", "findings", "buyers", "independence")},
                 wikileaks=dict(findings=wiki["findings"], counts=wiki["counts"]))
 

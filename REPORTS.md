@@ -54,6 +54,7 @@ Generated from `code/history/state`; hypotheses are open questions, and unverifi
 - [Депеши WikiLeaks и письма Stratfor: что они дают и чего нет](reports/history/WIKILEAKS.md).
 - [Р. Алиев и Т. Кулибаев до разрыва: пять отдельных вопросов](reports/history/ALIYEV_KULIBAYEV.md).
 - [Был ли Народный банк заранее выбранной целью: модели, граф сделок, цены](reports/history/STRATEGIC_TARGET.md).
+- [Доли «Дельты», «Азия-Инвест» и «Алмэкса» вместе: расчёт и что известно о владельцах](reports/history/JOINT_SHARE.md).
 - [Матрица ревизии гипотез](reports/history/HYPOTHESIS_REVISION.md).
 - [Очередь исследования и журнал проходов](reports/history/RESEARCH_QUEUE.md).
 - [Таблицы источников и использования средств](reports/history/SOURCE_USE_TABLES.md).
