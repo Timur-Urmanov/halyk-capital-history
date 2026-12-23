@@ -4622,5 +4622,119 @@
   "status": "открыта",
   "added_pass": 26,
   "agent": "координатор"
+ },
+ {
+  "id": "T431",
+  "task": "Отчёт о ликвидации КРАМДС-банка, ликвидационный баланс и список должников",
+  "why": "называет заёмщиков, взысканное, проданное и списанное",
+  "priority": 1,
+  "hypotheses": [
+   "H-KRAMDS-CAPITAL-REDISTRIBUTION",
+   "H-KRAMDS-PREFERENTIAL-LENDING",
+   "H-KRAMDS-DEBT-REDISTRIBUTION"
+  ],
+  "status": "открыта",
+  "added_pass": 27,
+  "agent": "координатор"
+ },
+ {
+  "id": "T432",
+  "task": "Доклад специальной комиссии о крахе КРАМДС-банка, октябрь 1996",
+  "why": "назовёт фирмы и суммы беспроцентных кредитов",
+  "priority": 1,
+  "hypotheses": [
+   "H-KRAMDS-PREFERENTIAL-LENDING"
+  ],
+  "status": "открыта",
+  "added_pass": 27,
+  "agent": "координатор"
+ },
+ {
+  "id": "T433",
+  "task": "Открыть вручную реестр ликвидированных банков: gov.kz (ardfm, liquidations) и finreg.kz, строка 100",
+  "why": "подтвердит, что даты 26.12.2003 и 31.08.2004 относятся к КРАМДС-банку",
+  "priority": 2,
+  "hypotheses": [
+   "H-KRAMDS-DEBT-REDISTRIBUTION"
+  ],
+  "status": "открыта",
+  "added_pass": 27,
+  "agent": "координатор"
+ },
+ {
+  "id": "T434",
+  "task": "«Деловой Петербург», 15.10.1996, бумажная подшивка",
+  "why": "источник чисел 65 млн, 5 млн и −28,92 млн долларов и упоминания Eurobanque",
+  "priority": 2,
+  "hypotheses": [
+   "H-KRAMDS-PUBLIC-LOSS"
+  ],
+  "status": "открыта",
+  "added_pass": 27,
+  "agent": "координатор"
+ },
+ {
+  "id": "T435",
+  "task": "Справка о правах на Розыбакиева, 97 (Алматы) и «Вечерняя Алма-Ата», 1992",
+  "why": "проверит, был ли прежний офис КРАМДС-банка среди двух зданий Народного банка",
+  "priority": 2,
+  "hypotheses": [
+   "H-KRAMDS-DEBT-REDISTRIBUTION",
+   "H-KRAMDS-CAPITAL-CONVERSION"
+  ],
+  "status": "открыта",
+  "added_pass": 27,
+  "agent": "координатор"
+ },
+ {
+  "id": "T436",
+  "task": "Разделительный баланс НАК «КРАМДС», регистрационное дело ОАО «Саур»",
+  "why": "кому перешли долги и имущество корпорации",
+  "priority": 1,
+  "hypotheses": [
+   "H-KRAMDS-ASSET-LIABILITY-SEPARATION",
+   "H-KRAMDS-DEBT-REDISTRIBUTION"
+  ],
+  "status": "открыта",
+  "added_pass": 27,
+  "agent": "координатор"
+ },
+ {
+  "id": "T437",
+  "task": "Решение Минфина по п. 4 постановления № 781 и отчёт об исполнении бюджета за 1995 год",
+  "why": "вернула ли НАК $30 млн",
+  "priority": 2,
+  "hypotheses": [
+   "H-KRAMDS-CAPITAL-REDISTRIBUTION",
+   "H-KRAMDS-PUBLIC-LOSS"
+  ],
+  "status": "открыта",
+  "added_pass": 27,
+  "agent": "координатор"
+ },
+ {
+  "id": "T438",
+  "task": "Передаточный акт Реабилитационного банка по «Кустанайасбесту», 1996",
+  "why": "кредиторы комбината, был ли среди них КРАМДС-банк",
+  "priority": 2,
+  "hypotheses": [
+   "H-KRAMDS-ASSET-LIABILITY-SEPARATION",
+   "H-KRAMDS-PRIVATIZATION-FINANCING"
+  ],
+  "status": "открыта",
+  "added_pass": 27,
+  "agent": "координатор"
+ },
+ {
+  "id": "T439",
+  "task": "Распознать 672 PDF без текстового слоя из скачанного архива",
+  "why": "могут содержать имена должников КРАМДС-банка",
+  "priority": 3,
+  "hypotheses": [
+   "H-KRAMDS-CAPITAL-REDISTRIBUTION"
+  ],
+  "status": "открыта",
+  "added_pass": 27,
+  "agent": "координатор"
  }
 ]

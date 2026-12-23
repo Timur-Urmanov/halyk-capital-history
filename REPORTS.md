@@ -57,6 +57,7 @@ Generated from `code/history/state`; hypotheses are open questions, and unverifi
 - [Доли «Дельты», «Азия-Инвест» и «Алмэкса» вместе: расчёт и что известно о владельцах](reports/history/JOINT_SHARE.md).
 - [Сеть людей и фирм вокруг банка: был ли единый центр](reports/history/NETWORK.md), [граф с выбором даты](docs/history/network.html), [карьеры](reports/history/CAREERS_NETWORK.md), [движение пакетов](reports/history/SHARE_MOVES.md), [нормы и сделки](reports/history/REGULATORY_MATRIX.md), [аудит шага 95](reports/history/AUDIT_STEP95.md).
 - [Кто владел «Азия-Инвест»: даты, версии и где искать документ](reports/history/ASIA_INVEST_OWNER.md), [аудит шага 96](reports/history/AUDIT_STEP96.md).
+- [КРАМДС: куда делась стоимость](reports/history/KRAMDS.md), [граф по годам](docs/history/kramds.html), [заводы и долги](reports/history/KRAMDS_ASSETS.md), [кредиты](reports/history/KRAMDS_CREDITS.md), [люди](reports/history/KRAMDS_PEOPLE.md), [надзор](reports/history/KRAMDS_REGULATION.md), [запросы и пробелы](reports/history/KRAMDS_REQUESTS.md), [аудит шага 97](reports/history/AUDIT_STEP97.md).
 - [Матрица ревизии гипотез](reports/history/HYPOTHESIS_REVISION.md).
 - [Очередь исследования и журнал проходов](reports/history/RESEARCH_QUEUE.md).
 - [Таблицы источников и использования средств](reports/history/SOURCE_USE_TABLES.md).

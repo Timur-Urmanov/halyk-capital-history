@@ -1382,3 +1382,39 @@ def test_step96_asia_invest_owner():
     assert 725*1000==725_000 and round(1_387_283_180/725_000)==1913
     # налоговые и банковские номера не попали в реестр
     text=json.dumps(C,ensure_ascii=False); assert "6009001" not in text and "0230-" not in text and "82585" not in text
+
+
+def test_step97_kramds():
+    import hashlib, kramds as K
+    d=K.data(L("historical_claims"),L("hypothesis_register")); st=d["statuses"]
+    # условия опровержения записаны до результатов и не менялись
+    assert hashlib.sha256((R/"code/history/state/kramds_prereg.json").read_bytes()).hexdigest()=="aecec14659841aca7f50abcd1d3063940f903e6cd1b2dd42a451fe7407a7d711"
+    # обвинения не выданы за установленные факты
+    assert st["H-KRAMDS-PREFERENTIAL-LENDING"].startswith("не доказана") and st["H-KRAMDS-CAPITAL-REDISTRIBUTION"].startswith("не доказана")
+    assert st["H-KRAMDS-PRIVATIZATION-FINANCING"].startswith("не подтверждена") and "необъективность не доказана" in st["H-REGULATORY-ASYMMETRY"]
+    # ни один заёмщик банка не назван: появление имени потребует пересмотра ответа
+    own=[x for x in d["registers"]["loans"] if x["group"]=="кредит КРАМДС-банка"]; assert own and all("не назван" in x["borrower"] or x["borrower"] in ("работники банка","все оставшиеся должники") for x in own)
+    # чужие кредиты и гарантии отделены от кредитов банка
+    assert all(x["group"]!="кредит КРАМДС-банка" for x in d["registers"]["loans"] if "Туранбанк" in x["lender"] or "«Триал»" in x["borrower"])
+    # потеря банка, выгода заёмщика и стоимость актива — разные строки
+    kinds={x["what"]:x["kind"] for x in d["money"]}; assert kinds["Убыточные кредиты, 10.1996"]=="потеря" and kinds["Кредиты работникам под акции банка"]=="выгода" and kinds["Здания, построенные банком"]=="стоимость актива" and "нельзя" in kinds["Часть кредита «Актурбо», взятая на бюджет"]
+    # правки аудита: счёт заводов, взыскание, очередь выплат, доли плохих кредитов
+    from collections import Counter
+    pl=Counter(x["mark"] for x in d["registers"]["plants"]); assert sum(pl.values())==37 and pl["документа нет"]==24 and pl["долги остались на старом обществе"]==1 and pl["взял госбанк"]==2
+    assert round(3627.2-51.4-2049.2,1)==1526.6 and "1,4%" not in K.infographic(d) and any(x["document"].startswith("Инструкция Нацбанка № 122") for x in d["registers"]["norms"])
+    assert not any(x["enterprise"]=="Кустанайхимволокно" and "выделен по" in x["holding"] for x in d["registers"]["assets"])
+    assert "Деньги корпорации" in [v["title"] for v in d["graph"]["views"]] and not any("jc" in (e["from"],e["to"]) for e in d["graph"]["views"][0]["edges"])
+    # расчёты
+    assert round(6332.5*.676)==4281 and round(1600/.6)==2667 and round(1696.6/1810.9*100,1)==93.7 and round(1760/136.04)==13 and round(1760/70.12)==25
+    assert [round(100*(1-K.real_burden(x))) for x in (1160.3,60.4,28.6)]==[8,62,78] and round(K.saved_interest(76,93,0,1))==71 and round(K.saved_interest(76,45,0,1))==34
+    # звено без документа не заполнено догадкой
+    assert all(l["source_key"] is None or l["source_key"] in d["sources"] for ch in d["chains"] for l in ch["links"]) and any(l["mark"]=="не показано" for ch in d["chains"] for l in ch["links"])
+    # «Кустанайасбест»: Реабилитационный банк — с 14.02.1996, а не с мая 1995 года
+    V={v["title"]:v for v in d["graph"]["views"]}; e=[x for x in V["Заводы"]["edges"] if x["from"]=="rb" and x["to"]=="kua"]; assert e[0]["from_date"]=="1996-02-14" and not K.visible(e[0],1995)
+    # срок известен с одного края — связь видна только в этот год
+    assert K.visible(dict(from_date="1996",to_date=""),1996) and not K.visible(dict(from_date="1996",to_date=""),1997)
+    # Ермаковский завод в КРАМДС не входил
+    assert not any(x["from"]=="nak" and x["to"]=="erm" for x in V["Заводы"]["edges"])
+    # рядовые работники не названы
+    text=json.dumps(d,ensure_ascii=False)+json.dumps([c for c in L("historical_claims") if int(c["id"][1:])>3166],ensure_ascii=False)
+    assert not any(n in text for n in ("Бикебаев","Кожанбаев","Карлаш"))

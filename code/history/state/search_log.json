@@ -7954,5 +7954,1193 @@
   "state": "no_result",
   "reason": "Ни один открытый текст после 2004 года, найденный поиском, хозяина не называет. Остаётся только книга 2001 года (уже в реестре). Полные тексты книг не читались",
   "next_strategy": "книги в библиотеке"
+ },
+ {
+  "agent": "P27_K1",
+  "pass": 27,
+  "query": "U930001257_, P940000175_, P940000576_, U950002096_",
+  "where": "old.adilet.zan.kz и adilet.zan.kz",
+  "state": "url_unavailable",
+  "reason": "соединение рвётся, через WebFetch — 503; около десяти попыток за сеанс",
+  "next_strategy": "повторить, когда сайт заработает"
+ },
+ {
+  "agent": "P27_K1",
+  "pass": 27,
+  "query": "№ 576, 1389, 1430, 2096, 1257 под кодами P, U и K",
+  "where": "zakon.uchet.kz",
+  "state": "document_absent",
+  "reason": "страниц с такими кодами нет (404)",
+  "next_strategy": "сборник САПП РК 1993–1995, библиотека"
+ },
+ {
+  "agent": "P27_K1",
+  "pass": 27,
+  "query": "полный текст № 1257 с приложением",
+  "where": "prg.kz",
+  "state": "access_blocked",
+  "reason": "демо-показ, дальше вход и пароль; не обходили",
+  "next_strategy": "купить доступ или запросить в библиотеке"
+ },
+ {
+  "agent": "P27_K1",
+  "pass": 27,
+  "query": "П. 1124 от 15.11.1993 о бокситах и алюминии",
+  "where": "zakon.uchet.kz",
+  "state": "document_absent",
+  "reason": "404",
+  "next_strategy": "может объяснить алюминий и третий холдинг; САПП"
+ },
+ {
+  "agent": "P27_K1",
+  "pass": 27,
+  "query": "акты 1988–1992 о КРАМДС, учредители ассоциации и банка",
+  "where": "WebSearch по adilet, uchet, prg и новостным сайтам",
+  "state": "no_result",
+  "reason": "открытых документов нет",
+  "next_strategy": "архив Госплана и Совмина КазССР"
+ },
+ {
+  "agent": "P27_K1",
+  "pass": 27,
+  "query": "оценка пакетов, устав НАК, состав наблюдательного совета",
+  "where": "те же базы",
+  "state": "no_result",
+  "reason": "в найденных актах нет сумм и имён",
+  "next_strategy": "фонд Госкомимущества"
+ },
+ {
+  "agent": "P27_K1",
+  "pass": 27,
+  "query": "персональные упоминания президентов отраслевых холдингов",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "кроме «Сарыарки» не найдены",
+  "next_strategy": "районная и заводская пресса 1994 года"
+ },
+ {
+  "agent": "P27_K1",
+  "pass": 27,
+  "query": "статья Каравана о 1993 годе и kapital.kz",
+  "where": "caravan.kz, kapital.kz",
+  "state": "access_blocked",
+  "reason": "403, защита сайта; не обходили",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P27_K1",
+  "pass": 27,
+  "query": "«О подпольных организациях» (04.10.2000), поиск указывал упоминание КРАМДС",
+  "where": "zonakz.net",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P27_K2",
+  "pass": 27,
+  "query": "Крамдсбанк кредит задолженность взыскание залог",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "нет договоров и решений по заёмщикам",
+  "next_strategy": "судебный архив"
+ },
+ {
+  "agent": "P27_K2",
+  "pass": 27,
+  "query": "Акты с долгом перед Крамдсбанком",
+  "where": "WebSearch с ограничением old.adilet.zan.kz",
+  "state": "no_result",
+  "reason": "ни одного акта; поиск на самом сайте запрещён правилами",
+  "next_strategy": "ручной поиск на adilet.zan.kz"
+ },
+ {
+  "agent": "P27_K2",
+  "pass": 27,
+  "query": "Вся подшивка «Панорамы» по слову КРАМДС",
+  "where": "dl/P21/flat",
+  "state": "no_result",
+  "reason": "ни один заёмщик банка не назван",
+  "next_strategy": "бумажные «Караван», «Деловая неделя», «Казахстанская правда»"
+ },
+ {
+  "agent": "P27_K2",
+  "pass": 27,
+  "query": "Kramds и искажённые написания в 1 596 файлах FBIS",
+  "where": "локальный архив",
+  "state": "no_result",
+  "reason": "9 упоминаний, заёмщиков банка нет",
+  "next_strategy": "JPRS за 1992–1994 годы"
+ },
+ {
+  "agent": "P27_K2",
+  "pass": 27,
+  "query": "Проспекты с долгом перед КРАМДС-банком",
+  "where": "WebSearch, kase.kz",
+  "state": "no_result",
+  "reason": "проспектов до 1997 года почти нет",
+  "next_strategy": "проспекты эмиссий в архиве Нацкомиссии по ценным бумагам"
+ },
+ {
+  "agent": "P27_K2",
+  "pass": 27,
+  "query": "Доклад специальной комиссии, октябрь 1996",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "виден только пересказ RFE/RL",
+  "next_strategy": "архив Правительства и Нацбанка"
+ },
+ {
+  "agent": "P27_K2",
+  "pass": 27,
+  "query": "Ставки валютных кредитов в Казахстане 1993–1996",
+  "where": "отчёты МВФ и Всемирного банка",
+  "state": "no_result",
+  "reason": "ряд не публиковался в просмотренных таблицах",
+  "next_strategy": "статистические бюллетени Нацбанка"
+ },
+ {
+  "agent": "P27_K2",
+  "pass": 27,
+  "query": "Обзор CASE 2000 года (id_plik=3825)",
+  "where": "case-research.ecms.pl",
+  "state": "url_unavailable",
+  "reason": "перенаправление, пустой файл",
+  "next_strategy": "бумажный экземпляр или копия вручную"
+ },
+ {
+  "agent": "P27_K2",
+  "pass": 27,
+  "query": "Irishev, Jermakowicz 1996, The Banking System in Kazakstan",
+  "where": "case-research.eu",
+  "state": "url_unavailable",
+  "reason": "ошибка 404",
+  "next_strategy": "то же"
+ },
+ {
+  "agent": "P27_K2",
+  "pass": 27,
+  "query": "Газетный список залогов банка",
+  "where": "WebSearch, «Панорама»",
+  "state": "no_result",
+  "reason": "газета и дата не названы",
+  "next_strategy": "просмотр газет в Национальной библиотеке"
+ },
+ {
+  "agent": "P27_K2",
+  "pass": 27,
+  "query": "Повторная загрузка актов P950000656, P950001671, P960000652, P950000916",
+  "where": "old.adilet.zan.kz",
+  "state": "url_unavailable",
+  "reason": "соединение оборвано; два из них уже скачаны K1 и K5",
+  "next_strategy": "использовать их копии"
+ },
+ {
+  "agent": "P27_K2",
+  "pass": 27,
+  "query": "Статья о ликвидации",
+  "where": "kapital.kz",
+  "state": "access_blocked",
+  "reason": "ответ 403, не обходил",
+  "next_strategy": "не требуется: пересказ"
+ },
+ {
+  "agent": "P27_K3",
+  "pass": 27,
+  "query": "здания Крамдсбанка: Алматы, Акмола, Жамбыл, Талдыкорган",
+  "where": "WebSearch, «Панорама» 1996–2009",
+  "state": "no_result",
+  "reason": "адреса и покупатели не названы",
+  "next_strategy": "выписка о правах на здание; отчёт ликвидатора"
+ },
+ {
+  "agent": "P27_K3",
+  "pass": 27,
+  "query": "покупатели 49% Народного банка, 1994 год",
+  "where": "WebSearch, FBIS, «Панорама»",
+  "state": "no_result",
+  "reason": "газетный архив начинается с 1996 года; имён банков нет",
+  "next_strategy": "реестр акционеров и протоколы Народного банка за 1994 год"
+ },
+ {
+  "agent": "P27_K3",
+  "pass": 27,
+  "query": "передача 29% ABN AMRO от КРАМДС к Казкоммерцбанку",
+  "where": "WebSearch, IFC, «Панорама»",
+  "state": "no_result",
+  "reason": "только состав участников до и после",
+  "next_strategy": "учредительный договор; отчёт Казкоммерцбанка за 1994–1995 годы"
+ },
+ {
+  "agent": "P27_K3",
+  "pass": 27,
+  "query": "ИПФ «Рост-Фонд»: пакеты и покупатели",
+  "where": "WebSearch, caravan.kz, progvek.com",
+  "state": "access_blocked",
+  "reason": "обе страницы закрыты проверкой Cloudflare; обход не делали",
+  "next_strategy": "открыть вручную в браузере"
+ },
+ {
+  "agent": "P27_K3",
+  "pass": 27,
+  "query": "бизнес основателя КРАМДС после 1996 года",
+  "where": "WebSearch, четыре запроса",
+  "state": "no_result",
+  "reason": "только общая фраза о Калининграде",
+  "next_strategy": "выписка ЕГРЮЛ по фирмам Калининграда при наличии второго признака"
+ },
+ {
+  "agent": "P27_K3",
+  "pass": 27,
+  "query": "ТОО «Крамдс-Кварцит»: владельцы",
+  "where": "WebSearch, ecoportal.kz",
+  "state": "no_result",
+  "reason": "сведений о владельцах нет; ecoportal оборвал соединение",
+  "next_strategy": "реестр юрлиц РК, контракт на недропользование"
+ },
+ {
+  "agent": "P27_K3",
+  "pass": 27,
+  "query": "стройка в Болгарии и на Капчагае",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "ничего о КРАМДС",
+  "next_strategy": "болгарский торговый реестр"
+ },
+ {
+  "agent": "P27_K3",
+  "pass": 27,
+  "query": "деньги и долги КРАМДС у крупных групп 1996–2004 годов",
+  "where": "весь локальный архив, WebSearch",
+  "state": "no_result",
+  "reason": "кроме Народного банка упоминаний нет",
+  "next_strategy": "судебные дела ликвидационной комиссии"
+ },
+ {
+  "agent": "P27_K3",
+  "pass": 27,
+  "query": "постановление № 1388 от 14.11.1996 о судьбе госпакетов банков",
+  "where": "old.adilet.zan.kz",
+  "state": "url_unavailable",
+  "reason": "соединение обрывалось",
+  "next_strategy": "повторить позже: P961388_"
+ },
+ {
+  "agent": "P27_K3",
+  "pass": 27,
+  "query": "здания КРАМДС в постановлениях правительства",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "совпадений нет",
+  "next_strategy": "перечни госимущества 1997–1998 годов"
+ },
+ {
+  "agent": "P27_K4",
+  "pass": 27,
+  "query": "перечень залогов КРАМДС-банка в газетах",
+  "where": "WebSearch (8 запросов), Панорама 1996–2009, KASE",
+  "state": "no_result",
+  "reason": "Панорама не печатала; других газет 1996–1999 в сети нет",
+  "next_strategy": "подшивки «Казахстанской правды», «Юридической газеты», «Каравана», «Экспресс К» в НБ РК, октябрь 1996 – 1998"
+ },
+ {
+  "agent": "P27_K4",
+  "pass": 27,
+  "query": "уступка/продажа долгов заёмщиков КРАМДС, торги",
+  "where": "WebSearch, Панорама, KASE",
+  "state": "no_result",
+  "reason": "ни одной сделки или цены",
+  "next_strategy": "дело о ликвидации в архиве Нацбанка/АРРФР; объявления о торгах в газетах"
+ },
+ {
+  "agent": "P27_K4",
+  "pass": 27,
+  "query": "отчёт о ликвидации и ликвидационный баланс КРАМДС",
+  "where": "WebSearch, годовые отчёты НБ РК 2000–2004, KASE 2003–2004",
+  "state": "no_result",
+  "reason": "в отчётах только итог и списание",
+  "next_strategy": "официальное издание Минюста, конец 2003 – 2004"
+ },
+ {
+  "agent": "P27_K4",
+  "pass": 27,
+  "query": "годовые отчёты Нацбанка за 1996–1999",
+  "where": "nationalbank.kz/file/download 1,3,7–9,13–16",
+  "state": "document_absent",
+  "reason": "на сайте первым идёт отчёт за 2000 год; номера 1, 7–9, 13–16 — 404, номер 3 — финансовый отчёт за 2001",
+  "next_strategy": "библиотека Нацбанка, НБ РК"
+ },
+ {
+  "agent": "P27_K4",
+  "pass": 27,
+  "query": "V990000790_",
+  "where": "old.adilet.zan.kz, adilet.zan.kz",
+  "state": "url_unavailable",
+  "reason": "соединение обрывается",
+  "next_strategy": "прочитано на zakon.uchet.kz"
+ },
+ {
+  "agent": "P27_K4",
+  "pass": 27,
+  "query": "Almaty Clamps Down on Banks",
+  "where": "themoscowtimes.com",
+  "state": "access_blocked",
+  "reason": "robots.txt запрещает чтение нашим агентам; страница один раз была открыта до проверки robots, копия удалена, в фактах — только выдержка поиска",
+  "next_strategy": "открыть человеком"
+ },
+ {
+  "agent": "P27_K4",
+  "pass": 27,
+  "query": "воспоминания Марченко",
+  "where": "kapital.kz",
+  "state": "access_blocked",
+  "reason": "403",
+  "next_strategy": "открыть человеком"
+ },
+ {
+  "agent": "P27_K4",
+  "pass": 27,
+  "query": "полный текст о киргизском Крамдсбанке",
+  "where": "kg.akipress.org",
+  "state": "access_blocked",
+  "reason": "платный архив",
+  "next_strategy": "не нужен для основной линии"
+ },
+ {
+  "agent": "P27_K4",
+  "pass": 27,
+  "query": "Панорама №№ 36, 38, 42 за 1996",
+  "where": "panoramakz.com (локальная копия)",
+  "state": "document_absent",
+  "reason": "вместо номера отдаётся пустая страница",
+  "next_strategy": "бумажная подшивка"
+ },
+ {
+  "agent": "P27_K4",
+  "pass": 27,
+  "query": "судьба зданий банка в Алматы, Жамбыле, Талдыкоргане, Болгарии",
+  "where": "WebSearch (4 запроса)",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": "реестр недвижимости, архив комиссии"
+ },
+ {
+  "agent": "P27_K5",
+  "pass": 27,
+  "query": "проспект ENRC 2007, раздел истории (KASE: gbenrcf9_2008e.pdf и gbenrcf9_2008.pdf)",
+  "where": "kase.kz",
+  "state": "url_unavailable",
+  "reason": "404 на обоих файлах",
+  "next_strategy": "копия в National Storage Mechanism или у регулятора Лондона"
+ },
+ {
+  "agent": "P27_K5",
+  "pass": 27,
+  "query": "полный текст Tykaz v KMRC, 11.05.1999",
+  "where": "vLex",
+  "state": "access_blocked",
+  "reason": "платный доступ",
+  "next_strategy": "заказ копии в суде"
+ },
+ {
+  "agent": "P27_K5",
+  "pass": 27,
+  "query": "судебные акты Лондона о Trans World и группе Шодиева",
+  "where": "caselaw.nationalarchives.gov.uk, WebSearch",
+  "state": "no_result",
+  "reason": "страница поиска пришла пустой",
+  "next_strategy": "поиск вручную"
+ },
+ {
+  "agent": "P27_K5",
+  "pass": 27,
+  "query": "Japan Chrome, Mitsui, Unico, $30 million Kramds 1995",
+  "where": "WebSearch, английский и японский",
+  "state": "no_result",
+  "reason": "нет прямых попаданий",
+  "next_strategy": "Metal Bulletin и Nikkei за апрель–июнь 1995"
+ },
+ {
+  "agent": "P27_K5",
+  "pass": 27,
+  "query": "постановление № 576 от 30.05.1994",
+  "where": "zakon.uchet.kz",
+  "state": "url_unavailable",
+  "reason": "404 «в процессе обновления»",
+  "next_strategy": "САПП 1994, бумажный сборник"
+ },
+ {
+  "agent": "P27_K5",
+  "pass": 27,
+  "query": "долг предприятий КРАМДС перед КРАМДС-банком",
+  "where": "«Панорама» 1996–2003, FBIS 1995–1996, акты",
+  "state": "no_result",
+  "reason": "назван только общий факт перевода счетов",
+  "next_strategy": "ликвидационное дело банка"
+ },
+ {
+  "agent": "P27_K5",
+  "pass": 27,
+  "query": "судьба 22 мелких предприятий списка",
+  "where": "«Панорама», заголовки актов",
+  "state": "no_result",
+  "reason": "нет упоминаний с городом и собственником",
+  "next_strategy": "местные газеты, реестры акционеров"
+ },
+ {
+  "agent": "P27_K6",
+  "pass": 27,
+  "query": "состав ликвидационной комиссии КРАМДС-банка",
+  "where": "Панорама, online.zakon.kz, inform.kz",
+  "state": "no_result",
+  "reason": "найдены только два рядовых работника",
+  "next_strategy": "постановление правления Нацбанка от 04.10.1996"
+ },
+ {
+  "agent": "P27_K6",
+  "pass": 27,
+  "query": "Абложей после 1996",
+  "where": "те же",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": "газеты Алматы 1997–2000"
+ },
+ {
+  "agent": "P27_K6",
+  "pass": 27,
+  "query": "Тё после 1996",
+  "where": "те же",
+  "state": "no_result",
+  "reason": "в прессе только слухи об отъезде",
+  "next_strategy": "не использовать"
+ },
+ {
+  "agent": "P27_K6",
+  "pass": 27,
+  "query": "руководители «КРАМДС-Чермет», «-Хромит», «-Стром», «-Мунайгаз»",
+  "where": "те же, Википедия",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": "справочник Ашимбаева 2008, фонды НАК"
+ },
+ {
+  "agent": "P27_K6",
+  "pass": 27,
+  "query": "руководители Рост-Фонда КРАМДС",
+  "where": "KASE, online.zakon.kz",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": "проспект и лицензия фонда у регулятора"
+ },
+ {
+  "agent": "P27_K6",
+  "pass": 27,
+  "query": "биография А. Якушева",
+  "where": "kapital.kz",
+  "state": "access_blocked",
+  "reason": "проверка браузера",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P27_K6",
+  "pass": 27,
+  "query": "календари Казинформа 23 июля и 28 августа",
+  "where": "inform.kz",
+  "state": "access_blocked",
+  "reason": "проверка браузера",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P27_K6",
+  "pass": 27,
+  "query": "У. Рустамов, К. Исламов",
+  "where": "centrasia.org",
+  "state": "url_unavailable",
+  "reason": "сайт отвечал через раз",
+  "next_strategy": "повторить"
+ },
+ {
+  "agent": "P27_K6",
+  "pass": 27,
+  "query": "проспект «Костанайских минералов» 2004",
+  "where": "kase.kz",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": "kase.kz/files/emitters/KZAS/kzasf9.pdf (2001) — не открывал"
+ },
+ {
+  "agent": "P27_K6",
+  "pass": 27,
+  "query": "«Крамдс-Холдинг» и «Саур»: реорганизация",
+  "where": "KASE, online.zakon.kz, adilet",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": "реестр юридических лиц"
+ },
+ {
+  "agent": "P27_K7",
+  "pass": 27,
+  "query": "КРАМДС-банк кредит Нацбанка январь 1996 $5 млн срок залог (рус. и англ., 3 поиска)",
+  "where": "WebSearch, архив «Панорамы», FBIS, МВФ, Всемирный банк",
+  "state": "no_result",
+  "reason": "есть только общие слова о помощи; номера «Панорамы» за январь–август 1996 года в сохранённом архиве отсутствуют",
+  "next_strategy": "газеты января–февраля 1996 года в библиотеке; протоколы Правления Нацбанка"
+ },
+ {
+  "agent": "P27_K7",
+  "pass": 27,
+  "query": "Указы 2155, 2173, закон 67-1997, правила Нацбанка",
+  "where": "old.adilet.zan.kz, adilet.zan.kz",
+  "state": "access_blocked",
+  "reason": "таймауты и обрывы связи",
+  "next_strategy": "повторить позже"
+ },
+ {
+  "agent": "P27_K7",
+  "pass": 27,
+  "query": "Правила о пруденциальных нормативах № 53 и № 237",
+  "where": "zakon.uchet.kz",
+  "state": "access_blocked",
+  "reason": "ответ 429",
+  "next_strategy": "повторить позже по коду V970000325_"
+ },
+ {
+  "agent": "P27_K7",
+  "pass": 27,
+  "query": "Полные тексты Положений № 31 и № 48; первая редакция Указа 2444",
+  "where": "prg.kz",
+  "state": "access_blocked",
+  "reason": "дальше нужен вход; не обходил",
+  "next_strategy": "сборник постановлений Нацбанка в библиотеке"
+ },
+ {
+  "agent": "P27_K7",
+  "pass": 27,
+  "query": "Постановление Правления Нацбанка от 04.10.1996 о КРАМДС-банке",
+  "where": "WebSearch, «Панорама»",
+  "state": "no_result",
+  "reason": "есть только сообщение пресс-службы",
+  "next_strategy": "запрос в Нацбанк"
+ },
+ {
+  "agent": "P27_K7",
+  "pass": 27,
+  "query": "Предписания и письма-обязательства Нацбанка КРАМДС-банку",
+  "where": "все локальные архивы",
+  "state": "no_result",
+  "reason": "не публиковались",
+  "next_strategy": "архив надзора Нацбанка"
+ },
+ {
+  "agent": "P27_K8",
+  "pass": 27,
+  "query": "КРАМДС-банк, 15.10.1996",
+  "where": "dp.ru: карта сайта, поиск по домену, поиск сайта",
+  "state": "document_absent",
+  "reason": "карта сайта начинается с 03.1997; в ответе внутреннего поиска нужных статей не видно",
+  "next_strategy": "бумажный номер, РНБ"
+ },
+ {
+  "agent": "P27_K8",
+  "pass": 27,
+  "query": "Eurobanque / Евробанк + КРАМДС",
+  "where": "WebSearch (≈8 запросов), 1 596 выпусков FBIS/JPRS, архив «Панорамы»",
+  "state": "no_result",
+  "reason": "есть только общие сведения о парижском банке",
+  "next_strategy": "годовые отчёты BCEN-Eurobank 1992–1997, дело акционеров в Минюсте"
+ },
+ {
+  "agent": "P27_K8",
+  "pass": 27,
+  "query": "−28,92; 65 млн; 5 млн",
+  "where": "WebSearch, документы МВФ и Всемирного банка, пресса",
+  "state": "no_result",
+  "reason": "числа нигде не повторены",
+  "next_strategy": "номер «Делового Петербурга», архив Нацбанка"
+ },
+ {
+  "agent": "P27_K8",
+  "pass": 27,
+  "query": "Развитие кредитно-банковской системы Казахстана 2000",
+  "where": "WebSearch; search.rsl.ru; kazneb.kz",
+  "state": "no_result",
+  "reason": "каталоги обрывали связь, в поиске нет точного названия",
+  "next_strategy": "ручной запрос в НБ РК и РГБ; узнать ссылку у заказчика"
+ },
+ {
+  "agent": "P27_K8",
+  "pass": 27,
+  "query": "Kramds",
+  "where": "каталог BnF (SRU) и реестр компаний Франции",
+  "state": "no_result",
+  "reason": "0 записей",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P27_K8",
+  "pass": 27,
+  "query": "Kramds",
+  "where": "Companies House (Великобритания)",
+  "state": "no_result",
+  "reason": "«No results found»; старые ликвидированные компании могут не показываться",
+  "next_strategy": "запрос по разделу dissolved"
+ },
+ {
+  "agent": "P27_K8",
+  "pass": 27,
+  "query": "Kramds",
+  "where": "HUDOC (ЕСПЧ)",
+  "state": "no_result",
+  "reason": "0 записей; Казахстан не участник",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P27_K8",
+  "pass": 27,
+  "query": "Kramds v.",
+  "where": "CourtListener, BAILII, OpenCorporates, Gallica, Google Books, Zefix",
+  "state": "access_blocked",
+  "reason": "требуют входа, отказ 403, лимит 429 или ошибка запроса; не обходил",
+  "next_strategy": "проверить вручную в браузере"
+ },
+ {
+  "agent": "P27_K8",
+  "pass": 27,
+  "query": "Kramds суд, арбитраж, аккредитив, Нью-Йорк, Лондон",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "исков не найдено; это не доказывает их отсутствия",
+  "next_strategy": "PACER (дела до 1996 года только на бумаге), English Commercial Court"
+ },
+ {
+  "agent": "P27_K8",
+  "pass": 27,
+  "query": "КРАМДС, японские источники",
+  "where": "WebSearch, OpenAlex",
+  "state": "no_result",
+  "reason": "одна статья Mori 2002, пересказ МВФ",
+  "next_strategy": "японские газеты через библиотеки (Nikkei Telecom — платно)"
+ },
+ {
+  "agent": "P27_K8",
+  "pass": 27,
+  "query": "CASE № 89, Gretsky 2014, Kibatullin 1995",
+  "where": "case-research.eu, SSRN, Georgetown, Berkeley",
+  "state": "url_unavailable",
+  "reason": "404, 403, пустой файл",
+  "next_strategy": "запрос в библиотеки"
+ },
+ {
+  "agent": "P27_K8",
+  "pass": 27,
+  "query": "КРАМДС, реестр ликвидированных банков",
+  "where": "gov.kz (АРРФР)",
+  "state": "url_unavailable",
+  "reason": "сброс связи и 503",
+  "next_strategy": "открыть в браузере"
+ },
+ {
+  "agent": "P27_K8",
+  "pass": 27,
+  "query": "Kapital.kz, caravan.kz, royallib",
+  "where": "сайты",
+  "state": "access_blocked",
+  "reason": "403, не обходил",
+  "next_strategy": "открыть в браузере"
+ },
+ {
+  "agent": "P27_L1",
+  "pass": 27,
+  "query": "«здание Крамдс», «бывший Крамдс-банк», «зеркальное здание» — Алматы, 12 запросов",
+  "where": "WebSearch, рус./каз./англ.",
+  "state": "no_result",
+  "reason": "выдача не содержит названия банка",
+  "next_strategy": "краеведы и газеты 1996–1998 в библиотеке"
+ },
+ {
+  "agent": "P27_L1",
+  "pass": 27,
+  "query": "здания КРАМДС в Таразе, Талдыкоргане, Астане",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "адресов и покупателей нет",
+  "next_strategy": "реестр прав на недвижимость по городам"
+ },
+ {
+  "agent": "P27_L1",
+  "pass": 27,
+  "query": "продажа зданий банка, торги ликвидационной комиссии",
+  "where": "«Панорама» 1996–2009, лента KASE 1998–2014",
+  "state": "no_result",
+  "reason": "кроме № 40/1996 здания банка не упоминаются; за 1996 год в архиве только девять номеров, это большой пробел",
+  "next_strategy": "объявления в «Казахстанской правде» и «Вечернем Алматы»"
+ },
+ {
+  "agent": "P27_L1",
+  "pass": 27,
+  "query": "передача зданий КРАМДС госорганам",
+  "where": "WebSearch по adilet и zakon.uchet.kz; № 1887 (1995), № 1273 и № 530 (1997)",
+  "state": "no_result",
+  "reason": "КРАМДС не назван; перечень зданий для органов в Акмоле в тексте не приведён",
+  "next_strategy": "перечень Госкомимущества, январь 1996"
+ },
+ {
+  "agent": "P27_L1",
+  "pass": 27,
+  "query": "old.adilet.zan.kz, прямое чтение постановлений",
+  "where": "old.adilet.zan.kz",
+  "state": "url_unavailable",
+  "reason": "соединение сбрасывалось четыре раза",
+  "next_strategy": "читали на zakon.uchet.kz"
+ },
+ {
+  "agent": "P27_L1",
+  "pass": 27,
+  "query": "когда Народный банк въехал на Розыбакиева, 97",
+  "where": "проспекты KASE 2000–2009, лента KASE, «Панорама»",
+  "state": "no_result",
+  "reason": "самый ранний найденный документ с адресом — 2000 год",
+  "next_strategy": "воспоминания руководителей банка, архив KASE 1998"
+ },
+ {
+  "agent": "P27_L1",
+  "pass": 27,
+  "query": "воспоминания первого председателя Народного банка",
+  "where": "kapital.kz",
+  "state": "access_blocked",
+  "reason": "страница закрыта проверкой браузера, не обходили",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P27_L1",
+  "pass": 27,
+  "query": "судебные споры о зданиях КРАМДС",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "в сети решения последних лет, а не 1990-х",
+  "next_strategy": "архив суда Алматы"
+ },
+ {
+  "agent": "P27_L1",
+  "pass": 27,
+  "query": "фирма «Юбикс»: владельцы, другие стройки",
+  "where": "WebSearch, «Панорама», лента KASE",
+  "state": "no_result",
+  "reason": "упоминание одно",
+  "next_strategy": "регистрационное дело в Минюсте"
+ },
+ {
+  "agent": "P27_L1",
+  "pass": 27,
+  "query": "строители — акционеры банка",
+  "where": "WebSearch, все локальные архивы",
+  "state": "no_result",
+  "reason": "имён нет ни в одном источнике",
+  "next_strategy": "реестр акционеров банка"
+ },
+ {
+  "agent": "P27_L1",
+  "pass": 27,
+  "query": "зоны отдыха на Капчагае и в Болгарии",
+  "where": "WebSearch, рус./болг./англ.",
+  "state": "no_result",
+  "reason": "совпадений нет",
+  "next_strategy": "болгарский имотен регистър, торговый реестр"
+ },
+ {
+  "agent": "P27_L2",
+  "pass": 27,
+  "query": "ликвидационная комиссия (41 место), ликвидируемый банк (18), должник банка (3), продажа и уступка долга (24), цессия (224, почти всё «концессия»)",
+  "where": "«Панорама», 408 номеров 1996–2004",
+  "state": "no_result",
+  "reason": "ни один должник КРАМДС-банка не назван",
+  "next_strategy": "газетные объявления: «Казахстанская правда», «Юридическая газета»"
+ },
+ {
+  "agent": "P27_L2",
+  "pass": 27,
+  "query": "37 предприятий корпорации вместе со словами о банке и кредиторах, 53 отрывка",
+  "where": "«Панорама», те же номера",
+  "state": "no_result",
+  "reason": "КРАМДС-банк кредитором не назван",
+  "next_strategy": "дела о банкротстве этих заводов в областных судах"
+ },
+ {
+  "agent": "P27_L2",
+  "pass": 27,
+  "query": "Крамдс, Kramds",
+  "where": "лента биржи, 34 638 русских записей 1996–2004",
+  "state": "no_result",
+  "reason": "только киргизский тёзка, котировка акции и биография",
+  "next_strategy": "проспекты в бумажном архиве биржи"
+ },
+ {
+  "agent": "P27_L2",
+  "pass": 27,
+  "query": "крамдс, kramds",
+  "where": "1 704 PDF в местном архиве",
+  "state": "no_result",
+  "reason": "29 файлов с упоминаниями, должников нет; 672 PDF — сканы без текста, они НЕ проверены",
+  "next_strategy": "распознать 672 скана"
+ },
+ {
+  "agent": "P27_L2",
+  "pass": 27,
+  "query": "Крамдс, долги ликвидируемых банков",
+  "where": "1 037 файлов нормативных актов (718 актов)",
+  "state": "no_result",
+  "reason": "только госпакеты и состав одной комиссии",
+  "next_strategy": "распоряжения премьера за октябрь — декабрь 1996 года"
+ },
+ {
+  "agent": "P27_L2",
+  "pass": 27,
+  "query": "Крамдс",
+  "where": "«Тайны кредитных историй», все главы",
+  "state": "no_result",
+  "reason": "4 места, заёмщиков банка нет",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P27_L2",
+  "pass": 27,
+  "query": "должники, суды, проспекты, биографии, отчёты компаний — около 30 запросов",
+  "where": "поиск в сети",
+  "state": "no_result",
+  "reason": "имён нет",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P27_L2",
+  "pass": 27,
+  "query": "Kramds, commission",
+  "where": "RFE/RL Newsline, 23 выпуска 07.10–08.11.1996",
+  "state": "no_result",
+  "reason": "банк не упомянут",
+  "next_strategy": "OMRI Daily Digest"
+ },
+ {
+  "agent": "P27_L2",
+  "pass": 27,
+  "query": "комиссия (21 номер), уголовное дело и банк (19 номеров)",
+  "where": "«Панорама» 1996–2004",
+  "state": "no_result",
+  "reason": "о КРАМДС-банке после октября 1996 года ничего",
+  "next_strategy": "архив Генпрокуратуры и парламента"
+ },
+ {
+  "agent": "P27_L2",
+  "pass": 27,
+  "query": "65 млн, 5 млн, 28,92 млн с названиями агентств",
+  "where": "поиск в сети",
+  "state": "no_result",
+  "reason": "источник чисел не найден",
+  "next_strategy": "платные базы: Интегрум, Factiva"
+ },
+ {
+  "agent": "P27_L2",
+  "pass": 27,
+  "query": "OMRI Daily Digest, октябрь 1996",
+  "where": "hri.org; friends-partners.org",
+  "state": "url_unavailable",
+  "reason": "503 и 404",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P27_L2",
+  "pass": 27,
+  "query": "реестр ликвидированных банков",
+  "where": "finreg.kz; gov.kz",
+  "state": "url_unavailable",
+  "reason": "из рабочей среды не открываются (502, 503)",
+  "next_strategy": "открыть вручную в обычном браузере"
+ },
+ {
+  "agent": "P27_L2",
+  "pass": 27,
+  "query": "статья о ликвидации отсутствующих должников",
+  "where": "zakon.kz/203591; journal.zakon.kz",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": "бумажный журнал или база «Параграф»"
+ },
+ {
+  "agent": "P27_L2",
+  "pass": 27,
+  "query": "новость о крахе банка",
+  "where": "themoscowtimes.com",
+  "state": "access_blocked",
+  "reason": "запрет в robots.txt, не открывал",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P27_L2",
+  "pass": 27,
+  "query": "продажа долгов Алембанка, «Игилик», Казагропромбанка",
+  "where": "поиск и «Панорама»",
+  "state": "no_result",
+  "reason": "нашлись только передачи государству",
+  "next_strategy": "архив Реабилитационного банка"
+ },
+ {
+  "agent": "P27_L3",
+  "pass": 27,
+  "query": "$30 млн + хром / «Крамдс-Хромит»",
+  "where": "«Панорама» 1996–2009, FBIS",
+  "state": "no_result",
+  "reason": "270 и 438 совпадений по сумме — все о другом",
+  "next_strategy": "архив Минфина и Госкомимущества"
+ },
+ {
+  "agent": "P27_L3",
+  "pass": 27,
+  "query": "30 million + Kramds / chrome",
+  "where": "документы Всемирного банка, МВФ, USGS",
+  "state": "no_result",
+  "reason": "сумма не названа",
+  "next_strategy": "отчёты банков-корреспондентов 1995 года"
+ },
+ {
+  "agent": "P27_L3",
+  "pass": 27,
+  "query": "отчёты об исполнении бюджета 1995–1997, Счётный комитет",
+  "where": "поиск, нормативная база, «Панорама»",
+  "state": "no_result",
+  "reason": "опубликованных отчётов не нашли",
+  "next_strategy": "запрос в архив"
+ },
+ {
+  "agent": "P27_L3",
+  "pass": 27,
+  "query": "решение суда по делу TWG, полный текст 1999 года",
+  "where": "поиск, vLex",
+  "state": "access_blocked",
+  "reason": "платный доступ",
+  "next_strategy": "копия в суде или у сторон"
+ },
+ {
+  "agent": "P27_L3",
+  "pass": 27,
+  "query": "МВФ 96/22",
+  "where": "сохранённая копия",
+  "state": "url_unavailable",
+  "reason": "вместо файла заглушка",
+  "next_strategy": "сайт МВФ вручную"
+ },
+ {
+  "agent": "P27_L3",
+  "pass": 27,
+  "query": "банкротство, ликвидация, иск, кредиторы НАК «КРАМДС»",
+  "where": "поиск; 4646 локальных файлов",
+  "state": "no_result",
+  "reason": "после середины 1996 года упоминаний нет",
+  "next_strategy": "«Казахстанская правда», «Юридическая газета» 1996–1998"
+ },
+ {
+  "agent": "P27_L3",
+  "pass": 27,
+  "query": "«Крамдс-Холдинг»; «Саур» акционеры, создание, ликвидация",
+  "where": "поиск, четыре запроса",
+  "state": "no_result",
+  "reason": "ни одного упоминания",
+  "next_strategy": "регистрационное дело в Минюсте"
+ },
+ {
+  "agent": "P27_L3",
+  "pass": 27,
+  "query": "карточка и файлы SAYR",
+  "where": "kase.kz/files/emitters/SAYR",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": "запрос в архив биржи"
+ },
+ {
+  "agent": "P27_L3",
+  "pass": 27,
+  "query": "«Саур»",
+  "where": "opi.dfo.kz",
+  "state": "no_result",
+  "reason": "открывается только справка портала; карточку эмитента без поиска по имени не нашли",
+  "next_strategy": "поиск на портале вручную"
+ },
+ {
+  "agent": "P27_L3",
+  "pass": 27,
+  "query": "указы № 1257, 1389, 1430, 2096; постановления № 576, 392",
+  "where": "zakon.uchet.kz",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": "бумажные САПП"
+ },
+ {
+  "agent": "P27_L3",
+  "pass": 27,
+  "query": "те же акты",
+  "where": "old.adilet.zan.kz, adilet.zan.kz",
+  "state": "access_blocked",
+  "reason": "соединение обрывается 23.12.2026, две попытки",
+  "next_strategy": "повторить позже"
+ },
+ {
+  "agent": "P27_L3",
+  "pass": 27,
+  "query": "гарантия Донского ГОКа и «Феррохрома» по «Актурбо»; иск Генпрокуратуры",
+  "where": "«Панорама», акты",
+  "state": "no_result",
+  "reason": "дата и исход не названы",
+  "next_strategy": "архив Эксимбанка"
+ },
+ {
+  "agent": "P27_L3",
+  "pass": 27,
+  "query": "старые долги 25 малых заводов",
+  "where": "«Панорама», KASE, FBIS, акты",
+  "state": "no_result",
+  "reason": "в основном нет и самих названий",
+  "next_strategy": "областные архивы"
+ },
+ {
+  "agent": "P27_L4",
+  "pass": 27,
+  "query": "асбест, Джетыгара, Aina о тендере 1997 года",
+  "where": "«Панорама» 1997, 48 номеров",
+  "state": "no_result",
+  "reason": "нет ни одного упоминания; номеров 26 и 49 в архиве нет",
+  "next_strategy": "областная газета «Костанайские новости», май 1997"
+ },
+ {
+  "agent": "P27_L4",
+  "pass": 27,
+  "query": "проспекты KZAS (kzasf9.pdf)",
+  "where": "kase.kz",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": "запрос в архив KASE"
+ },
+ {
+  "agent": "P27_L4",
+  "pass": 27,
+  "query": "листинговое заключение BTAS 2001 (btasb1_list.pdf)",
+  "where": "kase.kz",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": "запрос в архив KASE"
+ },
+ {
+  "agent": "P27_L4",
+  "pass": 27,
+  "query": "Aina Company, Pole Co: БИН, учредители",
+  "where": "WebSearch, открытые карточки",
+  "state": "no_result",
+  "reason": "только однофамильцы по названию",
+  "next_strategy": "архивная справка Минюста по ТОО Алматы 1996–2002"
+ },
+ {
+  "agent": "P27_L4",
+  "pass": 27,
+  "query": "владельцы комбината 1997 года",
+  "where": "opi.dfo.kz",
+  "state": "no_result",
+  "reason": "поиск по карточке не проводился: открыта только главная страница; раскрытие там намного позже 1997 года",
+  "next_strategy": "реестродержатель «Казрегистр»"
+ },
+ {
+  "agent": "P27_L4",
+  "pass": 27,
+  "query": "текст приговора 18.07.2002",
+  "where": "WebSearch, ODF, RFE/RL, Номад",
+  "state": "no_result",
+  "reason": "есть только пересказы",
+  "next_strategy": "запрос в Верховный суд РК"
+ },
+ {
+  "agent": "P27_L4",
+  "pass": 27,
+  "query": "часть 1 серии «Тайна аблязовских миллионов»",
+  "where": "nomadkz.su, 20 страниц за 29.11–05.12.2002",
+  "state": "no_result",
+  "reason": "не найдена",
+  "next_strategy": "ручной поиск по сайту"
+ },
+ {
+  "agent": "P27_L4",
+  "pass": 27,
+  "query": "асбест в заголовках актов",
+  "where": "локальный указатель актов",
+  "state": "no_result",
+  "reason": "кроме № 1351 ничего",
+  "next_strategy": "решения Госкомприватизации не публиковались"
+ },
+ {
+  "agent": "P27_L4",
+  "pass": 27,
+  "query": "«Темир Кон»: учредители",
+  "where": "WebSearch, «Панорама»",
+  "state": "no_result",
+  "reason": "",
+  "next_strategy": "материалы дела АЗТМ, 2023"
+ },
+ {
+  "agent": "P27_L5",
+  "pass": 27,
+  "query": "акты № 901, 1288, 333 и изменения к № 656",
+  "where": "old.adilet.zan.kz",
+  "state": "url_unavailable",
+  "reason": "сайт рвёт соединение",
+  "next_strategy": "тексты взяты с зеркала базы актов"
+ },
+ {
+  "agent": "P27_L5",
+  "pass": 27,
+  "query": "пост. № 921 от 04.07.1995 и № 1014 от 21.07.1995 (изменения к № 656)",
+  "where": "old.adilet.zan.kz и zakon.uchet.kz",
+  "state": "url_unavailable",
+  "reason": "обрыв соединения; на зеркале страница 404",
+  "next_strategy": "взять в САПП РК за 1995 год"
+ },
+ {
+  "agent": "P27_L5",
+  "pass": 27,
+  "query": "дата включения Петропавловского завода электроизоляционных материалов в перечень",
+  "where": "акты об изменении № 656",
+  "state": "no_result",
+  "reason": "есть только акт об исключении",
+  "next_strategy": "первая редакция № 656 в САПП 1995, № 17"
+ },
+ {
+  "agent": "P27_L5",
+  "pass": 27,
+  "query": "поимённые крупные должники Казкредсоцбанка, Агропромбанка, «Игилика», Алембанка, 1995–1998",
+  "where": "Панорама 1996–1999, FBIS, отчёты Всемирного банка, KASE",
+  "state": "no_result",
+  "reason": "банки называют суммы без имён",
+  "next_strategy": "дела о ликвидации банков в архиве Нацбанка"
+ },
+ {
+  "agent": "P27_L5",
+  "pass": 27,
+  "query": "судьба долгов Приборостроительного, Семипалатинского машзавода, пневмоавтоматики, павлодарского «Химпрома», завода малолитражных двигателей",
+  "where": "Панорама 1996–2002",
+  "state": "no_result",
+  "reason": "совпадений нет",
+  "next_strategy": "областные архивы и газеты"
+ },
+ {
+  "agent": "P27_L5",
+  "pass": 27,
+  "query": "старые долги титано-магниевого комбината",
+  "where": "KASE, Панорама, FBIS",
+  "state": "no_result",
+  "reason": "есть только текущая отчётность",
+  "next_strategy": "план приватизации комбината"
+ },
+ {
+  "agent": "P27_L5",
+  "pass": 27,
+  "query": "таблица 65 предприятий с госгарантиями",
+  "where": "Панорама, 1997, № 34",
+  "state": "document_absent",
+  "reason": "в тексте сайта таблица не сохранилась",
+  "next_strategy": "бумажный номер газеты"
  }
 ]

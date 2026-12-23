@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>КРАМДС по годам: деньги, заводы, люди</title>
+<style>
+:root{--ink:#142b35;--mut:#52646b;--line:#dce2df;--bg:#f6f7f4}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:26px 18px 50px}h1{font-size:clamp(23px,3vw,34px);line-height:1.15;margin:0 0 8px;text-wrap:balance}p{margin:0 0 12px;max-width:78ch}.mut{color:var(--mut)}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:14px}.bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+button,select{font:inherit;color:inherit;background:#fff;border:1px solid #b9c5c2;border-radius:8px;padding:8px 12px;min-height:42px;cursor:pointer}button[aria-pressed=true]{background:#142b35;color:#fff;border-color:#142b35}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #2f6fd6;outline-offset:2px}button:disabled{opacity:.4}
+label{display:inline-flex;gap:7px;align-items:center;min-height:42px}#wrap{overflow-x:auto}svg{display:block;width:100%;min-width:900px;height:auto}.e{cursor:pointer}.legend{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;color:var(--mut);margin-bottom:8px}
+ul{list-style:none;margin:0;padding:0}li{border-top:1px solid var(--line);padding:11px 0}li:first-child{border:0}li b{display:block}.tag{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:99px;padding:1px 9px;margin:3px 6px 3px 0;color:var(--mut)}a{color:#0b6b5e}li.on{background:#eef4fd;box-shadow:-8px 0 0 #eef4fd,8px 0 0 #eef4fd}
+</style></head><body><main>
+<p style="margin:0 0 8px"><a href="../index.html">← К исследованию</a></p>
+<h1>КРАМДС по годам: деньги, заводы, люди</h1>
+<p>Выберите раздел и год. Сплошная линия — есть документ. Пунктир — слова одного источника. Если для связи известна только одна дата, она видна только в этот год.</p>
+<div class="panel bar" id="tabs"></div>
+<div class="panel bar"><button id="prev" aria-label="Предыдущий год">←</button><select id="year" aria-label="Год"></select><button id="next" aria-label="Следующий год">→</button>
+<label><input type="checkbox" id="solid"> только документы</label><button id="dl">Скачать PNG</button></div>
+<div class="panel"><p id="note"></p><div class="legend"><span>━ документ</span><span>╌ слова источника</span><span>бледное — в этом году связей нет</span></div><div id="wrap"></div></div>
+<div class="panel"><h2 id="count" style="font-size:19px;margin:0 0 6px"></h2><ul id="list"></ul></div>
+</main><script>
+const D=/*DATA*/null,$=i=>document.getElementById(i),NS="http://www.w3.org/2000/svg",esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])),COL={"деньги":"#a96a24","долг":"#b83a26","имущество":"#0b6b5e","управление":"#2f6fd6","владение":"#0b6b5e","работа":"#2f6fd6"};
+let V=0,sel=null;const W=1180;
+D.years.forEach(y=>$("year").add(new Option(y,y)));
+$("tabs").innerHTML=D.views.map((v,i)=>'<button data-v="'+i+'">'+esc(v.title)+'</button>').join("");
+function lines(s,m){const o=[""];for(const w of s.split(" ")){const i=o.length-1;if((o[i]+" "+w).trim().length>m&&o[i])o.push(w);else o[i]=(o[i]+" "+w).trim()}return o}
+function vis(e,y){const a=e.from_date?+e.from_date.slice(0,4):null,b=e.to_date?+e.to_date.slice(0,4):null;if(e.open)return a<=y&&(b===null||y<=b);if(a&&b)return a<=y&&y<=b;return y===(a||b)}
+function draw(){const v=D.views[V],y=+$("year").value,L=v.edges.map((e,i)=>({...e,id:"e"+i})).filter(e=>vis(e,y)&&(!$("solid").checked||e.strength==="документ")),N=Object.fromEntries(v.nodes.map(n=>[n.id,n])),used=new Set(L.flatMap(e=>[e.from,e.to])),pair={},H=Math.max(...v.nodes.map(n=>n.y))+50;let s="";
+ for(const e of L){const a=N[e.from],b=N[e.to],k=[e.from,e.to].sort().join("|"),n=pair[k]=(pair[k]??-1)+1,off=(n%2?-1:1)*Math.ceil(n/2)*22+(a.x===b.x?90:0),dx=b.x-a.x,dy=b.y-a.y,len=Math.hypot(dx,dy)||1,mx=(a.x+b.x)/2-dy/len*off,my=(a.y+b.y)/2+dx/len*off,p="M"+a.x+" "+a.y+" Q"+mx+" "+my+" "+b.x+" "+b.y,on=sel===e.id;
+  s+='<g class="e" data-e="'+e.id+'"><path d="'+p+'" fill="none" stroke="transparent" stroke-width="16"/><path d="'+p+'" fill="none" stroke="'+COL[e.kind]+'" stroke-width="'+(on?5:2.4)+'"'+(e.strength==="документ"?"":' stroke-dasharray="6 5"')+' opacity="'+(sel&&!on?.3:.9)+'"/>'+(e.kind==="работа"?"":'<path d="M-8 -6L7 0L-8 6z" fill="'+COL[e.kind]+'" transform="translate('+((a.x+b.x)/4+mx/2)+' '+((a.y+b.y)/4+my/2)+') rotate('+Math.atan2(dy,dx)*180/Math.PI+')"/>')+'<title>'+esc(a.name+" → "+b.name+": "+e.label)+'</title></g>'}
+ for(const n of v.nodes){const l=lines(n.name,22),h=16*l.length+14,w=Math.min(190,Math.max(...l.map(x=>x.length))*7.7+22),o=used.has(n.id)?1:.28;s+=(o<1?'<rect x="'+(n.x-w/2)+'" y="'+(n.y-h/2)+'" width="'+w+'" height="'+h+'" rx="7" fill="#fff"/>':"")+'<g opacity="'+o+'"><rect x="'+(n.x-w/2)+'" y="'+(n.y-h/2)+'" width="'+w+'" height="'+h+'" rx="'+(n.kind==="человек"?h/2:7)+'" fill="'+({"банк":"#dff0ec","государство":"#f3ead9","неизвестно":"#fbe9e4"}[n.kind]||"#fff")+'" stroke="#142b35" stroke-width="1.2"'+(n.kind==="неизвестно"?' stroke-dasharray="4 3"':"")+'/>'+l.map((x,i)=>'<text x="'+n.x+'" y="'+(n.y-h/2+19+16*i)+'" text-anchor="middle" font-size="13" fill="#142b35">'+esc(x)+'</text>').join("")+'</g>'}
+ $("wrap").innerHTML='<svg xmlns="'+NS+'" viewBox="0 0 '+W+' '+H+'" font-family="Arial,sans-serif" role="img" aria-label="'+esc(v.title)+', '+y+'">'+s+'</svg>';$("wrap").dataset.h=H;
+ $("note").textContent=v.note;$("count").textContent=y+" год: связей — "+L.length+", из них с документом — "+L.filter(e=>e.strength==="документ").length;
+ $("list").innerHTML=L.map(e=>{const S=D.sources[e.source];return '<li id="'+e.id+'" class="'+(sel===e.id?"on":"")+'"><b>'+esc(N[e.from].name)+" → "+esc(N[e.to].name)+'</b>'+esc(e.label)+'<div><span class="tag">'+e.strength+'</span><span class="tag">'+esc((e.from_date||"начало не известно")+" — "+(e.to_date||(e.open?"далее":"конец не известен")))+'</span> <a href="'+esc(S.url)+'" rel="noopener noreferrer" target="_blank">'+esc(S.title)+'</a></div>'+(e.limits?'<div class="mut">'+esc(e.limits)+'</div>':"")+'</li>'}).join("")||"<li>Связей на этот год не показано.</li>";
+ $("prev").disabled=$("year").selectedIndex===0;$("next").disabled=$("year").selectedIndex===D.years.length-1;document.querySelectorAll("[data-v]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.v===V));
+ document.querySelectorAll("[data-e]").forEach(g=>g.onclick=()=>{sel=sel===g.dataset.e?null:g.dataset.e;draw();if(sel)$(sel).scrollIntoView({block:"nearest"})})}
+document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{V=+b.dataset.v;sel=null;$("year").value=D.views[V].start;draw()});
+$("year").onchange=$("solid").onchange=()=>{sel=null;draw()};$("prev").onclick=()=>{$("year").selectedIndex--;sel=null;draw()};$("next").onclick=()=>{$("year").selectedIndex++;sel=null;draw()};
+$("dl").onclick=()=>{const H=+$("wrap").dataset.h,v=$("wrap").firstChild.outerHTML.replace("<svg ",'<svg width="'+W+'" height="'+H+'" '),im=new Image(),u=URL.createObjectURL(new Blob([v],{type:"image/svg+xml;charset=utf-8"}));im.onload=()=>{const c=document.createElement("canvas"),x=c.getContext("2d");c.width=W*2;c.height=(H+80)*2;x.scale(2,2);x.fillStyle="#fff";x.fillRect(0,0,W,H+80);x.drawImage(im,0,50);x.fillStyle="#142b35";x.font="bold 22px Arial";x.fillText("КРАМДС: "+D.views[V].title.toLowerCase()+", "+$("year").value,20,34);x.font="13px Arial";x.fillText("Сплошная линия — документ, пунктир — слова источника. Шаг "+D.step+".",20,H+68);URL.revokeObjectURL(u);const a=document.createElement("a");a.href=c.toDataURL("image/png");a.download="kramds-"+$("year").value+".png";a.click()};im.src=u};
+$("year").value=D.views[0].start;draw();
+</script></body></html>
