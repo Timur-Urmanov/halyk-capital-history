@@ -11392,5 +11392,149 @@
   "state": "no_result",
   "reason": "в просмотренных строках о Казахстане нет",
   "next_strategy": "отраслевые Metal Bulletin и Platts за 1993–1995"
+ },
+ {
+  "agent": "P35_R1",
+  "pass": 35,
+  "query": "Kasachisches Handelshaus Frankfurt; Kasachstan Handelshaus GmbH; Handelsregister, Löschung",
+  "where": "веб-поиск, 4 запроса на немецком",
+  "state": "no_result",
+  "reason": "найдена только берлинская Kasachstan Trading GmbH",
+  "next_strategy": "запрос в суд Франкфурта-на-Майне (реестр, старые дела) — вручную"
+ },
+ {
+  "agent": "P35_R1",
+  "pass": 35,
+  "query": "Kasachisches Handelshaus Wien; Handelsvertretung Kasachstan Wien; Nordex Kasachstan",
+  "where": "веб-поиск, 4 запроса на немецком",
+  "state": "no_result",
+  "reason": "кроме сайта «Евразия» ничего",
+  "next_strategy": "австрийский реестр фирм, исторические выписки — вручную"
+ },
+ {
+  "agent": "P35_R1",
+  "pass": 35,
+  "query": "запросы депутатов о Р. Алиеве: ранняя биография, работа в Вене в 1992 году",
+  "where": "веб-поиск по сайту парламента Австрии",
+  "state": "no_result",
+  "reason": "в выдержках около 15 запросов 2007–2015 годов ранних лет нет; из них прочитаны 8832/J и 8836/J (2011) — там только дело о выдаче и убежище",
+  "next_strategy": "266/J, 9014/J и ответ 8744/AB (XXIV созыв)"
+ },
+ {
+  "agent": "P35_R1",
+  "pass": 35,
+  "query": "торговый представитель Казахстана в Германии 1994–1996, имя",
+  "where": "веб-поиск, биографические справочники",
+  "state": "no_result",
+  "reason": "найден только заместитель",
+  "next_strategy": "постановления Кабмина о назначениях, лето 1994 года"
+ },
+ {
+  "agent": "P35_R1",
+  "pass": 35,
+  "query": "торговый дом, торгпредство + Германия, Австрия",
+  "where": "FBIS/JPRS 1991–1996, местная копия",
+  "state": "no_result",
+  "reason": "по словам trade/trading house, mission, representative рядом с Казахстаном нужного нет; по словам Nordex, Creditanstalt и фамилиям Утемуратов, Кулибаев, Налибаев — тоже ничего о торговых домах; распознавание текста неровное",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P35_R1",
+  "pass": 35,
+  "query": "Handelshaus, Handelsvertretung",
+  "where": "«Дойче Альгемайне», только 85 местных файлов",
+  "state": "no_result",
+  "reason": "сайт архива не опрашивался: вместо robots.txt он отдаёт обычную страницу",
+  "next_strategy": "номера сентября 1992, июня–июля 1994"
+ },
+ {
+  "agent": "P35_R1",
+  "pass": 35,
+  "query": "постановление № 1160 от ноября 1993 года (австрийская кредитная линия)",
+  "where": "old.adilet.zan.kz",
+  "state": "url_unavailable",
+  "reason": "ответ 404",
+  "next_strategy": "искать в «Собрании актов» за 1993 год"
+ },
+ {
+  "agent": "P35_R1",
+  "pass": 35,
+  "query": "Rachat Alijew, Utemuratow, Wien 1992",
+  "where": "австрийские и немецкие газеты через поиск",
+  "state": "access_blocked",
+  "reason": "diepresse.com, kurier.at, spiegel.de, zeit.de закрыты для робота",
+  "next_strategy": "вручную"
+ },
+ {
+  "agent": "P35_R2",
+  "pass": 35,
+  "query": "MeesPierson + Almaty Merchant Bank / Kazachstan, доля, отчёты 1995–1997",
+  "where": "веб-поиск, 4 запроса",
+  "state": "no_result",
+  "reason": "отчётов и долей нет, только поздние биографии",
+  "next_strategy": "годовые отчёты MeesPierson в нидерландской библиотеке или архиве ABN AMRO"
+ },
+ {
+  "agent": "P35_R2",
+  "pass": 35,
+  "query": "ATOS Finance Corporation, Люксембург",
+  "where": "веб-поиск, 3 запроса",
+  "state": "no_result",
+  "reason": "фирма с таким именем не найдена",
+  "next_strategy": "торговый реестр Люксембурга вручную"
+ },
+ {
+  "agent": "P35_R2",
+  "pass": 35,
+  "query": "Mémorial C 1994–1997, ATOS",
+  "where": "memorialc.public.lu",
+  "state": "access_blocked",
+  "reason": "правила для роботов закрывают весь сайт; страницы не открывались",
+  "next_strategy": "вручную"
+ },
+ {
+  "agent": "P35_R2",
+  "pass": 35,
+  "query": "MeesPierson Kazachstan",
+  "where": "delpher.nl",
+  "state": "access_blocked",
+  "reason": "правила для роботов запрещают доступ всем, кроме списка поисковиков; страницы не открывались",
+  "next_strategy": "вручную"
+ },
+ {
+  "agent": "P35_R2",
+  "pass": 35,
+  "query": "FMO, отчёты 1996–1997, Almaty Merchant Bank",
+  "where": "веб-поиск",
+  "state": "no_result",
+  "reason": "отчётов нет в выдаче",
+  "next_strategy": "запрос в FMO"
+ },
+ {
+  "agent": "P35_R2",
+  "pass": 35,
+  "query": "минимальный капитал банков, отчёты МВФ 1995–1996",
+  "where": "elibrary.imf.org",
+  "state": "access_blocked",
+  "reason": "отказ 403 на две страницы",
+  "next_strategy": "вручную: выпуск 96/22"
+ },
+ {
+  "agent": "P35_R2",
+  "pass": 35,
+  "query": "АТФБ, Алматинский торгово-финансовый, Mees, ATOS",
+  "where": "«Панорама» 1996–1999, местная копия (с № 35 за 1996 год)",
+  "state": "no_result",
+  "reason": "учредители названы только в № 25 и № 43 за 1997 год, уже в реестре",
+  "next_strategy": "номера 1995 года в библиотеке"
+ },
+ {
+  "agent": "P35_R2",
+  "pass": 35,
+  "query": "Mees Pierson, Pierson, ATOS, Almaty Merchant",
+  "where": "FBIS/JPRS 1991–1996, местная копия",
+  "state": "no_result",
+  "reason": "кроме таблицы 21.06.1996 об АТФБанке ничего; распознавание плохое, пропуски возможны",
+  "next_strategy": "искать по снимкам за июнь–декабрь 1995 года"
  }
 ]

@@ -65,6 +65,7 @@ Generated from `code/history/state`; hypotheses are open questions, and unverifi
 - [Пятый проход: реестр экспортёров 1995 года, второй банк тендера 1999 года](reports/history/OPEN_TASKS_102.md), [аудит шага 102](reports/history/AUDIT_STEP102.md).
 - [Шестой проход: расчёты «Мангистаумунайгаза» с владельцем](reports/history/OPEN_TASKS_103.md), [аудит шага 103](reports/history/AUDIT_STEP103.md).
 - [Седьмой проход: государственные экспортёры 1993 года и первые деньги основателя АТФБанка](reports/history/OPEN_TASKS_104.md), [аудит шага 104](reports/history/AUDIT_STEP104.md).
+- [Восьмой проход: первый капитал АТФБанка, торговые дома в Вене и Франкфурте](reports/history/OPEN_TASKS_105.md), [аудит шага 105](reports/history/AUDIT_STEP105.md).
 - [Матрица ревизии гипотез](reports/history/HYPOTHESIS_REVISION.md).
 - [Очередь исследования и журнал проходов](reports/history/RESEARCH_QUEUE.md).
 - [Таблицы источников и использования средств](reports/history/SOURCE_USE_TABLES.md).
