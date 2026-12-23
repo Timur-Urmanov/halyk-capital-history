@@ -64,7 +64,7 @@
 | Народный банк | 1999-10-20 | снимок долей | Народный банк; Казахойл; КазТрансОйл; КТЖ; KEGOC | НПФ Народного банка | — | — | [Reuters / ИРБИС / KASE](https://kase.kz/ru/information/news/show/84893/) |
 | Народный банк | 1999-11 | снимок долей |  | Государство | 66,7 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 1999-11-10 | объявленное намерение | Народный банк | акционеры и инвесторы | — | — | [KASE](https://kase.kz/en/news/show/120383) |
-| Народный банк | 1999-12 | покупка доли | Государство | Asia Invest, Комирбанк и АТФ Банк | 16,7 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
+| Народный банк | 1999-12 | покупка доли | Государство | консорциум «Азия-Инвест» (Комирбанк и второй банк) | 16,7 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
 | Народный банк | 1999-12 | снимок долей |  | ТОО «Корпорация «Азия Инвест» (зарегистрированный держатель) | — | — | [KASE](https://kase.kz/files/emitters/HSBK/hsbkb1_list.pdf) |
 | Народный банк | 1999-12 | снимок долей |  |  | — | — | [KASE](https://kase.kz/files/emitters/HSBK/hsbkb1_list.pdf) |
 | Народный банк | 1999-12-01 | допэмиссия | Народный банк | ТОО «Дельта» — 5 311 324 акции; 1 038 прежних акционеров — 720 342 акции по преимущественному праву | — | — | [KASE](https://kase.kz/en/news/show/121259) |

@@ -1509,3 +1509,55 @@ def test_step101_open_tasks_fourth_pass():
     # о металлах в перечне и о сумме КНБ не сказано больше, чем в источнике
     x=next(v for v in N.values() if "только через открытые товарные биржи" in v); assert "не видно" in x and "неизвестно" in x
     assert "4 197" in N["H3691"] and "неправдоподоб" not in N["H3691"] and "МКАБ" in N["H3694"]
+
+
+def test_step102_open_tasks_fifth_pass():
+    H={h["id"]:h for h in L("hypothesis_register")}; C=L("historical_claims"); N={c["id"]:c["note"] or "" for c in C}
+    assert len([c for c in C if 3728<int(c["id"][1:])<=3728+29])==29
+    # пресс-релиз 1999 года называет Алматинский коммерческий банк; ошибка H1095 не возвращается
+    assert "«Алматинского коммерческого банка»" in N["H1095"] and "ошибочно стоял" in N["H1095"]
+    assert "1999 года называет участником «Алматинский торгово-финансовый" not in N["H2746"] and "английский текст сообщения комитета — АТФБанк" not in N["H2971"]
+    s=H["H-AKB-1999"]["status"]; assert s.startswith("частично подтверждена") and "независимость не показана" in s and "Против" in s
+    for f in ("ownership_snapshots","historical_bank_shareholders","bank_industry_network","source_use_tables"):
+        t=(R/f"data/history/{f}.json").read_text(encoding="utf-8"); assert "Asia Invest, Комирбанк" not in t and "партнёры — Комирбанк, АТФ" not in t,f
+    # металлы были в биржевом перечне, но начало срока не выдаётся за точное
+    assert "№ 304" in N["H3727"] and "прямо не видно, но вероятно" in N["H3727"] and "исключила именно эта поправка" in N["H3718"]
+    x=next(v for v in N.values() if "Постановление № 89 от 25 января 1995" in v); assert "скорее всего, добавили 18 марта" in x
+    x=next(v for v in N.values() if "велел" in v and "№ 1499" in v and "одного указа" in v); assert "не найдено" in x
+    # доли завода: собственность и управление не смешаны, суммы сходятся
+    assert round(26.507+18.25,3)==44.757 and round(1.024+29.496+10.799,3)==41.319
+    x=next(v for v in N.values() if "1 августа 1998 года акциями Атырауского" in v); assert "а не доля собственности" in x and "101,8" in x
+    # должность Т. Кулибаева не превращена в участие
+    assert not any("мог иметь отношение" in v for k,v in N.items() if int(k[1:])>3728)
+
+
+def test_step103_open_tasks_sixth_pass():
+    H={h["id"]:h for h in L("hypothesis_register")}; C=L("historical_claims"); N={c["id"]:c["note"] or "" for c in C}
+    assert len([c for c in C if 3757<int(c["id"][1:])<=3757+29])==29
+    # проценты за год равны 13% от остатка на КОНЕЦ года, поэтому дату долга они не показывают
+    assert round(23754272*.13)==3088055 and round(24395496*.13)==3171414 and round(23543081*.13)==3060601
+    x=next(v for v in N.values() if "проценты посчитали назад" in v); assert "отсюда не видно" in x and "долг, возникший в декабре, дал бы ту же сумму" in x
+    s=H["H-MMG-CASH"]["status"]; assert "не видно: проценты считали с остатка на конец года" in s and "для 2001 года таких данных нет" in s and "Платёж за акции банка не найден" in s
+    assert "2002 год маловероятен" in N["H3710"] and "не установлено" in N["H3710"]
+    # авансы связаны с кругом владельца только на конец 2003 года
+    x=next(v for v in N.values() if "44 941 263" in v and "36 474 264" in v and "8 330 329" in v); assert 36474264+8330329+76629==44881222==44941263-60041 and "на 2001 год переносить нельзя" in x
+    # госпакет «Канта»: процент газеты не сходится с её же числами
+    assert round(88462/900000*100,2)==9.83 and round((890171-88462)/900000*100,2)==89.08
+    assert "сам справочник не прочитан" in N["H2948"] and "решения суда мы не видели" in N["H2589"]
+    q={t["id"]:t for t in L("research_queue")} if (R/"data/history/research_queue.json").exists() else None
+    assert q is None or q["T085"]["status"]=="выполнена"
+
+
+def test_step104_open_tasks_seventh_pass():
+    H={h["id"]:h for h in L("hypothesis_register")}; C=L("historical_claims"); N={c["id"]:c["note"] or "" for c in C}
+    assert len([c for c in C if 3786<int(c["id"][1:])<=3786+18])==18
+    # фраза о торговом доме в Германии — утверждение авторов, а не биография
+    x=next(v for v in N.values() if "первые уроки бизнеса" in v and "Т. Кулибаев — в Германии" in v); assert x.startswith("[D5]") and "повтор не считается вторым источником" in x and "а не установленная должность" in x
+    # рассказ о первом миллионе не превращён в источник капитала банка
+    x=next(v for v in N.values() if "первый миллион долларов" in v and "Утемуратов" in v and "цинк" in v); assert "статья не говорит" in x and "путь в капитал банка не показан" in x
+    assert "ни один источник не говорит" in H["H-ATF"]["status"] and "не показано" in H["H-MMG-CASH"]["status"]
+    # приказ № 48 — выдержка; кандидаты не выданы за созданные компании
+    x=next(v for v in N.values() if "№ 48 от 27 сентября 1993" in v); assert x.startswith("[D4]") and "сам приказ не прочитан" in x and "подготовить предложения" in x
+    # расчёты владельца с компанией
+    assert 40200290+280639481+2826723+719182+22466900==346852576
+    assert "ни участия, ни неучастия" in N["H1423"]
