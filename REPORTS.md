@@ -68,6 +68,7 @@ Generated from `code/history/state`; hypotheses are open questions, and unverifi
 - [Восьмой проход: первый капитал АТФБанка, торговые дома в Вене и Франкфурте](reports/history/OPEN_TASKS_105.md), [аудит шага 105](reports/history/AUDIT_STEP105.md).
 - [Девятый проход: «Дельта», «Новая инвестиционная компания» и тендер 1998 года](reports/history/OPEN_TASKS_106.md), [аудит шага 106](reports/history/AUDIT_STEP106.md).
 - [Десятый проход: майский план 1998 года и деньги «Дельты»](reports/history/OPEN_TASKS_107.md), [аудит шага 107](reports/history/AUDIT_STEP107.md).
+- [Одиннадцатый проход: деньги декабря 1999 года и документы зарубежных кредиторов](reports/history/OPEN_TASKS_108.md), [аудит шага 108](reports/history/AUDIT_STEP108.md).
 - [Матрица ревизии гипотез](reports/history/HYPOTHESIS_REVISION.md).
 - [Очередь исследования и журнал проходов](reports/history/RESEARCH_QUEUE.md).
 - [Таблицы источников и использования средств](reports/history/SOURCE_USE_TABLES.md).

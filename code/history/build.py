@@ -4,7 +4,7 @@ from collections import Counter
 from functools import lru_cache
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from data import *
-import finance as FN, banks3 as B3, halyk_state as HS, foreign_sources as FS, aviso as AV, deval as DV, mgmt as MG, sugar as SG, metal as MT, restruct as RS, halyk_graph as HG, coupon as CP, origins as OR, dormant as DM, archive_round49, archive_round50, archive_round51, archive_round52, archive_round53, archive_round54, archive_round55, archive_round56, archive_round57, archive_round58, archive_round59, archive_round60, archive_round61, archive_round62, archive_round63, archive_round64, archive_round65, archive_round66, archive_round67, archive_round68, archive_round69, archive_round70, archive_round71, archive_round72, archive_round73, archive_round74, archive_round75, archive_round76, archive_round77, archive_round78, archive_round79, archive_round80, archive_round81, archive_round82, archive_round83, archive_round84, archive_round85, archive_round86, archive_round87, archive_round88, archive_round89, archive_round90, archive_round91, archive_round92, archive_round93, strategic as SG93, archive_round94, joint_share as JS94, archive_round95, archive_round96, archive_round97, archive_round98, archive_round99, archive_round100, archive_round101, archive_round102, archive_round103, archive_round104, archive_round105, archive_round106, archive_round107, network as NW95, wikileaks as WL, alliance as AL, research_state as RSN
+import finance as FN, banks3 as B3, halyk_state as HS, foreign_sources as FS, aviso as AV, deval as DV, mgmt as MG, sugar as SG, metal as MT, restruct as RS, halyk_graph as HG, coupon as CP, origins as OR, dormant as DM, archive_round49, archive_round50, archive_round51, archive_round52, archive_round53, archive_round54, archive_round55, archive_round56, archive_round57, archive_round58, archive_round59, archive_round60, archive_round61, archive_round62, archive_round63, archive_round64, archive_round65, archive_round66, archive_round67, archive_round68, archive_round69, archive_round70, archive_round71, archive_round72, archive_round73, archive_round74, archive_round75, archive_round76, archive_round77, archive_round78, archive_round79, archive_round80, archive_round81, archive_round82, archive_round83, archive_round84, archive_round85, archive_round86, archive_round87, archive_round88, archive_round89, archive_round90, archive_round91, archive_round92, archive_round93, strategic as SG93, archive_round94, joint_share as JS94, archive_round95, archive_round96, archive_round97, archive_round98, archive_round99, archive_round100, archive_round101, archive_round102, archive_round103, archive_round104, archive_round105, archive_round106, archive_round107, archive_round108, network as NW95, wikileaks as WL, alliance as AL, research_state as RSN
 SRC.update(FN.NEW_SRC); DEP.extend(FN.NEW_DEP); UP.update(FN.NEW_UP); ASSETS.update(FN.NEW_ASSETS)
 SRC.update(B3.SRC3); DEP.extend(B3.DEP3); UP.update(B3.UP3); ASSETS.update(B3.NEW_ASSETS3); FN.VER.update(B3.VER3)
 FN.SNAP.extend(B3.SNAP3); FN.BANKS.extend(B3.BANKS3); FN.CAREER.extend(B3.CAREER3)
@@ -23,11 +23,15 @@ def roots(s):
     return frozenset(out)
 def independent(a, b): return a != b and a not in roots(b) and b not in roots(a) and not (roots(a) & roots(b))
 PREC = {0: "не датировано", 4: "год", 7: "месяц", 10: "день"}
+# «решение суда» ставится только документам о решениях судов; постановления, программы и отчёты — «факт по документу»
+COURT_SOURCES = {"PECK04", "USGS98", "NUK", "USC", "EWHC13", "EWHC10", "EWCA12", "EWHC13B", "DOJPR10", "EWHC23E", "USOPN20", "USCR774", "USFJ25"}
+NOT_COURT_TYPE = {"DOJF15": FN.PARTY}  # ходатайство стороны, а не решение
 def claims():
     out = []
     for i, t in enumerate(C+FN.NEW_C+B3.NEW_C3, 1):
         a, d, m, x, y, s, p, v, src, n = t[:10]; h = f"H{i:03d}"
         c = dict(id=h, asset=a, event_date=d or None, mechanism=m, seller=x or None, buyer=y, stake_pct=s, price_usd_m=p, pledged_usd_m=v, budget_usd_m=None, assumed_debt_usd_m=None, source=src, note=n or None, claim_type=t[10] if len(t) > 10 else FN.FACT)
+        if c["claim_type"] == FN.RULE and src not in COURT_SOURCES: c["claim_type"] = NOT_COURT_TYPE.get(src, FN.FACT)
         for k, val in FN.FIX.get(h, {}).items(): c[k] = val if val != "" else None
         c["date_precision"] = PREC[len(c["event_date"] or "")]; c["published"] = SRC[src][2]; c["doc_class"] = SRC[src][3]; c["read_as"] = SRC[src][4]; c["evidence"] = B3.CLS(src)
         st, via = FN.VER.get(h, ("прочитано в оригинале" if SRC[src][4] == ORIG else "не перепроверено", src)); c["check"] = st; c["check_source"] = via

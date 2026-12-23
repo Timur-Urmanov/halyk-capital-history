@@ -1614,7 +1614,33 @@ def test_step107_open_tasks_tenth_pass():
     assert "она ничего не говорит" in N["H1112"] and "вероятно, в строку включали только их" in N["H646"]
     # исправленные записи
     assert "23.03.1998 (по поправке № 158" in N["H350"] and "приостановило продажу его акций" in N["H373"]
-    assert "приостановили (№ 1588)" in N["H362"] and "не раньше 21.07.1998" in N["H3088"]
+    assert "приостановили (№ 1588)" in N["H362"] and "опубликована 28.07.1998" in N["H3088"]
     assert sum("приостановили (№ 1588)" in v for v in N.values())==1
     x=next(c for c in L("source_conflicts") if c["field"].startswith("Кому в 1998 году собирались продать")); assert "не разрешено" in x["resolution"] and "один автор" in x["resolution"]
     assert "Плательщик" in H["H-DELTA"]["status"] or "не найдено" in H["H-DELTA"]["status"]
+
+
+def test_step108_open_tasks_eleventh_pass():
+    import build as BL
+    H={h["id"]:h for h in L("hypothesis_register")}; C=L("historical_claims"); N={c["id"]:c["note"] or "" for c in C}
+    assert len([c for c in C if 3866<int(c["id"][1:])<=3866+22])==22
+    # «решение суда» — только у документов о решениях судов
+    assert all(c["source"] in BL.COURT_SOURCES for c in C if c["claim_type"]=="решение суда")
+    assert next(c for c in C if c["id"]=="H347")["claim_type"]=="факт по документу" and "отдельным условием транша" in N["H347"]
+    # пределы на одного заёмщика и цены двух покупок
+    delta=5311324*141/1e6; cons=6031666*230/1e6
+    assert round(delta,1)==748.9 and round(cons,1)==1387.3
+    assert 0.10*4961.6<0.10*5755.8<delta<0.25*4961.6<cons<0.25*10732.6
+    assert delta<1279.0<cons<1419.2 and 0.25*(1492.3+691.0)<delta and 0.25*1447.1<delta
+    x=next(v for v in N.values() if "не укладывалась в обычный предел самого Народного банка" in v); assert "не доказывает ни ссуды, ни её отсутствия" in x
+    # залог собственных акций: не больше 10% после четвёртой эмиссии
+    assert (30119000+6031666)//10==3615066<5311324
+    # единая цена четвёртой эмиссии
+    assert 6031666*141==850464906
+    # поправка к закону о банках: опубликована 28 июля, действует с 8 августа
+    import datetime as _dt
+    assert _dt.date(1998,7,28)+_dt.timedelta(days=11)==_dt.date(1998,8,8)
+    assert "28 июля 1998 года" in N["H3854"] and "21 июля" not in N["H3854"] and "21.07.1998" not in N["H3088"]
+    # вкладчики владели частью банка до июля 1998 года
+    assert round(2999990/17000000*100,1)==17.6
+    assert "не найдено" in H["H-DELTA"]["status"] and "не установлено" in H["H-AI"]["status"]
