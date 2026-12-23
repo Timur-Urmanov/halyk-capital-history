@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "https://github.com/Timur-Urmanov/kazakhstan-elite-network",
   "branch": "research/privatization-archives",
-  "commit": "d0cb0939eb9018ea84111f028935e04913935729",
+  "commit": "3196bb1219478c317dbc98b8bb9cec67e16afc8b",
   "files": [
     {
       "path": ".gitignore",
@@ -260,19 +260,24 @@
       "size": 234
     },
     {
+      "path": "code/history/archive_round95.py",
+      "sha": "4686c4615166434d474884ac29103b088ee296d8",
+      "size": 214
+    },
+    {
       "path": "code/history/aviso.py",
       "sha": "78cbf4fc992b1579f639d052f2bc71f62ccbc1fc",
       "size": 33089
     },
     {
       "path": "code/history/banks3.py",
-      "sha": "159901725b4e209f217b39651538e800d1e1fb1d",
-      "size": 169762
+      "sha": "c5bfdb3a41c41f6165aefeddc940614318f17f01",
+      "size": 169770
     },
     {
       "path": "code/history/build.py",
-      "sha": "a68c026b2f56c4ceeefd1eb90ab5db8642f45547",
-      "size": 18922
+      "sha": "64ec2e69f19682ba3eeb0413ef34dd162813f4c1",
+      "size": 19060
     },
     {
       "path": "code/history/coupon.py",
@@ -301,7 +306,7 @@
     },
     {
       "path": "code/history/foreign_sources.py",
-      "sha": "4c9018bb6e8d90614f26bb0564dd387befcb823f",
+      "sha": "0a8b80935270b58adee6bf60c71efb988dfb13b9",
       "size": 357139
     },
     {
@@ -326,8 +331,13 @@
     },
     {
       "path": "code/history/mgmt.py",
-      "sha": "f1ed357be584f7ffb17de3718bf8b08e39470ee7",
-      "size": 15157
+      "sha": "5b7458dfa1ddb312391cb593f86ad42590551377",
+      "size": 15389
+    },
+    {
+      "path": "code/history/network.py",
+      "sha": "2f4859e1eddb47f9f490f89cec47f742b2f00c37",
+      "size": 21327
     },
     {
       "path": "code/history/origins.py",
@@ -341,8 +351,8 @@
     },
     {
       "path": "code/history/report.py",
-      "sha": "306472faed26eeef9d8c5bdb1eee295f936379fe",
-      "size": 39940
+      "sha": "5e307eb54736deee5f2df5ebea314bca40607a8b",
+      "size": 40474
     },
     {
       "path": "code/history/report3.py",
@@ -375,6 +385,11 @@
       "size": 79330
     },
     {
+      "path": "code/history/state/audit95.json",
+      "sha": "2b584d6f08399b333d042d2d9395e8a1c802b974",
+      "size": 120163
+    },
+    {
       "path": "code/history/state/joint_share.json",
       "sha": "49bf80afcbf2110476dd72769227835c3d0c5981",
       "size": 20086
@@ -390,23 +405,38 @@
       "size": 6114
     },
     {
+      "path": "code/history/state/network.json",
+      "sha": "382189edf587f073bfee3d3f268290cd00bfbe2c",
+      "size": 194591
+    },
+    {
+      "path": "code/history/state/network_page.html",
+      "sha": "eb9791ec378a598a6a44adb3ff5947f7d8672175",
+      "size": 9065
+    },
+    {
+      "path": "code/history/state/network_prereg.json",
+      "sha": "bd0945bce5f359cbfd7156cf87136a8a35dd1038",
+      "size": 5809
+    },
+    {
       "path": "code/history/state/overview.json",
-      "sha": "5b47425569dc8c68a46f200957b678479dc33bc6",
-      "size": 60261
+      "sha": "d58cfa874f98664415e1e6f9aa68695966c9905b",
+      "size": 62789
     },
     {
       "path": "code/history/state/progress_log.json",
-      "sha": "581cafb2b2960eb19866d88b6d2c4670a5077cd8",
-      "size": 150560
+      "sha": "a1208bd7cdc38ab6f1901cc050b6490c5706fb5e",
+      "size": 152964
     },
     {
       "path": "code/history/state/research_queue.json",
-      "sha": "0002f3da9a97d28ab5d768f126b0d26eb162e640",
-      "size": 193213
+      "sha": "121d9a13c0e9c468fa85c0b32c161ed3a25460b4",
+      "size": 196935
     },
     {
       "path": "code/history/state/revision_matrix.json",
-      "sha": "0b955cdb7ce9c12aa962c88d762d3a1175980f58",
+      "sha": "5f794f19b47f3d78204a1fdbfb54d93c8c5a4c05",
       "size": 562825
     },
     {
@@ -416,18 +446,18 @@
     },
     {
       "path": "code/history/state/round71.json",
-      "sha": "916d1ad09014b4c906d9a8854fe3d92994131337",
-      "size": 455054
+      "sha": "2e1bef42d3b629d969332ff2ced732a180a35188",
+      "size": 455464
     },
     {
       "path": "code/history/state/round72.json",
-      "sha": "61d97a9b10a5863e6c4367c28d8953f3a6b2a72e",
-      "size": 155631
+      "sha": "09aaf2be21678c5bedc947ed5f62edb840cddcfa",
+      "size": 155731
     },
     {
       "path": "code/history/state/round73.json",
-      "sha": "f3c44e19aa5cc85b41b634734b8b3dc9d286e608",
-      "size": 213866
+      "sha": "3b27b6453db969b6e5d06e566568aa83298eed8d",
+      "size": 214038
     },
     {
       "path": "code/history/state/round74.json",
@@ -486,8 +516,8 @@
     },
     {
       "path": "code/history/state/round85.json",
-      "sha": "2fe9a2501cb63297aceb5bea9601a79439775d04",
-      "size": 112796
+      "sha": "3bba6ef80c441812210f7b7ea2ef72378b1f9588",
+      "size": 112953
     },
     {
       "path": "code/history/state/round86.json",
@@ -526,18 +556,23 @@
     },
     {
       "path": "code/history/state/round93.json",
-      "sha": "5b92877c116d3029135d2f95c1eb554e7fc7715e",
-      "size": 115188
+      "sha": "abf03b65d7906306d8ae355b8c00179b97ea7f20",
+      "size": 115463
     },
     {
       "path": "code/history/state/round94.json",
-      "sha": "9cb8d3c4f783851ae294e4d15abf33c2a3ebbd3a",
-      "size": 11307
+      "sha": "3534a6374966bb65a15b3de23cbb31b53d5da06f",
+      "size": 11406
+    },
+    {
+      "path": "code/history/state/round95.json",
+      "sha": "39c2d93548dbe6db524ecd2397ee8508f3dd45fd",
+      "size": 178859
     },
     {
       "path": "code/history/state/search_log.json",
-      "sha": "212a5cd7ca39b768b500acead00b600b4871fa15",
-      "size": 323390
+      "sha": "85a0fb106344a0aa25a5123f648359104c0f6873",
+      "size": 342090
     },
     {
       "path": "code/history/state/strategic.json",
@@ -566,8 +601,8 @@
     },
     {
       "path": "code/history/tests/test_history.py",
-      "sha": "3ca6d9558fb24e4a22aa533018349a43a8b4c66f",
-      "size": 118069
+      "sha": "77d3016179f61fb3a555a5b3270a9dea72ed818a",
+      "size": 122539
     },
     {
       "path": "code/history/wikileaks.py",
@@ -601,8 +636,8 @@
     },
     {
       "path": "data/history/almex_origin_map.json",
-      "sha": "b341932f6b6bd74614e70d58ed046c4b67846be8",
-      "size": 302830
+      "sha": "00fc9c044238ecc825e80a0cfdf143841986134c",
+      "size": 315450
     },
     {
       "path": "data/history/archive_gaps.json",
@@ -636,8 +671,8 @@
     },
     {
       "path": "data/history/careers_historical.json",
-      "sha": "096678e20cd2e674884dce4bf88605ef11caf0ab",
-      "size": 11366
+      "sha": "ef18b42e5c1cf11b7998a92956a532b1ec3054a1",
+      "size": 11374
     },
     {
       "path": "data/history/collateral_registry.json",
@@ -671,8 +706,8 @@
     },
     {
       "path": "data/history/evidence_grades.json",
-      "sha": "839096bdd56ffbac173e15b5fbcc20443e0b7b79",
-      "size": 38493
+      "sha": "5216b39d19f03d9d1055e8f9f61eacc34279656c",
+      "size": 39667
     },
     {
       "path": "data/history/financial_flows.json",
@@ -686,7 +721,7 @@
     },
     {
       "path": "data/history/foreign_source_families.json",
-      "sha": "a747c58694d6de8186d6cc70e31283bdc84f4e62",
+      "sha": "3487aa4f056c871c52958129ba4996d76e1aad87",
       "size": 23005
     },
     {
@@ -701,8 +736,8 @@
     },
     {
       "path": "data/history/historical_asset_registry.json",
-      "sha": "bfe267871f4e45b2a9a62dd2f2dc289095cb1cb0",
-      "size": 106940
+      "sha": "47e53bf7eed91aa3f91d3e30e6937f3a5590da1a",
+      "size": 109422
     },
     {
       "path": "data/history/historical_bank_registry.json",
@@ -716,8 +751,8 @@
     },
     {
       "path": "data/history/historical_claims.json",
-      "sha": "411fd1aa472c39ee0a8c3bd687b9833191515a06",
-      "size": 3896455
+      "sha": "7112d6e6431aed1c24a48c0aa737eae4efa0ec84",
+      "size": 4088215
     },
     {
       "path": "data/history/historical_credit_flows.json",
@@ -726,18 +761,18 @@
     },
     {
       "path": "data/history/hypothesis_overview.json",
-      "sha": "f41661c4cb0e01824820eafac1b47c27e4875caf",
-      "size": 64998
+      "sha": "f27ce86e8bac926196cddf1b2991eea8b28373b1",
+      "size": 67694
     },
     {
       "path": "data/history/hypothesis_register.json",
-      "sha": "dea8bece8b9afa3568f9cf57b504e66b1eeecbb8",
-      "size": 156859
+      "sha": "114851bb7ad217ba81e8081e5e1a26eb885751ed",
+      "size": 163723
     },
     {
       "path": "data/history/hypothesis_revision_matrix.json",
-      "sha": "a883adf85e4b6d09bd1b88603042346d2171d100",
-      "size": 1282842
+      "sha": "19231dfabad3b5fc53f8a72711dc14a51b379b83",
+      "size": 1329075
     },
     {
       "path": "data/history/information_asymmetry.json",
@@ -761,8 +796,13 @@
     },
     {
       "path": "data/history/mgmt_rotation.json",
-      "sha": "c0b79720b2565edc685f8623a57bd025f37123d0",
-      "size": 43738
+      "sha": "40b39968084e3f5d1d8e3396ee803601c6c30132",
+      "size": 42872
+    },
+    {
+      "path": "data/history/network.json",
+      "sha": "d43c86b587a1e563eef135a75cb821809f0af4d5",
+      "size": 233159
     },
     {
       "path": "data/history/ownership_snapshots.json",
@@ -771,13 +811,13 @@
     },
     {
       "path": "data/history/research_progress.json",
-      "sha": "f2ef0be6a9e851f5a4dff9fc89c2a873a773d56d",
-      "size": 517480
+      "sha": "05ea472ad298f210b9d658932c1b944578f695d3",
+      "size": 540878
     },
     {
       "path": "data/history/research_queue.json",
-      "sha": "0002f3da9a97d28ab5d768f126b0d26eb162e640",
-      "size": 193213
+      "sha": "121d9a13c0e9c468fa85c0b32c161ed3a25460b4",
+      "size": 196935
     },
     {
       "path": "data/history/restruct_hypothesis.json",
@@ -786,13 +826,13 @@
     },
     {
       "path": "data/history/source_conflicts.json",
-      "sha": "2d188f2347d8a0d3ba0bbe6b7163f094b3e0399b",
-      "size": 296896
+      "sha": "093758b3bde7dba180c9aa82dc78f8aa1a480ccf",
+      "size": 299289
     },
     {
       "path": "data/history/source_dependency.json",
-      "sha": "51b68e7e3636b8ec39a1c51f19e1e76ea3b8f3f8",
-      "size": 1042762
+      "sha": "47bae4fae9cb8a8cbff3efe627fd18abba701e05",
+      "size": 1071465
     },
     {
       "path": "data/history/source_use_tables.json",
@@ -811,8 +851,8 @@
     },
     {
       "path": "data/history/summary.json",
-      "sha": "e219454404ee57539a4cb497018962556a235942",
-      "size": 36649
+      "sha": "ad969eff3e0923ded50d76f5133316e92ec4d1ff",
+      "size": 36672
     },
     {
       "path": "data/history/trans_world_dossier.json",
@@ -831,8 +871,18 @@
     },
     {
       "path": "docs/history/index.html",
-      "sha": "c19c859451b08632be02a924dbcb89e743227b1b",
-      "size": 4215516
+      "sha": "02a2bfc7750204af7e59f742880dfe9fd39963d1",
+      "size": 4391803
+    },
+    {
+      "path": "docs/history/network.html",
+      "sha": "cbcd9e60263bc75bdd43443aa537606b71e7b624",
+      "size": 72985
+    },
+    {
+      "path": "docs/history/network.svg",
+      "sha": "0cfa1d0fec7b6f382acbf34e640caffe014b256a",
+      "size": 17871
     },
     {
       "path": "reports/history/ACCUMULATION_MODELS.md",
@@ -885,6 +935,11 @@
       "size": 16462
     },
     {
+      "path": "reports/history/AUDIT_STEP95.md",
+      "sha": "6a92cbc339f9f825a252c5c3beee410dabed1545",
+      "size": 105159
+    },
+    {
       "path": "reports/history/AVISO.md",
       "sha": "4c242e320a4338221464267c6119ead5c1c9c730",
       "size": 18258
@@ -906,7 +961,7 @@
     },
     {
       "path": "reports/history/BANK_PRIVATIZATION.md",
-      "sha": "ef0d5e5d6d84569cf761b45aee708bbfe4049ae9",
+      "sha": "8a475b4edd22ea8c673342909933700f53959fad",
       "size": 106201
     },
     {
@@ -930,6 +985,11 @@
       "size": 18454
     },
     {
+      "path": "reports/history/CAREERS_NETWORK.md",
+      "sha": "e5137164435de094f07b8b68905f20e4a8908e79",
+      "size": 42666
+    },
+    {
       "path": "reports/history/COLLATERAL_AND_CONTROL.md",
       "sha": "32183aa169cc6e3bb6d05b539866c654a70cf3b3",
       "size": 23212
@@ -951,8 +1011,8 @@
     },
     {
       "path": "reports/history/DEVAL_MGMT.md",
-      "sha": "c66a9cc5df53a476ef841b24ae6f2997380d4e02",
-      "size": 19350
+      "sha": "c670595677cb4d2cab1114a0cdb8d5eaed043ef5",
+      "size": 19764
     },
     {
       "path": "reports/history/DEVAL_MGMT_EN.md",
@@ -971,12 +1031,12 @@
     },
     {
       "path": "reports/history/FOREIGN_SOURCE_FAMILIES.md",
-      "sha": "2558dd119704bd108a1d25d83f2b4f5aa15e5d0e",
+      "sha": "08f071400e8773855d9d8e08d07c6c6e4c29cd49",
       "size": 45442
     },
     {
       "path": "reports/history/FOREIGN_SOURCE_FAMILIES_EN.md",
-      "sha": "71e30f21ea97b9548329a0e70575ad10caaa6b3e",
+      "sha": "ac43e187b3e536cd25460cd830daa926b6669f9f",
       "size": 7134
     },
     {
@@ -996,28 +1056,28 @@
     },
     {
       "path": "reports/history/HALYK_PRIVATIZATION.md",
-      "sha": "2af4ade7d15b044d263ae6122b5a1a677c3e8322",
+      "sha": "45921defc90b80a63cd487fc136576f70dd286d2",
       "size": 300836
     },
     {
       "path": "reports/history/HISTORICAL_ARCHIVES.md",
-      "sha": "30abdd33c8d0f3100fb99cda7e9fdae5b74f8cb7",
-      "size": 614357
+      "sha": "a5417ec1216257a7575b0f5e3f73c99625078026",
+      "size": 631461
     },
     {
       "path": "reports/history/HYPOTHESIS_OVERVIEW.md",
-      "sha": "0809c78bb80f15f4d27889bd69d4d746d54ca93f",
-      "size": 52686
+      "sha": "32628fa5623feec72331ec791d8e761b2eb89200",
+      "size": 54850
     },
     {
       "path": "reports/history/HYPOTHESIS_REVISION.md",
-      "sha": "a0df6b8b2710838bf45711a83c705a0bba6d82be",
-      "size": 1015594
+      "sha": "60e85be3bb770901226757200cc02551e6f4fd2e",
+      "size": 1046333
     },
     {
       "path": "reports/history/INFORMATION_ASYMMETRY.md",
-      "sha": "35dd0f41d8bec94087092ba5cf073c4d4f6e9591",
-      "size": 18185
+      "sha": "b3477970781ac07b8fa83656a1b3c696f8574da7",
+      "size": 18193
     },
     {
       "path": "reports/history/JOINT_SHARE.md",
@@ -1030,9 +1090,14 @@
       "size": 21748
     },
     {
+      "path": "reports/history/NETWORK.md",
+      "sha": "9ff9a1dc4ceb506547ba9eb8fbef38b2cef3890b",
+      "size": 105304
+    },
+    {
       "path": "reports/history/PRIVATIZATION_1991_2012.md",
-      "sha": "0b7ead8781ed24c132a22d8629753c39256f83fa",
-      "size": 3010749
+      "sha": "b704de56c880c300eda33da58e63386d71c78d5e",
+      "size": 3155322
     },
     {
       "path": "reports/history/README.md",
@@ -1040,9 +1105,14 @@
       "size": 952
     },
     {
+      "path": "reports/history/REGULATORY_MATRIX.md",
+      "sha": "f79118321a1790fe4b2093346b337706940a5c5a",
+      "size": 15803
+    },
+    {
       "path": "reports/history/RESEARCH_QUEUE.md",
-      "sha": "6378746a38266d415778c6f33493dd0e2163f0de",
-      "size": 522266
+      "sha": "51ed2becdbd5b29cd6c8ba17c9b1febece6f9548",
+      "size": 540102
     },
     {
       "path": "reports/history/RESTRUCT.md",
@@ -1058,6 +1128,11 @@
       "path": "reports/history/SEARCH_INDEX_SOURCES.md",
       "sha": "64fdb597222d7fce6401307023de7d12de6edd0d",
       "size": 3273
+    },
+    {
+      "path": "reports/history/SHARE_MOVES.md",
+      "sha": "1ef3bec82babb89293ec677d0bf387152efcd1a5",
+      "size": 23774
     },
     {
       "path": "reports/history/SOURCE_USE_TABLES.md",

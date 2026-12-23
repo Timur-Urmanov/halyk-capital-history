@@ -55,6 +55,7 @@ Generated from `code/history/state`; hypotheses are open questions, and unverifi
 - [Р. Алиев и Т. Кулибаев до разрыва: пять отдельных вопросов](reports/history/ALIYEV_KULIBAYEV.md).
 - [Был ли Народный банк заранее выбранной целью: модели, граф сделок, цены](reports/history/STRATEGIC_TARGET.md).
 - [Доли «Дельты», «Азия-Инвест» и «Алмэкса» вместе: расчёт и что известно о владельцах](reports/history/JOINT_SHARE.md).
+- [Сеть людей и фирм вокруг банка: был ли единый центр](reports/history/NETWORK.md), [граф с выбором даты](docs/history/network.html), [карьеры](reports/history/CAREERS_NETWORK.md), [движение пакетов](reports/history/SHARE_MOVES.md), [нормы и сделки](reports/history/REGULATORY_MATRIX.md), [аудит шага 95](reports/history/AUDIT_STEP95.md).
 - [Матрица ревизии гипотез](reports/history/HYPOTHESIS_REVISION.md).
 - [Очередь исследования и журнал проходов](reports/history/RESEARCH_QUEUE.md).
 - [Таблицы источников и использования средств](reports/history/SOURCE_USE_TABLES.md).
