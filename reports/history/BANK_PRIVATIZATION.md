@@ -38,10 +38,10 @@
 | Народный банк | 1997 | снимок долей | Arna-Sprint | Newtech | — | — | [А. Ляхов](https://lyakhov.kz/editorial/08/e0812.shtml) |
 | Народный банк | 1997-06-06 | объявленное намерение | Государство | покупатели на бирже (не названы) | 10 | — | [Әділет](https://adilet.zan.kz/rus/docs/P970000936_) |
 | Народный банк | 1997-06-27 | объявленное намерение | Правительство | Народный банк (план приватизации) | — | — | [Всемирный банк](https://documents1.worldbank.org/curated/en/891381468272046760/text/multi-page.txt) |
-| Народный банк | 1997-07-03 | объявленное намерение | Государство | этапы приватизации банка | — | — | [Правительство РК / zakon.uchet.kz](https://zakon.uchet.kz/rus/docs/P970001051_) |
+| Народный банк | 1997-07-03 | объявленное намерение | Государство | этапы приватизации банка | — | — | [Правительство РК / old.adilet.zan.kz](https://old.adilet.zan.kz/rus/docs/P970001051_) |
 | Народный банк | 1997-11-21 | объявленное намерение | Правительство | инвестиционные банки | — | — | [Jamestown Foundation](https://jamestown.org/kazakhstan-offers-more-mixed-signals-on-foreign-investment/) |
 | Народный банк | 1998 | допэмиссия |  | покупатели не названы | 20 | — | [Halyk Savings Bank / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9e2_2006e.pdf) |
-| Народный банк | 1998 | объявленное намерение | Государство | тендер среди отечественных инвесторов | — | — | [Правительство РК / zakon.uchet.kz](https://zakon.uchet.kz/rus/docs/P980000559_) |
+| Народный банк | 1998 | объявленное намерение | Государство | тендер среди отечественных инвесторов | — | — | [Правительство РК / old.adilet.zan.kz](https://old.adilet.zan.kz/rus/docs/P980000559_) |
 | Народный банк | 1998 | снимок долей |  | Народный банк | — | — | [МВФ](https://www.elibrary.imf.org/view/journals/001/1998/096/article-A001-en.xml) |
 | Народный банк | 1998 | снимок долей | Правительство | управляющие продажей: Халык Сберегательный банк, Kazkommerts Securities, Credit Suisse First Boston, Global Securities, Greenwich Capital Markets, Santander | — | — | [Jamestown Foundation](https://jamestown.org/?p=52038) |
 | Народный банк | 1998 | снимок долей |  | Народный банк: госбумаги и налогообложение | — | — | [Народный банк / Companies House (FC022506)](https://find-and-update.company-information.service.gov.uk/company/FC022506/filing-history/MTIyNTA2OTUzYWRpcXprY3g/document) |
@@ -50,7 +50,7 @@
 | Народный банк | 1998-02-28 | допэмиссия | Народный банк | вкладчики — физические лица (вклады на 01.07.1997) | — | — | [zakon.uchet.kz](https://zakon.uchet.kz/rus/docs/P970001758_) |
 | Народный банк | 1998-03 | покупка доли | Государство | покупатели не названы | 18 | — | [Посольство США / Госдепартамент](https://1997-2001.state.gov/about_state/business/com_guides/2000/europe/kazakh_CCG2000.pdf) |
 | Народный банк | 1998-05-06 | объявленное намерение | Государство | закрытый тендер | — | — | [Правительство РК / «Континент»](https://continent-online.com/Document/?doc_id=1012773) |
-| Народный банк | 1998-06-18 | объявленное намерение | Государство | тендер среди отечественных инвесторов | — | — | [Правительство РК / zakon.uchet.kz](https://zakon.uchet.kz/rus/docs/P980000559_) |
+| Народный банк | 1998-06-18 | объявленное намерение | Государство | тендер среди отечественных инвесторов | — | — | [Правительство РК / old.adilet.zan.kz](https://old.adilet.zan.kz/rus/docs/P980000559_) |
 | Народный банк | 1998-07-06 | объявленное намерение | Государство | этапы приватизации банка | — | — | [Правительство РК / «Континент»](https://continent-online.com/Document/?doc_id=1009957) |
 | Народный банк | 1999 | допэмиссия |  | закрытое размещение, покупатели не названы | — | — | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf9p6_2002.pdf) |
 | Народный банк | 1999-03 | снимок долей | Тимур Кулибаев | КазТрансОйл | — | — | [Казатомпром / KASE](https://old.kase.kz/files/emitters/KZAP/kzapf9e1_2010_eng.pdf#page=122) |

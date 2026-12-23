@@ -1577,3 +1577,20 @@ def test_step105_open_tasks_eighth_pass():
     x=next(v for v in N.values() if "рекомендуемый состав комиссии по тендеру на акции третьей эмиссии" in v); assert "а не доказательство влияния на тендер" in x
     assert "895" in N["H2888"] and "складывать их нельзя" in " ".join(N.values())
     assert "не показывают" in H["H-EARLY-NETWORK"]["status"]
+
+
+def test_step106_open_tasks_ninth_pass():
+    H={h["id"]:h for h in L("hypothesis_register")}; C=L("historical_claims"); N={c["id"]:c["note"] or "" for c in C}
+    assert len([c for c in C if 3825<int(c["id"][1:])<=3825+14])==14
+    # доли: второй пакет 10% рядом с «Дельтой» не помещается
+    g=14000010+10107000; assert g+3012000+2999990==30119000 and round(g/30119000*100,2)==80.04
+    # сумма за пакет «Дельты» по отчёту о движении денег
+    assert round((947966-299999-47970)/3012,1)==199.2
+    x=next(v for v in N.values() if "отнёс это к поступлению денег" in v); assert "а не независимое подтверждение" in x and "заёмными" in x
+    # майский план 1998 года — план, а не сделка
+    assert round(27410000/44410000*100,1)==61.7
+    x=next(v for v in N.values() if "продать весь выпуск одним лотом" in v); assert "План, а не сделка" in x and "ускоренная капитализация" in x
+    # № 1247 не отменяло тендер, расхождения между № 559 и № 644 нет
+    assert "не отменён и остался в тексте" in N["H1091"] and "расхождения между документами нет" in N["H376"]
+    x=next(c for c in L("source_conflicts") if c["field"]=="Кто купил 10% Народного банка на тендере 1998 года"); assert x["resolution"].startswith("не разрешено") and "догадка" in x["resolution"]
+    assert "неизвестны" in H["H-DELTA"]["status"]
