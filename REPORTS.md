@@ -59,6 +59,7 @@ Generated from `code/history/state`; hypotheses are open questions, and unverifi
 - [Кто владел «Азия-Инвест»: даты, версии и где искать документ](reports/history/ASIA_INVEST_OWNER.md), [аудит шага 96](reports/history/AUDIT_STEP96.md).
 - [КРАМДС: куда делась стоимость](reports/history/KRAMDS.md), [граф по годам](docs/history/kramds.html), [заводы и долги](reports/history/KRAMDS_ASSETS.md), [кредиты](reports/history/KRAMDS_CREDITS.md), [люди](reports/history/KRAMDS_PEOPLE.md), [надзор](reports/history/KRAMDS_REGULATION.md), [запросы и пробелы](reports/history/KRAMDS_REQUESTS.md), [аудит шага 97](reports/history/AUDIT_STEP97.md).
 - [Проход по открытым вопросам: что закрыто, что нет и где искать ответ](reports/history/OPEN_TASKS_98.md), [аудит шага 98](reports/history/AUDIT_STEP98.md).
+- [Второй проход по открытым вопросам: акции 2006–2007 годов, деньги 2004 года, суды](reports/history/OPEN_TASKS_99.md), [аудит шага 99](reports/history/AUDIT_STEP99.md).
 - [Матрица ревизии гипотез](reports/history/HYPOTHESIS_REVISION.md).
 - [Очередь исследования и журнал проходов](reports/history/RESEARCH_QUEUE.md).
 - [Таблицы источников и использования средств](reports/history/SOURCE_USE_TABLES.md).

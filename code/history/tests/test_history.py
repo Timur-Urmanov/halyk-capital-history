@@ -1441,3 +1441,27 @@ def test_step98_open_tasks():
     N={c["id"]:c["note"] for c in C}; assert all("Уточнение шага 98" in N[i] for i in ("H2783","H2711","H2716","H2537","H2538")) and "решение о дивидендах не принималось ни разу" in N["H2783"]
     # удалённые файлы, прочитанные по выдержке, так и помечены
     assert all("выдержк" in c["note"] for c in new if c["source"].startswith("N3_KSS"))
+
+
+def test_step99_open_tasks_second_pass():
+    d=json.loads((R/"code/history/state/pass29.json").read_text(encoding="utf-8")); H={h["id"]:h for h in L("hypothesis_register")}; C=L("historical_claims"); new=[c for c in C if 3535<int(c["id"][1:])<=3535+92]
+    assert len(new)==92
+    # баланс акций сходится до одной штуки
+    assert 899016660-736122100-68860770-25762180-1633610==66638000==43941780+22696220
+    assert 64651272-24852434==39798838==39941780+9901-152844+1 and 43941780-24852434==19089346 and 19089346-2235037-1==16854308
+    # граница условная; половины остатка она не достигает
+    s=H["H-ALMEX-2007-VISOR-REST"]["status"]; assert s.startswith("открыта, слабая") and "не доказан" in s and "Если под расписками" in s and 16854308*2<43941780
+    assert all("187" in c["note"] for c in new if "16 854 308" in c["note"] and "[D2]" in c["note"])
+    # остатки на счетах не выданы ни за оплату, ни за неоплату
+    assert "нельзя" in next(t for t in d["tables"] if t["title"].startswith("Средства на счетах"))["note"]
+    # возможность дать кредит не выдана за кредит
+    assert "прямого следа такого кредита нет" in H["H-ALMEX-2004-JUNE-BLOCK"]["status"] and "а не кредит" in next(t for t in d["tables"] if t["title"].startswith("Предел кредита"))["note"]
+    # люди концерна не усиливают гипотезы о деньгах
+    assert "без изменений" in H["H-FUND-PEOPLE-CAPITAL"]["status"].split("шаг 99")[1]
+    N={c["id"]:c["note"] for c in C}; assert all("точнение шага 99" in N[i] for i in ("H3484","H3485","H3490","H1115","H2694","H2285","H2579","H832","H443"))
+    # «Золотое яблоко» не выдано за концерн, рассказы о фонде — за факт
+    ga=[c for c in new if c["source"] in ("Q4b_BAPT90","Q4b_BAPT91J")]; assert len(ga)==2 and all("не доказана" in c["note"] for c in ga)
+    assert all("[D4]" in c["note"] for c in new if c["source"]=="Q4b_HRON")
+    # слова стороны спора и слова самой фирмы помечены
+    assert all("ейтрально" not in c["note"] for c in new)
+    v=next(c for c in new if c["source"]=="Q3_TUR13D07")["note"]; assert "Собственные слова фирмы" in v and "не переносится" in v

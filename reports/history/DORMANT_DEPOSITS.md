@@ -524,7 +524,7 @@
 |---|---|---:|---:|---:|---:|---:|---|---|
 | 2002-01-01 | НПФ Народного банка | 100 000 | 100 000 | 0 | 0.18% | — | размещённые | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2002.pdf) |
 | 2003-01-01 | НПФ Народного банка | 16 600 000 | 100 000 | 16 500 000 | 17.14% | 72.97% | размещённые | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2002.pdf) |
-| 2006-01-01 | НПФ Народного банка | 43 941 780 | — | — | 4.41% | — | размещённый УК; ИСПРАВЛЕНО на шаге 85: по отчёту за 2005 год 43 941 780 акций держал номинально VISOR, а не НПФ, — в отчёте за 2006 год строки, вероятно, сдвинуты; у фонда по уточнённой выписке KASE 52 080 050 | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2006.pdf#page=7) |
+| 2006-01-01 | НПФ Народного банка | 43 941 780 | — | — | 4.41% | — | размещённый УК; ИСПРАВЛЕНО на шаге 85: по отчёту за 2005 год 43 941 780 акций держал номинально VISOR, а не НПФ, — в отчёте за 2006 год строки, вероятно, сдвинуты; у фонда по уточнённой выписке KASE 52 080 050; уточнение шага 99: это простые и привилегированные акции вместе, 25 762 180 и 26 317 870 | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2006.pdf#page=7) |
 | 2007-01-01 | НПФ Народного банка | 56 760 861 | — | — | 5.28% | — | размещённый УК | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkp_2006.pdf#page=7) |
 | 2008-01-01 | НПФ Народного банка | 56 749 158 | — | — | 5.23% | — | размещённый УК | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf7b15_16_17_2009.pdf#page=22) |
 | 2009-01-01 | НПФ Народного банка | 56 867 158 | — | — | 5.24% | — | размещённый УК | [Народный банк / KASE](https://kase.kz/files/emitters/HSBK/hsbkf7b15_16_17_2009.pdf#page=22) |
@@ -859,7 +859,7 @@
 ### H-KTC-VISOR
 Проверить происхождение и конечный контроль пакетов Родник, приобретённых Visor/Sonera, и последующий выход.
 
-**Статус:** SPA, корпоративные права и финансирование Lovou документированы; связь Visor с Кулибаевым оспаривается. Выход Telia 2018 с убытком; цена не раскрыта..
+**Статус:** SPA, корпоративные права и финансирование Lovou документированы; связь Visor с Кулибаевым оспаривается. Выход Telia 2018 с убытком; цена не раскрыта.; шаг 99: умеренный довод против: в заявлении американскому регулятору от 31.12.2007 офшорная Visor Investment Services назвала контролирующими акционерами А. Карибжанова и Н. Варенко. Это слова самой фирмы, без долей, только на конец 2007 года; казахстанских фирм Visor и 2001–2004 годов они не касаются.
 
 **Подтвердит:** Документы реестров Нидерландов и ОАЭ, обеспечительный пакет, договора расчётов и урегулирования, сопоставление всех утверждений. Шаг 86: КазМунайГаз продал KazTransCom в 2002–2006 годах, покупатель не назван (D4).
 
@@ -867,7 +867,7 @@
 
 Не выводить ребро владения Кулибаев–Visor; не приписывать лицам нарушение без доказательств.
 
-Источники: [Kcell](https://static.kcell.kz/files/new_investors/Kcell_JSC_Prospectus_en.pdf#page=69); [Kcell](https://static.kcell.kz/files/investors_reports/Investors_year_reports/Interim_Financial_Statements_6m%202013.pdf#page=19); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2014_cons_eng.pdf#page=10); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2018_cons_eng.pdf#page=15); [Правительство РК](https://adilet.zan.kz/rus/docs/P1800000653); [Telia Company](https://www.teliacompany.com/assets/u5c1v3pt22v8/5SivgcEgnmWhZgPshUQBmw/4961ed2e5212f9b7a502fecb244e573a/Telia_Company_____Annual_and_Sustainability_Report_2018.pdf#page=177); [Freedom for Eurasia, Vienna](https://freedomforeurasia.org/wp-content/uploads/2023/06/Bad-Connection-Corruption-in-Kazakhtelecoms-0.pdf); [ICIJ](https://www.icij.org/investigations/caspian-cabals/timur-kulibayev-nazarbayev-kazakhstan-oil-riches/); [Посольство США в Астане, депеша, опубликована WikiLeaks](https://wikileaks.org/plusd/cables/08ASTANA1210_a.html).
+Источники: [Kcell](https://static.kcell.kz/files/new_investors/Kcell_JSC_Prospectus_en.pdf#page=69); [Kcell](https://static.kcell.kz/files/investors_reports/Investors_year_reports/Interim_Financial_Statements_6m%202013.pdf#page=19); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2014_cons_eng.pdf#page=10); [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztcf6_2018_cons_eng.pdf#page=15); [Правительство РК](https://adilet.zan.kz/rus/docs/P1800000653); [Telia Company](https://www.teliacompany.com/assets/u5c1v3pt22v8/5SivgcEgnmWhZgPshUQBmw/4961ed2e5212f9b7a502fecb244e573a/Telia_Company_____Annual_and_Sustainability_Report_2018.pdf#page=177); [Freedom for Eurasia, Vienna](https://freedomforeurasia.org/wp-content/uploads/2023/06/Bad-Connection-Corruption-in-Kazakhtelecoms-0.pdf); [ICIJ](https://www.icij.org/investigations/caspian-cabals/timur-kulibayev-nazarbayev-kazakhstan-oil-riches/); [Посольство США в Астане, депеша, опубликована WikiLeaks](https://wikileaks.org/plusd/cables/08ASTANA1210_a.html); [Комиссия по ценным бумагам США (SEC EDGAR)](https://www.sec.gov/Archives/edgar/data/1071321/000110465907091492/a07-32334_1sc13d.htm).
 
 ### H-KTC-CONTRACT
 Проверить, сохраняли ли закупки бывшего государственного собственника экономическую стоимость KazTransCom после приватизации.
