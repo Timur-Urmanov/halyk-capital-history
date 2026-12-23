@@ -9142,5 +9142,617 @@
   "state": "document_absent",
   "reason": "в тексте сайта таблица не сохранилась",
   "next_strategy": "бумажный номер газеты"
+ },
+ {
+  "agent": "P28_N1",
+  "pass": 28,
+  "query": "Halyk, Narodny, Savings Bank, Kulibayev/Kulibaev, Almex, Kazkommertsbank",
+  "where": "тексты решений italaw/ICSID: отмена Rumeli, AES, Big Sky, Liman Caspian, Ruby Roz [2017] EWHC 439, World Wide Minerals [2020] EWHC 3068 и [2025] EWHC 452, гибралтарское решение Стати 2023",
+  "state": "no_result",
+  "reason": "в текстах этих слов нет",
+  "next_strategy": "искать не решения, а приложения и показания сторон"
+ },
+ {
+  "agent": "P28_N1",
+  "pass": 28,
+  "query": "Halyk, Kulibayev, Kazkommertsbank",
+  "where": "archive.org, дело Almaty v. Ablyazov (S.D.N.Y. 1:15-cv-05345): 106 файлов из 729, 9 из них почти без текста",
+  "state": "no_result",
+  "reason": "проверена только часть дела, загрузка остановлена; сканы без текста не распознаны",
+  "next_strategy": "проверить остальные файлы, сначала заявления М. Аблязова"
+ },
+ {
+  "agent": "P28_N1",
+  "pass": 28,
+  "query": "Halyk, Kazkommertsbank, Kulibayev",
+  "where": "govinfo, решения судов США",
+  "state": "access_blocked",
+  "reason": "по банкам ответ 0, но контрольного запроса не было; по фамилии ошибка, затем лимит запросов",
+  "next_strategy": "повторить с собственным ключом"
+ },
+ {
+  "agent": "P28_N1",
+  "pass": 28,
+  "query": "Baker Hughes: имя владельца FT Corp.",
+  "where": "иск SEC и соглашение с Минюстом США",
+  "state": "no_result",
+  "reason": "имена скрыты",
+  "next_strategy": "запрос по закону о свободе информации"
+ },
+ {
+  "agent": "P28_N1",
+  "pass": 28,
+  "query": "Решения Aktau Petrol, TPAO, AIG Capital, CCL Oil",
+  "where": "italaw, ICSID, поиск",
+  "state": "access_blocked",
+  "reason": "открытый текст не найден, страницы italaw и arbitration.org дают 403",
+  "next_strategy": "открыть вручную в браузере"
+ },
+ {
+  "agent": "P28_N1",
+  "pass": 28,
+  "query": "Решение суда Альберты 2005 года PetroKazakhstan — Лукойл/Тургай",
+  "where": "поиск, SEC EDGAR",
+  "state": "document_absent",
+  "reason": "есть только сообщения компании, мотивов суда нет",
+  "next_strategy": "CanLII вручную"
+ },
+ {
+  "agent": "P28_N1",
+  "pass": 28,
+  "query": "Двенадцатое заявление М. Аблязова от 25.11.2010",
+  "where": "mukhtar-ablyazov.com",
+  "state": "url_unavailable",
+  "reason": "сайт не отвечает",
+  "next_strategy": "дело Высокого суда или веб-архив вручную"
+ },
+ {
+  "agent": "P28_N1",
+  "pass": 28,
+  "query": "Показания Р. Алиева о Народном банке",
+  "where": "поиск; решение Caratube 2012 года",
+  "state": "no_result",
+  "reason": "он был свидетелем в деле, но о банке решение его слов не приводит",
+  "next_strategy": "стенограмма слушания февраля 2011 года, если стороны её раскроют"
+ },
+ {
+  "agent": "P28_N2",
+  "pass": 28,
+  "query": "Казкоммерцбанк + Народный банк + залог/кредит, 2000–2002; крупнейшие заёмщики, связанные стороны, 1999–06.2003",
+  "where": "лента KASE (местная копия)",
+  "state": "no_result",
+  "reason": "имён заёмщиков и сумм залога нет",
+  "next_strategy": "листинговые дела в архиве биржи"
+ },
+ {
+  "agent": "P28_N2",
+  "pass": 28,
+  "query": "Казкоммерцбанк рядом с Народным банком + залог/кредит, 2000–2003",
+  "where": "«Панорама», местный полный текст",
+  "state": "no_result",
+  "reason": "13 совпадений, имён нет",
+  "next_strategy": "бумажные подшивки деловых газет за 04–06.2001"
+ },
+ {
+  "agent": "P28_N2",
+  "pass": 28,
+  "query": "XS0146008171, XS0131688227, XS0148572901, XS0081674359",
+  "where": "Люксембургская биржа, поиск бумаг и документов",
+  "state": "document_absent",
+  "reason": "записи о бумагах есть, документов при них ноль",
+  "next_strategy": "запрос в архив биржи"
+ },
+ {
+  "agent": "P28_N2",
+  "pass": 28,
+  "query": "XS0122349615",
+  "where": "Люксембургская биржа",
+  "state": "no_result",
+  "reason": "выпуск там не найден",
+  "next_strategy": "Deutsche Bank AG как доверенное лицо, архив KASE"
+ },
+ {
+  "agent": "P28_N2",
+  "pass": 28,
+  "query": "проспект Kazkommerts International 2002; годовой отчёт 1999; отчёты Fitch, Moody's, Thomson BankWatch",
+  "where": "веб-поиск (русский, английский, немецкий)",
+  "state": "no_result",
+  "reason": "только проспекты с 2003 года",
+  "next_strategy": "библиотечные базы рейтинговых отчётов"
+ },
+ {
+  "agent": "P28_N2",
+  "pass": 28,
+  "query": "финансирование аукциона 20.11.2001; кредит на покупку Народного банка",
+  "where": "веб-поиск: Reuters, Interfax, Euromoney, EIU, IFR, EuroWeek",
+  "state": "no_result",
+  "reason": "ничего о кредите; часть находок — только выдержки",
+  "next_strategy": "платные базы Factiva и LexisNexis"
+ },
+ {
+  "agent": "P28_N2",
+  "pass": 28,
+  "query": "ЕБРР, IFC, DEG, Всемирный банк: Казкоммерцбанк, Народный банк, АТФБанк 1999–2002",
+  "where": "веб-поиск",
+  "state": "access_blocked",
+  "reason": "страницы ieg.worldbankgroup.org отвечают 403; остальное без заёмщиков",
+  "next_strategy": "запрос по правилам раскрытия информации"
+ },
+ {
+  "agent": "P28_N2",
+  "pass": 28,
+  "query": "оценка KfW кредитной линии для казахстанских банков (отчёт 2005 года)",
+  "where": "kfw-entwicklungsbank.de",
+  "state": "no_result",
+  "reason": "отчёт прочитан (АТФБанк, Казкоммерцбанк, Банк ТуранАлем): только займы малому бизнесу, о крупных заёмщиках, связанных лицах и акциях Народного банка ничего",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P28_N2",
+  "pass": 28,
+  "query": "воспоминания Сатылганова и Марченко, части 3–5",
+  "where": "kapital.kz",
+  "state": "access_blocked",
+  "reason": "403",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P28_N2",
+  "pass": 28,
+  "query": "статьи «Каравана» 2001 года",
+  "where": "caravan.kz",
+  "state": "access_blocked",
+  "reason": "403",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P28_N2",
+  "pass": 28,
+  "query": "интервью Марченко 2008; интервью Шаяхметовой; banker.kz 2020",
+  "where": "prg.kz, kase.kz, banker.kz",
+  "state": "no_result",
+  "reason": "о кредитах на покупку акций не говорится",
+  "next_strategy": "—"
+ },
+ {
+  "agent": "P28_N2b",
+  "pass": 28,
+  "query": "ссуды по видам обеспечения на 01.04, 01.07, 01.10.2001",
+  "where": "квартальные балансы Народного банка, KASE",
+  "state": "document_absent",
+  "reason": "в балансах только сроки займов, просрочка и резервы",
+  "next_strategy": "запросить отчёт банка Нацбанку по обеспечению"
+ },
+ {
+  "agent": "P28_N2b",
+  "pass": 28,
+  "query": "обеспечение, заёмщики, связанные стороны",
+  "where": "проспекты облигаций 2000 и 2002 годов, заключения биржи 06.2000 и 04–05.2002",
+  "state": "no_result",
+  "reason": "есть только общие слова о росте кредитов",
+  "next_strategy": "полные приложения к листинговому делу"
+ },
+ {
+  "agent": "P28_N2b",
+  "pass": 28,
+  "query": "счёт списанных долгов на 28.09.2001",
+  "where": "hsbkfq3_2001.pdf",
+  "state": "document_absent",
+  "reason": "в файле четыре страницы, счетов меморандума нет",
+  "next_strategy": "запросить полный баланс"
+ },
+ {
+  "agent": "P28_N2b",
+  "pass": 28,
+  "query": "годовая отчётность за 2000 год и английская за 2001 год",
+  "where": "kase.kz, hsbkf6_2000.pdf и hsbkf6_2001e.pdf",
+  "state": "url_unavailable",
+  "reason": "вместо документа приходит заглушка в 146 байт",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P28_N2b",
+  "pass": 28,
+  "query": "Народный банк, залог акций, крупнейший заёмщик, 2000–2001",
+  "where": "«Панорама», локальный архив",
+  "state": "no_result",
+  "reason": "совпадения не по теме",
+  "next_strategy": "другие газеты"
+ },
+ {
+  "agent": "P28_N2b",
+  "pass": 28,
+  "query": "правила № 219 и историческая редакция",
+  "where": "old.adilet.zan.kz",
+  "state": "access_blocked",
+  "reason": "соединение обрывается; прочитано зеркало",
+  "next_strategy": "сверить редакцию на 01.11.2000 вручную"
+ },
+ {
+  "agent": "P28_N3",
+  "pass": 28,
+  "query": "аудит «Химфарма» за 2004 год, полный файл; меморандум 2008 года",
+  "where": "kase.kz, поиск в сети",
+  "state": "url_unavailable",
+  "reason": "404 (chfmf6_2004.pdf, chfmf7b2_2008.pdf)",
+  "next_strategy": "запросить у компании или в архиве KASE"
+ },
+ {
+  "agent": "P28_N3",
+  "pass": 28,
+  "query": "отчётность «Алмэкса» за 2004 и 2005 годы",
+  "where": "kase.kz, поиск в сети",
+  "state": "url_unavailable",
+  "reason": "404; выдержки повторяют известное",
+  "next_strategy": "архив KASE по эмитенту ALMX"
+ },
+ {
+  "agent": "P28_N3",
+  "pass": 28,
+  "query": "аудит и меморандум «КазСтройСервиса»",
+  "where": "kase.kz, папка KASS",
+  "state": "url_unavailable",
+  "reason": "404 по пяти файлам",
+  "next_strategy": "копии на docplayer.ru вручную"
+ },
+ {
+  "agent": "P28_N3",
+  "pass": 28,
+  "query": "копии документов «КазСтройСервиса»",
+  "where": "docplayer.ru",
+  "state": "access_blocked",
+  "reason": "502 через прокси, сайт не отвечает",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P28_N3",
+  "pass": 28,
+  "query": "Letter of Offer от 12.06.2008",
+  "where": "sebi.gov.in",
+  "state": "document_absent",
+  "reason": "21 вариант адреса — 404",
+  "next_strategy": "архив SEBI, BSE, организатор предложения Enam"
+ },
+ {
+  "agent": "P28_N3",
+  "pass": 28,
+  "query": "отчётность КазМунайГаза за 2003–2005 годы",
+  "where": "kase.kz",
+  "state": "url_unavailable",
+  "reason": "404",
+  "next_strategy": "«Казахстанская правда» 09.07.2005 — баланс за 2004 год"
+ },
+ {
+  "agent": "P28_N3",
+  "pass": 28,
+  "query": "продажа «КазСтройСервиса» и KazTransCom в отчётности КазМунайГаза за 2006 год",
+  "where": "скан, 50 распознанных страниц",
+  "state": "no_result",
+  "reason": "продажа не описана; «КазСтройСервис» — только подрядчик; распознавание неполное",
+  "next_strategy": "отчётность за 2005 год, где продажа должна быть в примечании о выбытии"
+ },
+ {
+  "agent": "P28_N3",
+  "pass": 28,
+  "query": "решение собрания банка 2008 года о дивиденде за 2007 год",
+  "where": "лента KASE",
+  "state": "no_result",
+  "reason": "сообщения с суммой нет",
+  "next_strategy": "сайт банка, перечень решений"
+ },
+ {
+  "agent": "P28_N3",
+  "pass": 28,
+  "query": "инвестиционный меморандум «Меркурия» 2006 года — покупка «КазСтройСервиса»",
+  "where": "kase.kz, папка MERK",
+  "state": "url_unavailable",
+  "reason": "вместо файлов сохранены страницы ошибки",
+  "next_strategy": "поисковые выдержки по названию файла"
+ },
+ {
+  "agent": "P28_N3",
+  "pass": 28,
+  "query": "аффилированность KazStroyService",
+  "where": "opi.dfo.kz",
+  "state": "access_blocked",
+  "reason": "перенаправление 302, не обходилось",
+  "next_strategy": "открыть вручную"
+ },
+ {
+  "agent": "P28_N3b",
+  "pass": 28,
+  "query": "протокол одобрения и оценка покупки «Казахинстраха»",
+  "where": "лента KASE, проспект 2006 года, поиск в сети",
+  "state": "no_result",
+  "reason": "публикаций нет",
+  "next_strategy": "запрос банку; архив надзорного органа"
+ },
+ {
+  "agent": "P28_N3b",
+  "pass": 28,
+  "query": "годовой отчёт и аудит «Казахинстраха» за 2006 год",
+  "where": "kase.kz, папка KZIS",
+  "state": "url_unavailable",
+  "reason": "404 (kzisp_2006, kzisf6_2006, kzispq3_2006)",
+  "next_strategy": "запрос архива KASE; повторная поисковая выдержка"
+ },
+ {
+  "agent": "P28_N3b",
+  "pass": 28,
+  "query": "продавец 39,9 млн акций «Алмэксу» в I квартале 2007 года",
+  "where": "лента KASE, поиск в сети",
+  "state": "no_result",
+  "reason": "сообщений о сделке нет",
+  "next_strategy": "журнал регистратора; отчётность VISOR за 2007 год"
+ },
+ {
+  "agent": "P28_N3b",
+  "pass": 28,
+  "query": "остаток кредитов БТА на 01.04.2004",
+  "where": "лента KASE",
+  "state": "no_result",
+  "reason": "есть только 01.07 и 01.10.2004",
+  "next_strategy": "отчётность БТА за I квартал 2004 года"
+ },
+ {
+  "agent": "P28_N3b",
+  "pass": 28,
+  "query": "залог акций Народного банка летом 2004 года",
+  "where": "лента KASE, реестры",
+  "state": "no_result",
+  "reason": "выписки залогов не показывают",
+  "next_strategy": "журнал регистратора"
+ },
+ {
+  "agent": "P28_N4",
+  "pass": 28,
+  "query": "Кулибаев / Kulibaev / Kulibayev + 1994–1996, «Алтын-Алма», «Алматы-курылыс»",
+  "where": "archive.org, поиск внутри текста",
+  "state": "no_result",
+  "reason": "ранних упоминаний нет, только книги 2001 и 2012 годов",
+  "next_strategy": "газетные подшивки в читальном зале"
+ },
+ {
+  "agent": "P28_N4",
+  "pass": 28,
+  "query": "«Алматы-курылыс» + Кулибаев",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "ни одной биографии с этим местом",
+  "next_strategy": "снять версию или искать в подшивках"
+ },
+ {
+  "agent": "P28_N4",
+  "pass": 28,
+  "query": "кандидатская Т. Кулибаева 1999 года",
+  "where": "WebSearch, каталог nabrk.kz",
+  "state": "no_result",
+  "reason": "есть только название в биографиях",
+  "next_strategy": "каталог диссертаций РГБ и читальный зал"
+ },
+ {
+  "agent": "P28_N4",
+  "pass": 28,
+  "query": "автор и тема диссертации",
+  "where": "search.rsl.ru, disser.kz, disserr.ru",
+  "state": "url_unavailable",
+  "reason": "соединение не устанавливается",
+  "next_strategy": "проверить вручную"
+ },
+ {
+  "agent": "P28_N4",
+  "pass": 28,
+  "query": "поиск по диссертациям",
+  "where": "dissercat.com, cyberleninka.ru, e-history.kz",
+  "state": "access_blocked",
+  "reason": "поиск закрыт правилами сайтов для программ",
+  "next_strategy": "проверить вручную"
+ },
+ {
+  "agent": "P28_N4",
+  "pass": 28,
+  "query": "«Фонд культурного, социального и научно-технического развития», «фонд поддержки предпринимательства»",
+  "where": "archive.org",
+  "state": "no_result",
+  "reason": "0 совпадений",
+  "next_strategy": "ЦГА РК, фонд Совета Министров"
+ },
+ {
+  "agent": "P28_N4",
+  "pass": 28,
+  "query": "банки — покупатели акций Народного банка 1994; список 40 банков 1995",
+  "where": "WebSearch, archive.org",
+  "state": "no_result",
+  "reason": "имён нет",
+  "next_strategy": "дела Госкомимущества, книга 2003 года"
+ },
+ {
+  "agent": "P28_N4",
+  "pass": 28,
+  "query": "глава 8 юбилейной книги Народного банка",
+  "where": "book100.halykbank.kz",
+  "state": "url_unavailable",
+  "reason": "ошибка 502 в двух разных заходах",
+  "next_strategy": "повторить позже"
+ },
+ {
+  "agent": "P28_N4",
+  "pass": 28,
+  "query": "получатели экспортных квот 1993–1995, приложения к актам",
+  "where": "WebSearch, archive.org",
+  "state": "document_absent",
+  "reason": "в актах общий порядок и объёмы, без фирм",
+  "next_strategy": "архив Минвнешэкономсвязей"
+ },
+ {
+  "agent": "P28_N4",
+  "pass": 28,
+  "query": "стартовые деньги Ю. Цхая и Б. Цхая, «Достар» 1988–1992",
+  "where": "корейская и русская пресса, library-koresaram.com",
+  "state": "no_result",
+  "reason": "в интервью 2023–2025 годов только «начал с нуля»",
+  "next_strategy": "«Коре ильбо» 1991–1996 в Национальной библиотеке; книга Г. Кима 2025 года"
+ },
+ {
+  "agent": "P28_N4",
+  "pass": 28,
+  "query": "М. Абдрахманов до 1994 года, «Арна-Спринт»",
+  "where": "WebSearch, archive.org",
+  "state": "no_result",
+  "reason": "выдаёт другого человека",
+  "next_strategy": "«Элита Казахстана», 1997"
+ },
+ {
+  "agent": "P28_N4",
+  "pass": 28,
+  "query": "учредители ТОО «ТБН» по годам",
+  "where": "открытые карточки реестров",
+  "state": "access_blocked",
+  "reason": "список участников только после входа или оплаты",
+  "next_strategy": "справка об участниках с историей"
+ },
+ {
+  "agent": "P28_N4",
+  "pass": 28,
+  "query": "заключение о листинге ТОО «ТЕМА Ко.»",
+  "where": "kase.kz",
+  "state": "url_unavailable",
+  "reason": "ошибка 404, читаются лишь выдержки поиска",
+  "next_strategy": "запросить у биржи"
+ },
+ {
+  "agent": "P28_N4b",
+  "pass": 28,
+  "query": "приватизация ресторана «Алма-Ата» 1991–1996",
+  "where": "WebSearch по базам актов",
+  "state": "no_result",
+  "reason": "решения города в открытых базах не найдены; акты Кабинета министров 1992 года о городе ресторан не называют",
+  "next_strategy": "городской архив и управление финансов Алматы"
+ },
+ {
+  "agent": "P28_N4b",
+  "pass": 28,
+  "query": "ресторан «Алма-Ата» в списке памятников",
+  "where": "WebSearch, путеводитель по списку памятников",
+  "state": "no_result",
+  "reason": "в списке найдена гостиница, ресторана не видно",
+  "next_strategy": "управление культуры Алматы"
+ },
+ {
+  "agent": "P28_N4b",
+  "pass": 28,
+  "query": "документы ТОО «ТЕМА Ко.»",
+  "where": "kase.kz, old.kase.kz",
+  "state": "url_unavailable",
+  "reason": "ошибка 404 и нет соединения; в сохранённой ленте биржи — только расписания выплат и санкции за нераскрытие",
+  "next_strategy": "запрос в биржу"
+ },
+ {
+  "agent": "P28_N4b",
+  "pass": 28,
+  "query": "участники «ТБН» по годам",
+  "where": "niac.kz, kompra.kz, prg.kz, uchet.kz, statsnet.co",
+  "state": "access_blocked",
+  "reason": "история участников только после входа или оплаты, одна карточка отвечает 403",
+  "next_strategy": "Запросить справку об участниках с историей изменений."
+ },
+ {
+  "agent": "P28_N4b",
+  "pass": 28,
+  "query": "ресторан «Алма-Ата», «ТБН», «Mercury Properties»",
+  "where": "сохранённые выпуски «Панорамы» 1996–2009",
+  "state": "no_result",
+  "reason": "точных упоминаний нет",
+  "next_strategy": "«Вечерний Алматы» и «Казахстанская правда» в зале"
+ },
+ {
+  "agent": "P28_N4b",
+  "pass": 28,
+  "query": "судебные акты о «ТБН» и здании",
+  "where": "WebSearch",
+  "state": "no_result",
+  "reason": "ничего о здании",
+  "next_strategy": "банк судебных актов по БИН"
+ },
+ {
+  "agent": "P28_N4b",
+  "pass": 28,
+  "query": "фонд «Алтын Алма» 1990–1991, руководитель",
+  "where": "WebSearch, archive.org",
+  "state": "no_result",
+  "reason": "есть только американские заметки 1991 года",
+  "next_strategy": "архив Mennonite Central Committee (Акрон, Пенсильвания)"
+ },
+ {
+  "agent": "P28_N5",
+  "pass": 28,
+  "query": "20 названий фирм участка",
+  "where": "GLEIF",
+  "state": "no_result",
+  "reason": "нашлась только Steppe Capital Pte Ltd, остальные прекращены или без кода",
+  "next_strategy": "не повторять"
+ },
+ {
+  "agent": "P28_N5",
+  "pass": 28,
+  "query": "NEOWICE, Limnotex, Handoxx, Serene Universe, Mercury Development, Fleming Holdings Group, Korinth",
+  "where": "поиск Companies House",
+  "state": "no_result",
+  "reason": "совпадений нет; NEOWICE известна по номеру",
+  "next_strategy": "заказать дело OC304810"
+ },
+ {
+  "agent": "P28_N5",
+  "pass": 28,
+  "query": "Fleming Holdings Group, NEOWICE, MERIX, Oilex Investments, Mercury Development, Korinth, EII, Center Finance, Thrace, Northway",
+  "where": "открытый пакет ICIJ от 07.12.2026",
+  "state": "no_result",
+  "reason": "нет в базе; только однофамильцы",
+  "next_strategy": "платная выписка реестра Британских Виргинских островов"
+ },
+ {
+  "agent": "P28_N5",
+  "pass": 28,
+  "query": "Nelson Gold / Nelson Resources, сообщения и циркуляры",
+  "where": "lse.co.uk, SEDAR+",
+  "state": "access_blocked",
+  "reason": "отказ 403 и закрытый поиск",
+  "next_strategy": "ручное открытие ссылок"
+ },
+ {
+  "agent": "P28_N5",
+  "pass": 28,
+  "query": "Medco, продажа акций казахстанской компании 05.07.1999",
+  "where": "открытый поиск на английском и индонезийском",
+  "state": "no_result",
+  "reason": "газеты 1999 года не оцифрованы в открытом доступе",
+  "next_strategy": "отчёт Medco за 1999 год, индонезийская биржа"
+ },
+ {
+  "agent": "P28_N5",
+  "pass": 28,
+  "query": "Salamat, Саламат, Tüpraş",
+  "where": "«Панорама» 2003–2005, архив KASE",
+  "state": "no_result",
+  "reason": "казахстанская пресса об участнике не писала",
+  "next_strategy": "турецкий торговый вестник, протоколы комиссии по приватизации"
+ },
+ {
+  "agent": "P28_N5",
+  "pass": 28,
+  "query": "покупатели нефти 1999 года, сводка таможни",
+  "where": "архив KASE, «Панорама» 2000, открытый поиск",
+  "state": "no_result",
+  "reason": "названы только страны",
+  "next_strategy": "архив правительства, фонд комиссии"
+ },
+ {
+  "agent": "P28_N5",
+  "pass": 28,
+  "query": "статья Radikal о Northway",
+  "where": "m.radikal.com.tr",
+  "state": "url_unavailable",
+  "reason": "адрес сайта больше не работает",
+  "next_strategy": "газетная подшивка"
  }
 ]

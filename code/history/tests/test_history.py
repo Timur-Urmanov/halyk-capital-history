@@ -1418,3 +1418,26 @@ def test_step97_kramds():
     # рядовые работники не названы
     text=json.dumps(d,ensure_ascii=False)+json.dumps([c for c in L("historical_claims") if int(c["id"][1:])>3166],ensure_ascii=False)
     assert not any(n in text for n in ("Бикебаев","Кожанбаев","Карлаш"))
+
+
+def test_step98_open_tasks():
+    d=json.loads((R/"code/history/state/pass28.json").read_text(encoding="utf-8")); H={h["id"]:h for h in L("hypothesis_register")}; C=L("historical_claims"); new=[c for c in C if 3427<int(c["id"][1:])<=3427+108]
+    assert len(new)==108
+    # баланс 2004 года подписан как условный и сходится
+    assert round(4093.4+2550.5+5862.6,1)==12506.5 and round(12506.5-8784.8,1)==3721.7
+    assert "не доказано" in next(t for t in d["tables"] if t["title"].startswith("Деньги 2004"))["note"]
+    # пакет 2006 года сходится до одной акции, но сделку из этого не выводим
+    assert 765884043-187000000+45530771==624414814 and 49257814-(9468878-152844)==39941780 and 43941780-39941780==4000000
+    assert H["H-ALMEX-2007-VISOR-REST"]["status"].startswith("открыта, слабая")
+    # предел залога собственных акций меньше цены эмиссии
+    assert round(54226000*.1*120/1e6)==651 and 651<2169
+    # поздняя доля семьи не выдана за владение 1990-х годов
+    s=H["H-ALTYN-BUILDING-TBN"]["status"]; assert s.startswith("открыта") and "2023" in s and "середина пуста" in s
+    # зять президента без имени никому не приписан
+    sal=[c for c in new if "Salamat" in c["note"]]; assert sal and all("Кулибаеву нельзя" in c["note"] or "Кулибаев" not in c["note"] for c in sal)
+    # «не исключён» не превращён в «вероятен»; источник июньского платежа не назван
+    assert "не найден" in H["H-ALMEX-2004-JUNE-BLOCK"]["status"] and all(len(r)==4 for r in d["tables"][0]["rows"])
+    # уточнения дописаны к прежним записям, а не заменили их
+    N={c["id"]:c["note"] for c in C}; assert all("Уточнение шага 98" in N[i] for i in ("H2783","H2711","H2716","H2537","H2538")) and "решение о дивидендах не принималось ни разу" in N["H2783"]
+    # удалённые файлы, прочитанные по выдержке, так и помечены
+    assert all("выдержк" in c["note"] for c in new if c["source"].startswith("N3_KSS"))
