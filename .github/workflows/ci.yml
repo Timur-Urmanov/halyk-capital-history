@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
-      - run: python -m pip install pytest==9.1.1 igraph==1.0.0 networkx==3.7
+      - run: python -m pip install -r requirements.txt
       - run: python scripts/verify_snapshot.py
       - run: python -m pytest -q code/history/tests code/halyk/tests code/graph/tests --deselect code/graph/tests/test_graph_real.py::test_all_names_are_resolved_exactly_once
       - run: python code/history/build.py && python code/history/report.py
