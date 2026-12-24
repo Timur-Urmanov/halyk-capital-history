@@ -12,7 +12,8 @@ UPSTREAM = "https://github.com/Timur-Urmanov/kazakhstan-elite-network"
 BRANCH = "research/privatization-archives"
 PREFIXES = ("code/history/", "data/history/", "reports/history/", "docs/history/",
             "code/graph/", "data/graph/", "reports/graph/", "docs/graph/",
-            "code/forensic/", "data/forensic/", "reports/forensic/", "docs/forensic/")
+            "code/forensic/", "data/forensic/", "reports/forensic/", "docs/forensic/",
+            "code/access/", "reports/methodology/")
 DEPENDENCIES = {
     ".gitignore", "LICENSE", "LICENSE-DATA.md", "THIRD_PARTY.md",
     "requirements.txt", "data/elite/privatisation_events.json",

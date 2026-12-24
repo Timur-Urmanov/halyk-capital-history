@@ -53,7 +53,7 @@ def main():
 
     index = ROOT / "REPORTS.md"
     listed = {local_target(index, target) for _, target in targets(index.read_text(encoding="utf-8"))}
-    reports = set((ROOT / "reports/history").glob("*.md"))
+    reports = set((ROOT / "reports/history").glob("*.md")) | set((ROOT / "reports/methodology").glob("*.md"))
     for missing in sorted(reports - listed):
         errors.append(f"Report is absent from REPORTS.md: {missing.relative_to(ROOT)}")
 

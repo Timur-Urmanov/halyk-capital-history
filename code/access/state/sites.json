@@ -1,0 +1,4418 @@
+{
+ "checked": "2026-12-24",
+ "limits": "Правила сайтов проверены один раз, 24 декабря 2026 года; раньше они могли быть другими. «Открыт» значит, что открылась главная страница; отдельные документы могли отказать.",
+ "sites": [
+  {
+   "site": "1997-2001.state.gov",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    76,
+    101,
+    103
+   ],
+   "log_entries": 3,
+   "page_status": "403"
+  },
+  {
+   "site": "36group.co.uk",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "5sah.co.uk",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "adata.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "adb.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "adilet.zan.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    71,
+    77,
+    84,
+    96,
+    97,
+    102,
+    104
+   ],
+   "log_entries": 12
+  },
+  {
+   "site": "admin.ttc.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    84
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "aifstan.info",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "aist.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "akab.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "aleph.occrp.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "aljazeera.com",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "all.biz",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    77
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "almaty.kgd.gov.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    92
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "altyn-orda.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "anadoluefes.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "angi.ru",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "annualreports.com",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "api.data.fca.org.uk",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "api.govinfo.gov",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "app.midpage.ai",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "apps.dos.ny.gov",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    75
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "arbitration.org",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    98
+   ],
+   "log_entries": 1,
+   "page_status": "200"
+  },
+  {
+   "site": "archiv.daz.asia",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "archive.kontrakty.ua",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "archive.np.kz",
+   "class": "our_error_list",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "archive.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    92
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "archives.mees.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "archivescatalog.imf.org",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "arirang.ru",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [
+    71
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "ariregister.rik.ee",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "ariva.de",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    116
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "atyrau-city.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "atyrawa.narod.ru",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [
+    75,
+    83
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "aviationpros.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "azh.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "b2bhint.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "ba.prg.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    72,
+    74,
+    95
+   ],
+   "log_entries": 3
+  },
+  {
+   "site": "bailii.org",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [
+    71,
+    75,
+    89,
+    96
+   ],
+   "log_entries": 5,
+   "page_status": "200",
+   "note": "главная открыта, но судебные разделы /ew, /uk, /eu закрыты robots.txt"
+  },
+  {
+   "site": "bakermckenzie.com",
+   "class": "owner_refusal",
+   "robots_status": "429",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "ballardspahr.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "banker.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "bedrijvenmonitor.info",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    72
+   ],
+   "log_entries": 1,
+   "page_status": "200"
+  },
+  {
+   "site": "bellisariostudentmedia.psu.edu",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "bger.ch",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    103
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "bisnis.doc.gov",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "bloomberg.com",
+   "class": "owner_assistant",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "book100.halykbank.kz",
+   "class": "technical",
+   "robots_status": "502",
+   "steps": [
+    98
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "books.google.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "borsaitaliana.it",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "bourse.lu",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    75
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "bpk.go.id",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "bpkp.go.id",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "brauwelt.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "brickcourt.co.uk",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "busibee.be",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "business-humanrights.org",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    75
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "business-monitor.ch",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    103
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "bvifsc.vg",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    75
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "camonitor.kz",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    114
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "capec.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "capedge.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "caravan.kz",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [
+    71,
+    72,
+    74,
+    76,
+    77,
+    88,
+    90,
+    95,
+    97,
+    98
+   ],
+   "log_entries": 13,
+   "page_status": "200",
+   "note": "главная открывается, статьи отвечают 403"
+  },
+  {
+   "site": "case-research.eu",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    72,
+    76,
+    97
+   ],
+   "log_entries": 4
+  },
+  {
+   "site": "caseboard.io",
+   "class": "owner_assistant",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "caselaw.findlaw.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "caselaw.nationalarchives.gov.uk",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    75,
+    83,
+    96
+   ],
+   "log_entries": 3,
+   "page_status": "200"
+  },
+  {
+   "site": "cbinsights.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    116
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "cbonds.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    89
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "cbonds.ru",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "ccicomtrcdn.cci.com.tr",
+   "class": "owner_refusal",
+   "robots_status": "400",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "400"
+  },
+  {
+   "site": "cdn.occrp.org",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "cdn.ymaws.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "centrasia.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    92,
+    97
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "chinaeconomicreview.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "cia.gov",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "cisarbitration.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "clintonlibrary.gov",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [
+    76
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "cmn.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "comnews.ru",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "companies.sg",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    89
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "companiesnz.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    72
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "compromat.ru",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    92
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "continent-online.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "contracts.justia.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    96,
+    114
+   ],
+   "log_entries": 2,
+   "page_status": "403"
+  },
+  {
+   "site": "core.ac.uk",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    76
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "corpora.tika.apache.org",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    74
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "countrystudies.us",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "courtlistener.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    75,
+    76,
+    83,
+    100
+   ],
+   "log_entries": 4,
+   "page_status": "403"
+  },
+  {
+   "site": "cyberleninka.ru",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    75,
+    98
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "cyprusregistry.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "d9-wret.s3.us-west-2.amazonaws.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "dart.fss.or.kr",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71,
+    72,
+    82
+   ],
+   "log_entries": 3
+  },
+  {
+   "site": "data.cbonds.info",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [
+    89,
+    100
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "data.egov.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "data.fca.org.uk",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "dec.usaid.gov",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    76
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "delpher.nl",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [
+    105
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "dfo.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "dialog.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    106
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "dic.academic.ru",
+   "class": "our_error_list",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "diepresse.com",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    105
+   ],
+   "log_entries": 1,
+   "page_status": "200"
+  },
+  {
+   "site": "digitalarchives.exim.gov",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    107
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "disclosures.ifc.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    114
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "disser.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    98
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "dissercat.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    98
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "disserr.ru",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    98
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "dknews.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "dl.kotra.or.kr",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [
+    71
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "dlib.eastview.com",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [
+    96
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "dn.kz",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "dnaindia.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    76
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "dockets.justia.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "docplayer.ru",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    98
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "docs.justia.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "docs.wto.org",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [
+    104
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "documents.worldbank.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "documents1.worldbank.org",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [
+    71,
+    75
+   ],
+   "log_entries": 3
+  },
+  {
+   "site": "doi.org",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "dp.ru",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "dpr.go.id",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "drimble.nl",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71,
+    72
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "e-history.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    98
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "e-mj.com",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "e-newspaperarchives.ch",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    75
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "e-periodica.ch",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    72,
+    116
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "ebrd.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    72,
+    75
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "eccourts.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "ecoportal.kz",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "efeskazakhstan.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "efts.sec.gov",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    72
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "egemen.kz",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "egov.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "egrul.nalog.ru",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    75,
+    96
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "eldala.kz",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "elibrary.imf.org",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    71,
+    72,
+    76,
+    101,
+    105
+   ],
+   "log_entries": 7,
+   "page_status": "403"
+  },
+  {
+   "site": "elitigation.sg",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "en.encyclopedia.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "en.interfax.com.ua",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "en.old.eurasmet.ru",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "en.orda.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "en.wikipedia.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "energynewsbulletin.net",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "enews.fergananews.com",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    99
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "eng.efc.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "entscheidsuche.ch",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    103
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "eprints.whiterose.ac.uk",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "eresources.nlb.gov.sg",
+   "class": "owner_refusal",
+   "robots_status": "202",
+   "steps": [
+    75
+   ],
+   "log_entries": 1,
+   "page_status": "202"
+  },
+  {
+   "site": "erg.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "ersai.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "eservices.gov.vg",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    75
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "eur-lex.europa.eu",
+   "class": "owner_refusal",
+   "robots_status": "202",
+   "steps": [
+    76,
+    104
+   ],
+   "log_entries": 2,
+   "page_status": "202"
+  },
+  {
+   "site": "eurasianet.org",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [
+    75,
+    76,
+    92,
+    109,
+    114
+   ],
+   "log_entries": 5,
+   "page_status": "403"
+  },
+  {
+   "site": "eurasianresources.lu",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "euromoney.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    75
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "evi.gv.at",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "exclusive.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71,
+    114,
+    116
+   ],
+   "log_entries": 3
+  },
+  {
+   "site": "expert.ru",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    96
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "express-k.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "fergananews.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "finance.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "financeasia.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "find-and-update.company-information.service.gov.uk",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [
+    71
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "finreg.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    97
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "firstforum.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "fitchratings.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "flb.ru",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    92
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "foia.state.gov",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [
+    76
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "foodnavigator.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "forbes.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "forum.finanzen.net",
+   "class": "owner_assistant",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "forum.zakon.kz",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    72,
+    74
+   ],
+   "log_entries": 2,
+   "page_status": "403"
+  },
+  {
+   "site": "fountaincourt.uk",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "freepapers.ru",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "friends-partners.org",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    97
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "ftm.eu",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    99
+   ],
+   "log_entries": 1,
+   "page_status": "200"
+  },
+  {
+   "site": "gallica.bnf.fr",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "gao.gov",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    76
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "gazety.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "glencore.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "globalcapital.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    75,
+    93,
+    109
+   ],
+   "log_entries": 3
+  },
+  {
+   "site": "globalwitness.org",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "globenewswire.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "gordonua.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "gornoeburo.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "goszakup.gov.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "gov.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    97
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "govinfo.gov",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "gss.unicreditgroup.eu",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "gtreview.com",
+   "class": "owner_assistant",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200",
+   "note": "разделы news, magazine и supplements закрыты владельцем для чтения помощником; остальное открыто"
+  },
+  {
+   "site": "haaretz.com",
+   "class": "owner_assistant",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "halykbank.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71,
+    93
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "halykbank.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "handelsregister.de",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "handelsregister.li",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    103
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "hankyung.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    75
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "hansard.parliament.uk",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    75
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "hartenergy.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    114
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "hcdistrictclerk.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "hdl.handle.net",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "hetq.am",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "hkexnews.hk",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "hri.org",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    97
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "html.duckduckgo.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    72
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "hukumonline.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    100,
+    101
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "i-cis.com.cy",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    96
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "icis.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "icis.corp.delaware.gov",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [
+    75
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "icsid.worldbank.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "icsidfiles.worldbank.org",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "icw.or.id",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    101
+   ],
+   "log_entries": 1,
+   "page_status": "200"
+  },
+  {
+   "site": "ide.go.jp",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    71
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "idx.co.id",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    76
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "ieg.worldbankgroup.org",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    98
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "ifc.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "imf.org",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [
+    71,
+    72,
+    75,
+    76
+   ],
+   "log_entries": 9
+  },
+  {
+   "site": "impulse.de",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    114
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "inbusiness.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "indpow.co.uk",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "industryweek.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "info.geology.gov.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    95,
+    96
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "inforegister.ee",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "inform.kz",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [
+    89,
+    95,
+    97
+   ],
+   "log_entries": 3,
+   "page_status": "403"
+  },
+  {
+   "site": "informburo.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "ingoringasia.blogspot.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "inilah.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    75
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "intellinews.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71,
+    75,
+    83
+   ],
+   "log_entries": 3
+  },
+  {
+   "site": "interfax.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "interfax.kz",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "investegate.co.uk",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    72,
+    86,
+    102
+   ],
+   "log_entries": 3
+  },
+  {
+   "site": "investmentpolicy.unctad.org",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "investmentpolicyhub.unctad.org",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "investorshub.advfn.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "ir.freedomholdingcorp.com",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "ise.ie",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "issykwine.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "italaw.com",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [
+    71,
+    75,
+    76
+   ],
+   "log_entries": 3,
+   "page_status": "403"
+  },
+  {
+   "site": "iwpr.net",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "jamestown.org",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [
+    75,
+    92
+   ],
+   "log_entries": 2,
+   "page_status": "403"
+  },
+  {
+   "site": "jasindo.co.id",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    101
+   ],
+   "log_entries": 1,
+   "page_status": "200"
+  },
+  {
+   "site": "jcpc.uk",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    114
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "joc.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "journal.zakon.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    97
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "journals.sagepub.com",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [
+    75
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "jp-kz.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    96
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "judiciary.uk",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "jusmundi.com",
+   "class": "owner_assistant",
+   "robots_status": "200",
+   "steps": [
+    100
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "justizonline.gv.at",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kamkor.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kapital.kz",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [
+    72,
+    75,
+    77,
+    84,
+    90,
+    93,
+    95,
+    97,
+    98
+   ],
+   "log_entries": 17,
+   "page_status": "403"
+  },
+  {
+   "site": "kapitalis.com",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kase.kz",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    79,
+    82,
+    84,
+    86,
+    88,
+    89,
+    90,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    102,
+    103,
+    114,
+    116
+   ],
+   "log_entries": 102
+  },
+  {
+   "site": "kaz-bank.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kazbio.info",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    106
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "kazecon.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kazkom.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    89
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "kazminerals.com",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kazneb.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kaznu.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    71
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "kazpravda.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kaztag.kz",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "kaztransoil.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kci.go.kr",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [
+    75
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "keidanharrison.com",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "kemenkeu.go.id",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kfw-entwicklungsbank.de",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kg.akipress.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    97
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "kgd.gov.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kiar.center",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kiep.go.kr",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    71
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "kingsleynapley.co.uk",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kkb.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    89
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "klepto.asia",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "knews.kg",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kommersant.ru",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kompra.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    72,
+    74,
+    95,
+    98
+   ],
+   "log_entries": 4
+  },
+  {
+   "site": "koreilbo.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kt.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "ktk.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    72
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "kun.uz",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "kurier.at",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    105
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "kursiv.kz",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "kus.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "kvk.nl",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71,
+    72
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "kyc.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    72
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "kz.kursiv.media",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "lachambre.be",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    114
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "lancasterholding.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "largescaleagriculture.com",
+   "class": "owner_assistant",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "law.justia.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    100
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "law360.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "lawinsider.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "lbr.lu",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    75
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "leagle.com",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "legal-analysis.economia.unitn.it",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "legislation.gov.uk",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    76
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "lespresso.it",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    83
+   ],
+   "log_entries": 1,
+   "page_status": "200"
+  },
+  {
+   "site": "lexpert.ca",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "lib.nus.edu.sg",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [
+    114,
+    116
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "library-koresaram.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "link.springer.com",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    75
+   ],
+   "log_entries": 1,
+   "page_status": "200"
+  },
+  {
+   "site": "live.euronext.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "liza.nl",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "lmc.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "lse.co.uk",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71,
+    72,
+    73,
+    86,
+    98
+   ],
+   "log_entries": 5
+  },
+  {
+   "site": "luxse.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "lyakhov.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "m.radikal.com.tr",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    98
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "margin.kz",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "marketscreener.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "matenpetroleum.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "mccarthy.ca",
+   "class": "owner_refusal",
+   "robots_status": "429",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "media.business-humanrights.org",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "memorialc.public.lu",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    71,
+    103,
+    105
+   ],
+   "log_entries": 3
+  },
+  {
+   "site": "metalinfo.ru",
+   "class": "technical",
+   "robots_status": "503",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "mforum.ru",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "miga.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "minfin.gov.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "mining-journal.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71,
+    72,
+    73
+   ],
+   "log_entries": 3
+  },
+  {
+   "site": "mk.co.kr",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    71
+   ],
+   "log_entries": 1,
+   "page_status": "200"
+  },
+  {
+   "site": "moneyhouse.ch",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [
+    75,
+    103,
+    116
+   ],
+   "log_entries": 3,
+   "page_status": "403"
+  },
+  {
+   "site": "moskb.ru",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "mukhtar-ablyazov.com",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    98
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "mwp.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "mysl.kazgazeta.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "n4.biz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    72
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "nabrk.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    89,
+    96
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "nationalbank.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    74
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "nb.e-nationalbank.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    82
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "ndl.ethernet.edu.et",
+   "class": "owner_assistant",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "nefte.ru",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    86
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "neftegazru.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "neweurasia.info",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    93
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "newlawjournal.co.uk",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "newslibrary.naver.com",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [
+    75,
+    82
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "newswire.ca",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "ng.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "ng.ru",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    92
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "niac.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    98
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "nlrk.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    96
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "nomad.su",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71,
+    75
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "nomadkz.su",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "northdata.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    75
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "northdata.de",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "northernminer.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71,
+    72,
+    75
+   ],
+   "log_entries": 3
+  },
+  {
+   "site": "northpennnow.com",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    75
+   ],
+   "log_entries": 1,
+   "page_status": "200"
+  },
+  {
+   "site": "novgaz.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "novikovv.ru",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "np.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "nti.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    87
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "nur.kz",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    71
+   ],
+   "log_entries": 1,
+   "page_status": "200"
+  },
+  {
+   "site": "nur.nu.edu.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "nv.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "occrp.org",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    114
+   ],
+   "log_entries": 1,
+   "page_status": "200"
+  },
+  {
+   "site": "oecd.org",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [
+    76,
+    107
+   ],
+   "log_entries": 2,
+   "page_status": "403"
+  },
+  {
+   "site": "oera.li",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    75
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "office.sud.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    74
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "officielebekendmakingen.nl",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "offshorealert.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "offshoreleaks.icij.org",
+   "class": "our_error_list",
+   "robots_status": "200",
+   "steps": [
+    71,
+    75,
+    100,
+    106
+   ],
+   "log_entries": 6,
+   "page_status": "200"
+  },
+  {
+   "site": "ogj.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "old.adilet.zan.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    73,
+    77,
+    86,
+    90,
+    92,
+    93,
+    95,
+    96,
+    97,
+    98,
+    99,
+    105,
+    109,
+    114
+   ],
+   "log_entries": 31,
+   "page_status": "200",
+   "note": "старый загрузчик пускал в разделы /rus/docs и /kaz/docs, остальное закрывает robots.txt"
+  },
+  {
+   "site": "old.eurasmet.ru",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    114
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "old.kase.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    71,
+    72,
+    74,
+    75,
+    77,
+    82,
+    84,
+    88,
+    89,
+    90,
+    95,
+    96,
+    98,
+    100,
+    103,
+    107
+   ],
+   "log_entries": 23
+  },
+  {
+   "site": "old.petroleumjournal.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    92
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "old2.sk-pharmacy.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    72
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "olympic.kz",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [
+    114
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "onemine.org",
+   "class": "owner_assistant",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "onetunnel.org",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "online.zakon.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "onlineinfo.ch",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [
+    103
+   ],
+   "log_entries": 1,
+   "page_status": "200",
+   "note": "главная страница открывается, нужные страницы отвечают 403"
+  },
+  {
+   "site": "oozo.nl",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    72
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "opencorporates.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71,
+    75,
+    96
+   ],
+   "log_entries": 3
+  },
+  {
+   "site": "openkvk.nl",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [
+    72
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "openstreetmap.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "opi-old.dfo.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    96
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "opi.dfo.kz",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [
+    95,
+    96,
+    98
+   ],
+   "log_entries": 4
+  },
+  {
+   "site": "opk.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "opraktike.ru",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "optimabank.kg",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "orda.kz",
+   "class": "technical",
+   "robots_status": "521",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "ore.exeter.ac.uk",
+   "class": "owner_refusal",
+   "robots_status": "202",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "202"
+  },
+  {
+   "site": "oreanda-news.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "orginfo.uz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    96
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "osoo.kg",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    96
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "otomotif.bisnis.com",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [
+    75,
+    101
+   ],
+   "log_entries": 2,
+   "page_status": "403"
+  },
+  {
+   "site": "overseas.mofa.go.kr",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    82
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "pacermonitor.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "panorama.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "panoramakz.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    72,
+    102
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "papers.ssrn.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "parismatch.be",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "parlament.gv.at",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "pavlodar.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "pdf.usaid.gov",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    76,
+    101
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "petroleumjournal.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "petroleumnews.com",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    71
+   ],
+   "log_entries": 1,
+   "page_status": "200"
+  },
+  {
+   "site": "petromindo.com",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    100
+   ],
+   "log_entries": 1,
+   "page_status": "200"
+  },
+  {
+   "site": "pk.adata.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    72,
+    95
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "pk.uchet.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "prg.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71,
+    93,
+    97,
+    98,
+    109
+   ],
+   "log_entries": 6
+  },
+  {
+   "site": "pricom.kz",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "princeton.edu",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "proactiveinvestors.co.uk",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    86
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "progvek.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    97
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "prosports.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "publications.parliament.uk",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "putu-anggreni.blogspot.com",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "putusan3.mahkamahagung.go.id",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [
+    100
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "quadrantchambers.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    89
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "raexpert.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    72,
+    100
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "raexpert.ru",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "railwaypro.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "ratel.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    72,
+    116
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "ratestats.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "rechtspraak.nl",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "register.minjust.gov.kg",
+   "class": "owner_refusal",
+   "robots_status": "451",
+   "steps": [
+    75,
+    96
+   ],
+   "log_entries": 2,
+   "page_status": "451"
+  },
+  {
+   "site": "regnum.ru",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "respublika-kaz.info",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "respublika.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    114
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "respublika.kz.media",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "retro.petrokazakhstan.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "rferl.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "riss.kr",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [
+    75
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "rns-pdf.londonstockexchange.com",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "rtbf.be",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "ru.encyclopedia.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "ru.wikipedia.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    84
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "rupep.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    99
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "russian.eurasianet.org",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [
+    72
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "rustocks.com",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    116
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "samruk-energy.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "scholar.archive.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "scholar.lib.vt.edu",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "scispace.com",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "search.naver.com",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [
+    82
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "search.rsl.ru",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [
+    98
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "search.txcourts.gov",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "search.wikileaks.org",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    87
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "search.worldbank.org",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "sebi.gov",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "sec.gov",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71,
+    75,
+    100,
+    116
+   ],
+   "log_entries": 13
+  },
+  {
+   "site": "sedaily.com",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    71
+   ],
+   "log_entries": 1,
+   "page_status": "200"
+  },
+  {
+   "site": "sedarplus.ca",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    73
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "sensus.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    72
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "sgpbusiness.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    89
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "shab.ch",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [
+    75,
+    103
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "shareprices.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    73
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "siliconinvestor.com",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "sk.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "spiegel.de",
+   "class": "owner_assistant",
+   "robots_status": "200",
+   "steps": [
+    105
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "spokesman.com",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "sport-strana.ru",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "stat.gov.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    72,
+    95
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "state.gov",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    93
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "statsnet.co",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "steelonthenet.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "steelorbis.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "su.urbc.ru",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "sud.gov.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    74
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "sudantribune.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "taftlaw.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "tapatalk.com",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "tatar-inform.ru",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "techbullion.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    75
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "tehrantimes.com",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    75,
+    76
+   ],
+   "log_entries": 3
+  },
+  {
+   "site": "tengrinews.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    101,
+    104
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "terragraphicsinternational.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "thediplomat.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    114
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "thefreelibrary.com",
+   "class": "owner_assistant",
+   "robots_status": "200",
+   "steps": [
+    75,
+    76,
+    90,
+    100
+   ],
+   "log_entries": 4
+  },
+  {
+   "site": "thegazette.co.uk",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    75
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "themarker.com",
+   "class": "owner_assistant",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "themoscowtimes.com",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    97
+   ],
+   "log_entries": 2,
+   "page_status": "200"
+  },
+  {
+   "site": "time.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "titanium.org",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "tks.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "tobaccocontrol.bmj.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "transfirm.nl",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "trend.az",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "trove.nla.gov.au",
+   "class": "owner_refusal",
+   "robots_status": "418",
+   "steps": [
+    75
+   ],
+   "log_entries": 2,
+   "page_status": "418"
+  },
+  {
+   "site": "uchet.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    98
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "uitspraken.rechtspraak.nl",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    75
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "uktmp.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "ulysmedia.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "unctad.org",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    76
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "une.edu.au",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    109
+   ],
+   "log_entries": 1,
+   "page_status": "403"
+  },
+  {
+   "site": "unicredit.ru",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    114
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "unicreditgroup.eu",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    114
+   ],
+   "log_entries": 2,
+   "page_status": "403"
+  },
+  {
+   "site": "unquote.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "upi.com",
+   "class": "owner_refusal",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "usinenouvelle.com",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "vallcore.com",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    89
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "vedomosti.ru",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "vegaslex.ru",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "403"
+  },
+  {
+   "site": "veon.com",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "vestnik.zqai.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    76
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "vlast.kz",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "200"
+  },
+  {
+   "site": "vselica.kz",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    83
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "web.archive.org",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    71,
+    72,
+    89
+   ],
+   "log_entries": 12
+  },
+  {
+   "site": "webarchive.library.unt.edu",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    99,
+    104
+   ],
+   "log_entries": 2,
+   "page_status": "200"
+  },
+  {
+   "site": "wikileaks.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    87
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "wikipedia.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "worldbank.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "wpstorage7ceb827ed5.blob.core.windows.net",
+   "class": "owner_refusal",
+   "robots_status": "400",
+   "steps": [],
+   "log_entries": 0,
+   "page_status": "400"
+  },
+  {
+   "site": "wto.hse.ru",
+   "class": "technical",
+   "robots_status": "000",
+   "steps": [
+    104
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "www1.hkexnews.hk",
+   "class": "open",
+   "robots_status": "404",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "wz.de",
+   "class": "our_error_training",
+   "robots_status": "200",
+   "steps": [
+    114
+   ],
+   "log_entries": 1,
+   "page_status": "200"
+  },
+  {
+   "site": "zagranburo.org",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "zakon.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    71,
+    97
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "zakon.uchet.kz",
+   "class": "our_error_list",
+   "robots_status": "200",
+   "steps": [
+    71,
+    72,
+    74,
+    77,
+    92,
+    95,
+    97,
+    99
+   ],
+   "log_entries": 17,
+   "page_status": "200"
+  },
+  {
+   "site": "zakonexpert.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    72,
+    95
+   ],
+   "log_entries": 2
+  },
+  {
+   "site": "zefix.ch",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [
+    71,
+    72,
+    89,
+    103
+   ],
+   "log_entries": 4
+  },
+  {
+   "site": "zeit.de",
+   "class": "owner_robots",
+   "robots_status": "200",
+   "steps": [
+    105
+   ],
+   "log_entries": 1
+  },
+  {
+   "site": "zg.chregister.ch",
+   "class": "owner_refusal",
+   "robots_status": "403",
+   "steps": [
+    72,
+    75
+   ],
+   "log_entries": 2,
+   "page_status": "200",
+   "note": "главная страница открывается, нужные страницы отвечают 403"
+  },
+  {
+   "site": "zhgres.kz",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [],
+   "log_entries": 0
+  },
+  {
+   "site": "zonakz.net",
+   "class": "open",
+   "robots_status": "200",
+   "steps": [
+    97
+   ],
+   "log_entries": 1
+  }
+ ]
+}

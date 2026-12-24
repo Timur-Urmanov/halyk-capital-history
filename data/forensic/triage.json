@@ -1615,5 +1615,110 @@
   "case": "X11",
   "operation": "заём и обмен долга на акции",
   "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-POWER-OLD-DEBT-LEFT",
+  "take": true,
+  "case": "X20",
+  "operation": "старые долги, оставшиеся прежнему предприятию",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-POWER-TARIFF-EXIT",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-PETROPAVL-FUEL-CREDITOR",
+  "take": true,
+  "case": "X23",
+  "operation": "топливо и ремонт в долг, затем владение",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-CAPEC-CCL-CONTINUITY",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-GRAIN-DEBT-LAND",
+  "take": true,
+  "case": "X16",
+  "operation": "имущество за долги и топливо",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-ELEVATOR-MANAGERS",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-ALTYNALMAS-KIPROS-BAKYRCHIK-2008",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-SABTON-VASILKOVSKOE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-SALIBEK-SEERIA-BTA",
+  "take": true,
+  "case": "X15",
+  "operation": "право на половину проекта рядом с кредитом банка",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-CASPI-NEFT-IDENTITY",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-FOREIGN-CASH-1993",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-CAPITAL-BUILD-SUBSIDY",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-ARBITRAGE-START",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-SAMSUNG-CREDITOR-MANAGER",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-KAP-BANK-SWITCH",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
  }
 ]

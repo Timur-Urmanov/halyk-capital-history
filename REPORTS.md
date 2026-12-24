@@ -73,7 +73,8 @@ Generated from `code/history/state`; hypotheses are open questions, and unverifi
 - [Сверка опорных записей с оригиналами, шаг 111](reports/history/AUDIT_STEP111.md).
 - [Сверка ещё 31 опорной записи, шаг 112](reports/history/AUDIT_STEP112.md).
 - [Весь граф капитала: что видно по всей сети](reports/graph/SUMMARY.md), [интерактивная страница](docs/graph/index.html), [все отчёты анализа](reports/graph/README.md), [метод](code/graph/METHOD.md).
-- [Истории других групп капитала](reports/graph/15_HISTORIES.md), [сделки с обеих сторон](reports/graph/16_DEALS_BOTH_SIDES.md), [пересечения](reports/graph/17_CROSSINGS.md), [где мало изучено](reports/graph/12_FRONTIER.md), [проверка шага 114](reports/history/AUDIT_STEP114.md), [проверка шага 116](reports/history/AUDIT_STEP116.md).
+- [Истории других групп капитала](reports/graph/15_HISTORIES.md), [сделки с обеих сторон](reports/graph/16_DEALS_BOTH_SIDES.md), [пересечения](reports/graph/17_CROSSINGS.md), [где мало изучено](reports/graph/12_FRONTIER.md), [проверка шага 114](reports/history/AUDIT_STEP114.md), [проверка шага 116](reports/history/AUDIT_STEP116.md), [проверка шага 117](reports/history/AUDIT_STEP117.md), [проверка шага 118](reports/history/AUDIT_STEP118.md).
+- [Ошибка загрузчика: что мы закрыли сами и что это изменило](reports/methodology/ACCESS_DEFECT.md).
 - [Финансовая ревизия: кто получил выгоду и кто понёс убыток](reports/forensic/README.md), [интерактивная страница](docs/forensic/index.html), [метод](code/forensic/METHOD.md).
 - [Прежние выводы обзора, до шага 110](reports/history/HYPOTHESIS_OVERVIEW_ARCHIVE.md).
 - [Матрица ревизии гипотез](reports/history/HYPOTHESIS_REVISION.md).

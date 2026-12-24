@@ -1,35 +1,44 @@
 {
  "windows": {
   "12": [
-   48,
-   44
+   50,
+   47
   ],
   "24": [
-   89,
-   99
+   94,
+   103
   ],
   "36": [
-   126,
-   146
+   132,
+   151
   ],
   "60": [
-   204,
-   248
+   210,
+   255
   ]
  },
- "money_edges": 527,
- "possible_pairs": 834,
- "observed": 145,
- "same_month": 19,
- "forward": 126,
- "reverse": 146,
- "expected": 107.4,
- "null_min": 75,
- "null_max": 151,
- "p_value": 0.01,
- "subjects": 26,
- "both_amounts_known": 26,
+ "money_edges": 616,
+ "possible_pairs": 867,
+ "observed": 166,
+ "same_month": 34,
+ "forward": 132,
+ "reverse": 151,
+ "expected": 116.7,
+ "null_min": 80,
+ "null_max": 152,
+ "p_value": 0.002,
+ "subjects": 34,
+ "both_amounts_known": 31,
  "rows": [
+  {
+   "subject": "abt_ltd_llp",
+   "inflow": "G59fff024af",
+   "purchase": "Gf9dd5b07eb",
+   "gap_months": 0,
+   "inflow_usd": 12.056,
+   "purchase_usd": 34.05,
+   "enough": false
+  },
   {
    "subject": "almex",
    "inflow": "G1d52128165",
@@ -247,6 +256,15 @@
    "enough": null
   },
   {
+   "subject": "baverstock",
+   "inflow": "G8a05a52901",
+   "purchase": "Gb10a498042",
+   "gap_months": 0,
+   "inflow_usd": 190.0,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
    "subject": "bcc",
    "inflow": "G3060932619",
    "purchase": "Gcf1b79e7ea",
@@ -254,6 +272,33 @@
    "inflow_usd": 9.77,
    "purchase_usd": null,
    "enough": null
+  },
+  {
+   "subject": "bmb_munai",
+   "inflow": "G106f617784",
+   "purchase": "G8148586106",
+   "gap_months": 12,
+   "inflow_usd": 2.0,
+   "purchase_usd": 19.075,
+   "enough": false
+  },
+  {
+   "subject": "bmb_munai",
+   "inflow": "G23e4addcc7",
+   "purchase": "G8148586106",
+   "gap_months": 0,
+   "inflow_usd": 19.075,
+   "purchase_usd": 19.075,
+   "enough": true
+  },
+  {
+   "subject": "bmb_munai",
+   "inflow": "G8338e4b674",
+   "purchase": "G8148586106",
+   "gap_months": 8,
+   "inflow_usd": 0.5,
+   "purchase_usd": 19.075,
+   "enough": false
   },
   {
    "subject": "caih",
@@ -317,6 +362,87 @@
    "inflow_usd": 0.75,
    "purchase_usd": 3.9,
    "enough": false
+  },
+  {
+   "subject": "eagle_kazakhstan_fund",
+   "inflow": "Gdaf3b2a6e9",
+   "purchase": "G450282c84f",
+   "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": 3.9,
+   "enough": null
+  },
+  {
+   "subject": "eagle_kazakhstan_fund",
+   "inflow": "Gdaf3b2a6e9",
+   "purchase": "G5b14188404",
+   "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": 2.1,
+   "enough": null
+  },
+  {
+   "subject": "eagle_kazakhstan_fund",
+   "inflow": "Gdaf3b2a6e9",
+   "purchase": "G64338e2364",
+   "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": 2.8,
+   "enough": null
+  },
+  {
+   "subject": "eagle_kazakhstan_fund",
+   "inflow": "Gdaf3b2a6e9",
+   "purchase": "G934aa064af",
+   "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": 0.7,
+   "enough": null
+  },
+  {
+   "subject": "eagle_kazakhstan_fund",
+   "inflow": "Gdaf3b2a6e9",
+   "purchase": "G99867171f1",
+   "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": 2.2,
+   "enough": null
+  },
+  {
+   "subject": "eagle_kazakhstan_fund",
+   "inflow": "Gdaf3b2a6e9",
+   "purchase": "G9ade9faa22",
+   "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": 4.0,
+   "enough": null
+  },
+  {
+   "subject": "eagle_kazakhstan_fund",
+   "inflow": "Gdaf3b2a6e9",
+   "purchase": "G9ba581f7cf",
+   "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": 3.0,
+   "enough": null
+  },
+  {
+   "subject": "eagle_kazakhstan_fund",
+   "inflow": "Gdaf3b2a6e9",
+   "purchase": "G9c4aefb23c",
+   "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": 3.9,
+   "enough": null
+  },
+  {
+   "subject": "eagle_kazakhstan_fund",
+   "inflow": "Gdaf3b2a6e9",
+   "purchase": "Gbfe4161404",
+   "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": 6.5,
+   "enough": null
   },
   {
    "subject": "esenov",
@@ -1005,6 +1131,15 @@
   {
    "subject": "kazakhoil",
    "inflow": "G1e059ab576",
+   "purchase": "G69b3d95dd8",
+   "gap_months": 17,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "kazakhoil",
+   "inflow": "G1e059ab576",
    "purchase": "G8413a56c22",
    "gap_months": 0,
    "inflow_usd": null,
@@ -1023,6 +1158,15 @@
   {
    "subject": "kazakhoil",
    "inflow": "Gb157543d48",
+   "purchase": "G69b3d95dd8",
+   "gap_months": 17,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "kazakhoil",
+   "inflow": "Gb157543d48",
    "purchase": "G8413a56c22",
    "gap_months": 0,
    "inflow_usd": null,
@@ -1036,6 +1180,15 @@
    "gap_months": 0,
    "inflow_usd": null,
    "purchase_usd": 10,
+   "enough": null
+  },
+  {
+   "subject": "kazatomprom",
+   "inflow": "Gf02835367b",
+   "purchase": "G2eebb95e15",
+   "gap_months": 21,
+   "inflow_usd": null,
+   "purchase_usd": null,
    "enough": null
   },
   {
@@ -1129,10 +1282,28 @@
    "enough": null
   },
   {
+   "subject": "merix",
+   "inflow": "G6e9c8fc25b",
+   "purchase": "Gcc2b51f87d",
+   "gap_months": 0,
+   "inflow_usd": 283.0,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
    "subject": "perry",
    "inflow": "G1cd11c3076",
    "purchase": "Gb3aa312fad",
    "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "perry",
+   "inflow": "G1cd11c3076",
+   "purchase": "Gf212a64a76",
+   "gap_months": 25,
    "inflow_usd": null,
    "purchase_usd": null,
    "enough": null
@@ -1228,6 +1399,15 @@
    "enough": null
   },
   {
+   "subject": "roxi_petroleum",
+   "inflow": "Gb10a498042",
+   "purchase": "G8a05a52901",
+   "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": 190.0,
+   "enough": null
+  },
+  {
    "subject": "samruk",
    "inflow": "G1dd716a124",
    "purchase": "Gea808b8589",
@@ -1316,6 +1496,15 @@
    "inflow_usd": null,
    "purchase_usd": null,
    "enough": null
+  },
+  {
+   "subject": "t_tolmakov",
+   "inflow": "G8148586106",
+   "purchase": "G23e4addcc7",
+   "gap_months": 0,
+   "inflow_usd": 19.075,
+   "purchase_usd": 19.075,
+   "enough": true
   },
   {
    "subject": "uc_rusal",

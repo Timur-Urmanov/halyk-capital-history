@@ -47,12 +47,14 @@ def apply_round(n):
     for c in r.get("claims", []):
         d, a, b, s, note = c[:5]; t = TYPES[c[5]] if len(c) > 5 else FN.FACT; asset = c[6] if len(c) > 6 else "almex"
         B3.NEW_C3.append((asset, d, DT.BAL, a, b, None, None, None, s, note, t)); used.add(s)
+    used |= {e["new"] for e in load(f"fixes{n}", []) if e["field"] == "source"}   # источник, заменивший прежний в правке
     assert set(src) <= used, f"шаг {n}: источники без утверждений: {sorted(set(src) - used)}"
     ids = {h[0]: i for i, h in enumerate(OR.HYP)}
     dorm = {h["id"]: h for h in DM.HYPOTHESES}
     for u in r.get("hyp_updates", []):
         if u["id"] in ids:
             i = ids[u["id"]]; h = OR.HYP[i]
+            if u.get("text"): h = (h[0], u["text"], h[2], h[3].rstrip(". ") + ". Прежняя формулировка: " + h[1], h[4])
             OR.HYP[i] = (h[0], h[1], u.get("status", h[2]), (h[3] + " " + u["basis_add"]).strip() if u.get("basis_add") else h[3], list(dict.fromkeys(h[4] + u.get("sources", []))))
         else:
             h = dorm[u["id"]]
@@ -72,6 +74,12 @@ def apply_round(n):
         assert x["kind"] in KINDS and len(x["values"]) == len(x["sources"]) >= 2, x
         B3.CONF3.append((x.get("asset", "almex"), x["field"], x["values"], x["sources"], x["status"], x["kind"]))
         B3.RES3[(x.get("asset", "almex"), x["field"])] = (x["status"], x["resolution"])
+    for x in r.get("conflict_updates", []):   # новая оценка прежнего противоречия; обе версии остаются
+        B3.RES3[(x["asset"], x["field"])] = (x["status"], x["resolution"])
+        if x.get("replace"):
+            i = next(i for i, c in enumerate(B3.CONF3) if c[0] == x["asset"] and c[1] == x["field"]); c = B3.CONF3[i]; old, new = x["replace"]
+            assert old in c[2], (x["field"], old)
+            B3.CONF3[i] = (*c[:2], [new if v == old else v for v in c[2]], *c[3:])
     COUPON_STATUS.update(r.get("coupon_status", {}))
     links = [edge(*x) for x in r.get("links", [])]
     DM.COUNTERPARTIES["links"].extend(links)
@@ -81,6 +89,22 @@ def apply_round(n):
     ROUNDS[n] = dict(step=n, title=r["title"], sources=list(src), claims=len(r.get("claims", [])), links=len(links),
                      status_changes=[u["id"] for u in r.get("hyp_updates", []) if u.get("status")], new_hypotheses=[h["id"] for h in r.get("new_hyps", [])])
     return ROUNDS[n]
+
+
+def apply_source_edits(src):
+    """Исправляет дату, способ чтения или место в прежнем источнике (раздел source_edits раунда). Возвращает журнал: что было, что стало и почему."""
+    names, log = ("title", "publisher", "published", "doc_class", "read_as", "url", "locator"), {}
+    for n in sorted(ROUNDS):
+        for e in load(f"round{n}").get("source_edits", []):
+            k, i, row = e["id"], names.index(e["field"]), list(src[e["id"]])
+            assert row[i] in (e["old"], e["new"]), (n, k, e["field"], row[i])   # повторный вызов безопасен
+            row[i] = e["new"]; src[k] = tuple(row)
+            for d in (B3.SRC3, FN.NEW_SRC, DT.SRC):   # общий реестр собирают и build.py, и report.py
+                if k in d: d[k] = tuple(row)
+            if e["field"] == "read_as" and B3.CLS(k) == "D" and row[4] in READ.values() and row[4] != READ["SNIP"]:
+                B3.CLASS[k] = {CLS["PRIM"]: "A", CLS["OFF"]: "B", CLS["PRESS"]: "C", CLS["WIT"]: "C"}.get(row[3], "D")   # прочитан сам текст, а не выдержка
+            log.setdefault(k, []).append(dict(step=n, field=e["field"], old=e["old"], new=e["new"], why=e["why"]))
+    return log
 
 
 def register_ids():

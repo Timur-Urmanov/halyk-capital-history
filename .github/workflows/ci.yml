@@ -20,7 +20,9 @@ jobs:
       - run: python -m pytest -q code/history/tests code/halyk/tests code/graph/tests --deselect code/graph/tests/test_graph_real.py::test_all_names_are_resolved_exactly_once
       # A separate process: both modules have a file called build.py.
       - run: python -m pytest -q code/forensic/tests
+      - run: python -m pytest -q code/access/tests
       - run: python code/history/build.py && python code/history/report.py
+      - run: python code/access/build.py
       - run: python scripts/build_halyk_page.py
       - run: node code/halyk/tests/dashboard_smoke.cjs
       - name: Check publication documentation

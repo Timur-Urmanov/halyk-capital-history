@@ -19,7 +19,8 @@ def test_claims_and_flows_reference_registries():
 def test_every_asset_and_source_used():
     Q = L("historical_claims"); assert {c["asset"] for c in Q} == set(ASSETS)
     used = {c["source"] for c in Q} | {f["source"] for f in L("financing_claims")} | {s["source"] for s in L("ownership_snapshots")} | {k["source"] for k in L("careers_historical")} | {t["source"] for t in L("trans_world_dossier")} | {b for x in L("historical_bank_registry")["banks"] for b in x["sources"]} | {c["source"] for c in L("historical_bank_registry")["bank_count"]} | {c["source"] for c in L("historical_bank_registry")["licences_cancelled"]} | {x["source"] for x in L("historical_bank_shareholders")+L("historical_credit_flows")["flows"]+L("collateral_registry")} | {s["source"] for c in L("historical_credit_flows")["reinvestment_chains"] for s in c["steps"]} | {s for x in L("source_conflicts") for s in x["sources"]} | {x["source"] for x in L("halyk_state_relations")["ledger"]+L("halyk_state_relations")["before_support"]+L("capital_flow_graph")["roles"]+L("eurasian_bank_track")["steps"]} | {s for o in L("halyk_state_relations")["options"] for s in o["sources"]} | {L("halyk_state_relations")["decree_644"]["source"]} | {s for c in L("foreign_source_families")["swiss_cases"] for s in c["sources"]} | {x["source"] for x in L("foreign_source_families")["mfi_findings"]+L("foreign_source_families")["foia"]}
-    assert set(SRC)-used <= {"IMF96"}, set(SRC)-used
+    replaced = {x["old"] for c in Q for x in c.get("corrections", []) if x["field"] == "source"}   # перепечатка, заменённая оригиналом, остаётся в реестре как история
+    assert set(SRC)-used <= {"IMF96"} | replaced, set(SRC)-used
 def test_dates_valid():
     for c in L("historical_claims")+L("ownership_snapshots"):
         d = c.get("event_date", c.get("date"))
@@ -1716,7 +1717,10 @@ def test_step114_independent_histories():
     C = {c["id"]: c for c in L("historical_claims")}; X = json.loads((R/"code/graph/input/expansion.json").read_text(encoding="utf-8")); F = json.loads((R/"code/history/state/fixes114.json").read_text(encoding="utf-8"))
     for f in F:
         k = C[f["claim_id"]]["corrections"]; assert any(x["why"] == f["why"] for x in k), f["claim_id"]
-        assert f["why"] and (f["field"] != "note" or f["new"] in C[f["claim_id"]]["note"]), f["claim_id"]
+        later = [x for x in k if x["field"] == "note" and x["old"] and x["why"] != f["why"] and x["old"] in f["new"]]   # фразу уточнила более поздняя записанная правка
+        now = f["new"]
+        for x in later: now = now.replace(x["old"], x["new"], 1)
+        assert f["why"] and (f["field"] != "note" or now in C[f["claim_id"]]["note"]), f["claim_id"]
     assert C["H606"]["event_date"].startswith("2013-02") and C["H205"]["mechanism"] == "покупка доли"
     for x in X["crossings"]: assert x["caution"] and not re.search("родств|должност|знаком", x["kind"]), x["with"]
     assert len(X["timelines"]) >= 25 and all(r["date"] and r["basis"] for t in X["timelines"] for r in t["rows"])
@@ -1735,3 +1739,27 @@ def test_step116_second_round():
     r = json.loads((R/"code/history/state/round116.json").read_text(encoding="utf-8")); used = {c[3] for c in r["claims"]}
     assert set(r["sources"]) <= used and all("Ограничение:" in c[4] for c in r["claims"])
     assert not re.search(r"S116[A-P]_|\bG_[A-P]\b", json.dumps(X, ensure_ascii=False))
+
+
+def test_step117_third_round():
+    """Третий круг: проценты держателей и слова сторон не выданы за контроль, прежние истории не потеряны."""
+    C = {c["id"]: c for c in L("historical_claims")}; X = json.loads((R/"code/graph/input/expansion.json").read_text(encoding="utf-8"))
+    for f in json.loads((R/"code/history/state/fixes117.json").read_text(encoding="utf-8")): assert any(x["why"] == f["why"] for x in C[f["claim_id"]]["corrections"]), f["claim_id"]
+    S = [t["subject"] for t in X["timelines"]]; assert len(S) == len(set(S)) and len(S) >= 80, S
+    r = json.loads((R/"code/history/state/round117.json").read_text(encoding="utf-8")); used = {c[3] for c in r["claims"]}
+    assert set(r["sources"]) <= used and all("Ограничение:" in c[4] for c in r["claims"])
+    assert not re.search(r"S117[Q-U]_|\bG_[Q-U]\b", json.dumps(X, ensure_ascii=False))
+
+
+def test_step118_sources_refused_by_mistake():
+    """Возврат к источникам: правки прежних источников и противоречий записаны с причиной, статусы без документа не менялись."""
+    C = {c["id"]: c for c in L("historical_claims")}; S = {s["id"]: s for s in L("source_dependency")["sources"]}
+    r = json.loads((R/"code/history/state/round118.json").read_text(encoding="utf-8")); fx = json.loads((R/"code/history/state/fixes118.json").read_text(encoding="utf-8"))
+    for f in fx: assert any(x["why"] == f["why"] for x in C[f["claim_id"]]["corrections"]), f["claim_id"]
+    for e in r["source_edits"]:
+        assert S[e["id"]][{"publisher": "publisher"}.get(e["field"], e["field"])] == e["new"] and any(x["old"] == e["old"] and x["why"] for x in S[e["id"]]["corrections"]), e
+    assert set(r["sources"]) <= {c[3] for c in r["claims"]} | {f["new"] for f in fx if f["field"] == "source"} and all("Ограничение:" in c[4] for c in r["claims"])
+    assert C["H4063"]["source"] == "S117V_OC_MER" and C["H4063"]["published"] == S["S117V_OC_MER"]["published"]
+    assert "Прежняя формулировка" in (R/"data/history/almex_origin_map.json").read_text(encoding="utf-8")
+    X = json.loads((R/"code/graph/input/expansion.json").read_text(encoding="utf-8")); assert not re.search(r"S11[78][V-Z]_|\bG_[V-Z]\b", json.dumps(X, ensure_ascii=False))
+    assert len([t["subject"] for t in X["timelines"]]) == len({t["subject"] for t in X["timelines"]})
