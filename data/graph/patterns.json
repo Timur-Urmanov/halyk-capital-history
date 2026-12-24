@@ -1,24 +1,24 @@
 {
  "all": {
-  "sales": 406,
-  "sales_price_known": 155,
-  "sales_money_shown": 71,
-  "local_sales": 142,
-  "local_sales_owner_shown": 55,
+  "sales": 413,
+  "sales_price_known": 159,
+  "sales_money_shown": 74,
+  "local_sales": 144,
+  "local_sales_owner_shown": 57,
   "local_sales_list": [],
-  "deals": 455,
-  "price_known": 157,
-  "money_shown": 71,
-  "legal_buyers": 314,
-  "owner_shown": 96,
-  "person_or_state_shown": 55,
-  "local_buyers": 167,
-  "local_owner_shown": 57
+  "deals": 463,
+  "price_known": 161,
+  "money_shown": 74,
+  "legal_buyers": 322,
+  "owner_shown": 100,
+  "person_or_state_shown": 57,
+  "local_buyers": 169,
+  "local_owner_shown": 59
  },
  "state": {
-  "sales": 38,
-  "sales_price_known": 23,
-  "sales_money_shown": 6,
+  "sales": 39,
+  "sales_price_known": 25,
+  "sales_money_shown": 7,
   "local_sales": 7,
   "local_sales_owner_shown": 4,
   "local_sales_list": [
@@ -85,11 +85,11 @@
     "owner_shown": true
    }
   ],
-  "deals": 46,
-  "price_known": 22,
-  "money_shown": 6,
-  "legal_buyers": 37,
-  "owner_shown": 8,
+  "deals": 47,
+  "price_known": 24,
+  "money_shown": 7,
+  "legal_buyers": 39,
+  "owner_shown": 9,
   "person_or_state_shown": 3,
   "local_buyers": 13,
   "local_owner_shown": 4
@@ -137,11 +137,11 @@
    "local_owner_shown": 0
   },
   "1996–1998": {
-   "sales": 73,
+   "sales": 77,
    "sales_price_known": 22,
-   "sales_money_shown": 11,
-   "local_sales": 25,
-   "local_sales_owner_shown": 4,
+   "sales_money_shown": 12,
+   "local_sales": 26,
+   "local_sales_owner_shown": 5,
    "local_sales_list": [
     {
      "object": "kapoligraf",
@@ -249,6 +249,14 @@
      "owner_shown": false
     },
     {
+     "object": "zhairemtyazhstroi_property",
+     "year": 1997,
+     "buyers": [
+      "zhairem"
+     ],
+     "owner_shown": true
+    },
+    {
      "object": "karavan",
      "year": 1998,
      "buyers": [
@@ -345,36 +353,36 @@
      "owner_shown": false
     }
    ],
-   "deals": 76,
+   "deals": 80,
    "price_known": 22,
-   "money_shown": 11,
-   "legal_buyers": 67,
-   "owner_shown": 9,
+   "money_shown": 12,
+   "legal_buyers": 71,
+   "owner_shown": 10,
    "person_or_state_shown": 4,
-   "local_buyers": 26,
-   "local_owner_shown": 4
+   "local_buyers": 27,
+   "local_owner_shown": 5
   },
   "1999–2011": {
-   "sales": 202,
-   "sales_price_known": 80,
-   "sales_money_shown": 37,
+   "sales": 204,
+   "sales_price_known": 83,
+   "sales_money_shown": 39,
    "local_sales": 90,
-   "local_sales_owner_shown": 43,
+   "local_sales_owner_shown": 44,
    "local_sales_list": [],
-   "deals": 237,
-   "price_known": 83,
-   "money_shown": 37,
-   "legal_buyers": 192,
-   "owner_shown": 76,
-   "person_or_state_shown": 42,
+   "deals": 240,
+   "price_known": 86,
+   "money_shown": 39,
+   "legal_buyers": 195,
+   "owner_shown": 79,
+   "person_or_state_shown": 44,
    "local_buyers": 114,
-   "local_owner_shown": 45
+   "local_owner_shown": 46
   },
   "2012–2025": {
-   "sales": 111,
-   "sales_price_known": 43,
+   "sales": 112,
+   "sales_price_known": 44,
    "sales_money_shown": 20,
-   "local_sales": 24,
+   "local_sales": 25,
    "local_sales_owner_shown": 7,
    "local_sales_list": [
     {
@@ -392,6 +400,14 @@
       "dostar_oil_service"
      ],
      "owner_shown": true
+    },
+    {
+     "object": "shubarkul_komir",
+     "year": 2012,
+     "buyers": [
+      "enrc"
+     ],
+     "owner_shown": false
     },
     {
      "object": "karachaganak_project",
@@ -570,20 +586,20 @@
      "owner_shown": false
     }
    ],
-   "deals": 121,
-   "price_known": 42,
+   "deals": 122,
+   "price_known": 43,
    "money_shown": 20,
-   "legal_buyers": 41,
+   "legal_buyers": 42,
    "owner_shown": 8,
    "person_or_state_shown": 8,
-   "local_buyers": 24,
+   "local_buyers": 25,
    "local_owner_shown": 7
   }
  },
  "foreign_buyers": {
   "1991–1995": 10,
-  "1996–1998": 41,
-  "1999–2011": 81,
+  "1996–1998": 44,
+  "1999–2011": 84,
   "2012–2025": 17
  },
  "foreign_exits": {
@@ -593,8 +609,8 @@
   "2012–2025": 7
  },
  "holding": {
-  "cases": 36,
-  "median_years": 4.0,
+  "cases": 35,
+  "median_years": 4,
   "up_to_2": 14,
   "rows": [
    {
@@ -866,16 +882,6 @@
     "next": "sarsenov_family",
     "usd_in": null,
     "usd_out": null
-   },
-   {
-    "object": "paz",
-    "holder": "enrc_founders",
-    "bought": 2003,
-    "sold": 2006,
-    "years": 3,
-    "next": "vl_kim",
-    "usd_in": null,
-    "usd_out": 751
    },
    {
     "object": "shnos",
@@ -1480,14 +1486,37 @@
   },
   {
    "buyer": "japan_chrome",
-   "object": "kazchrome",
+   "object": "ermakovskaya_gres",
    "year": 1996,
    "sellers": [],
    "edges": [
-    "G250be3ef46"
+    "G5fa1bc66b7"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5314",
+    "text:H5314"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": true
+  },
+  {
+   "buyer": "japan_chrome",
+   "object": "kazchrome",
+   "year": 1996,
+   "sellers": [
+    "state_kz"
+   ],
+   "edges": [
+    "G250be3ef46",
+    "G94764f38da"
    ],
    "usd": 582.6,
-   "state": false,
+   "state": true,
    "group_usd": null,
    "keys": [
     "H020",
@@ -1530,16 +1559,16 @@
    ],
    "edges": [
     "G3d56631118",
-    "G94764f38da"
+    "Gf40b73ad7f"
    ],
-   "usd": 582.6,
+   "usd": 1.486,
    "state": true,
    "group_usd": null,
    "keys": [
-    "H020",
     "H084",
-    "claim:H020",
-    "claim:H084"
+    "H5314",
+    "claim:H084",
+    "text:H5314"
    ],
    "legal": true,
    "owner_shown": false,
@@ -2107,6 +2136,26 @@
    "money_shown": false
   },
   {
+   "buyer": "dayton_associates",
+   "object": "irtysh_copper_smelter",
+   "year": 1997,
+   "sellers": [],
+   "edges": [
+    "Gf1ce5ed674"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5396",
+    "text:H5396"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
    "buyer": "dzhetysai_invest",
    "object": "maktashi",
    "year": 1997,
@@ -2490,6 +2539,26 @@
    "money_shown": false
   },
   {
+   "buyer": "zhairem",
+   "object": "zhairemtyazhstroi_property",
+   "year": 1997,
+   "sellers": [],
+   "edges": [
+    "G351e17963f"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5386",
+    "text:H5386"
+   ],
+   "legal": true,
+   "owner_shown": true,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
    "buyer": "akcept",
    "object": "karavan",
    "year": 1998,
@@ -2731,6 +2800,26 @@
    "keys": [
     "H3998",
     "text:H3998"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
+   "buyer": "japan_chrome",
+   "object": "kazakhmarganets",
+   "year": 1998,
+   "sellers": [],
+   "edges": [
+    "G5df5a95504"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5398",
+    "text:H5398"
    ],
    "legal": true,
    "owner_shown": false,
@@ -5348,6 +5437,29 @@
    "money_shown": false
   },
   {
+   "buyer": "corica",
+   "object": "paz",
+   "year": 2003,
+   "sellers": [
+    "state_kz"
+   ],
+   "edges": [
+    "G91e15a0904",
+    "G29b75dd333"
+   ],
+   "usd": 21.0,
+   "state": true,
+   "group_usd": null,
+   "keys": [
+    "H153",
+    "claim:H153"
+   ],
+   "legal": true,
+   "owner_shown": true,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
    "buyer": "ebrd",
    "object": "ineximbank_kg",
    "year": 2003,
@@ -5394,29 +5506,6 @@
    "money_shown": false
   },
   {
-   "buyer": "enrc_founders",
-   "object": "paz",
-   "year": 2003,
-   "sellers": [
-    "state_kz"
-   ],
-   "edges": [
-    "G40e5a923c0",
-    "G2f38db3796"
-   ],
-   "usd": null,
-   "state": true,
-   "group_usd": null,
-   "keys": [
-    "H153",
-    "claim:H153"
-   ],
-   "legal": false,
-   "owner_shown": false,
-   "person_shown": false,
-   "money_shown": false
-  },
-  {
    "buyer": "halyk",
    "object": "kazakhinstrakh",
    "year": 2003,
@@ -5435,6 +5524,26 @@
    "owner_shown": true,
    "person_shown": true,
    "money_shown": true
+  },
+  {
+   "buyer": "jw_holding",
+   "object": "chambishi_metals",
+   "year": 2003,
+   "sellers": [],
+   "edges": [
+    "G08ce7d8b15"
+   ],
+   "usd": 6.5,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5327",
+    "text:H5327"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
   },
   {
    "buyer": "kazzinc",
@@ -5484,7 +5593,7 @@
    "year": 2003,
    "sellers": [],
    "edges": [
-    "Ge102a0763b"
+    "Gdecb2e3fb2"
    ],
    "usd": null,
    "state": false,
@@ -6665,6 +6774,26 @@
    "money_shown": false
   },
   {
+   "buyer": "enrc_kz_holding",
+   "object": "enrc",
+   "year": 2006,
+   "sellers": [],
+   "edges": [
+    "G9ca22f16bd"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5332",
+    "text:H5332"
+   ],
+   "legal": true,
+   "owner_shown": true,
+   "person_shown": true,
+   "money_shown": false
+  },
+  {
    "buyer": "halyk",
    "object": "kazakhinstrakh",
    "year": 2006,
@@ -6888,6 +7017,26 @@
     "text:H4794"
    ],
    "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
+   "buyer": "state_kz",
+   "object": "enrc",
+   "year": 2006,
+   "sellers": [],
+   "edges": [
+    "Ge8309f15fc"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5332",
+    "text:H5332"
+   ],
+   "legal": false,
    "owner_shown": false,
    "person_shown": false,
    "money_shown": false
@@ -7514,6 +7663,26 @@
    "money_shown": false
   },
   {
+   "buyer": "enrc",
+   "object": "serov_ferroalloy",
+   "year": 2008,
+   "sellers": [],
+   "edges": [
+    "Gd17e58be89"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5335",
+    "text:H5335"
+   ],
+   "legal": true,
+   "owner_shown": true,
+   "person_shown": true,
+   "money_shown": true
+  },
+  {
    "buyer": "heineken",
    "object": "efes_karaganda",
    "year": 2008,
@@ -7644,49 +7813,6 @@
    "money_shown": false
   },
   {
-   "buyer": "amega",
-   "object": "shymkent_lead",
-   "year": 2009,
-   "sellers": [],
-   "edges": [
-    "G710da6c73b"
-   ],
-   "usd": null,
-   "state": false,
-   "group_usd": null,
-   "keys": [
-    "H637",
-    "text:H637"
-   ],
-   "legal": true,
-   "owner_shown": false,
-   "person_shown": false,
-   "money_shown": false
-  },
-  {
-   "buyer": "amega",
-   "object": "yuzhpolimetall",
-   "year": 2009,
-   "sellers": [
-    "yuzhpolimetall"
-   ],
-   "edges": [
-    "G9937ff7d2e",
-    "G2967bbce2c"
-   ],
-   "usd": null,
-   "state": false,
-   "group_usd": null,
-   "keys": [
-    "H637",
-    "claim:H637"
-   ],
-   "legal": true,
-   "owner_shown": false,
-   "person_shown": false,
-   "money_shown": false
-  },
-  {
    "buyer": "cnpc",
    "object": "mmg",
    "year": 2009,
@@ -7756,7 +7882,7 @@
    "legal": true,
    "owner_shown": false,
    "person_shown": false,
-   "money_shown": false
+   "money_shown": true
   },
   {
    "buyer": "kss_global",
@@ -7923,6 +8049,26 @@
     "claim:H199"
    ],
    "legal": false,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
+   "buyer": "td_kmg",
+   "object": "refinery_company_rt",
+   "year": 2009,
+   "sellers": [],
+   "edges": [
+    "G2894baa305"
+   ],
+   "usd": 1226.847,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5433",
+    "text:H5433"
+   ],
+   "legal": true,
    "owner_shown": false,
    "person_shown": false,
    "money_shown": false
@@ -8234,6 +8380,26 @@
    "legal": true,
    "owner_shown": true,
    "person_shown": true,
+   "money_shown": false
+  },
+  {
+   "buyer": "enrc",
+   "object": "shubarkul_komir",
+   "year": 2012,
+   "sellers": [],
+   "edges": [
+    "G70ce66a473"
+   ],
+   "usd": 600.0,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5345",
+    "text:H5345"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
    "money_shown": false
   },
   {

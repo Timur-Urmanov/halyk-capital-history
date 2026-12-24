@@ -1,0 +1,426 @@
+{
+ "full": {
+  "economic": {
+   "state_kz": [
+    1,
+    0.3251
+   ],
+   "halyk": [
+    2,
+    0.1776
+   ],
+   "kkb": [
+    3,
+    0.148
+   ],
+   "t_kulibayev": [
+    5,
+    0.054
+   ],
+   "almex": [
+    14,
+    0.0321
+   ]
+  },
+  "money": {
+   "state_kz": [
+    1,
+    0.2562
+   ],
+   "halyk": [
+    3,
+    0.0994
+   ],
+   "kkb": [
+    2,
+    0.1236
+   ],
+   "t_kulibayev": [
+    37,
+    0.0111
+   ],
+   "almex": [
+    36,
+    0.0112
+   ]
+  },
+  "ownership": {
+   "state_kz": [
+    1,
+    0.2725
+   ],
+   "halyk": [
+    2,
+    0.1219
+   ],
+   "kkb": [
+    4,
+    0.0772
+   ],
+   "t_kulibayev": [
+    3,
+    0.1052
+   ],
+   "almex": [
+    11,
+    0.0458
+   ]
+  }
+ },
+ "runs": {
+  "A": {
+   "economic": {
+    "state_kz": [
+     1,
+     0.3362
+    ],
+    "halyk": [
+     4,
+     0.0665
+    ],
+    "kkb": [
+     2,
+     0.1036
+    ],
+    "t_kulibayev": [
+     15,
+     0.0295
+    ],
+    "almex": [
+     51,
+     0.0109
+    ]
+   },
+   "money": {
+    "state_kz": [
+     1,
+     0.2694
+    ],
+    "halyk": [
+     6,
+     0.0369
+    ],
+    "kkb": [
+     2,
+     0.0939
+    ],
+    "t_kulibayev": [
+     23,
+     0.0143
+    ],
+    "almex": [
+     55,
+     0.0076
+    ]
+   },
+   "ownership": {
+    "state_kz": [
+     1,
+     0.2265
+    ],
+    "halyk": [
+     14,
+     0.035
+    ],
+    "kkb": [
+     5,
+     0.065
+    ],
+    "t_kulibayev": [
+     13,
+     0.039
+    ],
+    "almex": [
+     59,
+     0.0103
+    ]
+   }
+  },
+  "C": {
+   "economic": {
+    "state_kz": [
+     1,
+     0.3357
+    ],
+    "halyk": [
+     3,
+     0.1388
+    ],
+    "kkb": [
+     2,
+     0.1575
+    ],
+    "t_kulibayev": [
+     4,
+     0.0584
+    ],
+    "almex": [
+     18,
+     0.0227
+    ]
+   },
+   "money": {
+    "state_kz": [
+     1,
+     0.241
+    ],
+    "halyk": [
+     4,
+     0.0582
+    ],
+    "kkb": [
+     2,
+     0.1346
+    ],
+    "t_kulibayev": [
+     29,
+     0.0133
+    ],
+    "almex": [
+     31,
+     0.0126
+    ]
+   },
+   "ownership": {
+    "state_kz": [
+     1,
+     0.2884
+    ],
+    "halyk": [
+     5,
+     0.0707
+    ],
+    "kkb": [
+     3,
+     0.0838
+    ],
+    "t_kulibayev": [
+     2,
+     0.109
+    ],
+    "almex": [
+     14,
+     0.0368
+    ]
+   }
+  },
+  "D": {
+   "economic": {
+    "state_kz": [
+     1,
+     0.3832
+    ],
+    "halyk": [
+     9,
+     0.0337
+    ],
+    "kkb": [
+     2,
+     0.1127
+    ],
+    "t_kulibayev": [
+     199,
+     0.002
+    ],
+    "almex": null
+   },
+   "money": {
+    "state_kz": [
+     1,
+     0.1823
+    ],
+    "halyk": [
+     5,
+     0.0353
+    ],
+    "kkb": [
+     2,
+     0.0927
+    ],
+    "t_kulibayev": null,
+    "almex": null
+   },
+   "ownership": {
+    "state_kz": [
+     1,
+     0.1931
+    ],
+    "halyk": null,
+    "kkb": [
+     12,
+     0.024
+    ],
+    "t_kulibayev": [
+     45,
+     0.0083
+    ],
+    "almex": null
+   }
+  },
+  "B": {
+   "economic": {
+    "state_kz": {
+     "place": 1,
+     "low": 1,
+     "high": 1,
+     "share": 0.2544
+    },
+    "halyk": {
+     "place": 2,
+     "low": 2,
+     "high": 2,
+     "share": 0.1651
+    },
+    "kkb": {
+     "place": 3,
+     "low": 3,
+     "high": 3,
+     "share": 0.113
+    },
+    "t_kulibayev": {
+     "place": 4,
+     "low": 4,
+     "high": 7,
+     "share": 0.0527
+    },
+    "almex": {
+     "place": 21,
+     "low": 12,
+     "high": 24,
+     "share": 0.0224
+    }
+   },
+   "money": {
+    "state_kz": {
+     "place": 1,
+     "low": 1,
+     "high": 1,
+     "share": 0.1999
+    },
+    "halyk": {
+     "place": 3,
+     "low": 3,
+     "high": 4,
+     "share": 0.0624
+    },
+    "kkb": {
+     "place": 2,
+     "low": 2,
+     "high": 3,
+     "share": 0.0938
+    },
+    "t_kulibayev": {
+     "place": 39,
+     "low": 19,
+     "high": 86,
+     "share": 0.0083
+    },
+    "almex": {
+     "place": 38,
+     "low": 28,
+     "high": 45,
+     "share": 0.0082
+    }
+   },
+   "ownership": {
+    "state_kz": {
+     "place": 1,
+     "low": 1,
+     "high": 1,
+     "share": 0.2268
+    },
+    "halyk": {
+     "place": 2,
+     "low": 2,
+     "high": 3,
+     "share": 0.112
+    },
+    "kkb": {
+     "place": 8,
+     "low": 5,
+     "high": 11,
+     "share": 0.0549
+    },
+    "t_kulibayev": {
+     "place": 3,
+     "low": 2,
+     "high": 4,
+     "share": 0.0958
+    },
+    "almex": {
+     "place": 13,
+     "low": 9,
+     "high": 17,
+     "share": 0.035
+    }
+   }
+  }
+ },
+ "edges": {
+  "full": 5947,
+  "A": 3192,
+  "B": 3368,
+  "C": 5325,
+  "D": 1875
+ },
+ "cap": 72,
+ "repeats": 200,
+ "seed": 121,
+ "verdict": {
+  "halyk": "частично зависит от сбора",
+  "kkb": "место не объясняется выбором темы",
+  "t_kulibayev": "частично зависит от сбора",
+  "almex": "место — следствие выбора темы"
+ },
+ "places": {
+  "state_kz": {
+   "A": 1,
+   "B": 1,
+   "C": 1,
+   "D": 1
+  },
+  "halyk": {
+   "A": 4,
+   "B": 2,
+   "C": 3,
+   "D": 9
+  },
+  "kkb": {
+   "A": 2,
+   "B": 3,
+   "C": 2,
+   "D": 2
+  },
+  "t_kulibayev": {
+   "A": 15,
+   "B": 4,
+   "C": 4,
+   "D": 199
+  },
+  "almex": {
+   "A": 51,
+   "B": 21,
+   "C": 18,
+   "D": 1000000
+  }
+ },
+ "falls": {
+  "halyk": [
+   "A",
+   "D"
+  ],
+  "kkb": [],
+  "t_kulibayev": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "almex": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ]
+ }
+}

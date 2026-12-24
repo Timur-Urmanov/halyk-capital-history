@@ -7,6 +7,7 @@
 | Насколько изучена каждая группа | [13_BIAS.md](13_BIAS.md) |
 | Что изменилось после расширения | [14_SHIFT.md](14_SHIFT.md) |
 | Как меняется центр сети, когда входят новые отрасли | [18_CENTER.md](18_CENTER.md) |
+| Не создан ли центр самим сбором | [19_COLLECTION.md](19_COLLECTION.md) |
 | Независимые истории групп | [15_HISTORIES.md](15_HISTORIES.md) |
 | Крупные сделки с обеих сторон | [16_DEALS_BOTH_SIDES.md](16_DEALS_BOTH_SIDES.md) |
 | Где пути групп пересекались | [17_CROSSINGS.md](17_CROSSINGS.md) |

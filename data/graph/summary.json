@@ -1,37 +1,37 @@
 {
- "step": 120,
- "raw": 6800,
- "edges": 5758,
- "nodes": 2351,
+ "step": 121,
+ "raw": 6993,
+ "edges": 5947,
+ "nodes": 2432,
  "tiers": {
-  "A": 2192,
-  "B": 2378,
-  "C": 1030,
+  "A": 2258,
+  "B": 2453,
+  "C": 1078,
   "D": 158
  },
- "clusters": 32,
- "stable_clusters": 10,
+ "clusters": 30,
+ "stable_clusters": 7,
  "patterns": {
   "all": {
-   "sales": 406,
-   "sales_price_known": 155,
-   "sales_money_shown": 71,
-   "local_sales": 142,
-   "local_sales_owner_shown": 55,
+   "sales": 413,
+   "sales_price_known": 159,
+   "sales_money_shown": 74,
+   "local_sales": 144,
+   "local_sales_owner_shown": 57,
    "local_sales_list": [],
-   "deals": 455,
-   "price_known": 157,
-   "money_shown": 71,
-   "legal_buyers": 314,
-   "owner_shown": 96,
-   "person_or_state_shown": 55,
-   "local_buyers": 167,
-   "local_owner_shown": 57
+   "deals": 463,
+   "price_known": 161,
+   "money_shown": 74,
+   "legal_buyers": 322,
+   "owner_shown": 100,
+   "person_or_state_shown": 57,
+   "local_buyers": 169,
+   "local_owner_shown": 59
   },
   "state": {
-   "sales": 38,
-   "sales_price_known": 23,
-   "sales_money_shown": 6,
+   "sales": 39,
+   "sales_price_known": 25,
+   "sales_money_shown": 7,
    "local_sales": 7,
    "local_sales_owner_shown": 4,
    "local_sales_list": [
@@ -98,11 +98,11 @@
      "owner_shown": true
     }
    ],
-   "deals": 46,
-   "price_known": 22,
-   "money_shown": 6,
-   "legal_buyers": 37,
-   "owner_shown": 8,
+   "deals": 47,
+   "price_known": 24,
+   "money_shown": 7,
+   "legal_buyers": 39,
+   "owner_shown": 9,
    "person_or_state_shown": 3,
    "local_buyers": 13,
    "local_owner_shown": 4
@@ -150,11 +150,11 @@
     "local_owner_shown": 0
    },
    "1996–1998": {
-    "sales": 73,
+    "sales": 77,
     "sales_price_known": 22,
-    "sales_money_shown": 11,
-    "local_sales": 25,
-    "local_sales_owner_shown": 4,
+    "sales_money_shown": 12,
+    "local_sales": 26,
+    "local_sales_owner_shown": 5,
     "local_sales_list": [
      {
       "object": "kapoligraf",
@@ -262,6 +262,14 @@
       "owner_shown": false
      },
      {
+      "object": "zhairemtyazhstroi_property",
+      "year": 1997,
+      "buyers": [
+       "zhairem"
+      ],
+      "owner_shown": true
+     },
+     {
       "object": "karavan",
       "year": 1998,
       "buyers": [
@@ -358,36 +366,36 @@
       "owner_shown": false
      }
     ],
-    "deals": 76,
+    "deals": 80,
     "price_known": 22,
-    "money_shown": 11,
-    "legal_buyers": 67,
-    "owner_shown": 9,
+    "money_shown": 12,
+    "legal_buyers": 71,
+    "owner_shown": 10,
     "person_or_state_shown": 4,
-    "local_buyers": 26,
-    "local_owner_shown": 4
+    "local_buyers": 27,
+    "local_owner_shown": 5
    },
    "1999–2011": {
-    "sales": 202,
-    "sales_price_known": 80,
-    "sales_money_shown": 37,
+    "sales": 204,
+    "sales_price_known": 83,
+    "sales_money_shown": 39,
     "local_sales": 90,
-    "local_sales_owner_shown": 43,
+    "local_sales_owner_shown": 44,
     "local_sales_list": [],
-    "deals": 237,
-    "price_known": 83,
-    "money_shown": 37,
-    "legal_buyers": 192,
-    "owner_shown": 76,
-    "person_or_state_shown": 42,
+    "deals": 240,
+    "price_known": 86,
+    "money_shown": 39,
+    "legal_buyers": 195,
+    "owner_shown": 79,
+    "person_or_state_shown": 44,
     "local_buyers": 114,
-    "local_owner_shown": 45
+    "local_owner_shown": 46
    },
    "2012–2025": {
-    "sales": 111,
-    "sales_price_known": 43,
+    "sales": 112,
+    "sales_price_known": 44,
     "sales_money_shown": 20,
-    "local_sales": 24,
+    "local_sales": 25,
     "local_sales_owner_shown": 7,
     "local_sales_list": [
      {
@@ -405,6 +413,14 @@
        "dostar_oil_service"
       ],
       "owner_shown": true
+     },
+     {
+      "object": "shubarkul_komir",
+      "year": 2012,
+      "buyers": [
+       "enrc"
+      ],
+      "owner_shown": false
      },
      {
       "object": "karachaganak_project",
@@ -583,20 +599,20 @@
       "owner_shown": false
      }
     ],
-    "deals": 121,
-    "price_known": 42,
+    "deals": 122,
+    "price_known": 43,
     "money_shown": 20,
-    "legal_buyers": 41,
+    "legal_buyers": 42,
     "owner_shown": 8,
     "person_or_state_shown": 8,
-    "local_buyers": 24,
+    "local_buyers": 25,
     "local_owner_shown": 7
    }
   },
   "foreign_buyers": {
    "1991–1995": 10,
-   "1996–1998": 41,
-   "1999–2011": 81,
+   "1996–1998": 44,
+   "1999–2011": 84,
    "2012–2025": 17
   },
   "foreign_exits": {
@@ -607,8 +623,8 @@
   }
  },
  "holding": {
-  "cases": 36,
-  "median_years": 4.0,
+  "cases": 35,
+  "median_years": 4,
   "up_to_2": 14
  },
  "stable_subjects": [
@@ -617,39 +633,39 @@
   "kkb",
   "turanalem",
   "t_kulibayev",
+  "kazakhmys_corp",
   "atf",
   "kaspi_bank",
-  "kazakhmys_corp",
   "alliance_bank",
-  "temirbank",
-  "mmg"
+  "mmg",
+  "kmg"
  ],
  "anomalies": {
   "broker": 1,
   "short_lived": 9,
   "cycle": 6,
   "sync_change": 1,
-  "funding_gap": 128,
-  "history_gap": 163,
-  "shared_head": 41,
+  "funding_gap": 134,
+  "history_gap": 167,
+  "shared_head": 43,
   "repeat_intermediary": 1,
   "address": 21
  },
  "time_order": {
-  "observed": 238,
-  "same_month": 39,
-  "forward": 199,
-  "reverse": 226,
-  "expected": 154.5,
+  "observed": 271,
+  "same_month": 41,
+  "forward": 230,
+  "reverse": 242,
+  "expected": 164.3,
   "p_value": 0.002,
-  "subjects": 43
+  "subjects": 47
  },
  "structure_economic_C": {
-  "nodes": 1900,
-  "edges": 2622,
-  "weak_components": 109,
-  "largest_share": 0.8453,
-  "articulation_points": 442,
-  "bridges": 1180
+  "nodes": 1956,
+  "edges": 2728,
+  "weak_components": 112,
+  "largest_share": 0.8497,
+  "articulation_points": 455,
+  "bridges": 1195
  }
 }
