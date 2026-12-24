@@ -15,7 +15,7 @@ python scripts/verify_snapshot.py
 python code/history/build.py
 python code/history/report.py
 python scripts/build_halyk_page.py
-python -m pytest -q code/history/tests code/halyk/tests code/graph/tests --deselect code/graph/tests/test_graph_real.py::test_all_names_are_resolved_exactly_once
+python -m pytest -q code/history/tests code/halyk/tests code/graph/tests code/forensic/tests --deselect code/graph/tests/test_graph_real.py::test_all_names_are_resolved_exactly_once
 node code/halyk/tests/dashboard_smoke.cjs
 python scripts/check_docs.py
 python scripts/verify_snapshot.py
@@ -26,6 +26,6 @@ The importer reads Git blobs from the chosen commit, not the upstream working tr
 
 The snapshot intentionally excludes the upstream Git history, v7/v8 research branches, ranking datasets other than the minimal referenced dependencies, procurement data, and unrelated workflows. Imported historical reports and data include comparative material because the historical generator uses a shared registry.
 
-The whole-graph module (`code/graph`, `data/graph`, `reports/graph`, `docs/graph`) is imported ready-made. It is tested here but not rebuilt: the build needs ranking and deal tables that stay upstream. For the same reason one test, which compares names with those tables, runs only upstream.
+The whole-graph module (`code/graph`, `data/graph`, `reports/graph`, `docs/graph`) is imported ready-made. It is tested here but not rebuilt: the build needs ranking and deal tables that stay upstream. For the same reason one test, which compares names with those tables, runs only upstream. The financial review (`code/forensic`, `data/forensic`, `reports/forensic`, `docs/forensic`) is imported and tested the same way. It never changes the status of a historical hypothesis or the graph of recorded facts.
 
 The standalone dashboard is generated from the snapshot, but its template and generator are maintained independently here. Review the numerical tests and regenerate `docs/index.html` on every import. Update the dated snapshot counts and exact upstream link in both README files, and add any new reports to [REPORTS.md](REPORTS.md). Check the Pages deployment and open both live dashboards after successful CI. The inherited licensing notices and research reports remain byte-identical to the selected upstream snapshot.

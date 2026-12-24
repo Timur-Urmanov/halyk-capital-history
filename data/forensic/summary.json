@@ -1,0 +1,29 @@
+{
+ "hypotheses": 24,
+ "rejected": 29,
+ "cases": 22,
+ "triage_total": 216,
+ "triage_taken": 123,
+ "anomalies": 32,
+ "losses": 39,
+ "banks": 66,
+ "banks_control": 48,
+ "norms": 53,
+ "legal": 19,
+ "legal_levels": {
+  "индикатор возможного нарушения": 7,
+  "экономическая аномалия": 9,
+  "есть часть признаков": 2,
+  "установлено судом": 1
+ },
+ "proof": {
+  "1": 0,
+  "2": 11,
+  "3": 13,
+  "4": 0,
+  "5": 0
+ },
+ "proven": [],
+ "reconstructions": 29,
+ "unlinked": 48
+}

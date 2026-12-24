@@ -1,34 +1,34 @@
 {
  "windows": {
   "12": [
-   44,
-   38
+   47,
+   44
   ],
   "24": [
-   78,
-   82
+   88,
+   98
   ],
   "36": [
-   108,
-   122
+   122,
+   147
   ],
   "60": [
-   175,
-   218
+   197,
+   247
   ]
  },
- "money_edges": 416,
- "possible_pairs": 672,
- "observed": 123,
- "same_month": 15,
- "forward": 108,
- "reverse": 122,
- "expected": 94.0,
- "null_min": 58,
- "null_max": 147,
- "p_value": 0.02,
- "subjects": 22,
- "both_amounts_known": 18,
+ "money_edges": 502,
+ "possible_pairs": 774,
+ "observed": 140,
+ "same_month": 18,
+ "forward": 122,
+ "reverse": 147,
+ "expected": 98.9,
+ "null_min": 51,
+ "null_max": 135,
+ "p_value": 0.002,
+ "subjects": 24,
+ "both_amounts_known": 26,
  "rows": [
   {
    "subject": "almex",
@@ -292,6 +292,33 @@
    "enough": true
   },
   {
+   "subject": "chaparral",
+   "inflow": "G0e715cc2cf",
+   "purchase": "G34d5297ae9",
+   "gap_months": 20,
+   "inflow_usd": null,
+   "purchase_usd": 3.9,
+   "enough": null
+  },
+  {
+   "subject": "chaparral",
+   "inflow": "Gb974d109a8",
+   "purchase": "G34d5297ae9",
+   "gap_months": 0,
+   "inflow_usd": 2.7,
+   "purchase_usd": 3.9,
+   "enough": false
+  },
+  {
+   "subject": "chaparral",
+   "inflow": "Gf2c1240810",
+   "purchase": "G34d5297ae9",
+   "gap_months": 21,
+   "inflow_usd": 0.75,
+   "purchase_usd": 3.9,
+   "enough": false
+  },
+  {
    "subject": "esenov",
    "inflow": "G2fc71901e3",
    "purchase": "Gd6a86e5b7f",
@@ -468,6 +495,15 @@
    "purchase": "Ge2a76dad7f",
    "gap_months": 9,
    "inflow_usd": 8.494,
+   "purchase_usd": 2.54,
+   "enough": true
+  },
+  {
+   "subject": "halyk",
+   "inflow": "G676392b019",
+   "purchase": "Ge2a76dad7f",
+   "gap_months": 33,
+   "inflow_usd": 4.722,
    "purchase_usd": 2.54,
    "enough": true
   },
@@ -886,6 +922,24 @@
    "enough": null
   },
   {
+   "subject": "karazhanbas",
+   "inflow": "G4c6a472c87",
+   "purchase": "G48190fffb8",
+   "gap_months": 15,
+   "inflow_usd": 9.0,
+   "purchase_usd": 10.0,
+   "enough": false
+  },
+  {
+   "subject": "karazhanbas",
+   "inflow": "G9c914872d9",
+   "purchase": "G48190fffb8",
+   "gap_months": 15,
+   "inflow_usd": 18.0,
+   "purchase_usd": 10.0,
+   "enough": true
+  },
+  {
    "subject": "kazakhmys_corp",
    "inflow": "Gb0478f19b6",
    "purchase": "G6caf5da4ab",
@@ -968,6 +1022,15 @@
   },
   {
    "subject": "kkb",
+   "inflow": "G3c3600f55c",
+   "purchase": "G66af4b87c8",
+   "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "kkb",
    "inflow": "G62c4a92c92",
    "purchase": "G99fb39c283",
    "gap_months": 33,
@@ -1040,6 +1103,60 @@
   },
   {
    "subject": "rakishev",
+   "inflow": "G66af4b87c8",
+   "purchase": "G12dcb5357e",
+   "gap_months": 13,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "rakishev",
+   "inflow": "G66af4b87c8",
+   "purchase": "G3bcc1b9c01",
+   "gap_months": 27,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "rakishev",
+   "inflow": "G66af4b87c8",
+   "purchase": "G3c3600f55c",
+   "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "rakishev",
+   "inflow": "G66af4b87c8",
+   "purchase": "Gc1af6fd914",
+   "gap_months": 27,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "rakishev",
+   "inflow": "Ga99a5a8021",
+   "purchase": "G3bcc1b9c01",
+   "gap_months": 1,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "rakishev",
+   "inflow": "Ga99a5a8021",
+   "purchase": "Gc1af6fd914",
+   "gap_months": 1,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "rakishev",
    "inflow": "Gcf5cb8611e",
    "purchase": "G49ba9a6e46",
    "gap_months": 32,
@@ -1072,6 +1189,15 @@
    "gap_months": 22,
    "inflow_usd": null,
    "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "samruk",
+   "inflow": "G1dd716a124",
+   "purchase": "Gea808b8589",
+   "gap_months": 22,
+   "inflow_usd": null,
+   "purchase_usd": 1650,
    "enough": null
   },
   {
@@ -1086,15 +1212,6 @@
   {
    "subject": "samruk",
    "inflow": "G234592b2ca",
-   "purchase": "G4d48cd470e",
-   "gap_months": 22,
-   "inflow_usd": null,
-   "purchase_usd": 1650,
-   "enough": null
-  },
-  {
-   "subject": "samruk",
-   "inflow": "G234592b2ca",
    "purchase": "G7600f1b162",
    "gap_months": 1,
    "inflow_usd": null,
@@ -1103,10 +1220,46 @@
   },
   {
    "subject": "samruk",
+   "inflow": "G5060372bef",
+   "purchase": "Gea808b8589",
+   "gap_months": 23,
+   "inflow_usd": 184.229,
+   "purchase_usd": 1650,
+   "enough": false
+  },
+  {
+   "subject": "samruk",
+   "inflow": "G53e7b83267",
+   "purchase": "Gea808b8589",
+   "gap_months": 23,
+   "inflow_usd": 39.843,
+   "purchase_usd": 1650,
+   "enough": false
+  },
+  {
+   "subject": "samruk",
+   "inflow": "G5c7479286e",
+   "purchase": "Gea808b8589",
+   "gap_months": 7,
+   "inflow_usd": null,
+   "purchase_usd": 1650,
+   "enough": null
+  },
+  {
+   "subject": "samruk",
    "inflow": "G6dae2787df",
-   "purchase": "G4d48cd470e",
-   "gap_months": 8,
+   "purchase": "Gea808b8589",
+   "gap_months": 32,
    "inflow_usd": 407.056,
+   "purchase_usd": 1650,
+   "enough": false
+  },
+  {
+   "subject": "samruk",
+   "inflow": "Ge0b6390848",
+   "purchase": "Gea808b8589",
+   "gap_months": 8,
+   "inflow_usd": 229.376,
    "purchase_usd": 1650,
    "enough": false
   },

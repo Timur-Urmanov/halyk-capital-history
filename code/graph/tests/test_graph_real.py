@@ -59,3 +59,7 @@ def test_a_minority_through_an_affiliate_is_holding_not_control(): assert not [e
 def test_joint_buyers_are_one_sale_and_buybacks_are_out():
     p = L("patterns.json"); assert not [d for d in p["deals"] if d["buyer"] == d["object"]] and p["all"]["sales"] < p["all"]["deals"]; h = [s for s in p["state"]["local_sales_list"] if s["object"] == "halyk" and s["year"] == 2001]; assert len(h) == 1 and len(h[0]["buyers"]) == 5
 def test_summary_numbers_are_filled(): t = (R / "reports/graph/SUMMARY.md").read_text(encoding="utf-8"); assert "{" not in t and "None" not in t
+
+def test_tv_channel_is_not_the_fuel_company():
+    """«КТК» — и телеканал, и топливная фирма; акционером банка была фирма (ошибка шага 113)."""
+    assert not [e for e in G if "ktk" in (e["source_id"], e["target_id"]) and "kaspi_bank" in (e["source_id"], e["target_id"])]

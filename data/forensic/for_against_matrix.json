@@ -1,0 +1,578 @@
+[
+ {
+  "id": "FH-F01-related_lending",
+  "case": "F01",
+  "title": "КРАМДС-банк: льготные кредиты фирмам близких к руководству людей",
+  "for_independent": {
+   "сильный": 0,
+   "средний": 1,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 0,
+   "средний": 3,
+   "слабый": 1
+  },
+  "repeats": 3,
+  "no_evidence": 4,
+  "steps_shown": 1,
+  "steps": 5,
+  "rate_facts": 3,
+  "rate_consistency": 2,
+  "rate_anomaly": 3,
+  "rate_proof": 2,
+  "rate_need": 5
+ },
+ {
+  "id": "FH-F01-debt_shifting",
+  "case": "F01",
+  "title": "НАК «КРАМДС»: заводы решили выделить, о долгах компании акт промолчал",
+  "for_independent": {
+   "сильный": 0,
+   "средний": 1,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 1,
+   "средний": 2,
+   "слабый": 1
+  },
+  "repeats": 1,
+  "no_evidence": 3,
+  "steps_shown": 2,
+  "steps": 5,
+  "rate_facts": 4,
+  "rate_consistency": 2,
+  "rate_anomaly": 2,
+  "rate_proof": 2,
+  "rate_need": 4
+ },
+ {
+  "id": "FH-F01-preferential",
+  "case": "F01",
+  "title": "КРАМДС-банк: кто получил деньги и здания перед закрытием",
+  "for_independent": {
+   "сильный": 0,
+   "средний": 1,
+   "слабый": 1
+  },
+  "against_independent": {
+   "сильный": 0,
+   "средний": 2,
+   "слабый": 0
+  },
+  "repeats": 1,
+  "no_evidence": 3,
+  "steps_shown": 0,
+  "steps": 4,
+  "rate_facts": 2,
+  "rate_consistency": 3,
+  "rate_anomaly": 2,
+  "rate_proof": 2,
+  "rate_need": 3
+ },
+ {
+  "id": "FH-F01-privatized_gains_socialized_losses",
+  "case": "F01",
+  "title": "КРАМДС-банк: потерю покрыл Нацбанк, а получатели выгоды неизвестны",
+  "for_independent": {
+   "сильный": 1,
+   "средний": 0,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 0,
+   "средний": 2,
+   "слабый": 1
+  },
+  "repeats": 1,
+  "no_evidence": 3,
+  "steps_shown": 3,
+  "steps": 4,
+  "rate_facts": 4,
+  "rate_consistency": 3,
+  "rate_anomaly": 3,
+  "rate_proof": 2,
+  "rate_need": 5
+ },
+ {
+  "id": "FH-F02-privatized_gains_socialized_losses",
+  "case": "F02",
+  "title": "«ТуранАлем»: государство очистило банк и продало его на торгах без иностранцев",
+  "for_independent": {
+   "сильный": 1,
+   "средний": 2,
+   "слабый": 1
+  },
+  "against_independent": {
+   "сильный": 2,
+   "средний": 1,
+   "слабый": 0
+  },
+  "repeats": 3,
+  "no_evidence": 3,
+  "steps_shown": 4,
+  "steps": 5,
+  "rate_facts": 4,
+  "rate_consistency": 3,
+  "rate_anomaly": 2,
+  "rate_proof": 3,
+  "rate_need": 4
+ },
+ {
+  "id": "FH-F03-dilution",
+  "case": "F03",
+  "title": "Народный банк: новые акции дешевле баланса и рынка меняли доли",
+  "for_independent": {
+   "сильный": 1,
+   "средний": 0,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 0,
+   "средний": 5,
+   "слабый": 0
+  },
+  "repeats": 3,
+  "no_evidence": 3,
+  "steps_shown": 4,
+  "steps": 6,
+  "rate_facts": 4,
+  "rate_consistency": 4,
+  "rate_anomaly": 3,
+  "rate_proof": 3,
+  "rate_need": 4
+ },
+ {
+  "id": "FH-F04-related_lending",
+  "case": "F04",
+  "title": "Народный банк: рост ссуд связанным сторонам в 2001–2003 годах",
+  "for_independent": {
+   "сильный": 0,
+   "средний": 2,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 1,
+   "средний": 2,
+   "слабый": 0
+  },
+  "repeats": 1,
+  "no_evidence": 3,
+  "steps_shown": 4,
+  "steps": 5,
+  "rate_facts": 4,
+  "rate_consistency": 2,
+  "rate_anomaly": 3,
+  "rate_proof": 2,
+  "rate_need": 4
+ },
+ {
+  "id": "FH-F05-preferential",
+  "case": "F05",
+  "title": "Народный банк, 2009–2012: право выкупа у государства досталось владельцу",
+  "for_independent": {
+   "сильный": 1,
+   "средний": 1,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 0,
+   "средний": 4,
+   "слабый": 0
+  },
+  "repeats": 1,
+  "no_evidence": 4,
+  "steps_shown": 3,
+  "steps": 5,
+  "rate_facts": 5,
+  "rate_consistency": 4,
+  "rate_anomaly": 3,
+  "rate_proof": 3,
+  "rate_need": 4
+ },
+ {
+  "id": "FH-F06-self_financed",
+  "case": "F06",
+  "title": "«Мангистаумунайгаз»: новые акции владельца почти равны его долгу компании",
+  "for_independent": {
+   "сильный": 1,
+   "средний": 0,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 1,
+   "средний": 1,
+   "слабый": 1
+  },
+  "repeats": 1,
+  "no_evidence": 3,
+  "steps_shown": 3,
+  "steps": 6,
+  "rate_facts": 5,
+  "rate_consistency": 4,
+  "rate_anomaly": 3,
+  "rate_proof": 2,
+  "rate_need": 3
+ },
+ {
+  "id": "FH-F06-tunneling",
+  "case": "F06",
+  "title": "«Мангистаумунайгаз»: проценты по займу владельца начислили задним числом",
+  "for_independent": {
+   "сильный": 0,
+   "средний": 3,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 0,
+   "средний": 2,
+   "слабый": 0
+  },
+  "repeats": 1,
+  "no_evidence": 3,
+  "steps_shown": 3,
+  "steps": 5,
+  "rate_facts": 4,
+  "rate_consistency": 3,
+  "rate_anomaly": 4,
+  "rate_proof": 3,
+  "rate_need": 3
+ },
+ {
+  "id": "FH-F07-self_financed",
+  "case": "F07",
+  "title": "«Казахмыс», 2001: дилер купил 10% акций на кредит под деньги компании",
+  "for_independent": {
+   "сильный": 1,
+   "средний": 1,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 2,
+   "средний": 2,
+   "слабый": 0
+  },
+  "repeats": 2,
+  "no_evidence": 3,
+  "steps_shown": 2,
+  "steps": 5,
+  "rate_facts": 4,
+  "rate_consistency": 3,
+  "rate_anomaly": 3,
+  "rate_proof": 3,
+  "rate_need": 4
+ },
+ {
+  "id": "FH-F08-preferential",
+  "case": "F08",
+  "title": "Металлургия, 1994–1997: управляющие получили акции без открытых торгов",
+  "for_independent": {
+   "сильный": 1,
+   "средний": 0,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 0,
+   "средний": 3,
+   "слабый": 0
+  },
+  "repeats": 2,
+  "no_evidence": 3,
+  "steps_shown": 2,
+  "steps": 4,
+  "rate_facts": 4,
+  "rate_consistency": 2,
+  "rate_anomaly": 3,
+  "rate_proof": 3,
+  "rate_need": 4
+ },
+ {
+  "id": "FH-F09-debt_shifting",
+  "case": "F09",
+  "title": "«Кармет», 1995: комбинат продали без старых долгов, судьба требований не известна",
+  "for_independent": {
+   "сильный": 0,
+   "средний": 1,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 0,
+   "средний": 2,
+   "слабый": 0
+  },
+  "repeats": 1,
+  "no_evidence": 3,
+  "steps_shown": 0,
+  "steps": 4,
+  "rate_facts": 3,
+  "rate_consistency": 2,
+  "rate_anomaly": 2,
+  "rate_proof": 2,
+  "rate_need": 4
+ },
+ {
+  "id": "FH-F10-self_financed",
+  "case": "F10",
+  "title": "Шымкентский НПЗ: обещанные вложения сделали из прибыли самого завода",
+  "for_independent": {
+   "сильный": 1,
+   "средний": 1,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 1,
+   "средний": 1,
+   "слабый": 0
+  },
+  "repeats": 0,
+  "no_evidence": 3,
+  "steps_shown": 3,
+  "steps": 5,
+  "rate_facts": 4,
+  "rate_consistency": 3,
+  "rate_anomaly": 2,
+  "rate_proof": 3,
+  "rate_need": 3
+ },
+ {
+  "id": "FH-F11-debt_shifting",
+  "case": "F11",
+  "title": "Реабилитационный банк: убыток чужих долгов перешёл к государству",
+  "for_independent": {
+   "сильный": 0,
+   "средний": 1,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 0,
+   "средний": 2,
+   "слабый": 0
+  },
+  "repeats": 1,
+  "no_evidence": 2,
+  "steps_shown": 2,
+  "steps": 4,
+  "rate_facts": 4,
+  "rate_consistency": 2,
+  "rate_anomaly": 2,
+  "rate_proof": 3,
+  "rate_need": 4
+ },
+ {
+  "id": "FH-F12-privatized_gains_socialized_losses",
+  "case": "F12",
+  "title": "Директивные и гарантированные кредиты: долги приняло на себя государство",
+  "for_independent": {
+   "сильный": 2,
+   "средний": 1,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 1,
+   "средний": 1,
+   "слабый": 0
+  },
+  "repeats": 1,
+  "no_evidence": 4,
+  "steps_shown": 3,
+  "steps": 6,
+  "rate_facts": 5,
+  "rate_consistency": 3,
+  "rate_anomaly": 3,
+  "rate_proof": 3,
+  "rate_need": 4
+ },
+ {
+  "id": "FH-F13-dilution",
+  "case": "F13",
+  "title": "«Кант», 2002: главный акционер выкупил большой выпуск по номиналу",
+  "for_independent": {
+   "сильный": 1,
+   "средний": 0,
+   "слабый": 1
+  },
+  "against_independent": {
+   "сильный": 1,
+   "средний": 2,
+   "слабый": 1
+  },
+  "repeats": 1,
+  "no_evidence": 3,
+  "steps_shown": 3,
+  "steps": 4,
+  "rate_facts": 4,
+  "rate_consistency": 4,
+  "rate_anomaly": 3,
+  "rate_proof": 3,
+  "rate_need": 2
+ },
+ {
+  "id": "FH-F14-undervaluation",
+  "case": "F14",
+  "title": "Жайремский ГОК: крупный пакет получили за купоны, цена остального пакета скрыта",
+  "for_independent": {
+   "сильный": 0,
+   "средний": 0,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 0,
+   "средний": 2,
+   "слабый": 1
+  },
+  "repeats": 3,
+  "no_evidence": 2,
+  "steps_shown": 0,
+  "steps": 4,
+  "rate_facts": 2,
+  "rate_consistency": 2,
+  "rate_anomaly": 3,
+  "rate_proof": 2,
+  "rate_need": 3
+ },
+ {
+  "id": "FH-F15-related_lending",
+  "case": "F15",
+  "title": "Контрольные банки: у «Валют-Транзита» о кредитах своим известно больше",
+  "for_independent": {
+   "сильный": 0,
+   "средний": 0,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 2,
+   "средний": 0,
+   "слабый": 0
+  },
+  "repeats": 3,
+  "no_evidence": 3,
+  "steps_shown": 1,
+  "steps": 4,
+  "rate_facts": 3,
+  "rate_consistency": 2,
+  "rate_anomaly": 3,
+  "rate_proof": 3,
+  "rate_need": 3
+ },
+ {
+  "id": "FH-F16-preferential",
+  "case": "F16",
+  "title": "Пенсионный фонд Народного банка вкладывал деньги в акции самого банка",
+  "for_independent": {
+   "сильный": 0,
+   "средний": 2,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 0,
+   "средний": 3,
+   "слабый": 1
+  },
+  "repeats": 0,
+  "no_evidence": 3,
+  "steps_shown": 2,
+  "steps": 5,
+  "rate_facts": 4,
+  "rate_consistency": 3,
+  "rate_anomaly": 3,
+  "rate_proof": 2,
+  "rate_need": 4
+ },
+ {
+  "id": "FH-X01-circular_financing",
+  "case": "X01",
+  "title": "Народный банк, 2004: дорогая перепродажа акций перед новым выпуском",
+  "for_independent": {
+   "сильный": 0,
+   "средний": 1,
+   "слабый": 1
+  },
+  "against_independent": {
+   "сильный": 0,
+   "средний": 2,
+   "слабый": 0
+  },
+  "repeats": 1,
+  "no_evidence": 3,
+  "steps_shown": 2,
+  "steps": 4,
+  "rate_facts": 4,
+  "rate_consistency": 2,
+  "rate_anomaly": 4,
+  "rate_proof": 2,
+  "rate_need": 4
+ },
+ {
+  "id": "FH-X04-debt_shifting",
+  "case": "X04",
+  "title": "«Казцинк»: новая компания получила имущество трёх комбинатов без их долгов",
+  "for_independent": {
+   "сильный": 1,
+   "средний": 1,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 1,
+   "средний": 0,
+   "слабый": 0
+  },
+  "repeats": 1,
+  "no_evidence": 3,
+  "steps_shown": 2,
+  "steps": 4,
+  "rate_facts": 4,
+  "rate_consistency": 2,
+  "rate_anomaly": 2,
+  "rate_proof": 3,
+  "rate_need": 3
+ },
+ {
+  "id": "FH-X05-debt_shifting",
+  "case": "X05",
+  "title": "Экибастуз: разрезы продали, а долг бюджету остался у прежней компании",
+  "for_independent": {
+   "сильный": 0,
+   "средний": 1,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 0,
+   "средний": 2,
+   "слабый": 0
+  },
+  "repeats": 0,
+  "no_evidence": 2,
+  "steps_shown": 0,
+  "steps": 4,
+  "rate_facts": 2,
+  "rate_consistency": 2,
+  "rate_anomaly": 2,
+  "rate_proof": 2,
+  "rate_need": 3
+ },
+ {
+  "id": "FH-X06-related_lending",
+  "case": "X06",
+  "title": "Казкоммерцбанк: крупная ссуда связанной компании под пакет «Казахтелекома»",
+  "for_independent": {
+   "сильный": 1,
+   "средний": 1,
+   "слабый": 0
+  },
+  "against_independent": {
+   "сильный": 2,
+   "средний": 0,
+   "слабый": 0
+  },
+  "repeats": 0,
+  "no_evidence": 2,
+  "steps_shown": 2,
+  "steps": 4,
+  "rate_facts": 4,
+  "rate_consistency": 3,
+  "rate_anomaly": 4,
+  "rate_proof": 3,
+  "rate_need": 3
+ }
+]

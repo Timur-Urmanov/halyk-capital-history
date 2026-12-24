@@ -1,6 +1,6 @@
 """Собирает data/graph/* и docs/graph/index.html. Запуск: python3 build.py (после build.py в code/history)."""
 import collections, csv, json, pathlib, sys
-import analyze as Z, ingest as I, metrics as T, model as M, schema as S
+import analyze as Z, frontier as FR, ingest as I, metrics as T, model as M, schema as S, shift as SH
 R = pathlib.Path(__file__).resolve().parents[2]; O = R / "data" / "graph"; H = pathlib.Path(__file__).resolve().parent
 def inp(n, d): p = H / "input" / n; return json.loads(p.read_text(encoding="utf-8")) if p.exists() else d
 def out(n, x): O.mkdir(parents=True, exist_ok=True); (O / n).write_text(json.dumps(x, ensure_ascii=False, indent=1, sort_keys=False) + "\n", encoding="utf-8")
@@ -40,7 +40,13 @@ def main():
     table("centrality.csv", rows, "projection version id name in_degree out_degree degree betweenness harmonic pagerank core articulation component".split())
     out("stability.json", st); out("clusters.json", cl); out("timeline.json", tl); out("time_order.json", order); out("sectors.json", dict(connectivity=Z.sectors(g), concentration=Z.concentration(g)))
     pt = Z.patterns(g); out("patterns.json", pt); out("anomalies.json", an); out("chains.json", inp("chains.json", [])); out("hypotheses.json", inp("hypotheses.json", [])); out("search_queue.json", inp("queue.json", [])); q = quality(g, raw, ent); out("quality.json", q)
-    s = dict(step=113, raw=g["stats"]["raw"], edges=len(g["edges"]), nodes=len(g["nodes"]), tiers=q["tiers"], clusters=len(cl["clusters"]), stable_clusters=sum(c["stable"] for c in cl["clusters"]), patterns={k: pt[k] for k in ("all", "state", "banks", "by_period", "foreign_buyers", "foreign_exits")}, holding={k: v for k, v in pt["holding"].items() if k != "rows"}, stable_subjects=[r["id"] for r in st["rows"] if r["stable"]], anomalies=dict(collections.Counter(a["rule"] for a in an)), time_order={k: order[k] for k in ("observed", "same_month", "forward", "reverse", "expected", "p_value", "subjects")}, structure_economic_C={k: v for k, v in struct["economic"]["C"].items() if k in ("nodes", "edges", "weak_components", "largest_share", "articulation_points", "bridges")}); out("summary.json", s)
+    s = dict(step=115, raw=g["stats"]["raw"], edges=len(g["edges"]), nodes=len(g["nodes"]), tiers=q["tiers"], clusters=len(cl["clusters"]), stable_clusters=sum(c["stable"] for c in cl["clusters"]), patterns={k: pt[k] for k in ("all", "state", "banks", "by_period", "foreign_buyers", "foreign_exits")}, holding={k: v for k, v in pt["holding"].items() if k != "rows"}, stable_subjects=[r["id"] for r in st["rows"] if r["stable"]], anomalies=dict(collections.Counter(a["rule"] for a in an)), time_order={k: order[k] for k in ("observed", "same_month", "forward", "reverse", "expected", "p_value", "subjects")}, structure_economic_C={k: v for k, v in struct["economic"]["C"].items() if k in ("nodes", "edges", "weak_components", "largest_share", "articulation_points", "bridges")}); out("summary.json", s)
+    out("shift.json", SH.compare(inp("baseline_113.json", {}), {p: v["C"] for p, v in prim.items() if "C" in v}, cl["clusters"], struct, len(g["nodes"]), len(g["edges"])))
+    fr = FR.frontier(**FR.load(R), screen=inp("frontier_screen.json", {})); hand = inp("frontier_manual.json", {})
+    for i, d in enumerate(fr["directions"]):
+        d.update({k: v for k, v in hand.get(d["node"], {}).items()})
+        if d.get("rank", 999) > 200: d.pop("profile", None)
+    out("frontier.json", fr)
     import report; report.names(); page(g, cl, tl, st, an, s, report.html(report.summary(s, st))); return s
 
 def page(g, cl, tl, st, an, s, text):
@@ -50,6 +56,10 @@ def page(g, cl, tl, st, an, s, text):
              edges=[[e["source_id"], e["target_id"], e["relation_type"], e["date_from"], e["date_to"], e["ownership_pct"], e["amount"], e["currency"], e["tier"], e["evidence_ids"], e["claim_ids"][:12], e["hypothesis_id"][:6], (e["note"] or "")[:200], e["modality"], *([e["shown_years"]] if "elite_edges" in e["tables"] else [])] for e in g["edges"]], usd={i: u for i, e in enumerate(g["edges"]) if (u := Z.usd(e))}, sources={k: [I.SRC[k]["title"][:140], I.SRC[k].get("url") or ""] for k in sorted(used) if k in I.SRC},
              modality=dict(fact="факт по источнику", reported="сообщение", party="слова заинтересованной стороны", calc="расчёт", hypothesis="предположение"), hyp=hyp, clusters=[{k: c[k] for k in ("id", "name", "size", "members", "inner_edges", "cut_edges", "stable", "mean")} for c in cl["clusters"]], cluster_links=[[x["a"], x["b"], x["count"]] for x in cl["links"]], timeline=tl["years"], periods=tl["periods"], stability=st["rows"],
              anomalies=[a for a in an if a.get("ordinary")], chains=inp("chains.json", []), hypotheses=inp("hypotheses.json", []), gaps=inp("queue.json", []), years=[t["year"] for t in tl["years"]], default=max((n["id"] for n in g["nodes"] if n["type"] == "bank"), key=lambda i: deg[i]), lead=inp("texts.json", {}).get("lead", f"{s['nodes']} субъектов и {s['edges']} связей из всех таблиц и записей исследования."))
+    f = json.loads((O / "frontier.json").read_text(encoding="utf-8")); pc = lambda x: "—" if x is None else f"{x * 100:.0f}%"
+    D["histories"] = inp("expansion.json", None)
+    D["thin"] = dict(directions=[dict(node=d["node"], label=d["label"], rank=d["rank"], unknown=[x if isinstance(x, str) else str(x) for x in (d.get("unknown") or [])], docs=d.get("docs") if isinstance(d.get("docs"), str) else "; ".join(map(str, d.get("docs") or [])), status=d["status"]) for d in sorted(f["directions"], key=lambda d: d.get("rank") or 999) if (d.get("rank") or 999) <= 40],
+                     bias=[dict(name=b["name"], documents=b["documents"], primary=b["primary"], years=f"{b['years'][0]}–{b['years'][1]}" if b["years"] and b["years"][0] else "—", deals=b["deals"], priced=pc(b["deals_with_price"])) for b in sorted(f["bias"], key=lambda b: -b["documents"]) if b["documents"] >= 5])
     p = R / "docs" / "graph"; p.mkdir(parents=True, exist_ok=True); (p / "index.html").write_text((H / "page.html").read_text(encoding="utf-8").replace("/*DATA*/null", json.dumps(D, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")), encoding="utf-8")
 
 if __name__ == "__main__": print(json.dumps(main(), ensure_ascii=False, indent=1))

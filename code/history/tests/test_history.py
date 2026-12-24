@@ -1711,3 +1711,17 @@ def test_step112_second_check_of_key_records():
     assert not build.independent("ICSID08","ICSID08R") and not build.independent("ALMXFS04B","ALMXFS04")
     # выпуск ноября 2000 года не записан как покупка «Алмэкса»
     assert "лмэкс" not in C["H1113"]["buyer"].lower() and C["H456"]["seller"] is None
+def test_step114_independent_histories():
+    """Истории других групп: правки прежних записей видны, родство и должность не выданы за общий бизнес."""
+    C = {c["id"]: c for c in L("historical_claims")}; X = json.loads((R/"code/graph/input/expansion.json").read_text(encoding="utf-8")); F = json.loads((R/"code/history/state/fixes114.json").read_text(encoding="utf-8"))
+    for f in F:
+        k = C[f["claim_id"]]["corrections"]; assert any(x["why"] == f["why"] for x in k), f["claim_id"]
+        assert f["why"] and (f["field"] != "note" or f["new"] in C[f["claim_id"]]["note"]), f["claim_id"]
+    assert C["H606"]["event_date"].startswith("2013-02") and C["H205"]["mechanism"] == "покупка доли"
+    for x in X["crossings"]: assert x["caution"] and not re.search("родств|должност|знаком", x["kind"]), x["with"]
+    assert len(X["timelines"]) >= 25 and all(r["date"] and r["basis"] for t in X["timelines"] for r in t["rows"])
+    refs = set(re.findall(r"\bH\d{3,4}\b", json.dumps(X, ensure_ascii=False))); assert refs <= set(C), refs - set(C)
+    blob = json.dumps([c for c in C.values() if c["asset"] == "capital"], ensure_ascii=False) + json.dumps(X, ensure_ascii=False)
+    import hashlib; held = "12f8373040d492afcca8fdf4e47291dc5296001c731b5984148620a1cce6a292"   # фамилия с неподтверждённым тождеством: сверяем отпечаток, само имя не публикуем
+    assert not any(hashlib.sha256(w[:8].encode()).hexdigest() == held for w in set(re.findall(r"[а-яё]{8,}", blob.lower())))
+    assert not re.search(r"S114[A-K]_|\bG_[A-K]\b", json.dumps(X, ensure_ascii=False))

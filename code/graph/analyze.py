@@ -33,7 +33,8 @@ def studied(g):
         a = {x.strip("«» ") for x in [n["name"], *n["original_names"]]}; a = {FORM.sub("", x).strip("«» ") if n["type"] not in ("person", "family") else x for x in a}; a = sorted({x for x in a if 4 <= len(x) <= 60}, key=len)
         stem = [x for x in a if not any(y != x and y in x for y in a)]
         r = re.compile("|".join(r"\b" + re.escape(x) + (r"\b" if n["type"] in ("person", "family") and " " not in x else "") if not (n["type"] == "person" and " " in x and len(x) > 7) else r"\b" + re.escape(x[:-1]) for x in stem)) if stem else None
-        out[n["id"]] = len(seen[n["id"]] | ({k for k, t in txt.items() if r.search(t)} if r else set()))
+        need = [x[:-1] if n["type"] == "person" else x for x in stem]   # быстрый отбор подстрокой, затем точное выражение
+        out[n["id"]] = len(seen[n["id"]] | ({k for k, t in txt.items() if any(x in t for x in need) and r.search(t)} if r else set()))
     return out
 
 def all_metrics(es): return {p: {v: T.table(graph(es, p, v), p in ("ownership", "money")) for v in "ABCD"} for p in M.PROJ}, {p: {v: T.structure(graph(es, p, v)) for v in "ABCD"} for p in M.PROJ}

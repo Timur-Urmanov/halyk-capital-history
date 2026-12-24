@@ -3,6 +3,12 @@
 | Что | Где |
 |---|---|
 | Итог | [SUMMARY.md](SUMMARY.md) |
+| Где мало изучено и куда смотреть дальше | [12_FRONTIER.md](12_FRONTIER.md) |
+| Насколько изучена каждая группа | [13_BIAS.md](13_BIAS.md) |
+| Что изменилось после расширения | [14_SHIFT.md](14_SHIFT.md) |
+| Независимые истории групп | [15_HISTORIES.md](15_HISTORIES.md) |
+| Крупные сделки с обеих сторон | [16_DEALS_BOTH_SIDES.md](16_DEALS_BOTH_SIDES.md) |
+| Где пути групп пересекались | [17_CROSSINGS.md](17_CROSSINGS.md) |
 | Закономерности по всем сделкам | [11_PATTERNS.md](11_PATTERNS.md) |
 | Качество данных | [01_DATA_QUALITY.md](01_DATA_QUALITY.md) |
 | Реестр субъектов | [02_ENTITIES.md](02_ENTITIES.md), `data/graph/entities.json` |

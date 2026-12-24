@@ -1,0 +1,1514 @@
+[
+ {
+  "hypothesis": "H-ATF",
+  "take": true,
+  "case": "X01",
+  "operation": "продажа банка и использование выручки",
+  "why": "Выручка от продажи одного банка могла бы оплатить другой, но даты платежей нужно сверять по документам"
+ },
+ {
+  "hypothesis": "H-ALM",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Приватизация рудника вне шестнадцати случаев, цены и источника оплаты в записях нет"
+ },
+ {
+  "hypothesis": "H-ACC",
+  "take": true,
+  "case": "X01",
+  "operation": "переоценка доли при получении контроля",
+  "why": "Большой доход в отчёте возник от переоценки, а не от денег, и его нельзя считать источником оплаты"
+ },
+ {
+  "hypothesis": "H-KZIS",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Прибыль страховщика известна только на отдельные даты, и её размер мал для сделок с банком"
+ },
+ {
+  "hypothesis": "H-KARTEL",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Продажа доли в операторе связи не соединена с рассматриваемыми случаями документом об оплате"
+ },
+ {
+  "hypothesis": "H-DELTA",
+  "take": true,
+  "case": "F03",
+  "operation": "покупка акций третьего и четвёртого выпусков",
+  "why": "Число акций и цена известны, а источник примерно 1,35 млрд тенге нет"
+ },
+ {
+  "hypothesis": "H-OIL",
+  "take": true,
+  "case": "F06",
+  "operation": "торговля нефтепродуктами в счёт долгов",
+  "why": "Торговая прибыль — возможный источник денег, но ни один платёж не показан"
+ },
+ {
+  "hypothesis": "H-AI",
+  "take": true,
+  "case": "F03",
+  "operation": "покупка государственного пакета в декабре 1999 года",
+  "why": "Цена в сотни раз больше капитала покупателя, поэтому нужен источник средств"
+ },
+ {
+  "hypothesis": "H-1990",
+  "take": true,
+  "case": "F12",
+  "operation": "торговые кредиты и посредничество начала 1990-х",
+  "why": "Нужен счёт оборотов и долгов, хотя документы дают только отдельные суммы"
+ },
+ {
+  "hypothesis": "H-FOREIGN-PAIR",
+  "take": true,
+  "case": "F04",
+  "operation": "равные зарубежные активы и обязательства в отчётности",
+  "why": "Совпадающие остатки могут означать зачёт, который не меняет чистые активы"
+ },
+ {
+  "hypothesis": "H-SPARTI",
+  "take": true,
+  "case": "X01",
+  "operation": "заём от зарубежной компании",
+  "why": "Заём был бы источником оплаты акций, но его дата и движение не показаны"
+ },
+ {
+  "hypothesis": "H-CHFM-PERIMETER",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о границах сводной отчётности, а не о движении денег или потерь"
+ },
+ {
+  "hypothesis": "H-MMG-CASH",
+  "take": true,
+  "case": "F06",
+  "operation": "вклад нефтяной компании в покупку пакета банка",
+  "why": "Можно сверить остаток денег компании с ценой пакета, но платёж не найден"
+ },
+ {
+  "hypothesis": "H-KORINTH-2000",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Связь построена на составе держателей, денежной операции с суммой нет"
+ },
+ {
+  "hypothesis": "H-NELSON-HSBK",
+  "take": true,
+  "case": "F04",
+  "operation": "кредиты нефтяным проектам",
+  "why": "Кредиты возможным связанным заёмщикам важны для риска банка"
+ },
+ {
+  "hypothesis": "H-NELSON-EII-TRACE",
+  "take": true,
+  "case": "X01",
+  "operation": "использование выручки от продажи нефтяной компании",
+  "why": "Дата выручки поздняя, и это само по себе проверяет, годится ли она как источник"
+ },
+ {
+  "hypothesis": "H-XENA-SPARTI",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Известна связь лиц, а не сделка со стоимостью"
+ },
+ {
+  "hypothesis": "H-KIPROS-2001",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Гипотеза о дате общего контроля, движения стоимости в ней нет"
+ },
+ {
+  "hypothesis": "H-ALTYN-TARAZ",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Состав имущества до приватизации без оценки и долгов"
+ },
+ {
+  "hypothesis": "H-RAKHIMZHAN-ID",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о тождестве фирмы, а не об операции"
+ },
+ {
+  "hypothesis": "H-CONSORTIUM-NET",
+  "take": true,
+  "case": "F03",
+  "operation": "покупка трети банка в ноябре 2001 года",
+  "why": "Состав заявки помогает понять, кто мог нести оплату и риск"
+ },
+ {
+  "hypothesis": "H-MERCURY-SUCCESSION",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Преемственность названий без сумм"
+ },
+ {
+  "hypothesis": "H-NELSON-ADVANCE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Аванс относится к зарубежной нефтяной компании вне отобранных случаев"
+ },
+ {
+  "hypothesis": "H-MERCURY-CREDIT",
+  "take": true,
+  "case": "F04",
+  "operation": "кредиты торговой группе",
+  "why": "Проверка условий кредита уместна, хотя связь с банком не равна контролю"
+ },
+ {
+  "hypothesis": "H-MERCURY-TSKHAI",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Кадровые и семейные связи не являются финансовой операцией"
+ },
+ {
+  "hypothesis": "H-TSKHAI-CASPIAN",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Описывает участие людей в другом банке без сделки с потерями"
+ },
+ {
+  "hypothesis": "H-DOSTAR-HANWHA",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вклады партнёров известны, но случай не касается потерь государства или кредиторов"
+ },
+ {
+  "hypothesis": "H-DOSTAR-MARKETS",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Торговые активы без цены сделки"
+ },
+ {
+  "hypothesis": "H-DOSTAR-PHARMA",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Производственный бизнес без спорного долга или государственного убытка"
+ },
+ {
+  "hypothesis": "H-DOSTAR-SOCIAL-CAPITAL",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Предмет гипотезы — связи и общественная работа"
+ },
+ {
+  "hypothesis": "H-DOSTAR-PONDS",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Небольшой земельный актив без показанной цены"
+ },
+ {
+  "hypothesis": "H-DOSTAR-SEVEN-RIVERS",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Преемственность брокера, сумм для реконструкции нет"
+ },
+ {
+  "hypothesis": "H-DOSTAR-LG",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Утверждает лишь, что участие в проекте не означает долю"
+ },
+ {
+  "hypothesis": "H-CASPIAN-LOGYCOM",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Поздняя сделка 2008–2013 годов вне отобранных случаев"
+ },
+ {
+  "hypothesis": "H-HALYK-CASPIAN-REGISTER",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос решается реестром: собственник или номинальный держатель"
+ },
+ {
+  "hypothesis": "H-AGROMASH-ASSET-REHAB",
+  "take": true,
+  "case": "F11",
+  "operation": "покупка завода из конкурсной массы с кредитом",
+  "why": "Похожа на передачу имущества без старых долгов, полезна для сравнения"
+ },
+ {
+  "hypothesis": "H-KUAT-CREDIT",
+  "take": true,
+  "case": "F04",
+  "operation": "банковский кредит строительной группе",
+  "why": "Условия крупного кредита можно сравнить с рынком"
+ },
+ {
+  "hypothesis": "H-TEMIR-DOSTAR-NOMINEE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Номинальное держание не показывает ни собственника, ни платежа"
+ },
+ {
+  "hypothesis": "H-ALTYN-ALMA-SURVIVAL",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о преемстве юридического лица"
+ },
+ {
+  "hypothesis": "H-KZIS-2001-PRICE",
+  "take": true,
+  "case": "F16",
+  "operation": "покупка страховщика вместе с пенсионным фондом",
+  "why": "Участие пенсионного фонда в сделке требует знать, чьи деньги заплачены"
+ },
+ {
+  "hypothesis": "H-NPF-BIRLIK",
+  "take": true,
+  "case": "F16",
+  "operation": "совместная покупка с пенсионным фондом",
+  "why": "Надо отличить собственные деньги фонда от денег вкладчиков"
+ },
+ {
+  "hypothesis": "H-KIPROS-1992",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Дата регистрации фирмы, операции нет"
+ },
+ {
+  "hypothesis": "H-TEMIR-ASTANA-BLOCK",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Держатели пакета другого банка без цены и оплаты"
+ },
+ {
+  "hypothesis": "H-CASPIAN-FLOODGATE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Состав покупателей другого банка, сумма сделки не показана"
+ },
+ {
+  "hypothesis": "H-PONDS-LATE-ENTRY",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Уточняет дату входа в земельный проект"
+ },
+ {
+  "hypothesis": "H-KUAT-CASPIAN-RE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Описывает форму участия, денег не показывает"
+ },
+ {
+  "hypothesis": "H-ISSUE5-BLOCK-2002",
+  "take": true,
+  "case": "F03",
+  "operation": "размещение большого блока пятого выпуска",
+  "why": "Видны число акций и цена, поэтому можно посчитать выгоду покупателя"
+ },
+ {
+  "hypothesis": "H-TARA-ALMEX-2001",
+  "take": true,
+  "case": "F03",
+  "operation": "переход части бывшего государственного пакета",
+  "why": "Проверяется, дошла ли часть пакета до нового держателя и по какой цене"
+ },
+ {
+  "hypothesis": "H-ISSUE5-STATE-WAIVER",
+  "take": true,
+  "case": "F03",
+  "operation": "отказ государства от новых акций",
+  "why": "Именно отказ снизил долю с половины до трети, и его цену можно оценить"
+ },
+ {
+  "hypothesis": "H-NELSON-CAII-STAGE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Зарубежная нефтяная сделка вне случаев"
+ },
+ {
+  "hypothesis": "H-LOVOU-CHAIN",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Цепочка компаний без суммы"
+ },
+ {
+  "hypothesis": "H-IPF-EXIT",
+  "take": true,
+  "case": "F14",
+  "operation": "продажа пакетов инвестиционными фондами",
+  "why": "Цена продажи показывает, что получили владельцы купонов"
+ },
+ {
+  "hypothesis": "H-SUGAR-COUPON",
+  "take": true,
+  "case": "F13",
+  "operation": "распределение акций сахарных заводов за купоны",
+  "why": "Исходная точка для расчёта последующего размывания"
+ },
+ {
+  "hypothesis": "H-ATF-NOMINEE",
+  "take": true,
+  "case": "F03",
+  "operation": "номинальное держание акций Народного банка",
+  "why": "Номинальный держатель не владелец, и это меняет карту выгоды"
+ },
+ {
+  "hypothesis": "H-ATF-EXIT-2002",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Смена держателей другого банка без показанной цены"
+ },
+ {
+  "hypothesis": "H-HANWHA-DOSTAR-GELIOS",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Заправки перешли к сети без показанной стоимости"
+ },
+ {
+  "hypothesis": "H-PONDS-FOREIGN-PARTNER",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Поздний проект 2016–2017 годов"
+ },
+ {
+  "hypothesis": "H-AGROMASH-BANK-FUNDED",
+  "take": true,
+  "case": "F11",
+  "operation": "вход в завод на кредиты",
+  "why": "Известны вложения, поэтому можно сравнить кредит и собственные деньги"
+ },
+ {
+  "hypothesis": "H-ALMEX-AI-ADDRESS",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Общий адрес не доказывает ни общего бизнеса, ни платежа"
+ },
+ {
+  "hypothesis": "H-ALMEX-KKB-35",
+  "take": true,
+  "case": "F03",
+  "operation": "несостоявшаяся перекрёстная покупка",
+  "why": "План важен для оценки источников, но исполнение не показано"
+ },
+ {
+  "hypothesis": "H-EII-HALYK-BOARD",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Состав совета компании не является операцией"
+ },
+ {
+  "hypothesis": "H-CAIH-KKB-FUNDS",
+  "take": true,
+  "case": "F10",
+  "operation": "вложения холдинга, получившего деньги за нефтезавод",
+  "why": "Проверяет, куда могли пойти поступления от продажи завода"
+ },
+ {
+  "hypothesis": "H-GUARDLINE-COMPASS",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Малая поздняя сделка вне случаев"
+ },
+ {
+  "hypothesis": "H-SUGAR-DILUTION",
+  "take": true,
+  "case": "F13",
+  "operation": "дополнительный выпуск акций сахарного завода",
+  "why": "Капитал вырос в семь с лишним раз, доля остальных владельцев сократилась"
+ },
+ {
+  "hypothesis": "H-AI-HOLDER",
+  "take": true,
+  "case": "F03",
+  "operation": "запись пакета на одного участника консорциума",
+  "why": "Плательщик и записанный держатель могли быть разными"
+ },
+ {
+  "hypothesis": "H-ALMEX-DEFERRED",
+  "take": true,
+  "case": "F03",
+  "operation": "покупка акций с возможной отсрочкой оплаты",
+  "why": "Стоимость покупок больше видимых денег покупателя, разницу надо показать"
+ },
+ {
+  "hypothesis": "H-ALMEX-2002-TARA-ROLLUP",
+  "take": true,
+  "case": "F03",
+  "operation": "сбор пакета в 2002 году",
+  "why": "Нужны цена и оплата вторичных покупок"
+ },
+ {
+  "hypothesis": "H-AKB-1999",
+  "take": true,
+  "case": "F03",
+  "operation": "состав плательщиков консорциума",
+  "why": "От состава зависит, кто мог заплатить 1,39 млрд тенге"
+ },
+ {
+  "hypothesis": "H-KZIS-NPF-TRANSFER",
+  "take": true,
+  "case": "F16",
+  "operation": "сокращение доли пенсионного фонда в страховщике",
+  "why": "Цена выхода фонда неизвестна, возможна недополученная выгода вкладчиков"
+ },
+ {
+  "hypothesis": "H-CASPIAN-SELFHELD",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Другой банк, случай вне списка"
+ },
+ {
+  "hypothesis": "H-CASPIAN-TWO-PRICE",
+  "take": true,
+  "case": "F03",
+  "operation": "две цены одного выпуска в другом банке",
+  "why": "Полезное сравнение: разная цена в одном выпуске прямо меняет выгоду"
+ },
+ {
+  "hypothesis": "H-ATF-HALYK-CROSS",
+  "take": true,
+  "case": "F03",
+  "operation": "держание четверти банка другим банком",
+  "why": "Надо отделить собственный пакет от клиентского"
+ },
+ {
+  "hypothesis": "H-ANSDELL-30",
+  "take": true,
+  "case": "F06",
+  "operation": "продажа 30% нефтяной компании",
+  "why": "Цена названа в прессе, а строка бюджета её целиком не показывает"
+ },
+ {
+  "hypothesis": "H-CAPITAL-GAP-2002",
+  "take": true,
+  "case": "F03",
+  "operation": "шестой и седьмой выпуски",
+  "why": "Поступление капитала сверяется с отчётностью почти до тысячи тенге"
+ },
+ {
+  "hypothesis": "H-ALMEX-2001-NOMINEE-SOURCE",
+  "take": true,
+  "case": "F03",
+  "operation": "первые 9,96% нового владельца",
+  "why": "Не известны продавец, цена и деньги"
+ },
+ {
+  "hypothesis": "H-HALYK-KKB-MERGER-TRACK",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Обсуждение слияния, сделка не состоялась"
+ },
+ {
+  "hypothesis": "H-KSS-HALYK",
+  "take": true,
+  "case": "F04",
+  "operation": "кредиты строительной группе",
+  "why": "Остатки по годам есть, можно сверять долг"
+ },
+ {
+  "hypothesis": "H-CAP-CONTROL",
+  "take": true,
+  "case": "F06",
+  "operation": "контроль над владельцем нефтяной компании",
+  "why": "Залог и обмен бумаг меняют носителя риска без продажи самой компании"
+ },
+ {
+  "hypothesis": "H-HALYK-FUTURECAPITAL-KZMS",
+  "take": true,
+  "case": "F07",
+  "operation": "заём фирме, купившей пакет «Казахмыса»",
+  "why": "Возможный источник оплаты, но сумма не раскрыта"
+ },
+ {
+  "hypothesis": "H-HALYK-1994-NONSTATE",
+  "take": true,
+  "case": "F03",
+  "operation": "ранние частные акции банка",
+  "why": "Нужна исходная доля государства для расчёта размывания"
+ },
+ {
+  "hypothesis": "H-K3-RELATED-SUBSIDIARY",
+  "take": true,
+  "case": "F04",
+  "operation": "превышение предела на связанного заёмщика",
+  "why": "Есть доля капитала и сам капитал, поэтому риск можно посчитать"
+ },
+ {
+  "hypothesis": "H-K3-RELATED-COMMONDIR",
+  "take": true,
+  "case": "F04",
+  "operation": "превышение предела в 2003 году",
+  "why": "Общий директор — основание учёта, а не доказательство владения"
+ },
+ {
+  "hypothesis": "H-ALMATYKUS-GROUP",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Состав неизвестной группы компаний, операции банка не затронуты"
+ },
+ {
+  "hypothesis": "H-TSKHAI-FUNDED-ALMEX",
+  "take": true,
+  "case": "F03",
+  "operation": "чужие деньги для покупки акций",
+  "why": "Прямо спрашивает об источнике оплаты, платёжных бумаг нет"
+ },
+ {
+  "hypothesis": "H-KUAT-JUNE2001-TSKHAI",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Участие в торгах не дало сделки"
+ },
+ {
+  "hypothesis": "H-DOSTAR-GOSSNAB",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Происхождение предприятия без цены и потерь"
+ },
+ {
+  "hypothesis": "H-ALMEX-DELTA-PAR-2003",
+  "take": true,
+  "case": "F03",
+  "operation": "передача 1,5 млн акций по номиналу",
+  "why": "Цена ниже других сделок, разницу можно посчитать"
+ },
+ {
+  "hypothesis": "H-ALMEX-NONCASH-GAIN",
+  "take": true,
+  "case": "X01",
+  "operation": "неденежная прибыль покупателя",
+  "why": "Помогает не принять переоценку за деньги"
+ },
+ {
+  "hypothesis": "H-FUND-PEOPLE-CAPITAL",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Гипотеза о людях и доступе, а не о расчётах"
+ },
+ {
+  "hypothesis": "H-ALTYN-ALMA-COLLECTIVE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос об устройстве управления концерном"
+ },
+ {
+  "hypothesis": "H-ACCESS-FOR-EQUITY",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Обмен доли на доступ не выражен суммой"
+ },
+ {
+  "hypothesis": "H-LATE-GROWTH",
+  "take": true,
+  "case": "F03",
+  "operation": "время появления капитала покупателей",
+  "why": "Сопоставляет даты возможных источников и покупок"
+ },
+ {
+  "hypothesis": "H-ALMEX-1996-FOUNDERS",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Состав учредителей"
+ },
+ {
+  "hypothesis": "H-ASTEL-STATE-SHARE",
+  "take": true,
+  "case": "X02",
+  "operation": "доля государства в совместном предприятии связи",
+  "why": "Нужна точка отсчёта для расчёта перехода стоимости"
+ },
+ {
+  "hypothesis": "H-ASTEL-NEWTECH-SHIFT",
+  "take": true,
+  "case": "X02",
+  "operation": "переход бизнеса связи к частной фирме",
+  "why": "Проверяется, получил ли прежний совладелец оплату"
+ },
+ {
+  "hypothesis": "H-ASTEL-NEWBUILD",
+  "take": true,
+  "case": "X02",
+  "operation": "постройка сети заново на кредиты",
+  "why": "Довод за обычное объяснение: новая стоимость создана вложениями"
+ },
+ {
+  "hypothesis": "H-RODNIK-ALMEX-CIRCLE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Предмет — круг лиц, а не операция"
+ },
+ {
+  "hypothesis": "H-ASTEL-KTC-TURNOVER",
+  "take": true,
+  "case": "X02",
+  "operation": "закупки у связанной компании",
+  "why": "Оборот со связанной стороной можно сравнить с общим ростом"
+ },
+ {
+  "hypothesis": "H-KTC-SOVIET-ORIGIN",
+  "take": true,
+  "case": "X02",
+  "operation": "происхождение сети от государственных нефтяников",
+  "why": "Показывает, какое имущество внесла каждая сторона"
+ },
+ {
+  "hypothesis": "H-BAYLANYS-PRIVATE-PRE2001",
+  "take": true,
+  "case": "X02",
+  "operation": "состав внесённого частной стороной имущества",
+  "why": "Влияет на справедливость обмена долями"
+ },
+ {
+  "hypothesis": "H-KTC-MERGER-PARITY",
+  "take": true,
+  "case": "X02",
+  "operation": "обмен акций по номиналу",
+  "why": "Равные доли установлены по номиналу, независимая оценка не найдена"
+ },
+ {
+  "hypothesis": "H-TTC-SOVIET-ORIGIN",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Железнодорожная связь вне отобранных случаев"
+ },
+ {
+  "hypothesis": "H-ALMEX-2004-RESALE-FUNDING",
+  "take": true,
+  "case": "X01",
+  "operation": "перепродажа акций и оплата нового выпуска",
+  "why": "Суммы и даты близки, но движение денег не показано"
+ },
+ {
+  "hypothesis": "H-ALMEX-2004-JUNE-BLOCK",
+  "take": true,
+  "case": "X01",
+  "operation": "покупка 25 млн акций в июне 2004 года",
+  "why": "Число и цена точны, источник 4,09 млрд тенге не назван"
+ },
+ {
+  "hypothesis": "H-ALMEX-2004-BUYERS-FLEMING-NEOWICE",
+  "take": true,
+  "case": "X01",
+  "operation": "покупатели сентябрьского пакета",
+  "why": "Покупатели заплатили в несколько раз больше рынка, это надо объяснить"
+ },
+ {
+  "hypothesis": "H-HALYK-2004-BLOCK-RETURN",
+  "take": true,
+  "case": "X01",
+  "operation": "последующий путь проданного пакета",
+  "why": "Возврат пакета изменил бы экономический смысл продажи"
+ },
+ {
+  "hypothesis": "H-ALMEX-2004-JUNE-NOMINEE-RETURN",
+  "take": true,
+  "case": "X01",
+  "operation": "покупка у прежних держателей",
+  "why": "От связи сторон зависит, была ли цена независимой"
+ },
+ {
+  "hypothesis": "H-ABUOV-EXIT-2004",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Выход участника из фирмы без показанных расчётов"
+ },
+ {
+  "hypothesis": "H-MERIX-HANDOXX-LOAN",
+  "take": true,
+  "case": "X01",
+  "operation": "заём под пакет акций",
+  "why": "Заём показывает, кто позднее нёс риск"
+ },
+ {
+  "hypothesis": "H-BNP-2005-DILIGENCE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Переговоры без сделки"
+ },
+ {
+  "hypothesis": "H-APK-2005-QUASISTATE",
+  "take": true,
+  "case": "F04",
+  "operation": "погашение проблемного кредита покупкой государственной компании",
+  "why": "Потеря банка могла перейти к государственной компании"
+ },
+ {
+  "hypothesis": "H-KKB-TELECOM-DEPOSITS",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Перевод счетов дал остатки, но не показал убытка или льготной цены"
+ },
+ {
+  "hypothesis": "H-NELSON-1990S-TALKS",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Переговоры"
+ },
+ {
+  "hypothesis": "H-GIRAMAT-HALF",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Доля в компании связи без цены"
+ },
+ {
+  "hypothesis": "H-AMNESTY-2001",
+  "take": true,
+  "case": "F03",
+  "operation": "легализованные деньги как источник оплаты",
+  "why": "Возможность оплаты проверяема по датам, но не заменяет платёж"
+ },
+ {
+  "hypothesis": "H-GUARANTEED-CREDIT-1990S",
+  "take": true,
+  "case": "F12",
+  "operation": "импортные кредиты под гарантии государства",
+  "why": "Есть итог освоенных сумм и поручения бюджету платить"
+ },
+ {
+  "hypothesis": "H-TURKEY-KZ-PARTNER-2003",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Зарубежный тендер без казахстанской потери"
+ },
+ {
+  "hypothesis": "H-KAZSABTON-FUNDER",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Предмет — неназванный вкладчик, сумм по случаям нет"
+ },
+ {
+  "hypothesis": "H-ALIYEV-KULIBAYEV-EARLY-ALLIANCE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Отношения людей"
+ },
+ {
+  "hypothesis": "H-NURBANK-1999-COBUY",
+  "take": true,
+  "case": "F13",
+  "operation": "совместная покупка банка сахарной и нефтяной компаниями",
+  "why": "Вложение компаний известно, доли и цена не раскрыты"
+ },
+ {
+  "hypothesis": "H-MEDIA-TRANSFER-1999",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Средства массовой информации вне случаев, расчётов нет"
+ },
+ {
+  "hypothesis": "H-AI-KKB-CREDIT-1999",
+  "take": true,
+  "case": "F03",
+  "operation": "возможный кредит на государственный пакет",
+  "why": "Кредит изменил бы носителя риска, договора нет"
+ },
+ {
+  "hypothesis": "H-MMG-1999-HALYK-CREDIT",
+  "take": true,
+  "case": "F06",
+  "operation": "кредит на долю иностранного владельца",
+  "why": "Возможный источник, но кредит не показан"
+ },
+ {
+  "hypothesis": "H-SARSENOV-BRIDGE",
+  "take": true,
+  "case": "F03",
+  "operation": "круг покупателей трети банка",
+  "why": "Важен только для вопроса, кто платил"
+ },
+ {
+  "hypothesis": "H-NURBANK-CHAIR-LINK",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Должность не показывает движения денег"
+ },
+ {
+  "hypothesis": "H-KAZFUND-GENEVA-1995",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Утверждение о зарубежном счёте без проверяемых сумм по случаям"
+ },
+ {
+  "hypothesis": "H-HALYK-MANAGEMENT-CONTROL-1999",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Влияние на управление не является расчётом"
+ },
+ {
+  "hypothesis": "H-OIL-TRADERS-2001",
+  "take": true,
+  "case": "F03",
+  "operation": "выручка нефтяных торговцев как источник",
+  "why": "Статья называет источник, документы оплаты не найдены"
+ },
+ {
+  "hypothesis": "H-HALYK-STRATEGIC-TARGET",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Гипотеза о намерении"
+ },
+ {
+  "hypothesis": "H-HALYK-STRATEGIC-PRIORITY",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Гипотеза о намерении"
+ },
+ {
+  "hypothesis": "H-GROUP-MAJORITY-2002",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Подсчёт голосов по кругу лиц, а не финансовая операция"
+ },
+ {
+  "hypothesis": "H-ASIA-INVEST-UBO",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Конечный владелец важен, но расчёт от него не меняется"
+ },
+ {
+  "hypothesis": "H-MANAGERIAL-NETWORK",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Кадровые связи"
+ },
+ {
+  "hypothesis": "H-UNKNOWN-FIVE-2000",
+  "take": true,
+  "case": "F03",
+  "operation": "пять неназванных держателей 24%",
+  "why": "Они могли быть заёмщиками под залог этих же акций"
+ },
+ {
+  "hypothesis": "H-ALMEX-ROLLUP-2002",
+  "take": true,
+  "case": "F03",
+  "operation": "рост пакета до трети голосов",
+  "why": "Нужны цены покупок и отсрочки"
+ },
+ {
+  "hypothesis": "H-REGULATORY-CONTROL",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о знании регулятора"
+ },
+ {
+  "hypothesis": "H-ASYMMETRIC-ACCESS-TO-CAPITAL",
+  "take": true,
+  "case": "F03",
+  "operation": "доступ к выпускам и условиям",
+  "why": "Выгода от доступа измеряется разницей цен"
+ },
+ {
+  "hypothesis": "H-EARLY-NETWORK",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Сеть знакомств"
+ },
+ {
+  "hypothesis": "H-AI-IDENTITY",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Тождество юридического лица"
+ },
+ {
+  "hypothesis": "H-AI-ABUOV-1999",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Владелец фирмы без сведений об оплате"
+ },
+ {
+  "hypothesis": "H-AI-ACCESS-1999",
+  "take": true,
+  "case": "F03",
+  "operation": "обмен акций двух банков перед тендером",
+  "why": "Рост активов банка за счёт присоединения нельзя считать деньгами на покупку"
+ },
+ {
+  "hypothesis": "H-LATIMER-UBO",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Поздний владелец фирмы"
+ },
+ {
+  "hypothesis": "H-KRAMDS-CAPITAL-REDISTRIBUTION",
+  "take": true,
+  "case": "F01",
+  "operation": "невозвращённые кредиты и последующие активы",
+  "why": "Главный вопрос пилота: есть ли документ от кредита до актива"
+ },
+ {
+  "hypothesis": "H-KRAMDS-PREFERENTIAL-LENDING",
+  "take": true,
+  "case": "F01",
+  "operation": "кредиты на льготных условиях",
+  "why": "Известны 76 млн тенге работникам и слова о беспроцентных кредитах"
+ },
+ {
+  "hypothesis": "H-KRAMDS-CAPITAL-CONVERSION",
+  "take": true,
+  "case": "F01",
+  "operation": "вложения банка в здания",
+  "why": "Сумма 1,4 млрд тенге названа, продажа и цена почти нет"
+ },
+ {
+  "hypothesis": "H-KRAMDS-DEBT-REDISTRIBUTION",
+  "take": true,
+  "case": "F01",
+  "operation": "порядок выплат кредиторам",
+  "why": "Кредиторы получили разное: граждане почти всё, Нацбанк списал долг"
+ },
+ {
+  "hypothesis": "H-KRAMDS-ASSET-LIABILITY-SEPARATION",
+  "take": true,
+  "case": "F01",
+  "operation": "передача заводов без ясной судьбы долгов",
+  "why": "По части заводов видно, у кого остались долги"
+ },
+ {
+  "hypothesis": "H-KRAMDS-MANAGERIAL-CONTINUITY",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Переход людей на новую работу не показывает перехода денег"
+ },
+ {
+  "hypothesis": "H-KRAMDS-PUBLIC-LOSS",
+  "take": true,
+  "case": "F01",
+  "operation": "потери государства",
+  "why": "Списание 1,76 млрд тенге подтверждено отчётом Нацбанка"
+ },
+ {
+  "hypothesis": "H-KRAMDS-PRIVATIZATION-FINANCING",
+  "take": true,
+  "case": "F01",
+  "operation": "кредит на покупку предприятия",
+  "why": "Проверено: ни одной пары «кредит банка — покупка завода» документ не соединяет"
+ },
+ {
+  "hypothesis": "H-REGULATORY-ASYMMETRY",
+  "take": true,
+  "case": "F15",
+  "operation": "разные решения надзора по банкам",
+  "why": "Сравнение поддержки и потерь по банкам возможно числами"
+ },
+ {
+  "hypothesis": "H-ALTYN-BUILDING-TBN",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Одно здание без цены"
+ },
+ {
+  "hypothesis": "H-ALMEX-2007-VISOR-REST",
+  "take": true,
+  "case": "X01",
+  "operation": "выкуп остатка пакета в 2007 году",
+  "why": "Завершает путь пакета, проданного выше рынка"
+ },
+ {
+  "hypothesis": "H-HALYK-UST-PLEDGE-2004",
+  "take": true,
+  "case": "F04",
+  "operation": "залог ценных бумаг банка за чужой заём",
+  "why": "Банк нёс чужой риск примерно на 14 млрд тенге"
+ },
+ {
+  "hypothesis": "C6",
+  "take": true,
+  "case": "F08",
+  "operation": "передача крупных заводов иностранным компаниям",
+  "why": "Общий вывод проверяется деньгами отдельных сделок"
+ },
+ {
+  "hypothesis": "C7",
+  "take": true,
+  "case": "F14",
+  "operation": "швейцарская компания как держатель рудника",
+  "why": "Рост капитала компании показывает вложение, но не владельца"
+ },
+ {
+  "hypothesis": "C1",
+  "take": true,
+  "case": "F14",
+  "operation": "фонды как сборщики пакетов",
+  "why": "Есть доля фондов и последующая передача управления"
+ },
+ {
+  "hypothesis": "C2",
+  "take": true,
+  "case": "F14",
+  "operation": "скупка купонов у населения",
+  "why": "Цена купона нужна для оценки того, что получили граждане"
+ },
+ {
+  "hypothesis": "C3",
+  "take": true,
+  "case": "F08",
+  "operation": "продажа крупнейших предприятий за деньги",
+  "why": "Позволяет сравнить денежные и купонные продажи"
+ },
+ {
+  "hypothesis": "C4",
+  "take": true,
+  "case": "F14",
+  "operation": "переход имущества фондов к банкам",
+  "why": "Нужна цена, по которой банки получили активы фондов"
+ },
+ {
+  "hypothesis": "C5",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Преемственность фондов по названию без суммы"
+ },
+ {
+  "hypothesis": "H-AVISO",
+  "take": true,
+  "case": "F12",
+  "operation": "поддельные платёжные документы",
+  "why": "Названы суммы, но путь к покупкам предприятий не показан"
+ },
+ {
+  "hypothesis": "H-DEVAL",
+  "take": true,
+  "case": "F08",
+  "operation": "ухудшение заводов до продажи",
+  "why": "Проверяется динамикой выручки и долгов, а не словами о намерении"
+ },
+ {
+  "hypothesis": "H-MGMT",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Кадровые перестановки"
+ },
+ {
+  "hypothesis": "H-SUGAR",
+  "take": true,
+  "case": "F13",
+  "operation": "накопление в сахарной отрасли",
+  "why": "Есть выпуски акций, торговые кредиты и заявленная цена продажи"
+ },
+ {
+  "hypothesis": "H-RESTRUCT",
+  "take": true,
+  "case": "F11",
+  "operation": "передача имущества без части долгов",
+  "why": "Основной случай для сверки: кто получил завод и кто остался с долгом"
+ },
+ {
+  "hypothesis": "H-DORMANT",
+  "take": true,
+  "case": "X03",
+  "operation": "списание неподвижных вкладов в доход",
+  "why": "Сумма 3,7 млрд тенге больше годовой прибыли банка"
+ },
+ {
+  "hypothesis": "H-COMP",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Общая программа выплат гражданам без данных о распределении между банками"
+ },
+ {
+  "hypothesis": "H-PREDEBT",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Старые советские долги, суммы по случаям не выделены"
+ },
+ {
+  "hypothesis": "H-PENSION-AGENT",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Обычная платная услуга банка государству, льгота не показана"
+ },
+ {
+  "hypothesis": "H-GSEC-TAX",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Налоговый порядок был общим для банков"
+ },
+ {
+  "hypothesis": "H-FX-HEDGE",
+  "take": true,
+  "case": "X03",
+  "operation": "защита вкладов и валютный расчёт 1999 года",
+  "why": "Доход от разовой государственной программы меняет прибыль банка"
+ },
+ {
+  "hypothesis": "H-TRADE-FUND",
+  "take": true,
+  "case": "F02",
+  "operation": "внешние кредитные линии банка",
+  "why": "Гарантии по линиям объясняют часть плохих кредитов"
+ },
+ {
+  "hypothesis": "H-NPF-FOUNDERS",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Общее участие в фонде не показывает льготной сделки"
+ },
+ {
+  "hypothesis": "H-OIL-PROJECT",
+  "take": true,
+  "case": "F04",
+  "operation": "проектные кредиты под обеспечение",
+  "why": "Нужно отделить кредитный риск банка от риска государственных компаний"
+ },
+ {
+  "hypothesis": "H-OIL-NOTES",
+  "take": true,
+  "case": "F04",
+  "operation": "покупка векселей нефтяных компаний",
+  "why": "Скидка по векселям может быть доходом или скрытой поддержкой"
+ },
+ {
+  "hypothesis": "H-POST-RESTRUCT",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Передача почтовых функций без суммы потерь"
+ },
+ {
+  "hypothesis": "H-OIL-BONDS",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Обычная услуга размещения облигаций"
+ },
+ {
+  "hypothesis": "H-NPC",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Расчётный центр был общим для банков"
+ },
+ {
+  "hypothesis": "H-CARD-INFRA",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Преимущество от старой карточной сети не выражено суммой"
+ },
+ {
+  "hypothesis": "H-POST-REFINANCE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Замена кредита облигациями, потери не показаны"
+ },
+ {
+  "hypothesis": "H-NPC-STAKE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Малая сделка с неназванным продавцом"
+ },
+ {
+  "hypothesis": "H-NPC-COMPETITION",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о соперничестве банков"
+ },
+ {
+  "hypothesis": "H-DIANETLINE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Происхождение малого актива связи"
+ },
+ {
+  "hypothesis": "H-TELECOM",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Оценка пользы от дочерней компании, а не спорная операция"
+ },
+ {
+  "hypothesis": "H-VENTURE-JV",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Поздний совместный фонд вне случаев"
+ },
+ {
+  "hypothesis": "H-ALMATY-VC",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Преемственность контроля без сумм"
+ },
+ {
+  "hypothesis": "H-ABG-TELECOM",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Сопоставление связей"
+ },
+ {
+  "hypothesis": "H-CAREER-NET",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Карьерные связи"
+ },
+ {
+  "hypothesis": "H-KTC-PRIV",
+  "take": true,
+  "case": "X02",
+  "operation": "переход оператора связи к частному владельцу",
+  "why": "Можно проследить доли и номинальную цену"
+ },
+ {
+  "hypothesis": "H-KTC-VISOR",
+  "take": true,
+  "case": "X02",
+  "operation": "пакеты частного держателя",
+  "why": "Нужны цена покупки и конечный владелец"
+ },
+ {
+  "hypothesis": "H-KTC-CONTRACT",
+  "take": true,
+  "case": "X02",
+  "operation": "закупки прежнего государственного владельца",
+  "why": "Государственная выручка могла поддерживать частную стоимость"
+ },
+ {
+  "hypothesis": "H-KTC-HALYK-CREDIT",
+  "take": true,
+  "case": "X02",
+  "operation": "кредиты Народного банка оператору связи",
+  "why": "Проверка условий кредита возможной связанной стороне"
+ },
+ {
+  "hypothesis": "H-NPF-SELF-HOLD",
+  "take": true,
+  "case": "F16",
+  "operation": "покупка фондом акций своего банка",
+  "why": "Деньги вкладчиков укрепили капитал банка, риск остался у вкладчиков"
+ },
+ {
+  "hypothesis": "H-NPF-COMMISSION",
+  "take": true,
+  "case": "F16",
+  "operation": "комиссии пенсионного бизнеса",
+  "why": "Комиссия — видимая выгода управляющего, её размер известен"
+ },
+ {
+  "hypothesis": "H-NPF-2009-JUMP",
+  "take": true,
+  "case": "F16",
+  "operation": "рост пакета фонда в первой половине 2009 года",
+  "why": "Число новых акций известно почти точно"
+ },
+ {
+  "hypothesis": "H-NPF-2009-PREEMPT",
+  "take": true,
+  "case": "F16",
+  "operation": "подписка фонда по преимущественному праву",
+  "why": "Определяет сумму до 15 млрд тенге"
+ },
+ {
+  "hypothesis": "H-FX-RETAIL-SHARE",
+  "take": true,
+  "case": "X03",
+  "operation": "перевод вкладов в валюту в 1999 году",
+  "why": "Показывает обычную причину роста банка"
+ },
+ {
+  "hypothesis": "H-NPF-2009-SWAP",
+  "take": true,
+  "case": "F16",
+  "operation": "обратный выкуп привилегированных акций",
+  "why": "Цена выкупа ниже цены подписки, разницу можно посчитать"
+ },
+ {
+  "hypothesis": "H-2009-PLACEMENT-PRICE",
+  "take": true,
+  "case": "F05",
+  "operation": "размещение акций по цене государства",
+  "why": "Выгода зависит от биржевой цены в день размещения"
+ },
+ {
+  "hypothesis": "H-RP-KMG-2002",
+  "take": true,
+  "case": "F04",
+  "operation": "кредиты нефтяной группе в составе связанных сторон",
+  "why": "Состав круга меняет сумму больше чем вдвое"
+ },
+ {
+  "hypothesis": "H-RP-LOANS-2002",
+  "take": true,
+  "case": "F04",
+  "operation": "скачок кредитов связанным сторонам",
+  "why": "Три версии отчётности дают разные суммы на одну дату"
+ },
+ {
+  "hypothesis": "H-NPF-PREF-2002",
+  "take": true,
+  "case": "F16",
+  "operation": "покупка привилегированных акций в 2002 году",
+  "why": "Номинал и уплаченная сумма различаются в полтора раза"
+ },
+ {
+  "hypothesis": "H-KTC-SPLIT",
+  "take": true,
+  "case": "X02",
+  "operation": "раздел государственного пакета в 2005 году",
+  "why": "Отчётность раскрывает число акций и сумму по каждому из трёх покупателей"
+ },
+ {
+  "hypothesis": "H-2009-RESALE",
+  "take": true,
+  "case": "F16",
+  "operation": "покупка и биржевые сделки осенью 2009 года",
+  "why": "Совпадение числа акций требует биржевых записей, а не вывода"
+ },
+ {
+  "hypothesis": "H-RP-LATE-2001",
+  "take": true,
+  "case": "F04",
+  "operation": "рост кредитов в конце 2001 года",
+  "why": "Кредиты появились одновременно с перепродажей пакета банка"
+ },
+ {
+  "hypothesis": "H-NET-CHEAP-ISSUE",
+  "take": true,
+  "case": "F03",
+  "operation": "дешёвый новый выпуск",
+  "why": "Повторяется в нескольких компаниях, выгоду считаем только диапазоном"
+ },
+ {
+  "hypothesis": "H-NET-DEFERRED-PRICE",
+  "take": true,
+  "case": "F06",
+  "operation": "цена, оплаченная позже или прибылью самого предприятия",
+  "why": "Нужно отделить обещание от уплаченных денег"
+ },
+ {
+  "hypothesis": "H-NET-NOMINEE-PAUSE",
+  "take": true,
+  "case": "F07",
+  "operation": "временный держатель пакета",
+  "why": "Временный держатель может не нести риск и не получать выгоду"
+ },
+ {
+  "hypothesis": "H-NET-TEN-PERCENT",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Повтор размера доли сам по себе не операция"
+ },
+ {
+  "hypothesis": "H-NET-LOCAL-WINNER",
+  "take": true,
+  "case": "F02",
+  "operation": "торги только для своих покупателей",
+  "why": "Ограничение круга могло снизить цену, но второй цены нет"
+ },
+ {
+  "hypothesis": "H-NET-PENSION-CAPITAL",
+  "take": true,
+  "case": "F16",
+  "operation": "пенсионные деньги в капитале банков",
+  "why": "Показывает, кто нёс риск новых акций"
+ },
+ {
+  "hypothesis": "H-NET-RESCUE-TERMS",
+  "take": true,
+  "case": "F05",
+  "operation": "разные условия спасения банков",
+  "why": "Условия входа и выхода государства известны числами"
+ },
+ {
+  "hypothesis": "H-NET-STATE-REBUY",
+  "take": true,
+  "case": "F06",
+  "operation": "обратная покупка государством",
+  "why": "Сравнение цен продажи и выкупа требует учёта вложений и цен на сырьё"
+ },
+ {
+  "hypothesis": "H-NET-EXIT-MONEY",
+  "take": true,
+  "case": "X01",
+  "operation": "деньги от выхода из бизнеса",
+  "why": "Даты поступлений проверяют, годились ли они для покупок"
+ },
+ {
+  "hypothesis": "H-NET-FOREIGN-SELLER",
+  "take": true,
+  "case": "F10",
+  "operation": "иностранный продавец в конце цепочки",
+  "why": "Помогает увидеть, у кого осталась прибыль от перепродажи"
+ }
+]

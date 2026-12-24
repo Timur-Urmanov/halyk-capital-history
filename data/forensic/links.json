@@ -1,0 +1,1066 @@
+[
+ {
+  "id": "FH-F01-related_lending",
+  "case": "F01",
+  "historical": [
+   "H-KRAMDS-PREFERENTIAL-LENDING",
+   "H-KRAMDS-CAPITAL-REDISTRIBUTION"
+  ],
+  "claims": [
+   "H3190",
+   "H3191",
+   "H3192",
+   "H3194",
+   "H3195",
+   "H3196",
+   "H3197",
+   "H3203",
+   "H3204",
+   "H3205",
+   "H3214",
+   "H3228",
+   "H3318"
+  ],
+  "sources": [
+   "KR2_EUROM9611",
+   "KR2_RFERL9610",
+   "KR4_PAN9639",
+   "KR_PAN9640",
+   "NBKNPC04",
+   "WB6880",
+   "WB98"
+  ],
+  "nodes": [
+   "kramds_bank",
+   "nbk"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": []
+ },
+ {
+  "id": "FH-F01-debt_shifting",
+  "case": "F01",
+  "historical": [
+   "H-KRAMDS-ASSET-LIABILITY-SEPARATION",
+   "H-KRAMDS-DEBT-REDISTRIBUTION"
+  ],
+  "claims": [
+   "H3171",
+   "H3177",
+   "H3180",
+   "H3182",
+   "H3183",
+   "H3241",
+   "H3245",
+   "H3246",
+   "H3247",
+   "H3248",
+   "H3251",
+   "H3358",
+   "H3359",
+   "H3360",
+   "H3361",
+   "H3364"
+  ],
+  "sources": [
+   "FBIS_951108",
+   "KR5_P950781",
+   "KR5_P951420",
+   "KR5_P951671",
+   "KRL3_P951120",
+   "KRL3_P960758",
+   "KRL3_U952700",
+   "KR_U1257N",
+   "P940175",
+   "U931257"
+  ],
+  "nodes": [
+   "gki",
+   "japan_chrome",
+   "kazchrome",
+   "kramds_nak",
+   "state_kz"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G0521ebc0c9",
+   "G407bea3a1a",
+   "G780bcde173",
+   "G81e3d4fa21",
+   "G875b39a2d4",
+   "Gcf60571b4d",
+   "Ge8dffa073f",
+   "Gfca1a0c5e5"
+  ]
+ },
+ {
+  "id": "FH-F01-preferential",
+  "case": "F01",
+  "historical": [
+   "H-KRAMDS-DEBT-REDISTRIBUTION",
+   "H-REGULATORY-ASYMMETRY"
+  ],
+  "claims": [
+   "H3210",
+   "H3211",
+   "H3212",
+   "H3228",
+   "H3232",
+   "H3233"
+  ],
+  "sources": [
+   "IMFWP9896D",
+   "KR4_PAN9639",
+   "KR4_WPS2484",
+   "KR_PAN9640",
+   "PANOR97_22"
+  ],
+  "nodes": [
+   "halyk",
+   "kramds_bank",
+   "nbk"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": []
+ },
+ {
+  "id": "FH-F01-privatized_gains_socialized_losses",
+  "case": "F01",
+  "historical": [
+   "H-KRAMDS-PUBLIC-LOSS",
+   "H-REGULATORY-ASYMMETRY",
+   "H-KRAMDS-CAPITAL-REDISTRIBUTION"
+  ],
+  "claims": [
+   "H3191",
+   "H3201",
+   "H3202",
+   "H3203",
+   "H3204",
+   "H3228",
+   "H3238",
+   "H3239",
+   "H3298",
+   "H3299",
+   "H3300"
+  ],
+  "sources": [
+   "IMFWP9896D",
+   "KR2_RFERL9610",
+   "KR4_NBKAR03",
+   "KR4_PAN9639",
+   "NBKAR00",
+   "NBKNPC02",
+   "NBKNPC04",
+   "WB6880"
+  ],
+  "nodes": [
+   "kramds_bank",
+   "nbk"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": []
+ },
+ {
+  "id": "FH-F02-privatized_gains_socialized_losses",
+  "case": "F02",
+  "historical": [
+   "H-REGULATORY-ASYMMETRY",
+   "H-1990"
+  ],
+  "claims": [
+   "H348",
+   "H1829",
+   "H1973",
+   "H2985",
+   "H2986",
+   "H3205",
+   "H3308",
+   "H3352",
+   "H3389",
+   "H3421",
+   "H3432",
+   "H3585",
+   "H3842"
+  ],
+  "sources": [
+   "ICSBTA",
+   "IMFWP9896D",
+   "KR7_Z50",
+   "KRL4_PAN9812",
+   "P66UNIDO",
+   "P980000158",
+   "P98025",
+   "PANOR97_24",
+   "Q3_ALM1756",
+   "WB18013T",
+   "WB98"
+  ],
+  "nodes": [
+   "alem_bank",
+   "minfin",
+   "nbk",
+   "rehab_bank",
+   "turan_bank",
+   "turanalem"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G1e86c163f3",
+   "G51f986f68e",
+   "G6c4504b319",
+   "G7bcd4e8e79",
+   "Gb285bf14c3",
+   "Ge02767ef62"
+  ]
+ },
+ {
+  "id": "FH-F03-dilution",
+  "case": "F03",
+  "historical": [
+   "H-ISSUE5-STATE-WAIVER",
+   "H-ISSUE5-BLOCK-2002",
+   "H-NET-CHEAP-ISSUE",
+   "H-CAPITAL-GAP-2002",
+   "H-ASYMMETRIC-ACCESS-TO-CAPITAL",
+   "H-DELTA"
+  ],
+  "claims": [
+   "H129",
+   "H170",
+   "H1113",
+   "H1231",
+   "H1265",
+   "H1352",
+   "H1440",
+   "H1579",
+   "H1600",
+   "H1601",
+   "H1612",
+   "H2084",
+   "H2208",
+   "H2639",
+   "H2973",
+   "H2977"
+  ],
+  "sources": [
+   "CHHAL00R",
+   "HAL02",
+   "HAL04M",
+   "HAL06",
+   "HALAR02",
+   "HALQ103",
+   "HSBK04M5",
+   "KASE106016",
+   "KASE129842",
+   "KASE92359",
+   "KASE94774",
+   "KASE94831",
+   "KASE98773"
+  ],
+  "nodes": [
+   "almex",
+   "atf",
+   "delta",
+   "halyk",
+   "halyk_npf"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G0ff23aa9c7",
+   "G18ca62fd41",
+   "G1b8dfe8b95",
+   "G20d3fd56c9",
+   "G2119616203",
+   "G32b4bdcb8a",
+   "G33f8009c9b",
+   "G366bf31754",
+   "G3ba20cf9c1",
+   "G4e08158dee",
+   "G55e73cd8c0",
+   "G68e6af22d7",
+   "G720ac983db",
+   "G7336b23bbf",
+   "G83e0af3355",
+   "G943107a986",
+   "Ga309c14e19",
+   "Gd3e139b1b0",
+   "Gd61951f1ce",
+   "Gdb7ff1bc21",
+   "Gfa84e4aa1b",
+   "Gff3d470eb8"
+  ]
+ },
+ {
+  "id": "FH-F04-related_lending",
+  "case": "F04",
+  "historical": [
+   "H-RP-LOANS-2002",
+   "H-RP-LATE-2001",
+   "H-K3-RELATED-COMMONDIR",
+   "H-K3-RELATED-SUBSIDIARY",
+   "H-HALYK-UST-PLEDGE-2004"
+  ],
+  "claims": [
+   "H129",
+   "H313",
+   "H414",
+   "H1226",
+   "H1227",
+   "H1228",
+   "H1229",
+   "H1286",
+   "H1382",
+   "H1385",
+   "H2180",
+   "H2182",
+   "H3862"
+  ],
+  "sources": [
+   "CHHAL00R",
+   "HAL01DT",
+   "HAL02",
+   "HAL03",
+   "HAL04E",
+   "HAL04F",
+   "HAL06",
+   "HSBK04C",
+   "HSBKAUD02R"
+  ],
+  "nodes": [
+   "almex",
+   "halyk"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G0ff23aa9c7",
+   "G109fcf7fb7",
+   "G18ca62fd41",
+   "G1b8dfe8b95",
+   "G2119616203",
+   "G366bf31754",
+   "G3e39fa13c0",
+   "G4e08158dee",
+   "G74099ebef3",
+   "G81631e4e83",
+   "G943107a986",
+   "Ga309c14e19",
+   "Gb5908b7fb8",
+   "Gd3e139b1b0",
+   "Gd4b4a4d4f3",
+   "Gd61951f1ce",
+   "Geea768b8f6"
+  ]
+ },
+ {
+  "id": "FH-F05-preferential",
+  "case": "F05",
+  "historical": [
+   "H-REGULATORY-ASYMMETRY"
+  ],
+  "claims": [
+   "H207",
+   "H213",
+   "H214",
+   "H219",
+   "H246",
+   "H257",
+   "H264",
+   "H265",
+   "H270",
+   "H288",
+   "H2797"
+  ],
+  "sources": [
+   "HAL08",
+   "HAL09F",
+   "HAL11F",
+   "HAL11N",
+   "HAL12N",
+   "HAL14H",
+   "HALAR11R",
+   "HALAR12",
+   "PANOR09_04",
+   "RNS100622",
+   "RNS110310"
+  ],
+  "nodes": [
+   "almex",
+   "halyk",
+   "samruk"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G1d52128165",
+   "G1dd716a124",
+   "G3b1d6bb8a8",
+   "G4364917d8d",
+   "G4e6cb526a8",
+   "G5f8581e8cb",
+   "G659059aef3",
+   "G785680b5c4",
+   "G802f4fa49d",
+   "Ga0867f8e61",
+   "Gb010d6a564",
+   "Gbf07fde2a5",
+   "Gd0427c4e08",
+   "Gda1467bb85",
+   "Gf523b0c662"
+  ]
+ },
+ {
+  "id": "FH-F06-self_financed",
+  "case": "F06",
+  "historical": [
+   "H-MMG-CASH",
+   "H-CAP-CONTROL"
+  ],
+  "claims": [
+   "H3788",
+   "H3791",
+   "H3793"
+  ],
+  "sources": [
+   "S104R1_MMGFS08",
+   "S104R1_MMGQ206"
+  ],
+  "nodes": [
+   "cap",
+   "mmg"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G053b935a79",
+   "G147231833e",
+   "G81a10f5bd0",
+   "Gb1affefd7e",
+   "Gde0c299919",
+   "Ge5cc36c32a"
+  ]
+ },
+ {
+  "id": "FH-F06-tunneling",
+  "case": "F06",
+  "historical": [
+   "H-MMG-CASH",
+   "H-CAP-CONTROL"
+  ],
+  "claims": [
+   "H600",
+   "H1286",
+   "H3699",
+   "H3710",
+   "H3768",
+   "H3769",
+   "H3774",
+   "H3776",
+   "H3791"
+  ],
+  "sources": [
+   "HSBKAUD02R",
+   "MMGP05",
+   "S101R1_KASE86676",
+   "S103A_MMGBAL04",
+   "S103R2_KASE91545",
+   "S103R2_MMGAUD04",
+   "S104R1_MMGQ206"
+  ],
+  "nodes": [
+   "cap",
+   "mmg"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G053b935a79",
+   "G81a10f5bd0",
+   "G908936217d",
+   "G99cf8995fb",
+   "G9b5f6eb092",
+   "G9faad0d5ef",
+   "Gb1affefd7e",
+   "Gb972a085b6",
+   "Gbe42f9239e",
+   "Gc50f3fa28b",
+   "Gca5f636023",
+   "Gde0c299919",
+   "Gde10773e02"
+  ]
+ },
+ {
+  "id": "FH-F07-self_financed",
+  "case": "F07",
+  "historical": [
+   "H-HALYK-FUTURECAPITAL-KZMS",
+   "C6"
+  ],
+  "claims": [
+   "H1921",
+   "H1922",
+   "H1925",
+   "H1926",
+   "H1928",
+   "H1960",
+   "H1985",
+   "H1995",
+   "H2001",
+   "H2002",
+   "H2009",
+   "H2146"
+  ],
+  "sources": [
+   "KASE106363",
+   "KASE106371",
+   "KASE108642",
+   "KASE114394",
+   "KASE152797",
+   "KASE156272",
+   "KASE98780",
+   "KASE98837",
+   "KASE99730",
+   "P66SCT2003",
+   "P66SCTO2001"
+  ],
+  "nodes": [
+   "cuprum",
+   "fyucher_kepital",
+   "halyk",
+   "kazakhmys_corp",
+   "minfin",
+   "samsung_ct"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G0ea9b5a34e",
+   "G2ce28ca120",
+   "G33d7dedbfa",
+   "G371307acb8",
+   "G37fc8c832d",
+   "G4b41bf53d0",
+   "G4e33d0dc07",
+   "G7de67bead1",
+   "G82b875d148",
+   "G86fed32c34",
+   "G97e3ad4001",
+   "Gaa5081aa07",
+   "Gb4719aaec8",
+   "Gc1193b944f",
+   "Gd4f165f37a",
+   "Gf6cc1f3029"
+  ]
+ },
+ {
+  "id": "FH-F08-preferential",
+  "case": "F08",
+  "historical": [
+   "C6",
+   "H-KRAMDS-ASSET-LIABILITY-SEPARATION"
+  ],
+  "claims": [
+   "H019",
+   "H020",
+   "H543",
+   "H3247",
+   "H3248",
+   "H3251",
+   "H3260",
+   "H3261",
+   "H3266",
+   "H3415"
+  ],
+  "sources": [
+   "BAIG12",
+   "CCG99",
+   "FBIS_951108",
+   "KR5_FB0545",
+   "KR5_P951318",
+   "KR5_P951420",
+   "KR5_PAN9739",
+   "KR5_PAN9801",
+   "LUND"
+  ],
+  "nodes": [
+   "donskoi_gok",
+   "ferrokhrom",
+   "japan_chrome",
+   "kazchrome",
+   "trans_world"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G0521ebc0c9",
+   "G250be3ef46",
+   "G407bea3a1a",
+   "G875b39a2d4",
+   "G94764f38da",
+   "Gaccfeefc88",
+   "Gbc5b58e9ec",
+   "Gcf60571b4d",
+   "Ge8dffa073f"
+  ]
+ },
+ {
+  "id": "FH-F09-debt_shifting",
+  "case": "F09",
+  "historical": [
+   "H-KRAMDS-ASSET-LIABILITY-SEPARATION"
+  ],
+  "claims": [
+   "H108",
+   "H3403",
+   "H3404",
+   "H3405",
+   "H3406",
+   "H3410",
+   "H3420"
+  ],
+  "sources": [
+   "KR1_FB0837",
+   "KRL5_FB0809",
+   "KRL5_PAN9821",
+   "KRL5_PAN9906",
+   "PANOR00_09",
+   "PANOR98_25",
+   "USGS98"
+  ],
+  "nodes": [
+   "ispat_karmet",
+   "turan_bank"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "Gee4518e457"
+  ]
+ },
+ {
+  "id": "FH-F10-self_financed",
+  "case": "F10",
+  "historical": [
+   "H-CAIH-KKB-FUNDS"
+  ],
+  "claims": [
+   "H056",
+   "H057",
+   "H058",
+   "H060",
+   "H1139",
+   "H2852"
+  ],
+  "sources": [
+   "FBIS_960604",
+   "OECD98",
+   "PKZ04",
+   "PKZ40F02",
+   "SHN01"
+  ],
+  "nodes": [
+   "caih",
+   "hurricane",
+   "kazvit",
+   "kkb",
+   "shnos"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G05605eec8d",
+   "G40175c16dc",
+   "G5b8e6781d3",
+   "G78b0877347",
+   "G8da70c6b83",
+   "Gbaea592b0d",
+   "Gc4d114d3af",
+   "Ge713f49b78",
+   "Gff8bd1a469"
+  ]
+ },
+ {
+  "id": "FH-F11-debt_shifting",
+  "case": "F11",
+  "historical": [
+   "H-RESTRUCT",
+   "H-REGULATORY-ASYMMETRY"
+  ],
+  "claims": [
+   "H325",
+   "H343",
+   "H633",
+   "H1828",
+   "H3263",
+   "H3351",
+   "H3352",
+   "H3421"
+  ],
+  "sources": [
+   "IMFWP9896D",
+   "K2044",
+   "KR5_P950656",
+   "KRL2_PAN9718",
+   "P656",
+   "PANOR97_24",
+   "PECK04SH",
+   "WB98"
+  ],
+  "nodes": [
+   "nbk",
+   "rehab_bank",
+   "shymkent_lead"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G3b48b48f4e",
+   "G78db3621ce",
+   "G9d403f046d",
+   "Gb169c1a4bb"
+  ]
+ },
+ {
+  "id": "FH-F12-privatized_gains_socialized_losses",
+  "case": "F12",
+  "historical": [
+   "H-GUARANTEED-CREDIT-1990S",
+   "H-AVISO"
+  ],
+  "claims": [
+   "H2837",
+   "H2888",
+   "H2893",
+   "H2894",
+   "H2899",
+   "H2901",
+   "H2905",
+   "H3898"
+  ],
+  "sources": [
+   "FBIS_950331",
+   "P940855",
+   "P960308",
+   "P960652",
+   "P971860",
+   "P990702",
+   "R960570",
+   "S109R1_P940928"
+  ],
+  "nodes": [
+   "alem_bank",
+   "minfin",
+   "nbk",
+   "state_kz"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G02490aaa80",
+   "G041ea5403f",
+   "G0447b21a55",
+   "G102a7e89cf",
+   "G1568d698ae",
+   "G1aa142190a",
+   "G2a6963fd36",
+   "G305f9678c8",
+   "G31a52ee611",
+   "G3c8906b596",
+   "G3d0a22c374",
+   "G485ba0c9d5",
+   "G517efaf1f9",
+   "G5860c18efe",
+   "G5d66c1a3c8",
+   "G6495ff8a15",
+   "G66591106b5",
+   "G698f934946",
+   "G6f21cbfc6a",
+   "G8d6a155539",
+   "G958ad9cfc8",
+   "G96edb4ad51",
+   "G9a6d9eaf5c",
+   "G9a6e6080ea",
+   "Ga8e68d0fbf",
+   "Gbe0d837252",
+   "Gc12de21b1f",
+   "Gc3ba5b0e65",
+   "Gd3ff1c4d4e",
+   "Gf1035a55bf"
+  ]
+ },
+ {
+  "id": "FH-F13-dilution",
+  "case": "F13",
+  "historical": [
+   "H-SUGAR",
+   "H-SUGAR-DILUTION",
+   "H-SUGAR-COUPON"
+  ],
+  "claims": [
+   "H657",
+   "H1204",
+   "H1205",
+   "H3779"
+  ],
+  "sources": [
+   "KANTP02",
+   "KASEKANT02",
+   "KASEKANT03S",
+   "S103R3_PAN9846"
+  ],
+  "nodes": [
+   "kant",
+   "sugar_center"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G2b011261bb",
+   "G3287addb0b",
+   "G7de6fd0ab0",
+   "Gd59780651d",
+   "Gec08087bd4"
+  ]
+ },
+ {
+  "id": "FH-F14-undervaluation",
+  "case": "F14",
+  "historical": [
+   "C1",
+   "C7"
+  ],
+  "claims": [
+   "H560",
+   "H561",
+   "H562",
+   "H564",
+   "H565"
+  ],
+  "sources": [
+   "KARAV98ZH",
+   "NEWEUR14ZH"
+  ],
+  "nodes": [
+   "gki",
+   "kazpotrebsoyuz",
+   "nakosta",
+   "zhairem"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G10ef3481e1",
+   "G21545982d9",
+   "G2f67da1584",
+   "G3c6a69146c",
+   "G5d96de9c62",
+   "G646d03ae3d",
+   "G7c88326737",
+   "G8ac53ab457",
+   "Gc312bacd30",
+   "Ge44d7ef1cd",
+   "Gf25955e7d1"
+  ]
+ },
+ {
+  "id": "FH-F15-related_lending",
+  "case": "F15",
+  "historical": [
+   "H-KRAMDS-PREFERENTIAL-LENDING",
+   "H-REGULATORY-ASYMMETRY"
+  ],
+  "claims": [
+   "H1394",
+   "H2473",
+   "H3202",
+   "H3205",
+   "H4226",
+   "H4227",
+   "H4228"
+  ],
+  "sources": [
+   "KN99164",
+   "NBKAR00",
+   "S115_PAN0707",
+   "S115_VTBCOURT",
+   "S115_VTBHOUSE",
+   "WB98",
+   "WL07AS1512"
+  ],
+  "nodes": [
+   "komirbank",
+   "kramds_bank",
+   "nbk"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G0f279376c3",
+   "G67b9cc02e0",
+   "G6805f39914",
+   "G9caf7d046d",
+   "Ga22b9ac3ee",
+   "Gca5e86a3d8",
+   "Gcd3dc0659e"
+  ]
+ },
+ {
+  "id": "FH-F16-preferential",
+  "case": "F16",
+  "historical": [
+   "H-NPF-SELF-HOLD",
+   "H-NPF-2009-JUMP"
+  ],
+  "claims": [
+   "H314",
+   "H842",
+   "H1244",
+   "H1248",
+   "H1250",
+   "H1256",
+   "H1350",
+   "H1518",
+   "H2083",
+   "H2084",
+   "H2085",
+   "H2086"
+  ],
+  "sources": [
+   "HAL06",
+   "HAL09A",
+   "HALAR02",
+   "HALMEM09NPF",
+   "HALQ103",
+   "HALQ203",
+   "KASE02PEN",
+   "KASE106883",
+   "KASE1072430",
+   "KWR020425R",
+   "TEB03GDR"
+  ],
+  "nodes": [
+   "halyk",
+   "halyk_npf"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": []
+ },
+ {
+  "id": "FH-X01-circular_financing",
+  "case": "X01",
+  "historical": [
+   "H-ALMEX-2004-RESALE-FUNDING",
+   "H-ALMEX-2004-BUYERS-FLEMING-NEOWICE"
+  ],
+  "claims": [
+   "H409",
+   "H425",
+   "H427",
+   "H453",
+   "H454",
+   "H455",
+   "H2390",
+   "H2412",
+   "H2413"
+  ],
+  "sources": [
+   "HAL04E",
+   "HSBK04C",
+   "HSBKB04",
+   "HSBKB6LIST",
+   "KASEW040629",
+   "KASEW040921"
+  ],
+  "nodes": [
+   "almex",
+   "halyk",
+   "visor_is"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G184e1baccc",
+   "G6c139e5e23",
+   "G92aa369ec6",
+   "G943b2ca9c3",
+   "G970cc43613",
+   "G9f6833fc16",
+   "Ga5803bd7cc",
+   "Gc23e617a34",
+   "Gd92d6b047f",
+   "Gedc95f3179"
+  ]
+ },
+ {
+  "id": "FH-X04-debt_shifting",
+  "case": "X04",
+  "historical": [
+   "H-KRAMDS-ASSET-LIABILITY-SEPARATION",
+   "C6"
+  ],
+  "claims": [
+   "H641",
+   "H642",
+   "H645",
+   "H3409"
+  ],
+  "sources": [
+   "CACI11KZ",
+   "KRL5_PAN9738",
+   "P1453",
+   "P890"
+  ],
+  "nodes": [
+   "kazzinc",
+   "kkb",
+   "minfin"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G291261975a",
+   "G3fce72e746",
+   "G8bb4304138",
+   "Gc9c0c96544",
+   "Gd46c08e399",
+   "Ge2db48d50b",
+   "Geca78fdd81",
+   "Gf0b2c00f90"
+  ]
+ },
+ {
+  "id": "FH-X05-debt_shifting",
+  "case": "X05",
+  "historical": [
+   "H-KRAMDS-ASSET-LIABILITY-SEPARATION",
+   "H-KRAMDS-PUBLIC-LOSS"
+  ],
+  "claims": [
+   "H3259",
+   "H3405"
+  ],
+  "sources": [
+   "KRL5_PAN9906",
+   "PANOR97_50"
+  ],
+  "nodes": [
+   "ekibastuzugol",
+   "japan_chrome",
+   "state_kz"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": [
+   "G8cd11113db"
+  ]
+ },
+ {
+  "id": "FH-X06-related_lending",
+  "case": "X06",
+  "historical": [
+   "H-AI-KKB-CREDIT-1999",
+   "H-CAIH-KKB-FUNDS"
+  ],
+  "claims": [
+   "H2658",
+   "H2659",
+   "H2661"
+  ],
+  "sources": [
+   "KASE123413",
+   "KKBOC0305"
+  ],
+  "nodes": [
+   "caih",
+   "kazakhtelecom",
+   "kkb"
+  ],
+  "nodes_not_in_graph": [],
+  "edges": []
+ }
+]

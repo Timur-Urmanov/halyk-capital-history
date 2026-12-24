@@ -1,12 +1,12 @@
 {
- "assets": 65,
- "claims": 3922,
+ "assets": 66,
+ "claims": 4241,
  "first_pass_claims": 100,
- "sources": 2477,
- "conflicts": 367,
+ "sources": 2713,
+ "conflicts": 366,
  "conflicts_by_status": {
   "частично объяснено": 6,
-  "не разрешено": 89,
+  "не разрешено": 88,
   "объяснено": 1,
   "объяснено датами": 2,
   "разные операции по документам": 1,
@@ -248,11 +248,11 @@
   "решено частично": 2,
   "не разрешено. Постановления 1998 года допускали только отечественных покупателей. Иностранных стратегических инвесторов программа 1997 года намечала на 2000–2001 годы. ЕБРР мог смешать разные планы или знать об устных намерениях; источник он не назвал. Два его отчёта — один автор, а не два независимых свидетельства.": 1
  },
- "claims_undated": 48,
+ "claims_undated": 79,
  "claims_by_reading": {
-  "автоматическая выписка": 1279,
-  "выдержка в поиске": 316,
-  "текст оригинала": 2327
+  "автоматическая выписка": 1310,
+  "выдержка в поиске": 321,
+  "текст оригинала": 2610
  },
  "first_pass_check": {
   "сверено: повторная выписка": 33,
@@ -262,7 +262,7 @@
   "прочитано в оригинале": 11,
   "не перепроверено": 3
  },
- "assets_two_independent": 47,
+ "assets_two_independent": 48,
  "first_holder_assets": 34,
  "first_holder_kind": {
   "иностранный": 24,
@@ -282,7 +282,7 @@
  "kept_known": 18,
  "later_in_ranking": 8,
  "later_not_first": 5,
- "started_with_management": 17,
+ "started_with_management": 16,
  "manager_became_buyer": [
   "karmet",
   "paz",
@@ -315,10 +315,12 @@
  "banks": 12,
  "priced_assets": [
   "aktobe",
+  "almex",
   "atf",
   "atyrau",
   "bogat",
   "halyk",
+  "karazh",
   "karmet",
   "kazchrome",
   "kazzinc",
@@ -350,6 +352,7 @@
   "balkh",
   "bcc",
   "borly",
+  "capital",
   "coupon",
   "eub",
   "exim",
@@ -394,9 +397,11 @@
  ],
  "priced_new_to_v7": [
   "aktobe",
+  "almex",
   "atf",
   "atyrau",
   "bogat",
+  "karazh",
   "kazchrome",
   "kazzinc",
   "kkb",
