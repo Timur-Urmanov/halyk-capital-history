@@ -1682,3 +1682,18 @@ def test_step110_overview_from_above():
     assert C["H2410"]["claim_type"]=="расчёт" and C["H456"]["claim_type"]=="предположение" and C["H2272"]["claim_type"]==C["H2434"]["claim_type"]=="утверждение стороны"
     # залог бумаг США: связь с акциями не выдана за установленную
     assert st["H-HALYK-UST-PLEDGE-2004"].startswith("открыта") and "не показана" in st["H-HALYK-UST-PLEDGE-2004"]
+
+
+def test_step111_key_records_match_originals():
+    C={c["id"]:c for c in L("historical_claims")}; o=L("hypothesis_overview"); S={s["id"]:s for s in L("source_dependency")["sources"]}
+    # 93% в сентябре 2004 года получаются только при покупке пакетов «Дельты» и «Азия-Инвест»; прежнее «к „Алмэксу“ не перешли» было ошибкой
+    assert round((57432451+4077431+7202837)/(87161072-13100611)*100,1)==92.8 and "не перешли" not in C["H434"]["note"] and "93%" in C["H434"]["note"]
+    assert 12453646+155579-140428-11680==25477737-13020620==12457117
+    # держатели и покупатель не перевёрнуты
+    assert C["H2412"]["seller"] is None and "АЛМЭКС" in C["H2412"]["buyer"] and C["H1232"]["seller"] is None and "Азия Инвест" in C["H1232"]["buyer"]
+    # о бюджете — намерение, а не платёж; первый документ банка с именем — на 01.03.2004; недоступный оригинал не выдан за сверенный
+    assert "будет направлена" in C["H378"]["note"] and C["H378"]["source"]=="KN86025"
+    assert C["H2435"]["event_date"]=="2004-03-01" and "Кулибаев 50%" in C["H2435"]["buyer"] and "H2435" in next(x for x in o["answers"] if x["q"].startswith("Где Т. Кулибаев"))["claims"]
+    assert C["H400"]["check"]=="подтверждено другим документом" and "не открывается" in C["H400"]["note"] and "404" in S["KZIS03P"]["locator"]
+    # один файл под разными ключами — не независимые свидетельства
+    assert not build.independent("HSBK04MD","HAL04M") and not build.independent("HSBK04C","HAL04E") and build.independent("HAL04B","HAL04E")
