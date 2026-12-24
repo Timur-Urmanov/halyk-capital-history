@@ -1,0 +1,68 @@
+"""Как меняется центр сети, когда в неё входят новые отрасли. Условия записаны заранее: input/center_prereg_120.json.
+
+Отрасль круга — связи, которые держатся только на записях этого круга. Убираем её и считаем места заново.
+Место на путях зависит от того, что изучено: это не размер, не влияние и не контроль.
+"""
+import json, pathlib, sys
+import networkx as nx
+H = pathlib.Path(__file__).parent; R = H.parents[1]; sys.path.insert(0, str(H))
+import analyze as Z, metrics as T, model as M, schema as S
+FOCUS = ("state_kz", "halyk", "kkb", "t_kulibayev", "almex"); PROJ = ("economic", "money", "ownership")
+
+def table(es, proj):
+    """Места по слою C: {субъект: [место, доля кратчайших путей]}."""
+    b = T.betweenness(T.undirected(Z.graph(es, proj, "C"))); return {v: [i + 1, round(b[v], 4)] for i, v in enumerate(T.rank(b))}
+def focus(t): return {v: t.get(v) for v in FOCUS}
+def top(t, k=12): return [[v, *t[v]] for v in sorted(t, key=lambda v: t[v][0])[:k]]
+
+def variants(edges, state, sectors):
+    """Все заранее объявленные расчёты: полный, без каждой отрасли, без всех новых, до конца 2012 года, без государства."""
+    every = set().union(*sectors.values()) if sectors else set()
+    without = lambda ids: [e for e in edges if not (e["claim_ids"] and set(e["claim_ids"]) <= ids)]
+    out = {"всё вместе": edges}
+    for k in sorted(sectors): out["без отрасли: " + k] = without(set(sectors[k]))
+    if every: out["без всех отраслей круга"] = without(every)
+    out["только связи, показанные до конца 2012 года"] = [e for e in edges if any(y <= 2012 for y in M.years(e))]
+    out["без государства"] = [e for e in edges if not {e["source_id"], e["target_id"]} & state]
+    return out
+
+def separate(edges, sectors):
+    """Субъекты, известные только по записям круга, и сколько из них не соединены с самой большой частью сети."""
+    every = set().union(*sectors.values()) if sectors else set(); es = M.version(M.project(edges, "economic"), "C"); U = nx.Graph((e["source_id"], e["target_id"]) for e in es)
+    old = {x for e in es if not (e["claim_ids"] and set(e["claim_ids"]) <= every) for x in (e["source_id"], e["target_id"])}; new = set(U) - old
+    parts = sorted(nx.connected_components(U), key=lambda c: (-len(c), min(c))); core = parts[0] if parts else set()
+    return dict(new_subjects=len(new), new_outside_core=len(new - core), new_independent_parts=sum(1 for c in parts[1:] if c <= new), parts=len(parts), core_share=round(len(core) / len(U), 4) if len(U) else 0)
+
+def verdict(runs, who="halyk"):
+    """Правило из заранее записанных условий; считается только по всем экономическим связям."""
+    main = runs["всё вместе"]["economic"]["focus"][who]; less = [r["economic"]["focus"][who] for k, r in runs.items() if k.startswith("без отрасли: ")]
+    pos = lambda x: x[0] if x else 10**6
+    if pos(main) > 5 and less and all(pos(x) > 5 for x in less): return "центральность банка — следствие отбора"
+    if pos(main) <= 3 and all(pos(x) <= 3 for x in less): return "место банка устойчиво к составу отраслей"
+    return "место банка зависит от состава изученных отраслей"
+
+def compute(edges, nodes, sectors):
+    state = {n["id"] for n in nodes if n["type"] in Z.STATE}
+    runs = {k: {p: (lambda t: dict(focus=focus(t), top=top(t), subjects=len(t)))(table(es, p)) for p in PROJ} for k, es in variants(edges, state, sectors).items()}
+    return dict(runs=runs, separate=separate(edges, sectors), verdict=verdict(runs), sectors={k: len(v) for k, v in sectors.items()})
+
+def main():
+    L = lambda n: json.loads((R / "data/graph" / n).read_text(encoding="utf-8")); p = H / "input/center_sectors.json"
+    return compute(L("multigraph.json")["edges"], L("entities.json")["entities"], json.loads(p.read_text(encoding="utf-8")) if p.exists() else {})
+
+def text(d, name, pre):
+    """Отчёт reports/graph/18_CENTER.md; числа только из расчёта."""
+    p = lambda x: "нет в расчёте" if not x else f"{x[0]}-е, {100*x[1]:.1f}%".replace(".", ",")
+    tab = lambda h, rows: "\n".join(["| " + " | ".join(h) + " |", "|" + "---|" * len(h), *("| " + " | ".join(r) + " |" for r in rows)])
+    title = {"economic": "Все экономические связи", "money": "Только деньги", "ownership": "Только собственность"}
+    base = pre["baseline"]; who = [name[v] for v in FOCUS]; out = ["# Как меняется центр сети, когда входят новые отрасли",
+        f"Правила записаны до сбора данных. Число — место субъекта и доля кратчайших путей через него. **Вывод по записанному правилу: {d['verdict']}.**",
+        "Это положение на путях в собранном графе, а не размер, не влияние и не контроль. Новая отрасль сама снижает доли старых центров, поэтому снижение не доказывает, что прежний вывод был ошибкой."]
+    for q in PROJ:
+        rows = [[f"До круга, шаг {base['step']}", *(p(base[q].get(v)) for v in FOCUS[1:])]] + [[k, *(p(r[q]["focus"][v]) for v in FOCUS[1:])] for k, r in d["runs"].items()]
+        out += [f"## {title[q]}", tab(["Расчёт", *who[1:]], rows)]
+    m = d["runs"]["всё вместе"]["economic"]["top"]; w = d["runs"]["без государства"]["economic"]["top"]
+    out += ["## Первые двенадцать по всем экономическим связям", tab(["Место", "Всё вместе", "Доля", "Без государства", "Доля"], [[str(i + 1), name[a[0]], f"{100*a[2]:.1f}%".replace(".", ","), name[b[0]], f"{100*b[2]:.1f}%".replace(".", ",")] for i, (a, b) in enumerate(zip(m, w))])]
+    s = d["separate"]; out += ["## Самостоятельные части", f"Новых субъектов, известных только по этому кругу: {s['new_subjects']}. Не соединены с самой большой частью сети: {s['new_outside_core']}. Полностью новых отдельных частей: {s['new_independent_parts']}. Мы не искали связи, чтобы присоединить их к банку; отсутствие связи в графе не доказывает, что её не было.",
+        "## Как читать", "- Расчёт «до конца 2012 года» не включает связи без даты, поэтому его доли сравнивают только между собой.\n- «Без отрасли» убирает связи, которые держатся только на записях этой отрасли в этом круге. Прежние записи о ней остаются.\n- Проверка убирает только записи этого круга. Сбор начинался с Народного банка, и о банках собрано больше документов, чем о заводах. Поэтому устойчивость к отраслям не исключает перекоса самого собрания.\n- Условия: [center_prereg_120.json](../../code/graph/input/center_prereg_120.json)."]
+    return "\n\n".join(out) + "\n"

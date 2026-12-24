@@ -97,7 +97,8 @@
    "sector": "государство",
    "country": "KZ",
    "aliases": [
-    "Минэнерго"
+    "Минэнерго",
+    "Минэнерго Казахстана"
    ],
    "basis": "Узел N177; сводит министерства разных лет (в 2010 году — министерство нефти и газа)",
    "active_from": null,
@@ -2521,7 +2522,8 @@
    "country": "KZ",
    "aliases": [
     "Карагандинский меткомбинат",
-    "Карметкомбинат"
+    "Карметкомбинат",
+    "Карагандинский металлургический комбинат"
    ],
    "basis": "До продажи в ноябре 1995 года; реестр активов ведёт этой строкой и продажу (H017)",
    "active_from": null,
@@ -2548,7 +2550,8 @@
    "sector": "металлы и добыча",
    "country": "KZ",
    "aliases": [
-    "Qarmet, бывший ArcelorMittal Temirtau"
+    "Qarmet, бывший ArcelorMittal Temirtau",
+    "АО «АрселорМиттал Темиртау»"
    ],
    "basis": "Имя само называет прежнее (elite_deals, 2023)",
    "active_from": null,
@@ -3815,7 +3818,8 @@
    "sector": "нефть и газ",
    "country": null,
    "aliases": [
-    "Nelson Resources"
+    "Nelson Resources",
+    "Caspian Investment Resources"
    ],
    "basis": "H1142–H1149",
    "active_from": null,
@@ -4989,7 +4993,8 @@
    "sector": "энергетика",
    "country": "KZ",
    "aliases": [
-    "Энергоинвест"
+    "Энергоинвест",
+    "ТОО «Энергоинвест ЛТД»"
    ],
    "basis": "Единственное написание; таблицы: elite_edges",
    "active_from": null,
@@ -6036,7 +6041,8 @@
    "country": null,
    "aliases": [
     "Идрисов",
-    "Идрисов Д.А."
+    "Идрисов Д.А.",
+    "Д. Идрисов"
    ],
    "basis": "beyond: КазАзот, 2020",
    "active_from": null,
@@ -8799,7 +8805,8 @@
    "sector": null,
    "country": null,
    "aliases": [
-    "Салимов"
+    "Салимов",
+    "Э. Салимов"
    ],
    "basis": "Единственное написание; таблицы: elite_edges",
    "active_from": null,
@@ -8812,7 +8819,8 @@
    "sector": null,
    "country": null,
    "aliases": [
-    "Саткалиев"
+    "Саткалиев",
+    "А. Саткалиев"
    ],
    "basis": "Единственное написание; таблицы: elite_edges",
    "active_from": null,
@@ -8864,7 +8872,8 @@
    "sector": null,
    "country": null,
    "aliases": [
-    "Сидельковский"
+    "Сидельковский",
+    "В. Сидельковский"
    ],
    "basis": "Единственное написание; таблицы: elite_edges",
    "active_from": null,
@@ -8969,7 +8978,8 @@
    "sector": null,
    "country": null,
    "aliases": [
-    "Терещенко"
+    "Терещенко",
+    "С. Терещенко"
    ],
    "basis": "Единственное написание; таблицы: elite_edges",
    "active_from": null,
@@ -10762,7 +10772,8 @@
    "sector": null,
    "country": null,
    "aliases": [
-    "А. Рахилькин"
+    "А. Рахилькин",
+    "А. Рахилкин"
    ],
    "basis": "Единственное написание; записи: H1347",
    "active_from": null,
@@ -14220,7 +14231,8 @@
    "sector": "инвестиции",
    "country": "KZ",
    "aliases": [
-    "Seven Rivers Capital"
+    "Seven Rivers Capital",
+    "Фридом Финанс (Казахстан)"
    ],
    "basis": "Единственное написание; записи: H1001, H1002, H1347",
    "active_from": null,
@@ -14296,7 +14308,7 @@
    "name": "ИК Фридом Финанс",
    "type": "company",
    "sector": "инвестиции",
-   "country": "KZ",
+   "country": "RU",
    "aliases": [
     "ИК Фридом Финанс"
    ],
@@ -17510,14 +17522,12 @@
   },
   {
    "id": "ktk",
-   "name": "КТК",
+   "name": "Телеканал КТК",
    "type": "company",
    "sector": "прочее",
    "country": "KZ",
-   "aliases": [
-    "КТК"
-   ],
-   "basis": "Телеканал (Коммерческий телевизионный канал); записи: H2583, H2585, H2588",
+   "aliases": [],
+   "basis": "Телеканал (Коммерческий телевизионный канал); записи: H2583, H2585, H2588, H3929, H3932. Не Каспийский трубопроводный консорциум и не Казахстанская топливная компания",
    "active_from": null,
    "active_to": null
   },
@@ -24489,7 +24499,9 @@
    "id": "first_international_oil",
    "name": "First International Oil Corporation",
    "type": "foreign_company",
-   "aliases": [],
+   "aliases": [
+    "FIOC"
+   ],
    "country": "US",
    "sector": "нефть и газ",
    "confidence": "established",
@@ -24933,7 +24945,9 @@
    "id": "siemens",
    "name": "Siemens",
    "type": "foreign_company",
-   "aliases": [],
+   "aliases": [
+    "Siemens AG"
+   ],
    "country": "DE",
    "sector": "связь",
    "confidence": "established",
@@ -26927,7 +26941,9 @@
    "id": "texakabank",
    "name": "Texakabank",
    "type": "bank",
-   "aliases": [],
+   "aliases": [
+    "Дочерний банк Сбербанка (Казахстан)"
+   ],
    "country": "KZ",
    "sector": "банк",
    "confidence": "established",
@@ -27121,7 +27137,9 @@
    "id": "tulpar_munai",
    "name": "Тулпар Мунай",
    "type": "company",
-   "aliases": [],
+   "aliases": [
+    "Тулпар-Мунай"
+   ],
    "country": "KZ",
    "sector": "нефть и газ",
    "confidence": "established",
@@ -27131,7 +27149,9 @@
    "id": "turgai_petroleum",
    "name": "Тургай Петролеум",
    "type": "company",
-   "aliases": [],
+   "aliases": [
+    "Кумколь-ЛУКойл"
+   ],
    "country": "KZ",
    "sector": "нефть и газ",
    "confidence": "established",
@@ -27146,16 +27166,6 @@
    "sector": "энергетика",
    "confidence": "established",
    "basis": "Две станции одной концессии 1997–2017 годов; в H4393 названы, узла нет"
-  },
-  {
-   "id": "altai_chp_buyer_2017",
-   "name": "не названный покупатель алтайских ТЭЦ",
-   "type": "unknown_party",
-   "aliases": [],
-   "country": null,
-   "sector": "энергетика",
-   "confidence": "established",
-   "basis": "Имя не найдено"
   },
   {
    "id": "kmg_pki_finance",
@@ -27446,6 +27456,1126 @@
    "sector": "неизвестно",
    "confidence": "established",
    "basis": "Названо только следствием; владельцы неизвестны, с другими фирмами не сливать."
+  },
+  {
+   "id": "kks_too",
+   "name": "ТОО «Казахстанские коммунальные системы»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "Спорный тёзка: узел kks_ao описывает фирму 2004–2005 годов. Создано 3 ноября 2008 года, покупатель ТЭЦ 2017 года; тождество не доказано, не сливать. Узел altai_chp_buyer_2017 заменить этим"
+  },
+  {
+   "id": "inter_rao",
+   "name": "Интер РАО",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "RU",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "Совладелец ГРЭС-2 до 2019 года; преемство от РАО «ЕЭС России» здесь не проверялось"
+  },
+  {
+   "id": "energokompaniya_uk",
+   "name": "ТОО «Энергокомпания»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "Усть-Каменогорск; держатель 99,61% ТЭЦ; не путать с «Астанаэнергосервис»"
+  },
+  {
+   "id": "aes_uk_tec",
+   "name": "AES Усть-Каменогорская ТЭЦ",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "Входит в общий узел altai_stations; отдельная фирма с облигациями"
+  },
+  {
+   "id": "tarazenergo_2005",
+   "name": "ТОО «Таразэнерго-2005»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "Акционер Жамбылской ГРЭС; не путать с «Таразэнергоцентром»"
+  },
+  {
+   "id": "karaganda_energocentr",
+   "name": "Караганда Энергоцентр",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "ТЭЦ-1 и ТЭЦ-3 Караганды; не узел karaganda_power"
+  },
+  {
+   "id": "bukhtarma_hpp",
+   "name": "Бухтарминская ГЭС",
+   "type": "asset",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "Есть в тексте H641 и H642, отдельного узла не найдено"
+  },
+  {
+   "id": "ermakovskaya_gres",
+   "name": "Ермаковская ГРЭС",
+   "type": "asset",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "Позднее «Евразийская энергетическая компания»; не узел ermakovskii_zavod"
+  },
+  {
+   "id": "altaienergo",
+   "name": "Алтайэнерго",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "Заёмщик 1996 года"
+  },
+  {
+   "id": "semei_komir",
+   "name": "Семей-Комир",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "Угольная фирма Семипалатинска"
+  },
+  {
+   "id": "maverick_dev",
+   "name": "Maverick Development Corp.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "US",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Штат Делавэр; основной акционер «Семей-Комир», 2002"
+  },
+  {
+   "id": "cnodc",
+   "name": "CNODC",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "CN",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "подразделение CNPC, отдельное юридическое лицо; не сливать с CNPC"
+  },
+  {
+   "id": "cnpc_international_caspian",
+   "name": "CNPC International (Caspian)",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": null,
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "отдельный акционер в реестре 2006 года; не сливать с CNPC International"
+  },
+  {
+   "id": "aidan_munai",
+   "name": "Ай-Дан Мунай",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Кызылорда; с ноября 2005 года «СНПС-Ай Дан Мунай»"
+  },
+  {
+   "id": "aidan_too",
+   "name": "Ай-Дан",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "товарищество, предшественник предположительно; преобразование документом не подтверждено"
+  },
+  {
+   "id": "zangar_invest_aidan",
+   "name": "Зангар-Инвест (акционер Ай-Дан Мунай)",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "второй признак не найден"
+  },
+  {
+   "id": "zangar_invest_group",
+   "name": "Зангар Инвест Груп",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "отдельное название в реестре 2006 года"
+  },
+  {
+   "id": "tau_orda",
+   "name": "Тау Орда",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "ТОО, позже АО; акционер торгового дома в 2004 году; 15 декабря 2005 года решено присоединить к торговому дому"
+  },
+  {
+   "id": "a_dautov",
+   "name": "А. Даутов",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "крупный акционер эмитента облигаций по выписке биржи"
+  },
+  {
+   "id": "n_bekshenov",
+   "name": "Н. Бекшенов",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "крупный акционер эмитента облигаций по выписке биржи"
+  },
+  {
+   "id": "a_turtaev",
+   "name": "А. Туртаев",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "крупный акционер эмитента облигаций по выписке биржи"
+  },
+  {
+   "id": "munaisystem_inc",
+   "name": "Мунайсистем Инк.",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "ТОО, Алматы; владелец не раскрыт"
+  },
+  {
+   "id": "yaponskaya_firma_1992",
+   "name": "Японская фирма (не названа)",
+   "type": "unknown_party",
+   "aliases": [],
+   "country": "JP",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "получатель топлива 1992 года, имя не названо"
+  },
+  {
+   "id": "bmb_1995",
+   "name": "BMB",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "TR",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "названа турецко-американской; связи с BMB Munai источник не показывает"
+  },
+  {
+   "id": "ao_aktobe_1995",
+   "name": "АО «Актобе»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "создано в июле 1995 года для Кенкияка и Алибекмолы; не «Казахойл-Актобе»"
+  },
+  {
+   "id": "dang_fang_trading",
+   "name": "Dang Fang Trading",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "CN",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "«Данг Фанг Трейдинг», фирма из КНР"
+  },
+  {
+   "id": "n_kamalov",
+   "name": "Н. Камалов",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "президент общества до 28 апреля 1998 года"
+  },
+  {
+   "id": "nimir_petroleum",
+   "name": "Nimir Petroleum",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "SA",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "саудовская частная фирма; пишется и Nimr"
+  },
+  {
+   "id": "texaco",
+   "name": "Texaco",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "US",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "с 2001 года в составе ChevronTexaco; с узлом chevron не сливать, при желании дать правопреемство"
+  },
+  {
+   "id": "eximbank_china",
+   "name": "Эксимбанк Китая",
+   "type": "ifi",
+   "aliases": [],
+   "country": "CN",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "Экспортно-импортный банк Китая; не путать с тремя другими Эксимбанками"
+  },
+  {
+   "id": "mangistau_investments_bv",
+   "name": "Mangistau Investments B.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "NL",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "поровну у КазМунайГаза и CNPC E&D"
+  },
+  {
+   "id": "sinopec",
+   "name": "Sinopec",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "CN",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "китайская государственная компания"
+  },
+  {
+   "id": "centralnoaziatskaya_neft",
+   "name": "Центральноазиатская нефть",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "СП 1996 года, поровну FIOC и «Геотекс»"
+  },
+  {
+   "id": "sazankurak",
+   "name": "Сазанкурак",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "фирма на одноимённом месторождении"
+  },
+  {
+   "id": "conocophillips",
+   "name": "ConocoPhillips",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "US",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "участник Северо-Каспийского проекта"
+  },
+  {
+   "id": "asian_gas_pipeline",
+   "name": "Азиатский Газопровод",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "ТОО, поровну «КазТрансГаз» и фирма CNPC"
+  },
+  {
+   "id": "china_development_bank",
+   "name": "Банк развития Китая",
+   "type": "ifi",
+   "aliases": [],
+   "country": "CN",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "государственный банк развития КНР"
+  },
+  {
+   "id": "kazakhstan_china_pipeline",
+   "name": "Казахстанско-Китайский Трубопровод",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "ТОО, поровну КазТрансОйл и CNODC"
+  },
+  {
+   "id": "kcp_finance_bv",
+   "name": "KCP Finance B.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "NL",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "дочерняя фирма трубопровода для облигаций"
+  },
+  {
+   "id": "icbc",
+   "name": "ICBC",
+   "type": "bank",
+   "aliases": [],
+   "country": "CN",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "Промышленно-торговый банк Китая"
+  },
+  {
+   "id": "ing_bank",
+   "name": "ING Bank",
+   "type": "bank",
+   "aliases": [],
+   "country": "NL",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "участник линии 2008 года; в просмотренной части реестра узла не видел"
+  },
+  {
+   "id": "bg_group",
+   "name": "BG Group",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "GB",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "продавец 16,67% Кашагана"
+  },
+  {
+   "id": "ncoc_partners_2005",
+   "name": "Партнёры по Северо-Каспийскому проекту",
+   "type": "group",
+   "aliases": [],
+   "country": null,
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Eni, ExxonMobil, Shell, Total, ConocoPhillips вместе"
+  },
+  {
+   "id": "dresdner_bank",
+   "name": "Dresdner Bank",
+   "type": "bank",
+   "aliases": [],
+   "country": "DE",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "кредитор 2006 года"
+  },
+  {
+   "id": "beineu_shymkent_pipeline",
+   "name": "Газопровод Бейнеу — Шымкент",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "ТОО, поровну «КазТрансГаз» и фирма CNPC"
+  },
+  {
+   "id": "g_luchansky",
+   "name": "Г. Лучанский",
+   "type": "person",
+   "aliases": [],
+   "country": null,
+   "sector": null,
+   "confidence": "established",
+   "basis": "представитель группы Айзенберга, по словам «Известий» от 29 июля 1995 года"
+  },
+  {
+   "id": "j_sittard",
+   "name": "Й. Ситтард",
+   "type": "person",
+   "aliases": [],
+   "country": null,
+   "sector": null,
+   "confidence": "established",
+   "basis": "руководил «Испат-Карметом», затем ENRC; тождество прямо указывает Forbes"
+  },
+  {
+   "id": "richmond_investment_holdings",
+   "name": "Richmond Investment Holdings Limited",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "единственный акционер LNM Holdings в октябре 2004 года; страна в прочитанном не названа"
+  },
+  {
+   "id": "lnm_holdings_nv",
+   "name": "LNM Holdings N.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "NL",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "юридическое лицо; не объединять с условной группой lnm_group. Страна — по форме N.V., реестр не проверен"
+  },
+  {
+   "id": "ispat_international_nv",
+   "name": "Ispat International N.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "NL",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "публичная компания, подавшая отчёт 20-F; не объединять с узлом ispat — это покупатель 1995 года, Ispat International (UK) Limited"
+  },
+  {
+   "id": "esil_lisakovsk",
+   "name": "АО «Есил»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "управляла Лисаковским ГОКом в 1996–1999 годах; в H3376 — «Есиль». Не путать с АО «СПК „Есиль“» (spk_esil)"
+  },
+  {
+   "id": "orken_too_lisakovsk",
+   "name": "ТОО «Оркен» (Лисаковск)",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "ошибка сборщика: ОАО «Оркен» (orken_oao) — алматинский преемник фондов «Акцепт» и «Темиртау-инвест», другая форма, город и занятие"
+  },
+  {
+   "id": "kazakhstantraktor",
+   "name": "Казахстантрактор",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "завод в Павлодаре. С «Павлодартрактором» из H2895 объединять только по акту о переименовании"
+  },
+  {
+   "id": "pavlodar_emz",
+   "name": "Павлодарский электрометаллургический завод",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "вероятно, раннее название производства ТОО «Кастинг»: тот же тракторный завод и то же время, но прямого указания нет"
+  },
+  {
+   "id": "casting_pavlodar",
+   "name": "ТОО «Кастинг» (Павлодар)",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "«Панорама» 2003 и 2005 годов, город и цеха тракторного завода"
+  },
+  {
+   "id": "ksp_steel",
+   "name": "KSP Steel",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "завод бесшовных труб в Павлодаре"
+  },
+  {
+   "id": "asia_pacific_investments_ltd",
+   "name": "Asia Pacific Investments Limited",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "в источнике опечатка Pasific; страна не названа"
+  },
+  {
+   "id": "e_kreimer",
+   "name": "Э. Креймер",
+   "type": "person",
+   "aliases": [],
+   "country": null,
+   "sector": null,
+   "confidence": "established",
+   "basis": "учредитель и первый руководитель KSP Steel"
+  },
+  {
+   "id": "qazaqstan_steel_group",
+   "name": "Qazaqstan Steel Group",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "инвестор завода в декабре 2023 года"
+  },
+  {
+   "id": "gazprom",
+   "name": "Газпром",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "RU",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "в списке узлов нет ни под русским, ни под латинским именем; «Газпромбанк (Казахстан)» — другая фирма"
+  },
+  {
+   "id": "kvk_petroleum",
+   "name": "KVK Petroleum",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "в реестре нет; Wood Mackenzie пишет KVK-Petroleum. По выдержке сайта партнёра это ТОО"
+  },
+  {
+   "id": "karachaganak_project",
+   "name": "Карачаганакский проект",
+   "type": "asset",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "узла месторождения нет"
+  },
+  {
+   "id": "karachaganak_contractors",
+   "name": "участники Карачаганака",
+   "type": "group",
+   "aliases": [],
+   "country": null,
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "BG, Eni, Chevron и ЛУКОЙЛ вместе; не юридическое лицо"
+  },
+  {
+   "id": "lukoil_overseas_karachaganak",
+   "name": "LUKOIL Overseas Karachaganak B.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "NL",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "собственный отчёт за 2023 год; дочерняя фирма ЛУКОЙЛа, не сливать с LUKOIL Overseas"
+  },
+  {
+   "id": "lukoil_intl_upstream_holding",
+   "name": "LUKOIL International Upstream Holding B.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "NL",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "материнская фирма по отчёту за 2023 год"
+  },
+  {
+   "id": "lukoil_finance_bv",
+   "name": "LUKOIL Finance B.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "NL",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "заёмщик по отчёту за 2023 год; страна — по форме B.V."
+  },
+  {
+   "id": "kazmunaiteniz",
+   "name": "КазМунайТениз",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "морская дочерняя фирма «КазМунайГаза», отдельное лицо"
+  },
+  {
+   "id": "tyub_karagan_operating",
+   "name": "Тюб-Караган Оперейтинг Компани",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "NL",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "в источнике имя с пометкой Б.В.; страна — по этой форме"
+  },
+  {
+   "id": "kazrosgaz",
+   "name": "КазРосГаз",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "в реестре упомянут в тексте одной записи, узла нет"
+  },
+  {
+   "id": "adai_petroleum",
+   "name": "Adai Petroleum Company",
+   "type": "company",
+   "aliases": [],
+   "country": null,
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "СП «Роснефти» и FIOC; место регистрации не названо"
+  },
+  {
+   "id": "caspian_pipeline_consortium",
+   "name": "Каспийский трубопроводный консорциум",
+   "type": "company",
+   "aliases": [],
+   "country": null,
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Трубопроводный консорциум; LUKARCO держала 12,5% на конец 1997 года. Сокращение «КТК» совпадает с телеканалом и топливной фирмой, поэтому псевдонимом его не заводить"
+  },
+  {
+   "id": "jn_enterprise_bvi",
+   "name": "J&N Enterprise Limited",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "VG",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "свидетельство об учреждении от января 1999 года; владельцы неизвестны"
+  },
+  {
+   "id": "japan_tobacco",
+   "name": "Japan Tobacco",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "JP",
+   "sector": "пищевая",
+   "confidence": "established",
+   "basis": "покупатель зарубежного бизнеса Reynolds"
+  },
+  {
+   "id": "gallaher",
+   "name": "Gallaher",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "GB",
+   "sector": "пищевая",
+   "confidence": "established",
+   "basis": "отчёт 20-F"
+  },
+  {
+   "id": "reemtsma",
+   "name": "Reemtsma",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "DE",
+   "sector": "пищевая",
+   "confidence": "established",
+   "basis": "сообщение Reuters 1998 года"
+  },
+  {
+   "id": "leucadia_national",
+   "name": "Leucadia National",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "US",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "«Панорама» 1996 года"
+  },
+  {
+   "id": "pepsico",
+   "name": "PepsiCo",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "US",
+   "sector": "пищевая",
+   "confidence": "established",
+   "basis": "«Панорама» 1996 года"
+  },
+  {
+   "id": "kablan_too",
+   "name": "ТОО «Каблан»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "обзор 2005 года; люди не названы"
+  },
+  {
+   "id": "t_medeushev",
+   "name": "Т. Медеушев",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "генеральный директор комбината в 1992–1993 годах"
+  },
+  {
+   "id": "t_dnishev",
+   "name": "Т. Днишев",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "председатель «Казпищепрома» в 1993 году"
+  },
+  {
+   "id": "gkh_kazakhmys_1993",
+   "name": "«Казахмыс», государственный холдинг 1993–1995 годов",
+   "type": "holding",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "постановления 1993 и 1995 годов; не корпорация 1997 года"
+  },
+  {
+   "id": "cuprum_netherlands_holding",
+   "name": "Cuprum Netherlands Holding B.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "NL",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "циркуляр и отчёт 2014 года; позднее Kazakhmys Holding Group B.V.; не склеивать с Cuprum Holding B.V. (cuprum)"
+  },
+  {
+   "id": "apro_limited",
+   "name": "Apro Limited",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": null,
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "отчёты Kazakhmys PLC за 2004 и 2005 годы"
+  },
+  {
+   "id": "credit_lyonnais",
+   "name": "Credit Lyonnais",
+   "type": "bank",
+   "aliases": [],
+   "country": "FR",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "сообщения KASE 1999–2000 годов"
+  },
+  {
+   "id": "nova_resources_ag",
+   "name": "Nova Resources AG",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": null,
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "сообщения KASE 2001 и 2004 годов"
+  },
+  {
+   "id": "mkm",
+   "name": "MKM",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "DE",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "полное имя Mansfelder Kupfer und Messing GmbH"
+  },
+  {
+   "id": "lamitref",
+   "name": "Lamitref",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "BE",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "сообщение KASE 2004 года"
+  },
+  {
+   "id": "tulebaev_r",
+   "name": "Р. Тулебаев",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "назван в постановлении 1995 года"
+  },
+  {
+   "id": "balkhash_tes",
+   "name": "Балхашская ТЭС",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "не путать с Балхашской ТЭЦ"
+  },
+  {
+   "id": "freedom_holding",
+   "name": "Freedom Holding",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "US",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Юридически это BMB Munai под новым именем: у эмитента один регистрационный номер. Отдельный узел нужен, чтобы нефтяной период прежних владельцев не приписать Турлову. Связать с узлом BMB Munai правопреемством"
+  },
+  {
+   "id": "duntonse",
+   "name": "Duntonse",
+   "type": "company",
+   "aliases": [],
+   "country": "RU",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "российская фирма, известна по словам Турлова и отчёту 2016 года"
+  },
+  {
+   "id": "nomad_finance",
+   "name": "Nomad Finance",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "брокер, член KASE с 2005 года; не страховщики «Номад Иншуранс» и Nomad Life"
+  },
+  {
+   "id": "ffin_bank",
+   "name": "FFIN Bank",
+   "type": "bank",
+   "aliases": [],
+   "country": "RU",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "бывший «Охабанк», Россия; не казахстанский банк холдинга"
+  },
+  {
+   "id": "ffin_securities",
+   "name": "FFIN Securities",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "US",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "создана Турловым 25 августа 2014 года"
+  },
+  {
+   "id": "caspian_energy_consulting",
+   "name": "Caspian Energy Consulting",
+   "type": "unknown_party",
+   "aliases": [],
+   "country": null,
+   "sector": "неизвестно",
+   "confidence": "established",
+   "basis": "акционер BMB Munai, 9,3%; не Caspian Group и не Caspian Services"
+  },
+  {
+   "id": "asyl_invest",
+   "name": "Асыл-Инвест",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "брокер; не «Асыл-Бидай»"
+  },
+  {
+   "id": "nettrader",
+   "name": "Неттрейдер",
+   "type": "company",
+   "aliases": [],
+   "country": "RU",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "тождество с фирмой Nettrade 2010–2011 годов не доказано"
+  },
+  {
+   "id": "freedom_life",
+   "name": "Freedom Life",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "страхование и пенсии",
+   "confidence": "established",
+   "basis": "прежде «Азия Life», переименована 29 октября 2018 года"
+  },
+  {
+   "id": "freedom_insurance",
+   "name": "Freedom Insurance",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "страхование и пенсии",
+   "confidence": "established",
+   "basis": "прежде Trust Insurance"
+  },
+  {
+   "id": "fst_belize",
+   "name": "FST Belize",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "прежде FFIN Brokerage Services; Белиз, личная фирма Турлова. Кода страны BZ в реестре ещё нет"
+  },
+  {
+   "id": "bank_astany",
+   "name": "Банк Астаны",
+   "type": "bank",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "лишён лицензии в сентябре 2018 года"
+  },
+  {
+   "id": "m_povalishin",
+   "name": "М. Повалишин",
+   "type": "person",
+   "aliases": [],
+   "country": null,
+   "sector": null,
+   "confidence": "established",
+   "basis": "покупатель российского бизнеса холдинга"
+  },
+  {
+   "id": "marine_operation_services",
+   "name": "Марин Оперейшн Сервисиз",
+   "type": "company",
+   "aliases": [],
+   "country": "RU",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "49% у Турлова по сообщению об аресте"
+  },
+  {
+   "id": "turlov_private_holding",
+   "name": "Turlov Private Holding",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "личная фирма, 99,9% у Турлова; зарегистрирована в МФЦА"
+  },
+  {
+   "id": "ak_zhayik_capital",
+   "name": "Ak Zhayik Capital",
+   "type": "holding",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "пищевая",
+   "confidence": "established",
+   "basis": "владеет «Зерновым консорциумом Казахстана»"
+  },
+  {
+   "id": "kokzhiyek_fund",
+   "name": "Kokzhiyek Fund",
+   "type": "fund",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "фонд в юрисдикции МФЦА"
+  },
+  {
+   "id": "qazaqstan_investment_corporation",
+   "name": "Qazaqstan Investment Corporation",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "государство",
+   "confidence": "established",
+   "basis": "дочерняя компания «Байтерека»"
+  },
+  {
+   "id": "ffin_credit",
+   "name": "Freedom Finance Credit",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "микрофинансовая фирма Турлова вне холдинга"
+  },
+  {
+   "id": "freedom_bank_tr",
+   "name": "Freedom Bank TR",
+   "type": "bank",
+   "aliases": [],
+   "country": "TR",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "турецкий банк, куплен 31 июля 2026 года"
+  },
+  {
+   "id": "arbuz",
+   "name": "Arbuz",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "интернет-магазин"
+  },
+  {
+   "id": "n_sultan",
+   "name": "Н. Султан",
+   "type": "person",
+   "aliases": [],
+   "country": null,
+   "sector": null,
+   "confidence": "established",
+   "basis": "крупный акционер «Азия Life» по раскрытию на бирже; не объединять с однофамильцами"
+  },
+  {
+   "id": "philip_morris_holland",
+   "name": "Philip Morris Holland B.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "NL",
+   "sector": "пищевая",
+   "confidence": "established",
+   "basis": "Письмо аудитора 1995 года. Та же голландская компания названа и в H4529: «Филип Моррис Холланд Б.В.», тот же комбинат."
   }
  ],
  "collisions": [
@@ -30007,6 +31137,18 @@
     "H1746"
    ],
    "what_would_resolve": "Уже решено: в реестре на 28.12.2002 и 01.07.2003 стоит полное имя"
+  },
+  {
+   "a": "ktk",
+   "b": "caspian_pipeline_consortium",
+   "status": "не объединены",
+   "kind": "одинаковое сокращение",
+   "reason": "Телеканал и трубопроводный консорциум сокращаются одинаково. Все прежние связи узла ktk относятся к телеканалу. Доля LUKARCO в 12,5% относится к трубопроводу",
+   "evidence": [
+    "H2583",
+    "H4836"
+   ],
+   "what_would_resolve": "Уже решено: в связях писать полное имя"
   }
  ],
  "successions": [

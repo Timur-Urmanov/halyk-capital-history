@@ -1769,5 +1769,89 @@
   "case": null,
   "operation": null,
   "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-ENERGY-AS-RAW-RENT",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-ENERGY-RETURN-TO-STATE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-AIDAN-ZANGAR",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-UZEN-CNPC",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-KARMET-OFFSHORE-MARGIN",
+  "take": true,
+  "case": "F09",
+  "operation": "продажа металла зарубежным дочерним фирмам",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-KARMET-SELF-FUNDED-PURCHASE",
+  "take": true,
+  "case": "F09",
+  "operation": "рассрочка платежа за комбинат",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-LISAKOVSK-EARLY-BUYER",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-TURGAI-OIL-PRICE",
+  "take": true,
+  "case": "F10",
+  "operation": "продажа нефти общего предприятия заводу одного из участников",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-NIKA-CIGARETTE-MONEY",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-KZMS-2001-AGREEMENT",
+  "take": true,
+  "case": "F07",
+  "operation": "выход Samsung из капитала",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-FREEDOM-SELF-FUNDING",
+  "take": true,
+  "case": "X41",
+  "operation": "взносы владельца, займы под бумаги и комиссии",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-FREEDOM-WAREHOUSE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
  }
 ]

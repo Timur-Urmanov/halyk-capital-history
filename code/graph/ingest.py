@@ -117,7 +117,7 @@ def structured():
         g = "A" if "первичн" in x["document_level"] else "C"; ev = "elite_deal:" + x["id"]; one = len(x["sellers"]) <= 1 and len(x["buyers"]) <= 1
         kw = dict(tx=x["date"], amount=x["price_usd_m"] if one else None, currency="USD млн" if x["price_usd_m"] and one else None, pct=x["stake_pct"], sources=["elite:" + i for i in x["source_ids"]], grade=g, event=ev, asset="elite:" + x["asset"], note=f"{x['asset']}: {x['stake_text'] or ''}")
         for b in x["buyers"]:
-            for s in x["sellers"]: E("elite_deals", s, b, "privatization" if s.startswith("Государство") else "sale", **kw)
+            for s in ([] if x["asset"].startswith("Qarmet") else x["sellers"]): E("elite_deals", s, b, "privatization" if s.startswith("Государство") else "sale", **kw)
             E("elite_deals", b, x["asset"], "acquire", **kw)
     assert seen == set(LEGAL), set(LEGAL) - seen
     for x in L("beyond/owners.json"):

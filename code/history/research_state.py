@@ -138,6 +138,8 @@ def matrix(register, models):
     by = {x["id"]: x for x in m}; mg = merges()
     for i, h in EXTRA.items():  # новая гипотеза прогона: карточка ревизии строится из её регистрационных полей, пока нет отдельной ревизии
         if i not in by:
+            for q in [q for r in ROUNDS for q in load(f"round{r}").get("evidence_fixes", []) if q["id"] == i]:   # довод уточнён позже: прежний текст хранится в правке
+                assert q["old"] in h[q["list"]], q; h[q["list"]] = [q["new"] if v == q["old"] else v for v in h[q["list"]]]
             m.append(dict(id=i, formulation=h["text"], sub_claims=[h["observation"]], evidence_for=h.get("evidence_for", []), evidence_against=h.get("evidence_against", []),
                           source_independence="источники: " + (", ".join(h["sources"]) or "нет в реестре") + ("; указатели (оригинал не прочитан): " + ", ".join(h["lead_sources"]) if h.get("lead_sources") else ""),
                           sufficiency="недостаточно: гипотеза зарегистрирована в ходе прогона", confirm_if=h["confirm"], refute_if=h["refute"], missing_links=h["documents"] or ["не указано"], alternatives=h["alternatives"] or ["не указано"],

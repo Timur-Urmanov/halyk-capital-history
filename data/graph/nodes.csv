@@ -2,6 +2,7 @@ id,name,type,sector,country,records,original_names
 a_arystanov,А. Арыстанов,person,,,2,А. Арыстанов
 a_baitasov,А. Байтасов,person,,,1,А. Байтасов
 a_bektasov,А. Бектасов,person,,,1,А. Бектасов
+a_dautov,А. Даутов,person,,KZ,1,
 a_erzhanov,А. Ержанов,person,,,5,А. Ержанов
 a_esengaraev,А. Есенгараев,person,,,1,А. Есенгараев
 a_esim,А. Есім,person,,,6,А. Есім
@@ -18,7 +19,7 @@ a_nedelin,А. Неделин,person,,,1,
 a_nukushev,А. Нукушев,person,,,1,А. Нукушев
 a_orazbaev,А. Оразбаев,person,,,2,
 a_popelyushko,А. Попелюшко,person,пищевая,KZ,2,
-a_rakhilkin,А. Рахилькин,person,,,1,А. Рахилькин
+a_rakhilkin,А. Рахилькин,person,,,3,А. Рахилькин;А. Рахилкин
 a_rasulov,А. Расулов,person,,,1,А. Расулов
 a_saddeki,А. Саддеки,person,,,8,А. Саддеки
 a_sadykov,А. Садыков,person,,,1,А. Садыков
@@ -27,6 +28,7 @@ a_t_idrisov,А. Т. Идрисов,person,,,1,А. Т. Идрисов
 a_tanekov,А. Танеков,person,,,2,А. Танеков
 a_tiku,А. Тику,person,,,36,А. Тику
 a_tungushbaev,А. Тунгушбаев,person,,,5,А. Тунгушбаев
+a_turtaev,А. Туртаев,person,,KZ,1,
 a_utemuratov,А. Утемуратов,person,,,4,А. Утемуратов
 a_v_li,А. В. Ли,person,,,1,А. В. Ли
 a_vikhman,А. Вихман,person,,,1,
@@ -43,8 +45,8 @@ ablazimov,Аблазимов,person,,,6,Аблазимов;Аблазимов Б
 ablyazov,М. Аблязов,person,,,43,М. Аблязов;Аблязов
 ablyazov_bvi5,"Пять компаний БВО, конечный бенефициар которых, по суду, М. Аблязов",group,инвестиции,VG,2,пять BVI-компаний (суд: конечный бенефициар — М. Аблязов);пять BVI-компаний М. Аблязова (по выводу суда)
 ablyazov_cos,"Компании, принадлежавшие или подконтрольные М. Аблязову",group,инвестиции,,2,"компании, принадлежавшие или подконтрольные М. Аблязову"
-abn_amro,ABN AMRO,bank,банк,NL,25,ABN AMRO
-abn_kz,ABN AMRO Банк Казахстан,bank,банк,KZ,15,ABN AMRO Bank Kazakhstan;ABN AMRO Банк Казахстан;ABN AMRO Казахстан
+abn_amro,ABN AMRO,bank,банк,NL,27,ABN AMRO
+abn_kz,ABN AMRO Банк Казахстан,bank,банк,KZ,17,ABN AMRO Bank Kazakhstan;ABN AMRO Банк Казахстан;ABN AMRO Казахстан
 abr_plus,abr+,company,пищевая,KZ,1,5% abr+
 abs,ABS,company,связь,KZ,1,ABS
 abs_balkhash,АБС-Балхаш,company,металлы и добыча,KZ,2,
@@ -56,13 +58,15 @@ acc_international_trade,ACC International Trade,company,,KZ,1,ACC International 
 access,Access Industries,foreign_company,металлы и добыча,US,31,"Access Industries;Access Industries, США"
 achisaiskii_kombinat,Ачисайский комбинат,company,металлы и добыча,KZ,2,Ачисайский комбинат
 achpolimetall,Ачполиметалл,company,металлы и добыча,KZ,5,Ачполиметалл
+adai_petroleum,Adai Petroleum Company,company,нефть и газ,,1,
 adal,«Южтекс» (к 2000 году «Адал»),company,прочее,KZ,2,Южтекс;Адал
 add_invest,ADD Invest,company,инвестиции,KZ,2,ADD Invest
 adite,ТОО «Адите»,company,строительство,KZ,1,
 aequitas_energy,Aequitas Energy,foreign_company,торговля,,1,
 aeroport_almaty,Аэропорт Алматы,company,прочее,KZ,1,Аэропорт Алматы
-aes,AES,foreign_company,энергетика,US,13,"AES;AES, США"
-aes_suntree,AES Suntree Power Limited,foreign_company,энергетика,IE,3,
+aes,AES,foreign_company,энергетика,US,14,"AES;AES, США"
+aes_suntree,AES Suntree Power Limited,foreign_company,энергетика,IE,4,
+aes_uk_tec,AES Усть-Каменогорская ТЭЦ,company,энергетика,KZ,2,
 afk_ardager,АФК Ардагер,company,,KZ,1,АФК Ардагер
 afn,АФН,state,государство,KZ,6,АФН
 africa_israel_investment,Africa Israel Investment,foreign_company,инвестиции,IL,2,Africa Israel Investment
@@ -84,6 +88,8 @@ ai_mak,ТОО «Концерн Ай-Мак»,company,прочее,KZ,1,
 ai_nar,АI-НАР,company,,KZ,2,АI-НАР
 ai_su_astana,Ай-Су Астана,company,,KZ,1,
 aidabulskii_spirtzavod,Айдабулский спиртзавод,company,пищевая,KZ,4,Айдабулский спиртзавод
+aidan_munai,Ай-Дан Мунай,company,нефть и газ,KZ,7,
+aidan_too,Ай-Дан,company,нефть и газ,KZ,7,
 aifri_almaty,АИФРИ Алматы,company,инвестиции,KZ,1,АИФРИ Алматы
 aig,AIG,foreign_company,страхование и пенсии,US,1,AIG
 aigerim,Айгерим,company,,KZ,1,Айгерим
@@ -99,7 +105,8 @@ ak_biday_terminal,Ак Бидай-Терминал,asset,пищевая,KZ,1,
 ak_bulak_firm,Фирма «Ак-Булак»,company,пищевая,KZ,1,
 ak_lada,Ак-Лада,company,,KZ,1,Ак-Лада
 ak_nar,Ак-нар,company,,KZ,3,Ак-нар
-ak_nar_brewery,Ак-Нар,company,пищевая,KZ,2,
+ak_nar_brewery,Ак-Нар,company,пищевая,KZ,3,
+ak_zhayik_capital,Ak Zhayik Capital,holding,пищевая,KZ,1,
 ak_zhol,Ак-Жол,company,,KZ,1,Ак-Жол
 aka_bank,АКА-банк,bank,банк,KZ,1,АКА-банк
 akb_almaty,Алматинский коммерческий банк,bank,банк,KZ,29,Алматинский коммерческий банк;akb
@@ -121,7 +128,7 @@ aktal_ltd,АКТАЛ ЛТД,company,прочее,KZ,2,
 aktaustroyinvest,АктауСтройИнвест,company,строительство,KZ,3,АктауСтройИнвест
 aktobe_oil_equipment,Актюбинский завод нефтяного оборудования,company,нефть и газ,KZ,1,Актюбинский завод нефтяного оборудования
 aktobe_temir_vs,АО «ДП „Актобе-Темир-ВС“»,company,металлы и добыча,KZ,1,
-aktobemunaigas,Актобемунайгаз,company,нефть и газ,KZ,28,Актобемунайгаз
+aktobemunaigas,Актобемунайгаз,company,нефть и газ,KZ,37,Актобемунайгаз
 aktsept_agro,Акцепт Агро,company,пищевая,KZ,1,Акцепт Агро
 akturbo,Актурбо,company,,KZ,8,Актурбо
 aktyubinskaya_administratsiya,Актюбинская администрация,state,государство,KZ,1,Актюбинская администрация
@@ -132,12 +139,12 @@ akzholbank,Акжолбанк,bank,банки,KZ,1,
 al_mynbaev,Мынбаев А.С.,person,,,1,Мынбаев А.С.
 alaguzov,Алагузов,person,,,1,Алагузов
 alara_international,Alara International,foreign_company,строительство,,2,
-alash,Алаш,company,,KZ,1,Алаш
+alash,Алаш,company,,KZ,3,Алаш
 alatau,Алатау,company,,KZ,16,Алатау
 alaugaz,Алаугаз,company,нефть и газ,KZ,1,
 alautransgaz,Алаутрансгаз,company,прочее,KZ,3,
 alel_agro,Алель Агро,company,пищевая,KZ,2,Алель Агро
-alem_bank,Алем Банк,bank,банк,KZ,22,Алем Банк
+alem_bank,Алем Банк,bank,банк,KZ,23,Алем Банк
 alem_international,Alem International,foreign_company,инвестиции,GB,1,Alem International
 alemsystem,Компания «Алемсистем»,company,инвестиции,KZ,11,Компания «Алемсистем»;Алемсистем
 alemsystem_funds,Фонды «Алемсистем»,group,инвестиции,KZ,2,фонды «Алемсистем»
@@ -173,7 +180,7 @@ almaty_khlebozavod,Алматинский хлебозавод,company,пище�
 almaty_kus,Алматы Кус,company,пищевая,KZ,18,Алматы Кус
 almaty_mega_finance,ТОО «Алматы Мега Финанс»,company,инвестиции,KZ,4,
 almaty_suy,Алматы Суы,company,прочее,KZ,2,
-almaty_tobacco,Алматинский табачный комбинат,company,пищевая,KZ,1,
+almaty_tobacco,Алматинский табачный комбинат,company,пищевая,KZ,21,
 almatygaz,Алматыгаз,company,энергетика,KZ,2,
 almeks_e_2001,ТОО «Фирма «АЛМЕКС» в протоколе Казкоммерцбанка,company,инвестиции,KZ,15,Алмекс
 almex,ТОО «Фирма «АЛМЭКС» — АО «Холдинговая группа «АЛМЭКС»,holding,инвестиции,KZ,498,«Алмэкс»;«Алмекс»;Алмэкс;Алмэкс (опцион);«Алмэкс» (материнская компания);«Алмэкс» — опцион на акции «Самрук-Казыны»;ТОО «Фирма «АЛМЭКС»;ТОО «Фирма Алмэкс»;АО «Холдинговая группа «АЛМЭКС»;Холдинговая группа «Алмэкс»;Холдинговая группа «Алмекс»;Фирма «Алмэкс» / Холдинговая группа «Алмэкс»;группа «Алмэкс»;Холдинговая группа Алмэкс;ТОО Фирма Алмэкс
@@ -184,8 +191,8 @@ alnair,Alnair Capital Holding,foreign_company,инвестиции,,8,Alnair Cap
 alno_holdings,Alno Holdings,foreign_company,инвестиции,,1,Alno Holdings
 alpha_corporation_ltd,Alpha Corporation Ltd,foreign_company,инвестиции,,1,
 alshinbaev,Алшинбаев,person,,,10,Алшинбаев;А. Альшинбаев
-altai_chp_buyer_2017,не названный покупатель алтайских ТЭЦ,unknown_party,энергетика,,1,
 altai_stations,Алтайские станции (четыре ТЭЦ и две ГЭС),asset,энергетика,KZ,1,
+altaienergo,Алтайэнерго,company,энергетика,KZ,1,
 altair_uae,Корпорация «Альтаир» (ОАЭ),foreign_company,инвестиции,AE,1,
 altel,Алтел,company,связь,KZ,2,«Алтел»;Алтел
 alternativ_einlage_investment_anstalt,Alternativ Einlage Investment Anstalt,foreign_company,инвестиции,,1,Alternativ Einlage Investment Anstalt
@@ -229,7 +236,8 @@ ansdell,Ansdell Development Ltd,foreign_company,инвестиции,VG,9,Ansdel
 ant_group,Группа компаний «АНТ»,company,,KZ,2,Группа компаний «АНТ»
 anvar_abdrakhmanov,Анвар Абдрахманов,person,,,1,Анвар Абдрахманов
 anzhela_sarsenova,Анжела Сарсенова,person,,,1,Анжела Сарсенова
-ao_alma,АО Алма,company,инвестиции,KZ,343,АО Алма
+ao_aktobe_1995,АО «Актобе»,company,нефть и газ,KZ,44,
+ao_alma,АО Алма,company,инвестиции,KZ,365,АО Алма
 ao_family_trust,AO Family Trust,foreign_company,инвестиции,,1,AO Family Trust
 aom_rail,AOM Rail,company,инвестиции,KZ,1,
 aon_broker,ТОО «Страховой брокер Аон Казахстан»,company,страхование и пенсии,KZ,3,Страховой брокер Аон Казахстан
@@ -239,11 +247,13 @@ apex_osnabrueck,Apex (Оснабрюк),foreign_company,инвестиции,DE,
 apk,АПК,company,энергетика,KZ,3,АПК
 apogey_aozt_kostanay,АОЗТ «Апогей» (Костанай),company,инвестиции,KZ,1,
 apogey_bank,Банк «Апогей»,bank,банк,KZ,7,банк Апогей
+apro_limited,Apro Limited,foreign_company,торговля,,2,
 aquila,Aquila Gold B.V.,foreign_company,инвестиции,NL,3,"Aquila Gold B.V. (конечный контролирующий — Т. Кулибаев, по финансовой отчётности);Aquila Gold B.V."
 araltuz_oao,ОАО «Аралтуз»,company,пищевая,KZ,2,Аралтуз
 araltuz_too,ТОО «Аралтуз»,company,,KZ,3,ТОО «Аралтуз» за ОАО «Аралтуз»;доверительный управляющий акциями «Аралтуза»
+arbuz,Arbuz,company,торговля,KZ,1,
 arcelormittal,ArcelorMittal,foreign_company,металлы и добыча,LU,1,
-arco,ARCO,foreign_company,нефть и газ,US,2,
+arco,ARCO,foreign_company,нефть и газ,US,5,
 arduina,Arduina Holding B.V.,foreign_company,металлы и добыча,NL,1,
 ark_petroleum,ARK Petroleum,company,нефть и газ,KZ,1,ARK Petroleum
 arko_globus,Арко-Глобус,company,,KZ,2,Арко-Глобус
@@ -265,7 +275,9 @@ asia_inter_trans,Asia Inter Trans AG,foreign_company,нефть и газ,CH,2,�
 asia_invest,ТОО «Корпорация «Азия-Инвест»,company,инвестиции,KZ,149,«Азия-Инвест»;Корпорация «Азия-Инвест»;ТОО «Корпорация «Азия Инвест»;ТОО «Корпорация «Азия-Инвест»;Азия-Инвест
 asia_invest_consortium,"Консорциум «Азия-Инвест», декабрь 1999 года",group,инвестиции,KZ,21,Консорциум «Азия-Инвест»;консорциум «Азия-Инвест»;консорциум «Азия-Инвест» (в реестре 25.01.2000 — одна «Азия-Инвест»);консорциум «Азия-Инвест» (Комирбанк и второй банк);консорциум Азия-Инвест
 asia_invest_nickel,"ТОО «Корпорация «Азия-Инвест», никелевый проект",company,металлы и добыча,KZ,6,Азия-Инвест (никелевый проект)
+asia_pacific_investments_ltd,Asia Pacific Investments Limited,foreign_company,инвестиции,,1,
 asian_development_bank,Азиатский банк развития,ifi,банк,,3,
+asian_gas_pipeline,Азиатский Газопровод,company,нефть и газ,KZ,2,
 asier,Асиер,company,металлы и добыча,KZ,1,
 askam,Корпорация «Аскам»,company,металлы и добыча,KZ,3,
 askam_gyural,Аскам,company,прочее,KZ,3,
@@ -286,11 +298,12 @@ astana_municipal_property_fund,Фонд коммунальной собстве�
 astana_stroyservice,Астана Стройсервис,company,строительство,KZ,1,
 astana_tv,Астана ТВ,company,прочее,KZ,1,Астана ТВ
 astanaenergoservis,Астанаэнергосервис,company,энергетика,KZ,2,
-astel,ASTEL,company,связь,KZ,34,ASTEL
+astel,ASTEL,company,связь,KZ,35,ASTEL
 asturiana,Asturiana de Zinc,foreign_company,металлы и добыча,ES,6,
 astyk_ak,АК «Астык»,state,торговля,KZ,4,
 astyk_astana,Астык-Астана 2030,company,торговля,KZ,4,Астык-Астана 2030
 asyl_biday,Асыл-Бидай,company,пищевая,KZ,1,
+asyl_invest,Асыл-Инвест,company,инвестиции,KZ,2,
 atakent,Атакент,company,,KZ,1,Атакент
 atameken_fpg,ФПГ «Атамекен»,company,,KZ,3,ФПГ «Атамекен»
 atamkulov_b,Атамкулов Б.,person,,,1,Атамкулов Б.
@@ -310,7 +323,7 @@ atyraumunaigazgeologia,Атыраумунайгазгеология,company,не
 atyraumunaionimderi,Атыраумунайонимдери,company,нефть и газ,KZ,1,Атыраумунайонимдери
 atyrauskaya_tets,Атырауская ТЭЦ,company,энергетика,KZ,1,
 aver_international,Aver International Investments Inc,foreign_company,инвестиции,VG,3,
-aviata,Aviata,company,торговля,KZ,1,
+aviata,Aviata,company,торговля,KZ,3,
 avs,АВС,company,связь,KZ,1,АВС
 avtotsentr_almaty,Автоцентр,company,прочее,KZ,1,
 ayaks,Аякс,company,,KZ,11,Аякс
@@ -320,7 +333,7 @@ aziya_lizing,Азия-лизинг,company,инвестиции,KZ,3,Азия-л
 aziya_petroleum,Азия Петролеум,company,нефть и газ,KZ,1,
 aziya_tv,Азия-ТВ,company,связь,KZ,1,
 azs_group,AZS - Group,company,,KZ,1,AZS - Group
-b_abilov,Б. Абилов,person,,,17,Б. Абилов
+b_abilov,Б. Абилов,person,,,19,Б. Абилов
 b_baekenov,Б. Баекенов,person,,,1,Б. Баекенов
 b_baimukhanov,Б. Баймуханов,person,,,1,Б. Баймуханов
 b_baishev,Б. Баишев,person,,,2,Б. Баишев
@@ -341,7 +354,7 @@ baikonur_kosmodrom,Космодром «Байконур»,state,государ�
 bailanys,Байланыс,company,связь,KZ,13,Байланыс
 bainazarov,Байназаров,person,,,1,Байназаров
 baiseitov,Байсеитов,person,,,9,Байсеитов;Байсеитов Б.Р.;Б. Байсеитов
-baiterek,Холдинг «Байтерек»,holding,государство,KZ,1,
+baiterek,Холдинг «Байтерек»,holding,государство,KZ,2,
 baiterek_vf,Baiterek Venture Fund,fund,инвестиции,KZ,1,
 baker_hughes,Baker Hughes,foreign_company,нефть и газ,US,2,Baker Hughes
 bakhyt_dzholaman,Бахыт Джоламан,person,,,5,Бахыт Джоламан
@@ -349,15 +362,17 @@ bakyrchik_gold_plc,Bakyrchik Gold PLC,foreign_company,металлы и добы
 bakyrchik_mining_venture,Бакырчикское горнодобывающее предприятие,company,металлы и добыча,KZ,4,
 balazhal_seller,"Частная казахстанская фирма, владевшая Балажалом",unknown_party,металлы и добыча,KZ,1,
 balfanbaev,Балфанбаев,person,,,1,Балфанбаев
-balkhash,Балхашский медный комбинат,company,металлы и добыча,KZ,4,Балхашский медный комбинат
-balkhashmed,Балхашмедь,company,металлы и добыча,KZ,2,Балхашмедь
+balkhash,Балхашский медный комбинат,company,металлы и добыча,KZ,6,Балхашский медный комбинат
+balkhash_tes,Балхашская ТЭС,company,энергетика,KZ,1,
+balkhashmed,Балхашмедь,company,металлы и добыча,KZ,4,Балхашмедь
 balliana_capital,Balliana Capital Limited,foreign_company,инвестиции,VG,1,
 balushkin,Балушкин,person,,,3,Балушкин;Балушкин А.М.
 balykshi,Balykshi,company,нефть и газ,KZ,4,Balykshi
 bank_astana_holding,Банк «Астана-Холдинг»,bank,банк,KZ,28,Банк «Астана-Холдинг»
+bank_astany,Банк Астаны,bank,банк,KZ,23,
 bank_austria,Bank Austria Creditanstalt,bank,банк,AT,13,Bank Austria Creditanstalt (UniCredit);Bank Austria
 bank_industrialny,Банк «Индустриальный»,bank,банк,KZ,2,
-bank_kitaya,Банк Китая,bank,банк,CN,6,Банк Китая
+bank_kitaya,Банк Китая,bank,банк,CN,11,Банк Китая
 bank_kreiss,Bank Kreiss,bank,банк,DE,1,
 bank_rbk,Bank RBK,bank,банк,KZ,8,Bank RBK
 bank_rossiyskiy_kredit,Банк «Российский кредит»,bank,банк,RU,1,банк «Российский кредит»;Российский кредит
@@ -374,13 +389,14 @@ batys_bailanys,Батыс Байланыс,company,связь,KZ,2,Батыс Б
 bauta,Баута,company,пищевая,KZ,1,
 baverstock,Baverstock,foreign_company,инвестиции,,1,
 bayan_sulu,Баян Сулу,company,пищевая,KZ,3,Баян Сулу
-bayt,Корпорация «Байт»,company,,KZ,5,Корпорация «Байт»
+bayt,Корпорация «Байт»,company,,KZ,6,Корпорация «Байт»
 bazelcement,БазэлЦемент,foreign_company,строительство,RU,1,
-bbh,Baltic Beverages Holding,foreign_company,пищевая,SE,1,
+bbh,Baltic Beverages Holding,foreign_company,пищевая,SE,2,
 bcc,Банк ЦентрКредит,bank,банк,KZ,57,"Банк ЦентрКредит;Банк ЦентрКредит, по госпрограмме;41,38% Банка ЦентрКредит"
 beatrice_alliance,Beatrice Alliance Ltd,foreign_company,инвестиции,GB,2,
+beineu_shymkent_pipeline,Газопровод Бейнеу — Шымкент,company,нефть и газ,KZ,1,
 bekem_metals,Bekem Metals,foreign_company,металлы и добыча,,7,Bekem Metals
-bekshenov,Бекшенов,person,,,1,Бекшенов
+bekshenov,Бекшенов,person,,,2,Бекшенов
 bektenov,Бектенов,person,,,1,Бектенов
 belovich_family,Беловичи,family,,,1,Беловичи
 benkala,ГК «Бенкала»,company,металлы и добыча,KZ,2,ГК «Бенкала»
@@ -388,6 +404,7 @@ bereke_firm,Фирма «Береке»,company,торговля,KZ,3,Берек
 berkut_zk,Авиакомпания «Беркут-ЗК»,company,прочее,KZ,1,
 beronia_enterprises,Beronia Enterprises Corp.,foreign_company,инвестиции,VG,1,
 betpak_dala,СП «Бетпак-Дала»,company,металлы и добыча,KZ,1,
+bg_group,BG Group,foreign_company,нефть и газ,GB,1,
 bhakti_investama,Bhakti Investama,foreign_company,инвестиции,,4,Bhakti Investama
 bi_group,BI Group,company,строительство,KZ,3,BI Group
 big_sky_energy,Big Sky Energy,foreign_company,нефть и газ,US,4,China Energy Ventures
@@ -403,7 +420,8 @@ bkv_grupp,БКВ Групп,company,,KZ,1,БКВ Групп
 blom_malaysian_partners,Р. Блом и малайзийские партнёры,group,инвестиции,,2,
 blooming_market_estate_inc,Blooming Market Estate Inc,foreign_company,инвестиции,,1,Blooming Market Estate Inc
 bloomtrade_international,Bloomtrade International Limited,foreign_company,инвестиции,MH,1,
-bmb_munai,BMB Munai,foreign_company,нефть и газ,US,9,BMB Munai
+bmb_1995,BMB,foreign_company,нефть и газ,TR,1,
+bmb_munai,BMB Munai,foreign_company,нефть и газ,US,14,BMB Munai
 bna_development,BNA Development,company,строительство,KZ,2,
 bnp,BNP Paribas,bank,банк,FR,7,BNP;BNP Paribas
 bobek,Бобек,association,прочее,KZ,3,Бобек
@@ -416,9 +434,9 @@ bonita_group,Бонита Групп Лимитед,unknown_party,инвести
 bony,Bank of New York,bank,банк,US,13,"Bank of New York;Bank of New York, номинально"
 boranbaev,Боранбаев,person,,,6,Боранбаев;К. Боранбаев
 borders,Borders,group,инвестиции,,1,Borders
-borly,Борлы,asset,металлы и добыча,KZ,2,Борлы
+borly,Борлы,asset,металлы и добыча,KZ,6,Борлы
 boxing_fed,Федерация бокса,association,прочее,KZ,1,Федерация бокса
-bp,BP,foreign_company,нефть и газ,GB,1,
+bp,BP,foreign_company,нефть и газ,GB,2,
 bramex_management,Bramex Management,foreign_company,инвестиции,VG,2,
 brisa_equities,Brisa Equities Corporation,foreign_company,инвестиции,,1,
 brk,Банк развития Казахстана,bank,банк,KZ,23,Банк развития Казахстана
@@ -426,6 +444,7 @@ bsb,BSB,company,,KZ,3,BSB
 bsb_bank_kz,BSB банк,bank,банки,KZ,2,
 bta_asset_mgmt,BTA Asset Management,company,страхование и пенсии,KZ,1,
 bta_leasing,БТА Лизинг,company,инвестиции,KZ,4,
+bukhtarma_hpp,Бухтарминская ГЭС,asset,энергетика,KZ,3,
 bukit_merah_ltd,Bukit Merah Ltd,foreign_company,инвестиции,,1,Bukit Merah Ltd
 bumtrans,Бумтранс,company,,KZ,1,Бумтранс
 burgan_too,ТОО «Бурган»,company,прочее,KZ,1,
@@ -433,7 +452,7 @@ burger_king_kz,Burger King Казахстан,company,пищевая,KZ,1,Burger
 burkitbaev,С. Буркитбаев,person,,,5,С. Буркитбаев
 business_fm,Business FM,company,прочее,KZ,2,Business FM
 businessstroyinvest_a,BUSINESSSTROYINVEST-A,company,,KZ,1,BUSINESSSTROYINVEST-A
-butya_firm,Фирма «Бутя»,company,торговля,KZ,39,Фирма «Бутя»;Бутя
+butya_firm,Фирма «Бутя»,company,торговля,KZ,40,Фирма «Бутя»;Бутя
 butya_holding,Butya Holding,company,инвестиции,KZ,2,Butya Holding
 butya_impex,Бутя-Импекс,company,торговля,KZ,1,Бутя-Импекс
 butya_ipf41,ИПФ № 041 «Бутя-Капитал»,fund,инвестиции,KZ,16,«Бутя-Капитал»;Бутя-Капитал;ИПФ Бутя-Капитал
@@ -450,9 +469,9 @@ buyer_tehosnastka_1998,Покупатель «Техоснастки»,unknown_p
 buyers_2109,"Покупатели блока 21.09.2004, пять счетов",unknown_party,,KZ,3,"Пять депо-счетов, каждый < 5% (не установлены);покупатели 21.09.2004 (пять счетов, не установлены);не названы (пять депо-счетов, один член KASE);покупатели 21.09.2004 (не более двух, не установлены)"
 caic,Central Asian Investment Company (ЦАИК),holding,инвестиции,KZ,21,Central Asian Investment Company;ЦАИК
 caih,Central Asian Industrial Holdings N.V.,holding,инвестиции,CW,48,"Central Asian Industrial Holdings;Central Asian Industrial Investments N.V.;Central Asian Industrial Investments N.V., связанная с Казкоммерцбанком;фирма, связанная с Казкоммерцбанком"
-cam_finance_sa,CAM Finance SA,foreign_company,металлы и добыча,,2,CAM Finance SA
+cam_finance_sa,CAM Finance SA,foreign_company,металлы и добыча,,3,CAM Finance SA
 cameco,Cameco,foreign_company,металлы и добыча,CA,1,
-cap,Central Asia Petroleum Ltd.,foreign_company,нефть и газ,,108,"Central Asia Petroleum;Central Asia Petroleum Ltd.;Central Asia Petroleum, Индонезия;cap"
+cap,Central Asia Petroleum Ltd.,foreign_company,нефть и газ,,110,"Central Asia Petroleum;Central Asia Petroleum Ltd.;Central Asia Petroleum, Индонезия;cap"
 cap_chair,Председатель Central Asia Petroleum,unknown_party,нефть и газ,,1,председатель Central Asia Petroleum
 cap_exec,Исполнительный менеджер Central Asia Petroleum,unknown_party,нефть и газ,,2,исполнительный менеджер Central Asia Petroleum
 cap_guernsey,Central Asian Petroleum (Guernsey) Ltd (CAP-G),foreign_company,нефть и газ,GG,14,CAP-G;Central Asian Petroleum (Guernsey)
@@ -465,15 +484,18 @@ carey_energy,Carey Energy Corporation,foreign_company,нефть и газ,US,1,
 carey_overseas_petroleum,Carey Overseas Petroleum,foreign_company,нефть и газ,US,1,
 cargill,Cargill,foreign_company,пищевая,US,1,Cargill
 caspi_neft_tme,Caspi Neft TME,foreign_company,нефть и газ,,7,Caspi Neft TME
+caspian_energy_consulting,Caspian Energy Consulting,unknown_party,неизвестно,,1,
 caspian_group,Caspian Group,company,инвестиции,KZ,23,Caspian Group
 caspian_group_b_v,Caspian Group B.V.,foreign_company,инвестиции,NL,6,Caspian Group B.V.
 caspian_holding_b_v,Caspian Holding B.V.,foreign_company,инвестиции,,2,Caspian Holding B.V.
 caspian_industries,Caspian Industries,company,,KZ,1,Caspian Industries
 caspian_is,Caspian Investment Services Inc,foreign_company,инвестиции,US,3,CASPIAN INVESTMENT SERVICES;Caspian Investment Services Inc
+caspian_pipeline_consortium,Каспийский трубопроводный консорциум,company,нефть и газ,,1,
 caspian_progressive_technology_ltd,Caspian Progressive Technology Ltd,company,,KZ,1,Caspian Progressive Technology Ltd
 caspian_real_estate,Caspian Real Estate,company,строительство,KZ,4,Caspian Real Estate
 caspian_real_estate_ltd,Caspian Real Estate Ltd,company,строительство,KZ,3,Caspian Real Estate Ltd
 caspian_services_group,Caspian Services Group,foreign_company,нефть и газ,VG,2,
+casting_pavlodar,ТОО «Кастинг» (Павлодар),company,металлы и добыча,KZ,1,
 catco_trust,Центрально-азиатская трастовая компания,company,инвестиции,KZ,4,Центрально-азиатская трастовая компания
 catec,ЦАТЭК,company,энергетика,KZ,12,ЦАТЭК
 cc_almaty_bottlers,Coca-Cola Almaty Bottlers,company,пищевая,KZ,1,
@@ -487,10 +509,11 @@ central_asian_holding,Central Asian Holding,company,инвестиции,KZ,2,Ce
 central_asian_metals,Central Asian Metals,foreign_company,металлы и добыча,,10,Central Asian Metals
 central_asian_mining_ltd,Central Asian Mining Ltd,foreign_company,металлы и добыча,VG,3,
 centraldep,Центральный депозитарий ценных бумаг,company,инвестиции,KZ,35,"Центральный депозитарий;Центральный депозитарий, номинально;ЗАО «Центральный депозитарий ценных бумаг»"
+centralnoaziatskaya_neft,Центральноазиатская нефть,company,нефть и газ,KZ,1,
 centras_group,Сентрас,group,инвестиции,KZ,1,
 centras_ins,Сентрас Иншуранс,company,страхование и пенсии,KZ,2,Сентрас Иншуранс;Страховая компания «Терра»
 centras_life,Centras Life,company,страхование и пенсии,KZ,1,Centras Life
-cha_yk,Ю. К. Ча,person,,,6,Ю. К. Ча
+cha_yk,Ю. К. Ча,person,,,10,Ю. К. Ча
 channel_31,31 канал,company,связь,KZ,2,
 channel_31_group,Группа «31 канала»,group,связь,KZ,1,
 chaparral,Chaparral Resources,foreign_company,нефть и газ,US,28,Chaparral;Chaparral Resources
@@ -498,31 +521,35 @@ charaltyn,Чаралтын,company,металлы и добыча,KZ,7,
 chase_manhattan,Chase Manhattan,bank,банк,US,3,
 cheldon_ltd,Челдон Лтд,foreign_company,инвестиции,,1,
 chelyabenergo,Челябинскэнерго,foreign_company,энергетика,RU,1,
-chevron,Chevron,foreign_company,нефть и газ,US,10,Chevron
+chevron,Chevron,foreign_company,нефть и газ,US,14,Chevron
 chilewich_international,Chilewich International,foreign_company,торговля,US,1,
-china,Китай,foreign_state,государство,CN,6,Китай
+china,Китай,foreign_state,государство,CN,12,Китай
+china_development_bank,Банк развития Китая,ifi,банк,CN,2,
 china_national_tobacco,Китайская национальная табачная корпорация,foreign_company,прочее,CN,1,
-chocofamily,Chocofamily,company,торговля,KZ,4,Chocofamily;Choco
-chocotravel,Chocotravel,company,торговля,KZ,1,
+chocofamily,Chocofamily,company,торговля,KZ,6,Chocofamily;Choco
+chocotravel,Chocotravel,company,торговля,KZ,2,
 chukin,Чукин,person,,,8,Чукин;А. Чукин
 cidem,CIDEM,foreign_company,металлы и добыча,,1,
 ciments_francais,Ciments Français,foreign_company,прочее,FR,1,
 circle_maritime,Circle Maritime,company,прочее,KZ,2,Circle Maritime
 cis_drilling,CIS Drilling,foreign_company,инвестиции,,1,CIS Drilling
 cisi,ЦИСИ,school,прочее,KZ,3,ЦИСИ
-citic_group,CITIC Group,foreign_company,инвестиции,CN,2,CITIC Group
+citic_group,CITIC Group,foreign_company,инвестиции,CN,3,CITIC Group
 citix,Citix,company,прочее,KZ,2,Citix
 cityview,CityView,foreign_company,нефть и газ,,4,CityView
 claremont,Claremont,foreign_company,инвестиции,,2,Claremont
 clascas,CLAscAS,company,,KZ,4,CLAscAS
 clementi_ltd,Clementi Ltd,foreign_company,инвестиции,,2,Clementi Ltd
-cnpc,CNPC,foreign_company,нефть и газ,CN,27,"CNPC;CNPC, Китай"
-cnpc_exploration_development,CNPC Exploration and Development,foreign_company,нефть и газ,CN,2,
-cnpc_international,CNPC International,foreign_company,нефть и газ,CN,4,
+cnodc,CNODC,foreign_company,нефть и газ,CN,4,
+cnpc,CNPC,foreign_company,нефть и газ,CN,45,"CNPC;CNPC, Китай"
+cnpc_exploration_development,CNPC Exploration and Development,foreign_company,нефть и газ,CN,3,
+cnpc_international,CNPC International,foreign_company,нефть и газ,CN,9,
+cnpc_international_caspian,CNPC International (Caspian),foreign_company,нефть и газ,,4,
 cntiec_kazakhstan,CNTIEC-Казахстан,company,прочее,KZ,1,
 coca_cola_cis_services,Coca-Cola СНГ Сервисез,foreign_company,пищевая,,1,
 compass_global_investments,Compass Global Investments,fund,инвестиции,KZ,4,Compass Global Investments
 condesa_pacific,Condesa Pacific,foreign_company,инвестиции,VG,1,
+conocophillips,ConocoPhillips,foreign_company,нефть и газ,US,2,
 considar,Considar Inc.,foreign_company,торговля,US,1,
 consolidated_mines_kazakhstan,Consolidated Mines of Kazakhstan,unknown_party,металлы и добыча,,1,
 consumers_union,ИПФ «Consumer's Union» (по Пек),fund,инвестиции,KZ,1,ИПФ «Consumer's Union» (по Пек);ИПФ Consumer's Union
@@ -533,8 +560,9 @@ cormoto,Cormoto B.V.,foreign_company,инвестиции,NL,16,Cormoto B.V.
 cornhill_nominees,Cornhill Nominees,foreign_company,инвестиции,,1,Cornhill Nominees
 cott,Cott Holdings Group Ltd,foreign_company,инвестиции,,6,Cott Holdings Group Ltd;Cott Holdings Group Ltd.
 credit_agricole_indosuez,Credit Agricole Indosuez,bank,банк,FR,1,Credit Agricole Indosuez
-credit_suisse,Credit Suisse,bank,банк,CH,11,Credit Suisse
-credit_suisse_first_boston,Credit Suisse First Boston,bank,банк,CH,3,Credit Suisse First Boston
+credit_lyonnais,Credit Lyonnais,bank,банк,FR,2,
+credit_suisse,Credit Suisse,bank,банк,CH,12,Credit Suisse
+credit_suisse_first_boston,Credit Suisse First Boston,bank,банк,CH,4,Credit Suisse First Boston
 credit_suisse_trust,Траст Credit Suisse,fund,инвестиции,,1,траст Credit Suisse
 crowell_investments,Crowell Investments Limited,foreign_company,инвестиции,CY,3,
 crowtonney,Crowtonney Limited,foreign_company,инвестиции,,1,
@@ -542,11 +570,12 @@ ctc_media,СТС Медиа,foreign_company,связь,US,1,
 cukurova,Çukurova Holding,foreign_company,инвестиции,TR,4,Çukurova Holding
 cumin,Cumin,foreign_company,нефть и газ,,1,Cumin
 cuprum,Cuprum Holding B.V.,foreign_company,инвестиции,NL,14,Cuprum Holding B.V.
+cuprum_netherlands_holding,Cuprum Netherlands Holding B.V.,foreign_company,инвестиции,NL,1,
 cvci,Citi Venture Capital International,foreign_company,инвестиции,US,1,
 d_abenov,Д. Абенов,person,,,1,Д. Абенов
 d_abulgazin,Д. Абулгазин,person,,,2,Д. Абулгазин
 d_akhmetov,Д. Ахметов,person,,,4,Д. Ахметов
-d_idrisov,Идрисов,person,,,12,Идрисов;Идрисов Д.А.
+d_idrisov,Идрисов,person,,,14,Идрисов;Идрисов Д.А.;Д. Идрисов
 d_kulibayeva,Д. Кулибаева,person,,,33,Д. Кулибаева;Кулибаева Д.Н.
 d_nazarbayeva,Д. Назарбаева,person,,,37,Д. Назарбаева
 d_satybaldy,Д. Сатыбалды,person,,,1,Д. Сатыбалды
@@ -554,15 +583,16 @@ d_suleimenov,Д. Сулейменов,person,нефть и газ,KZ,1,
 d_yurchenko,Д. Юрченко,person,,,1,Д. Юрченко
 daewoo,Daewoo,foreign_company,связь,KR,16,"Daewoo;Daewoo, Корея"
 dakot,ТОО «Dakot»,company,торговля,KZ,41,DAKOT;Дакот;ТОО «Dakot»
-dalex_trading,Dalex Trading,foreign_company,металлы и добыча,,2,Dalex Trading
+dalex_trading,Dalex Trading,foreign_company,металлы и добыча,,3,Dalex Trading
 dallah_al_baraka_holding,Dallah Al Baraka Holding,bank,банк,SA,1,Dallah Al Baraka Holding
 damitov,К. Дамитов,person,,,4,К. Дамитов;Дамитов
 damu,Фонд «Даму»,fund,государство,KZ,4,Фонд «Даму»
+dang_fang_trading,Dang Fang Trading,foreign_company,торговля,CN,1,
 dardana_limited,Dardana Limited,foreign_company,инвестиции,KY,4,
 darka_petrol,Darka Petrol Ticaret,foreign_company,нефть и газ,TR,2,
 darley_investments,Darley Investments,foreign_company,инвестиции,,3,Darley Investments;Darley Investment Services Inc
 dauphin_associated_bvi,Dauphin Associated Limited (Британские Виргинские острова),foreign_company,инвестиции,VG,1,
-dautov,Даутов,person,,,1,Даутов
+dautov,Даутов,person,,,2,Даутов
 defense_enterprise_fund,Фонд оборонных предприятий (США),fund,инвестиции,US,1,
 deg,DEG,ifi,инвестиции,DE,2,
 deka,Дека,company,,KZ,3,Дека
@@ -578,7 +608,7 @@ deu_motors,ДЭУ Моторс,foreign_company,прочее,KR,1,ДЭУ Мото
 deutsch_schweizerische_bank,Deutsch Schweizerische Bank,bank,банк,CH,1,Deutsch Schweizerische Bank
 dexia,Dexia,bank,банк,BE,4,Dexia
 dilon_enterprises,Dilon Enterprises,foreign_company,инвестиции,,4,Dilon Enterprises
-dinal,Динал,company,пищевая,KZ,1,
+dinal,Динал,company,пищевая,KZ,2,
 disport_international,Disport International Limited,foreign_company,инвестиции,MH,2,
 donnex_enterprises,Donnex Enterprises Ltd,foreign_company,прочее,,1,
 donskoi_gok,Донской ГОК,company,металлы и добыча,KZ,8,Донской ГОК
@@ -596,14 +626,16 @@ dostar_oil_service,Dostar Oil Service,company,прочее,KZ,6,Dostar Oil Servi
 dostar_sauda,Достар Сауда,company,торговля,KZ,11,Достар Сауда
 dostybaev,Достыбаев,person,,,2,Достыбаев;Достыбаев Е.Н.
 doszhan_temir_zholy,Досжан темир жолы,company,строительство,KZ,1,
+dresdner_bank,Dresdner Bank,bank,банк,DE,1,
 drewes_management,Drewes Management S.A.,foreign_company,инвестиции,,1,
 drey,Drey,foreign_company,инвестиции,,1,Drey
 dtzh_bondholders,"НПФ, держатели облигаций ДТЖ",unknown_party,страхование и пенсии,KZ,1,
 dunaev,Дунаев,person,,,1,Дунаев
 dundee_bancorp,Dundee Bancorp,foreign_company,инвестиции,CA,1,
 dunie_corp,Дуние,company,прочее,KZ,1,
+duntonse,Duntonse,company,инвестиции,RU,2,
 dzh_gupta,Дж. Гупта,person,,,2,Дж. Гупта
-dzhakishev,Джакишев,person,,,6,Джакишев
+dzhakishev,Джакишев,person,,,7,Джакишев
 dzhaksybekov_family,Семья Джаксыбековых,family,,,6,Джаксыбековы
 dzhetysai_invest,ИПФ «Джетысай-инвест»,fund,инвестиции,KZ,1,
 dzhundubaeva_s_o,Джундубаева С.О.,person,,,1,Джундубаева С.О.
@@ -613,13 +645,14 @@ e_baimuratov,Е. Баймуратов,person,,,7,Е. Баймуратов
 e_balapanov,Е. Балапанов,person,,,2,Е. Балапанов
 e_chernov,Е. Чернов,person,,,2,Е. Чернов
 e_kosubaev,Е. Косубаев,person,,,5,Е. Косубаев
+e_kreimer,Э. Креймер,person,,,1,
 e_makulbekov,Э. Макулбеков,person,,,1,Э. Макулбеков
 e_marabaev,Е. Марабаев,person,,,1,Е. Марабаев
 e_prime,E Prime Projects International,foreign_company,энергетика,US,1,
 e_seisembaev,Е. Сейсембаев,person,,,1,
 e_shamuradov,Е. Шамурадов,person,,,2,Е. Шамурадов
 e_sultankulov,Е. Султанкулов,person,,,4,Е. Султанкулов
-e_upushev,Е. Упушев,person,,,1,Е. Упушев
+e_upushev,Е. Упушев,person,,,2,Е. Упушев
 e_utepov,Э. Утепов,person,,,7,Э. Утепов
 e_zhanisov,Е. Жанисов,person,,,1,Е. Жанисов
 eabr,Евразийский банк развития,ifi,банк,,1,
@@ -628,16 +661,16 @@ east_hides_group,East Hides Group,foreign_company,прочее,CN,1,East Hides G
 east_point_holdings,East Point Holdings,foreign_company,металлы и добыча,CY,1,
 eastview_investment_ltd,Eastview Investment Ltd,foreign_company,инвестиции,,3,Eastview Investment Ltd
 ebf_invest,EBF Investment,company,инвестиции,KZ,1,"EBF Investment, структура «Елбасы фонда»"
-ebrd,ЕБРР,ifi,инвестиции,,77,ЕБРР
+ebrd,ЕБРР,ifi,инвестиции,,84,ЕБРР
 ecolo_investments,Ecolo Investments,foreign_company,инвестиции,CY,4,
 eek,ЕЭК,company,металлы и добыча,KZ,1,ЕЭК
 efes_beverage,Efes Beverage Group,foreign_company,пищевая,TR,1,
-efes_breweries_intl,Efes Breweries International B.V.,foreign_company,пищевая,NL,1,
-efes_karaganda,Efes Karaganda Brewery,company,пищевая,KZ,1,
+efes_breweries_intl,Efes Breweries International B.V.,foreign_company,пищевая,NL,3,
+efes_karaganda,Efes Karaganda Brewery,company,пищевая,KZ,2,
 efes_sinai_yatirim,Efes Sinai Yatirim ve Ticaret A.S.,foreign_company,пищевая,TR,1,
 efpk,Евразийская финансово-промышленная компания,holding,инвестиции,KZ,5,Евразийская финансово-промышленная компания
 eir_kazakhstan,Эйр Казахстан,company,прочее,KZ,13,Эйр Казахстан
-eisenberg_group,Eisenberg Group,group,инвестиции,IL,2,
+eisenberg_group,Eisenberg Group,group,инвестиции,IL,3,
 ekibastuzkomir,Экибастузкомир,company,металлы и добыча,KZ,6,Экибастузкомир
 ekibastuzpromservis,Экибастузпромсервис,company,прочее,KZ,2,
 ekibastuzugol,Экибастузуголь,company,металлы и добыча,KZ,5,Экибастузуголь
@@ -649,22 +682,23 @@ elq_investors,ELQ Investors,foreign_company,инвестиции,,3,ELQ Investor
 elrovo,Концерн «Елрово»,holding,металлы и добыча,KZ,3,
 embamunaigas,Эмбамунайгаз,company,нефть и газ,KZ,3,
 embaneft,Эмбанефть,company,нефть и газ,KZ,2,Эмбанефть
-emir_oil,Emir Oil,company,нефть и газ,KZ,5,
+emir_oil,Emir Oil,company,нефть и газ,KZ,6,
 emps_corp,EMPS Corporation,foreign_company,нефть и газ,US,3,
 encore_international,Encore International,foreign_company,нефть и газ,,1,Encore International
 energo_inst,Энергоинститут,school,прочее,KZ,1,Энергоинститут
 energobank_kg,Энергобанк (Киргизия),bank,банк,KG,1,
 energointertherm_holding,EnergoInterTherm Holding S.à r.l.,foreign_company,инвестиции,LU,1,
-energoinvest,Энергоинвест,company,энергетика,KZ,2,Энергоинвест
-energoproekt_almaty,ТОО «Энергопроект»,company,энергетика,KZ,3,
+energoinvest,Энергоинвест,company,энергетика,KZ,3,Энергоинвест;ТОО «Энергоинвест ЛТД»
+energokompaniya_uk,ТОО «Энергокомпания»,company,энергетика,KZ,1,
+energoproekt_almaty,ТОО «Энергопроект»,company,энергетика,KZ,5,
 energoremservis_astana,ТОО «Энергоремсервис»,company,энергетика,KZ,3,«Энергоремсервис»
 energosber,КГП «Энергосбережение»,company,энергетика,KZ,4,Энергосбережение;Energosberejenie
 energosbyt_pavlodar,Энергосбыт (Павлодар),company,прочее,KZ,1,
 energotherm_luxembourg,EnergoTherm Luxembourg S.à r.l.,foreign_company,инвестиции,LU,1,
 energougol,Энергоуголь,foreign_company,металлы и добыча,RU,3,
 energy_investments_international,Energy Investments International,foreign_company,инвестиции,,17,Energy Investments International
-enrc,ENRC,holding,металлы и добыча,GB,47,ENRC;группа ENRC
-enrc_founders,Основатели ENRC (группа Шодиева),group,металлы и добыча,KZ,17,"основатели ENRC;основатели ENRC (частная собственность);будущая группа ENRC, основатели"
+enrc,ENRC,holding,металлы и добыча,GB,49,ENRC;группа ENRC
+enrc_founders,Основатели ENRC (группа Шодиева),group,металлы и добыча,KZ,19,"основатели ENRC;основатели ENRC (частная собственность);будущая группа ENRC, основатели"
 enrc_ipo_investors,Инвесторы размещения ENRC 2007 года,unknown_party,инвестиции,,1,
 enrc_kz_holding,ENRC Kazakhstan Holding B.V.,foreign_company,металлы и добыча,NL,4,ENRC Kazakhstan Holding B.V.
 enrc_loan_syndicate_2007,"Синдикат банков, заём ENRC 2007 года",unknown_party,банк,,1,
@@ -674,10 +708,12 @@ equity_trust_curacao_n_v,Equity Trust (Curacao) N.V.,foreign_company,инвес�
 erc_holdings,ERC Holdings,company,инвестиции,KZ,1,
 erenchinov,Еренчинов,person,,,2,Еренчинов
 erg,ERG (Евразийская Группа),holding,металлы и добыча,LU,8,ERG;ERG / ENRC;Евразийская Группа
+ermakovskaya_gres,Ермаковская ГРЭС,asset,энергетика,KZ,2,
 ermakovskii_zavod,Ермаковский завод,company,металлы и добыча,KZ,3,Ермаковский завод
 ertis_sauda,Ертис-Сауда,company,,KZ,1,
 esenbaev,Есенбаев,person,,,4,Есенбаев
 esenov,Есенов,person,,,21,Есенов
+esil_lisakovsk,АО «Есил»,company,металлы и добыча,KZ,3,
 esso,ЭССО,company,,KZ,1,ЭССО
 estetika,Эстетика,company,,KZ,1,Эстетика
 eu_guardline_llp,EU Guardline LLP,foreign_company,инвестиции,GB,14,EU Guardline LLP
@@ -695,12 +731,13 @@ evraz,Evraz,foreign_company,металлы и добыча,GB,1,
 evraz_caspian_steel,Evraz Caspian Steel,company,металлы и добыча,KZ,1,
 evraziiskoe_kreditnoe_tovarishchestvo,Евразийское кредитное товарищество,bank,банк,KZ,1,Евразийское кредитное товарищество
 exim_consortium,Консорциум «Эксим-Инвест»,group,инвестиции,KZ,4,"консорциум «Эксим-Инвест»;консорциум «Эксим-Инвест», 11 компаний"
+eximbank_china,Эксимбанк Китая,ifi,банк,CN,1,
 eximbank_korea,Эксимбанк Кореи,ifi,банк,KR,2,Эксимбанк Кореи
-eximbank_kz,Эксимбанк Казахстан,bank,банк,KZ,36,Эксимбанк;Эксимбанк Казахстана
+eximbank_kz,Эксимбанк Казахстан,bank,банк,KZ,39,Эксимбанк;Эксимбанк Казахстана
 eximbank_us,Эксимбанк США,ifi,банк,US,7,Эксимбанк США
 exploration_venture,Exploration Venture Limited,foreign_company,нефть и газ,,1,
 extraplast_td,Торговый дом «Экстрапласт»,foreign_company,торговля,RU,2,Экстрапласт
-exxon,Exxon,foreign_company,нефть и газ,US,1,
+exxon,Exxon,foreign_company,нефть и газ,US,2,
 f_makhmudov,Ф. Махмудов,person,,,2,Ф. Махмудов
 fairfex_transportation_holding,Fairfex Transportation Holding,foreign_company,прочее,,1,
 falcon_oil,Falcon Oil,foreign_company,инвестиции,,2,Falcon Oil
@@ -708,13 +745,16 @@ fantaziya,ФантАЗИЯ,company,,KZ,6,ФантАЗИЯ;ФантАзия
 federatsiya_kazakhstan_koreya,Федерация «Казахстан–Корея»,association,прочее,KZ,1,Федерация «Казахстан–Корея»
 feld,Фельд,person,,,5,"Фельд;Е. Фельд;Фельд Е. Д., член комиссии (1997)"
 ferrokhrom,Феррохром,company,металлы и добыча,KZ,4,Феррохром
-fest_alpine_kazakhstan,Фест-Альпине-Казахстан,company,металлы и добыча,KZ,1,
+fest_alpine_kazakhstan,Фест-Альпине-Казахстан,company,металлы и добыча,KZ,2,
+ffin_bank,FFIN Bank,bank,банк,RU,1,
+ffin_credit,Freedom Finance Credit,company,банк,KZ,1,
+ffin_securities,FFIN Securities,foreign_company,инвестиции,US,1,
 fincraft,Инвестиционный дом Fincraft,company,инвестиции,KZ,1,Инвестиционный дом Fincraft
 fincraft_seven,"Семь физических лиц, покупатели Fincraft",unknown_party,,KZ,1,7 физических лиц
 fintraco,Fintraco,foreign_company,инвестиции,,1,Fintraco
 fintrade,Финтрейд,company,инвестиции,KZ,16,Финтрейд
 fintur,Fintur,foreign_company,связь,NL,2,
-first_international_oil,First International Oil Corporation,foreign_company,нефть и газ,US,1,
+first_international_oil,First International Oil Corporation,foreign_company,нефть и газ,US,3,FIOC
 five_nominee_cos,"Пять частных компаний за Центральным депозитарием, конец 2000 года",unknown_party,,KZ,1,Пять неназванных компаний
 fixoil_establishment,Fixoil Establishment,foreign_company,инвестиции,,2,Fixoil Establishment
 fk_aktobe,ФК «Актобе»,association,прочее,KZ,1,ФК «Актобе»
@@ -732,7 +772,7 @@ fond_elim_ai,фонд Елим-Ай,association,прочее,KZ,1,фонд Ел�
 fond_kulturnyi,"Фонд культурного, социального и научно-технического развития",association,государство,KZ,13,"Фонд культурного, социального и научно-технического развития"
 fond_obrazovaniya_n_nazarbaeva,Фонд образования Н. Назарбаева,association,прочее,KZ,1,Фонд образования Н. Назарбаева
 fond_podderzhki_predprinimatelstva_i_razvitiya_konkurentsii,Фонд поддержки предпринимательства и развития конкуренции,state,государство,KZ,13,Фонд поддержки предпринимательства и развития конкуренции;Фонд поддержки предпринимательства
-fond_privatizatsii,Фонд приватизации,state,государство,KZ,145,Фонд приватизации
+fond_privatizatsii,Фонд приватизации,state,государство,KZ,147,Фонд приватизации
 fond_tahnoon_al_nahyan,фонд шейха Тахнуна бин Заида аль-Нахаяна,fund,инвестиции,AE,1,
 fondovyi_servis,Фондовый сервис,company,инвестиции,KZ,2,Фондовый сервис
 food_brothers,Food Brothers,company,торговля,KZ,1,
@@ -746,23 +786,32 @@ fpg_sibir,ФПГ Сибирь,group,металлы и добыча,,1,ФПГ С�
 fpg_turan,ФПГ «Туран»,company,инвестиции,KZ,2,
 frantsuzskii_dom,Французский дом,company,торговля,KZ,1,
 fraseli_investments,Fraseli Investments,foreign_company,инвестиции,LU,2,Fraseli Investments
+freedom_bank_tr,Freedom Bank TR,bank,банк,TR,1,
+freedom_holding,Freedom Holding,foreign_company,инвестиции,US,23,
+freedom_insurance,Freedom Insurance,company,страхование и пенсии,KZ,1,
+freedom_life,Freedom Life,company,страхование и пенсии,KZ,2,
+freedom_russia,Российская часть Freedom Holding,company,инвестиции,RU,1,Российская часть Freedom Holding
+fst_belize,FST Belize,foreign_company,инвестиции,,2,
 ft_corp,FT Corp,foreign_company,инвестиции,,1,FT Corp
 fudmaster_shymkent,ФудМастер-Шымкент,company,пищевая,KZ,2,ФудМастер-Шымкент
 fyucher_kepital,Фьючер Кэпитал,company,инвестиции,KZ,27,Фьючер Кэпитал
 g_bekturov,Г. Бектуров,person,,,1,Г. Бектуров
 g_keshubaev,Г. Кешубаев,person,,,2,Г. Кешубаев
 g_koksal,Г. Коксал,person,,,3,
+g_luchansky,Г. Лучанский,person,,,1,
 g_shtoik,Г. Штойк,person,,,3,Г. Штойк
 g_studer,Г. Стьюдер,person,банк,US,1,
 g_yusupov,Г. Юсупов,person,,,1,Г. Юсупов
 galaz,Галаз и Компания,company,прочее,KZ,1,Галаз и Компания
+gallaher,Gallaher,foreign_company,пищевая,GB,4,
 gamma,Гамма,company,,KZ,1,Гамма
 gapparov_camc,Рафаэль Гаппаров (Central Asia Mining),person,,KZ,1,
 garber,Гарбер,person,,,2,Гарбер
 gas_development,GAS DEVELOPMENT,company,инвестиции,KZ,5,
 gaydamak,А. Гайдамак,person,,,5,А. Гайдамак
+gazprom,Газпром,foreign_company,нефть и газ,RU,7,
 gelios,Гелиос,company,,KZ,5,Гелиос
-geotex,Геотекс,company,нефть и газ,KZ,2,
+geotex,Геотекс,company,нефть и газ,KZ,3,
 gerat,Герат,company,прочее,KZ,1,
 gic,GIC,fund,инвестиции,SG,1,GIC
 gidromash_group,Gidromash Group,foreign_company,прочее,RU,1,Gidromash Group
@@ -772,8 +821,9 @@ gimv,GIMV,foreign_company,инвестиции,BE,3,
 ginatulin,Гинатулин,person,,,8,Гинатулин;Ю. Гинатулин
 giprosvyaz,Giprosvyaz,company,связь,KZ,2,Giprosvyaz
 giramat,ТОО «Гирамат»,company,,KZ,5,ТОО «Гирамат»;Гирамат
-gki,Комитет госимущества (Госкомимущество),state,государство,KZ,76,Госкомимущество;государство (Комитет госимущества);Комитет госимущества
-glencore,Glencore International AG,foreign_company,металлы и добыча,CH,20,Glencore International AG
+gkh_kazakhmys_1993,"«Казахмыс», государственный холдинг 1993–1995 годов",holding,металлы и добыча,KZ,1,
+gki,Комитет госимущества (Госкомимущество),state,государство,KZ,83,Госкомимущество;государство (Комитет госимущества);Комитет госимущества
+glencore,Glencore International AG,foreign_company,металлы и добыча,CH,21,Glencore International AG
 global_investment_group,Global Investment Group,foreign_company,инвестиции,,1,Global Investment Group
 global_kazkommerts,Глобал Казкоммерц,company,инвестиции,KZ,4,Глобал Казкоммерц;«Глобал Казком Секьюрити»
 global_pharm,СП «Глобал Фарм» (Global Pharm),company,прочее,KZ,25,Global Pharm;Глобал Фарм
@@ -797,7 +847,7 @@ gouden,Gouden Reserves B.V.,foreign_company,инвестиции,NL,2,Gouden Res
 grain_pool_ns,Зерновой Пул Казахстана НС,company,пищевая,KZ,1,
 greatex_trade_invest,Greatex Trade & Invest Corp,foreign_company,инвестиции,VG,1,
 greenoak_cy,Компания группы Greenoak (Кипр),foreign_company,инвестиции,CY,1,
-gres1,Экибастузская ГРЭС-1,company,энергетика,KZ,6,Экибастузская ГРЭС-1
+gres1,Экибастузская ГРЭС-1,company,энергетика,KZ,9,Экибастузская ГРЭС-1
 groupe_daynaque,Groupe Daynaque,foreign_company,прочее,FR,1,
 gruppa_aton,группа Атон,group,инвестиции,KZ,1,группа Атон
 gsm_kazakhstan,GSM Казахстан,company,связь,KZ,4,GSM Казахстан
@@ -823,9 +873,9 @@ hanwha_dostar,Hanwha Dostar,company,,KZ,11,Hanwha Dostar
 hanwha_energy,Hanwha Energy,foreign_company,прочее,KR,9,Hanwha Energy
 hanwha_investment_securities,Hanwha Investment & Securities,foreign_company,инвестиции,KR,5,Hanwha Investment & Securities
 hanwha_securities,Hanwha Securities,foreign_company,инвестиции,KR,6,Hanwha Securities
-harper_finance,Harper Finance,foreign_company,инвестиции,,9,Harper Finance
+harper_finance,Harper Finance,foreign_company,инвестиции,,10,Harper Finance
 hatch,Hatch,foreign_company,прочее,CA,1,
-heineken,Heineken,foreign_company,пищевая,NL,1,
+heineken,Heineken,foreign_company,пищевая,NL,3,
 hermes,Hermes,ifi,банк,DE,1,Hermes
 hillford_enterprises_bvi,Hillford Enterprises Corporation (Британские Виргинские острова),foreign_company,инвестиции,VG,1,
 home_credit,Home Credit Bank,bank,банк,KZ,3,Home Credit Bank
@@ -835,7 +885,7 @@ hotel_duman,Отель «Думан»,asset,прочее,KZ,2,Отель «Ду�
 hourani_family,семья Хурани,family,,,1,
 hsbk_europe,HSBK (Europe),bank,банк,KZ,1,HSBK (Europe)
 htd,HTD,foreign_company,металлы и добыча,DE,3,"HTD;HTD, Германия"
-hurricane,Hurricane Hydrocarbons (затем PetroKazakhstan),foreign_company,нефть и газ,CA,42,Hurricane Hydrocarbons;Hurricane;PetroKazakhstan
+hurricane,Hurricane Hydrocarbons (затем PetroKazakhstan),foreign_company,нефть и газ,CA,51,Hurricane Hydrocarbons;Hurricane;PetroKazakhstan
 hurricane_kumkol_cy,Hurricane Kumkol Ltd.,foreign_company,нефть и газ,CY,1,"Hurricane Kumkol Ltd., Кипр"
 hypo_vereinsbank,Hypo-VereinsBank,bank,банк,DE,1,Hypo-VereinsBank
 i_egarmin,И. Егармин,person,,,2,И. Егармин
@@ -844,19 +894,20 @@ i_sindonis,И. Синдонис,person,,,4,И. Синдонис
 i_togaibaev,И. Тогайбаев,person,,,1,И. Тогайбаев
 iba_former_holders,Бывшие акционеры Международного банка Алма-Ата,unknown_party,,KZ,1,
 ibe_trade,IBE Trade Corp.,foreign_company,прочее,US,1,
-ibragimov_a,Ибрагимов А.,person,,,10,Ибрагимов А.;А. Ибрагимов
+ibragimov_a,Ибрагимов А.,person,,,11,Ибрагимов А.;А. Ибрагимов
 ibragimov_family,Семья Ибрагимовых,family,,,6,Ибрагимовы
 ibragimov_shukhrat,Ибрагимов Шухрат Алиджанович,person,,,2,Ибрагимов Шухрат Алиджанович
 ibragimova_mn,Ибрагимова М.Н.,person,,,2,Ибрагимова М.Н.
 ic_astana_too,Инвестиционная компания «Астана»,company,инвестиции,KZ,1,
+icbc,ICBC,bank,банк,CN,1,
 ideal_ltd,Идеал ЛТД,company,,KZ,1,Идеал ЛТД
 iet_industrial,IET Industrial,foreign_company,инвестиции,,1,IET Industrial
-ifc,IFC,ifi,инвестиции,,13,IFC
+ifc,IFC,ifi,инвестиции,,15,IFC
 igilik,Игилик,company,,KZ,5,Игилик
 igit,IGIT,foreign_company,пищевая,TR,1,
 igor_kim,Игорь Ким,person,,,5,Игорь Ким
 igrim,ИГРИМ,company,,KZ,2,ИГРИМ
-ik_fridom_finans,ИК Фридом Финанс,company,инвестиции,KZ,5,ИК Фридом Финанс
+ik_fridom_finans,ИК Фридом Финанс,company,инвестиции,RU,11,ИК Фридом Финанс
 il_tov,IL-TOV,company,,KZ,1,IL-TOV
 ilan_bank,Илан-банк,bank,банк,KZ,3,Илан-банк
 ilga,Илга,company,,KZ,3,Илга
@@ -868,12 +919,14 @@ industriya_investstroi,Индустрия Инвестстрой,company,,KZ,2,�
 ineko,Ineko Investment Kazakhstan,company,инвестиции,KZ,1,Ineko Investment Kazakhstan
 ineximbank_kg,Инэксимбанк,bank,банк,KG,2,"Инэксимбанк, Кыргызстан, 46% у Темирбанка;Инэксимбанк (Киргизия)"
 info_uchet,РГП «Информационно-учётный центр»,state,государство,KZ,3,Информационно-учётный центр
+ing_bank,ING Bank,bank,банк,NL,2,
 inkai_jv,СП «Инкай»,company,металлы и добыча,KZ,1,
 instafon,Инстафон,company,связь,KZ,1,Инстафон
 institut_ekonomiki,Институт экономики,school,прочее,KZ,2,Институт экономики
 integrated_energy,Integrated Energy Limited,foreign_company,энергетика,,1,
 integratsiya_fond,Международный фонд «Интеграция»,fund,,KZ,2,
 inter_karaganda,Inter Karaganda,company,торговля,KZ,1,
+inter_rao,Интер РАО,foreign_company,энергетика,RU,1,
 intergaz_tsentralnaya_aziya,Интергаз Центральная Азия,company,нефть и газ,KZ,6,Интергаз Центральная Азия
 interinzh_almaty,Интеринж-Алматы,company,,KZ,2,Интеринж-Алматы
 international_power,International Power,foreign_company,энергетика,GB,1,
@@ -912,8 +965,9 @@ isabaev,Исабаев,person,,,4,Исабаев
 isataev,Исатаев,person,,,7,Исатаев
 isi_gips,ИСИ Гипс,company,прочее,KZ,1,
 iskandirov_a_m,Искандиров А.М.,person,,,1,Искандиров А.М.
-ispat,Ispat,foreign_company,металлы и добыча,GB,17,Ispat
-ispat_karmet,Испат-Кармет,company,металлы и добыча,KZ,20,Испат-Кармет;Испат Кармет
+ispat,Ispat,foreign_company,металлы и добыча,GB,20,Ispat
+ispat_international_nv,Ispat International N.V.,foreign_company,металлы и добыча,NL,2,
+ispat_karmet,Испат-Кармет,company,металлы и добыча,KZ,36,Испат-Кармет;Испат Кармет
 ispat_karmet_holdings,Ispat-Karmet Holdings B.V.,foreign_company,металлы и добыча,NL,1,
 israeli_manager,"Израильская компания, управляющая Васильковским ГОКом",unknown_party,металлы и добыча,IL,1,израильская компания
 issue5_buyers,Покупатели пятого выпуска Народного банка,unknown_party,,KZ,2,покупатели пятого выпуска;Покупатели пятого выпуска — не установлены
@@ -924,8 +978,10 @@ itemgenov,Итемгенов,person,,,2,Итемгенов
 ivanhoe_mines,Indochina Goldfields,foreign_company,металлы и добыча,CA,4,Ivanhoe Mines
 ivedon,Ivedon International,foreign_company,металлы и добыча,VG,14,Ivedon
 ivolga,Иволга-Холдинг,company,пищевая,KZ,5,Иволга-Холдинг;«Иволга-Холдинг»
-japan_chrome,Japan Chrome Corporation,foreign_company,металлы и добыча,VG,32,"Japan Chrome;Japan Chrome: Trans World и группа Шодиева, по 50%"
+j_sittard,Й. Ситтард,person,,,4,
+japan_chrome,Japan Chrome Corporation,foreign_company,металлы и добыча,VG,33,"Japan Chrome;Japan Chrome: Trans World и группа Шодиева, по 50%"
 japan_kazakstan_petroleum,Japan Kazakstan Petroleum,foreign_company,нефть и газ,JP,1,
+japan_tobacco,Japan Tobacco,foreign_company,пищевая,JP,1,
 jasindo,Jasindo,foreign_company,инвестиции,ID,14,Jasindo
 jbic,JBIC,ifi,банк,JP,1,JBIC
 jcdecaux_asie,JCDecaux Asie Holding,foreign_company,прочее,FR,1,
@@ -933,6 +989,7 @@ jeffcott_group,Jeffcott Group,foreign_company,инвестиции,VG,3,
 jenington,Jenington,foreign_company,металлы и добыча,VG,1,
 jet_7_too,ТОО «Джет-7»,company,энергетика,KZ,1,
 jfood,"JFood Kazakhstan, бывший «Цеста-Астык»",company,пищевая,KZ,1,"JFood Kazakhstan, бывший «Цеста-Астык»"
+jn_enterprise_bvi,J&N Enterprise Limited,foreign_company,торговля,VG,1,
 jn_gupta,JN Gupta,person,,,1,JN Gupta
 joint_resources,Joint Resources,company,инвестиции,KZ,2,
 joint_technologies,Joint Technologies,company,инвестиции,KZ,3,
@@ -944,11 +1001,12 @@ k_asaubaev,К. Асаубаев,person,,,1,
 k_k_esenberlin,К.-К. Есенберлин,person,,,6,К.-К. Есенберлин
 k_kan,К. Кан,person,,,1,К. Кан
 k_krymov,К. Крымов,person,,,6,К. Крымов
-k_musin,К. Мусин,person,,,1,
+k_musin,К. Мусин,person,,,2,
 k_oraziman,К. Оразиман,person,,,1,
 k_rakhmanov,К. Рахманов,person,,,5,К. Рахманов
 k_satybaldy,К. Сатыбалды,person,,,8,Сатыбалды
 k_satylganov,К. Сатылганов,person,,,21,К. Сатылганов
+kablan_too,ТОО «Каблан»,company,инвестиции,KZ,2,
 kalamkas,Каламкас,company,нефть и газ,KZ,1,Каламкас
 kamkor_kholding,Камкор-Холдинг,holding,,KZ,1,Камкор-Холдинг
 kamkor_lokomotiv,Қамқор Локомотив,company,прочее,KZ,3,
@@ -966,7 +1024,10 @@ kapshagai_khlebprodukt,Капшагайский комбинат хлебопр�
 kara_tas_aa,Кара Тас-АА,company,инвестиции,KZ,1,
 karabau_balkuduk,Участки Карабау и Балкудук,asset,нефть и газ,KZ,1,Участки Карабау и Балкудук
 karabekov,Бауржан Карабеков,person,,,2,Бауржан Карабеков
+karachaganak_contractors,участники Карачаганака,group,нефть и газ,,2,
+karachaganak_project,Карачаганакский проект,asset,нефть и газ,KZ,5,
 karagaily,Карагайлинские рудники,asset,металлы и добыча,KZ,2,Карагайлинские рудники
+karaganda_energocentr,Караганда Энергоцентр,company,энергетика,KZ,1,
 karaganda_mines,15 шахт Караганды,asset,металлы и добыча,KZ,2,15 шахт Караганды
 karaganda_power,Караганда Пауэр,company,энергетика,KZ,2,
 karaganda_sweets,Карагандинская кондитерская фабрика,company,пищевая,KZ,1,
@@ -982,22 +1043,22 @@ karazhanbas,Каражанбасмунай,company,нефть и газ,KZ,12,К
 karazhanbass_oil_company,Karazhanbass Oil Company,company,нефть и газ,KZ,1,
 karazhyra,Каражыра,company,металлы и добыча,KZ,3,Каражыра
 karbid,Карбид,company,прочее,KZ,1,Карбид
-karibzhanov,А. Карибжанов,person,,,18,Карибжанов;А. Карибжанов;Карибжанов А. Т.
+karibzhanov,А. Карибжанов,person,,,19,Карибжанов;А. Карибжанов;Карибжанов А. Т.
 karina_sarsenova,Карина Сарсенова,person,,,1,Карина Сарсенова
 karison_ag,Karison AG,foreign_company,инвестиции,CH,2,
 karkara,Каркара,company,торговля,KZ,1,Каркара
-karmet,Карагандинский меткомбинат (Кармет),company,металлы и добыча,KZ,28,Карагандинский меткомбинат;Карметкомбинат
+karmet,Карагандинский меткомбинат (Кармет),company,металлы и добыча,KZ,34,Карагандинский меткомбинат;Карметкомбинат;Карагандинский металлургический комбинат
 karshakhtostroi,Каршахтострой,company,металлы и добыча,KZ,2,Каршахтострой
 kartel,КаР-Тел,company,связь,KZ,27,КаР-Тел (через Investel и Telecom Invest);КаР-Тел
 kartel_buyer,"Предприниматель, купивший Telecom Invest в 2002 году",unknown_party,связь,KZ,1,казахстанский предприниматель через шесть своих компаний
 kasabekov,Касабеков,person,,,1,Касабеков
 kaskor,Каскор,company,прочее,KZ,3,
 kaskor_consulting,Kaskor Consulting,company,,KZ,1,Kaskor Consulting
-kaspi_bank,Банк Каспийский / Kaspi Bank,bank,банк,KZ,119,Банк Каспийский / Kaspi;Kaspi Bank;Банк Каспийский
+kaspi_bank,Банк Каспийский / Kaspi Bank,bank,банк,KZ,120,Банк Каспийский / Kaspi;Kaspi Bank;Банк Каспийский
 kaspiimunaibailanys,КаспийМунайБайланыс,company,связь,KZ,4,КаспийМунайБайланыс
 kaspiy_neft,АО «Каспий Нефть»,company,нефть и газ,KZ,2,
 kaspiyskaya_pfg,Каспийская промышленно-финансовая группа,company,инвестиции,KZ,8,Каспийская ПФГ
-kassa_nova,Bank Kassa Nova (затем Фридом Банк Казахстан),bank,банк,KZ,5,Bank Kassa Nova;Фридом Банк Казахстан
+kassa_nova,Bank Kassa Nova (затем Фридом Банк Казахстан),bank,банк,KZ,6,Bank Kassa Nova;Фридом Банк Казахстан
 kassem_omar,Кассем Омар,person,,LB,2,
 kasymbek,Касымбек,person,,,1,Касымбек
 kasymova_a_s,Касымова А.С.,person,,,1,Касымова А.С.
@@ -1021,11 +1082,11 @@ kazakhaltyn,Казахалтын,company,металлы и добыча,KZ,9,К�
 kazakhinstrakh,Казахинстрах,company,страхование и пенсии,KZ,68,Казахинстрах;«Казахинстрах»
 kazakhintorg,Казахинторг,company,торговля,KZ,4,Казахинторг
 kazakhmunaiservis,Казахмунайсервис,company,нефть и газ,KZ,1,
-kazakhmys_corp,Жезказганцветмет — Корпорация «Казахмыс»,company,металлы и добыча,KZ,126,"Жезказганцветмет → «Казахмыс»;Жезказганцветмет;Казахмыс;Корпорация Казахмыс;Корпорация «Казахмыс» (собственные акции);сама компания, большая часть"
+kazakhmys_corp,Жезказганцветмет — Корпорация «Казахмыс»,company,металлы и добыча,KZ,157,"Жезказганцветмет → «Казахмыс»;Жезказганцветмет;Казахмыс;Корпорация Казахмыс;Корпорация «Казахмыс» (собственные акции);сама компания, большая часть"
 kazakhmys_ins,Страховая компания «Казахмыс»,company,страхование и пенсии,KZ,1,Страховая компания «Казахмыс»
-kazakhmys_plc,Kazakhmys PLC (с 31.10.2014 KAZ Minerals PLC),foreign_company,металлы и добыча,GB,29,Kazakhmys PLC;KAZ Minerals;доля в KAZ Minerals;KCC International
-kazakhoil,ННК «Казахойл»,company,нефть и газ,KZ,89,Казахойл
-kazakhoil_aktobe,Казахойл-Актобе,company,нефть и газ,KZ,6,Казахойл Актобе;Казахойл-Актобе
+kazakhmys_plc,Kazakhmys PLC (с 31.10.2014 KAZ Minerals PLC),foreign_company,металлы и добыча,GB,32,Kazakhmys PLC;KAZ Minerals;доля в KAZ Minerals;KCC International
+kazakhoil,ННК «Казахойл»,company,нефть и газ,KZ,94,Казахойл
+kazakhoil_aktobe,Казахойл-Актобе,company,нефть и газ,KZ,7,Казахойл Актобе;Казахойл-Актобе
 kazakhoil_emba,Казахойл-Эмба,company,нефть и газ,KZ,1,
 kazakhoil_kommertsiya,Казахойл-Коммерция,company,нефть и газ,KZ,1,Казахойл-Коммерция
 kazakhprigrantorg,Казахпригранторг,company,торговля,KZ,1,Казахпригранторг
@@ -1034,6 +1095,7 @@ kazakhskii_torgovyi_dom_v_avstrii,Казахский торговый дом в 
 kazakhskii_torgovyi_dom_v_germanii,Казахский торговый дом в Германии,foreign_company,торговля,DE,3,Казахский торговый дом в Германии
 kazakhskii_torgovyi_dom_v_gonkonge,Казахский торговый дом в Гонконге,foreign_company,торговля,HK,2,Казахский торговый дом в Гонконге
 kazakhstan_airlines,«Казахстан Эйрлайнз»,company,прочее,KZ,1,
+kazakhstan_china_pipeline,Казахстанско-Китайский Трубопровод,company,нефть и газ,KZ,2,
 kazakhstan_commerce,Kazakhstan Commerce,foreign_company,инвестиции,,1,Kazakhstan Commerce
 kazakhstan_consortium_company,Казахстан консорциум компани,company,инвестиции,KZ,1,
 kazakhstan_kagazy,Казахстан Кагазы,company,прочее,KZ,4,
@@ -1052,11 +1114,12 @@ kazakhstanskaya_toplivnaya_kompaniya,Казахстанская топливна
 kazakhstanskii_investor,Казахстанский Инвестор,company,инвестиции,KZ,5,Казахстанский Инвестор
 kazakhstanskii_mezhdunarodnyi_bank,Казахстанский международный банк,bank,банк,KZ,1,Казахстанский международный банк
 kazakhstanskii_tsentr_podderzhki_i_razvitiya_predprinimatelstva,Казахстанский центр поддержки и развития предпринимательства,state,государство,KZ,3,Казахстанский центр поддержки и развития предпринимательства
+kazakhstantraktor,Казахстантрактор,company,прочее,KZ,1,
 kazakhtelecom,Казахтелеком,company,связь,KZ,70,"Казахтелеком;24,5% «Казахтелекома»;28% «Казахтелекома»"
 kazakhtenge,Kazakhtenge,foreign_company,инвестиции,,3,Kazakhtenge
 kazakhturkmunai,Казахтуркмунай,company,нефть и газ,KZ,2,
 kazastur_tsink_a_g,Казастур Цинк А.Г.,foreign_company,металлы и добыча,CH,1,Казастур Цинк А.Г.
-kazatomprom,Казатомпром,company,металлы и добыча,KZ,22,Казатомпром
+kazatomprom,Казатомпром,company,металлы и добыча,KZ,23,Казатомпром
 kazavtozhol,КазАвтоЖол,state,строительство,KZ,1,КазАвтоЖол
 kazazot,КазАзот,company,прочее,KZ,6,КазАзот;Казазот
 kazburgaz,Казбургаз,company,нефть и газ,KZ,4,Казбургаз
@@ -1081,7 +1144,7 @@ kazintermetall,Казинтерметалл,company,торговля,KZ,4,Каз
 kazinvestbank,Казинвестбанк,bank,банк,KZ,2,
 kazinvestkonsalting,Казинвестконсалтинг,company,прочее,KZ,1,
 kazkommerts_energobank,Казкоммерц-Энергобанк,bank,банк,KZ,1,
-kazkommerts_invest,Казкоммерц Инвест,company,инвестиции,KZ,2,
+kazkommerts_invest,Казкоммерц Инвест,company,инвестиции,KZ,3,
 kazkommerts_polis,Казкоммерц-Полис,company,страхование и пенсии,KZ,1,
 kazkommerts_ziraat_interneshnl_bank,Казкоммерц-Зираат Интернешнл Банк,bank,банк,KZ,1,Казкоммерц-Зираат Интернешнл Банк
 kazkontrakt,Казконтракт,company,торговля,KZ,10,Казконтракт
@@ -1089,6 +1152,7 @@ kazmedimport,Казмедимпорт,company,торговля,KZ,4,КазМед
 kazmetalinvest,Kazmetalinvest,company,инвестиции,KZ,1,Kazmetalinvest
 kazmetalleksport,Казметаллэкспорт,company,торговля,KZ,5,Казметаллэкспорт
 kazmunaigaz_telf,КазМунайГаз-Тельф,company,нефть и газ,KZ,4,КазМунайГаз-Тельф
+kazmunaiteniz,КазМунайТениз,company,нефть и газ,KZ,2,
 kaznafta,Казнафта,company,нефть и газ,KZ,1,
 kazneftekhim,Казнефтехим,company,нефть и газ,KZ,2,Казнефтехим
 kaznet,Kaznet,company,связь,KZ,1,Kaznet
@@ -1097,7 +1161,7 @@ kaznitrogengaz,ТОО «КазНитрогенГаз» (KNG Finance),company,и�
 kazpetrodrilling,KazPetroDrilling,company,нефть и газ,KZ,9,KazPetroDrilling
 kazphosphate,Казфосфат,company,прочее,KZ,19,Казфосфат
 kazphosphate_limited_uk,Kazphosphate Limited (Великобритания),foreign_company,инвестиции,GB,10,
-kazpishcheprom,Казпищепром,company,пищевая,KZ,4,Казпищепром
+kazpishcheprom,Казпищепром,company,пищевая,KZ,9,Казпищепром
 kazpishchepromsyre,Казпищепромсырье,company,торговля,KZ,3,Казпищепромсырье
 kazpochta,Казпочта,company,связь,KZ,28,Казпочта
 kazpochtabank,Казпочтабанк,bank,банк,KZ,7,Казпочтабанк
@@ -1107,30 +1171,32 @@ kazpotrebsoyuz,Казпотребсоюз,association,торговля,KZ,8,Ка
 kazprombank,Казпромбанк,bank,банк,KZ,5,Казпромбанк
 kazpromstavba,Казпромставба,company,нефть и газ,KZ,1,
 kazpti,КазПТИ,school,прочее,KZ,4,КазПТИ
+kazrosgaz,КазРосГаз,company,нефть и газ,KZ,3,
 kazsabton,ЗАО «КазСабтон»,company,металлы и добыча,KZ,6,КазСабтон
 kazstroiproekt_ltd,Kazstroiproekt Ltd,foreign_company,инвестиции,,2,
 kazstroy_infrastructure_bvi,Kazstroy Infrastructure BVI,foreign_company,инвестиции,VG,2,Kazstroy Infrastructure BVI
-kazstroyservice,КазСтройСервис,company,строительство,KZ,40,КазСтройСервис
+kazstroyservice,КазСтройСервис,company,строительство,KZ,41,КазСтройСервис
 kazsvyaztekhnika,Казсвязьтехника,company,связь,KZ,3,Казсвязьтехника
 kaztechnoengineering,KazTechnoengineering,company,строительство,KZ,2,KazTechnoengineering
 kaztelekom,Казтелеком,company,связь,KZ,1,Казтелеком
 kazteleport,Казтелепорт,company,связь,KZ,14,Казтелепорт
 kaztorgoborudovanie,Казторгоборудование,company,прочее,KZ,5,Казторгоборудование
 kaztranscom,KazTransCom,company,связь,KZ,68,KazTransCom
-kaztransgas,КазТрансГаз,company,нефть и газ,KZ,21,КазТрансГаз
-kaztransoil,КазТрансОйл,company,нефть и газ,KZ,99,КазТрансОйл
+kaztransgas,КазТрансГаз,company,нефть и газ,KZ,24,КазТрансГаз
+kaztransoil,КазТрансОйл,company,нефть и газ,KZ,103,КазТрансОйл
 kaztranssvyaz,КазТрансСвязь,company,связь,KZ,3,КазТрансСвязь
 kazuran,Казуран,company,металлы и добыча,KZ,1,
 kazvit,Kazvit Holdings Limited,foreign_company,инвестиции,GI,12,"Kazvit Holdings;Kazvit Holdings, Гибралтар;Kazvit, связана с Казкоммерцбанком"
 kazvneshmash,Казвнешмаш,company,торговля,KZ,1,Казвнешмаш
 kazzheldorsnab,Казжелдорснаб,company,прочее,KZ,4,Казжелдорснаб
-kazzinc,Казцинк,company,металлы и добыча,KZ,39,«Казцинк»;«Казцинк»: свинец и цинк Востока;АО «Казцинк» — активы комбината;Казцинк
+kazzinc,Казцинк,company,металлы и добыча,KZ,42,«Казцинк»;«Казцинк»: свинец и цинк Востока;АО «Казцинк» — активы комбината;Казцинк
 kbc,KBC,bank,банк,BE,1,KBC
 kbk_corporation,KBK,company,торговля,KZ,1,
 kbtu,КБТУ,school,прочее,KZ,3,КБТУ
-kcell,Kcell (KC Holding),company,связь,KZ,5,Kcell (KC Holding)
+kcell,Kcell (KC Holding),company,связь,KZ,6,Kcell (KC Holding)
+kcp_finance_bv,KCP Finance B.V.,foreign_company,инвестиции,NL,1,
 kedentransservis,Кедентранссервис,company,прочее,KZ,2,Кедентранссервис
-kegoc,KEGOC,company,энергетика,KZ,15,KEGOC
+kegoc,KEGOC,company,энергетика,KZ,19,KEGOC
 kelimbetov,Келимбетов,person,,,8,Келимбетов
 kemel_oao,ОАО «Кемел»,company,инвестиции,KZ,1,
 kemikal,Kemikal,company,прочее,KZ,1,Kemikal
@@ -1160,14 +1226,15 @@ kiog,Казахский институт нефти и газа,company,нефт
 kipros,ТОО «Кипрос»,company,инвестиции,KZ,35,ТОО «Кипрос»;ТОО «Кипрос» (Кулибаевы);Кипрос
 kipros_limited,Kipros Limited,foreign_company,инвестиции,,3,Kipros Limited
 kit_group,ТОО «Кит Групп»,company,,KZ,2,КИТ групп;Кит Групп
-kkb,Казкоммерцбанк,bank,банк,KZ,383,Казкоммерцбанк;Казкоммерцбанк (собственные акции);Медеу-банк
+kkb,Казкоммерцбанк,bank,банк,KZ,391,Казкоммерцбанк;Казкоммерцбанк (собственные акции);Медеу-банк
 kkb_borrowers,Заёмщики Казкоммерцбанка — держатели акций Народного банка,unknown_party,,KZ,6,"заёмщики Казкоммерцбанка;заёмщики Казкоммерцбанка, акции в залоге у банка;Заёмщики под залог акций (не названы);компании-заёмщики, имена не названы;Не установленные залогодатели"
 kkm_holding,KKM Holding,company,инвестиции,KZ,1,
-kks_ao,Казахстанские коммунальные системы,company,энергетика,KZ,1,
+kks_ao,Казахстанские коммунальные системы,company,энергетика,KZ,4,
+kks_too,ТОО «Казахстанские коммунальные системы»,company,энергетика,KZ,4,
 klebanov,Клебанов,person,,,6,Клебанов
 km_life,КМ Life,company,страхование и пенсии,KZ,1,КМ Life
-kmg,НК «КазМунайГаз»,company,нефть и газ,KZ,117,КазМунайГаз;Казмунайгаз;НК «КазМунайГаз»
-kmg_ep,Разведка Добыча «КазМунайГаз»,company,нефть и газ,KZ,2,РД «КазМунайГаз»
+kmg,НК «КазМунайГаз»,company,нефть и газ,KZ,132,КазМунайГаз;Казмунайгаз;НК «КазМунайГаз»
+kmg_ep,Разведка Добыча «КазМунайГаз»,company,нефть и газ,KZ,3,РД «КазМунайГаз»
 kmg_pki_finance,KazMunaiGaz PKI Finance B.V.,foreign_company,инвестиции,NL,2,
 kmg_pki_noteholders,не названные держатели облигаций,unknown_party,инвестиции,,1,
 kmg_service,КазМунайГаз-Сервис,company,нефть и газ,KZ,1,
@@ -1178,6 +1245,7 @@ knauf_gips_kapchagay,Кнауф Гипс Капчагай,company,прочее,K
 knb,Комитет национальной безопасности,state,государство,KZ,3,КНБ;Комитет национальной безопасности
 kobda,ТОО «Кобда»,company,,KZ,6,Кобода
 koitas,Койтас,company,прочее,KZ,3,Койтас
+kokzhiyek_fund,Kokzhiyek Fund,fund,инвестиции,KZ,2,
 kolos_karaganda,Карагандинский пивоваренный завод «Колос»,company,пищевая,KZ,1,
 kolur_holding,Kolur Holding AG,foreign_company,инвестиции,,1,
 komek_kazakhtelecom,Комек,company,нефть и газ,KZ,1,
@@ -1206,7 +1274,7 @@ kozhabaev,Кожабаев,person,,,1,Кожабаев
 kozhakhmetov_s,С. Кожахметов,person,,,1,
 kozhamzharov,Кожамжаров,person,,,2,Кожамжаров
 kozhan,КоЖаН,company,нефть и газ,KZ,6,
-kpmg_janat,KPMG Janat,company,прочее,KZ,4,KPMG Janat
+kpmg_janat,KPMG Janat,company,прочее,KZ,5,KPMG Janat
 kps_funds,Пять ИПФ Казпотребсоюза,group,инвестиции,KZ,3,"Фонды Казпотребсоюза (5);пять ИПФ, аффилированных с Казпотребсоюзом;пять ИПФ, учреждённых Казпотребсоюзом: «Алтындан», «Дихан», «Береке», «Тутынушы», «Ауыл»"
 kramds_bank,КРАМДС-банк,bank,банк,KZ,81,КРАМДС-банк
 kramds_chermet,КРАМДС-Чермет,company,металлы и добыча,KZ,1,КРАМДС-Чермет
@@ -1230,13 +1298,14 @@ kramds_ust_kamenogorsk,КРАМДС-Усть-Каменогорск,company,пр
 krasnooktyabrskoe_boksitovoe_rudoupravlenie,Краснооктябрьское бокситовое рудоуправление,company,металлы и добыча,KZ,1,Краснооктябрьское бокситовое рудоуправление
 kredsotsbank,Кредсоцбанк,bank,банк,KZ,6,
 ks_kazkom,Казкоммерц Секьюритиз,company,инвестиции,KZ,21,Казкоммерц Секьюритиз
+ksp_steel,KSP Steel,company,металлы и добыча,KZ,2,
 kss_global,KazStroyService Global B.V.,foreign_company,строительство,NL,8,KazStroyService Global B.V.;KazStroyService Global
 kss_holding_b_v,KSS Holding B.V.,foreign_company,инвестиции,NL,2,KSS Holding B.V.
 kss_holding_bvi,KazStroyService Holding Ltd,foreign_company,инвестиции,VG,9,KazStroyService Holding
 kss_infrastructure_b_v,KSS Infrastructure B.V.,foreign_company,инвестиции,NL,2,KSS Infrastructure B.V.
 kss_plc,KazStroyService PLC (KazStroyService Limited),foreign_company,строительство,GB,18,KazStroyService PLC
 ktg_tbilisi,КазТрансГаз-Тбилиси,foreign_company,энергетика,GE,2,КазТрансГаз-Тбилиси
-ktk,КТК,company,прочее,KZ,5,КТК
+ktk,Телеканал КТК,company,прочее,KZ,5,
 ktz,Казахстан темир жолы,company,прочее,KZ,22,КТЖ
 kuanysheva_a_a,Куанышева А.А.,person,,,1,Куанышева А.А.
 kuat,Куат,company,строительство,KZ,13,«Куат»;Куат
@@ -1250,6 +1319,7 @@ kustanaiskii_dizelnyi_zavod,Кустанайский дизельный заво
 kustanayasbest_oao,ОАО «Кустанайасбест»,company,металлы и добыча,KZ,27,Кустанайасбест
 kustanayasbest_too,ТОО «Кустанайасбест»,company,,KZ,25,ТОО «Кустанайасбест» за ОАО;доверительный управляющий акциями «Костанайасбеста»
 kusto,Kusto Group,company,инвестиции,,3,Kusto Group
+kvk_petroleum,KVK Petroleum,company,нефть и газ,KZ,2,
 kyrgyz_kramds,КыргызКРАМДСбанк (с 2003 года Ак Банк),bank,банк,KG,3,КыргызКРАМДСбанк;Ак Банк
 kyzyl_kain_mamyt,ТОО «Кызыл Каин Мамыт»,company,металлы и добыча,KZ,1,
 kyzylorda_rek,Кызылординская электросеть,company,энергетика,KZ,1,
@@ -1258,7 +1328,8 @@ kz_petrochem,ТОО Kazakhstan Petrochemicals,company,прочее,KZ,1,ТОО K
 kz_side_trans_world_dispute,Казахстанская сторона спора с Trans World,unknown_party,металлы и добыча,KZ,1,
 l_blavatnik,Л. Блаватник,person,,,2,
 l_danilova,Л. Данилова,person,,,4,Л. Данилова
-l_mittal,Л. Миттал,person,,,5,Л. Миттал
+l_mittal,Л. Миттал,person,,,9,Л. Миттал
+lamitref,Lamitref,foreign_company,металлы и добыча,BE,1,
 lancaster,Lancaster Group,company,инвестиции,KZ,7,Lancaster Group
 lancaster_energy_pte,Lancaster Energy Pte. Ltd,foreign_company,инвестиции,SG,1,
 lancaster_holding_pte,Lancaster Holding Pte. Ltd,foreign_company,инвестиции,SG,1,
@@ -1268,19 +1339,21 @@ latimer_assets,Latimer Assets,foreign_company,инвестиции,,5,Latimer As
 latto_investments_limited,Latto Investments Limited,foreign_company,инвестиции,NZ,2,Latto Investments Limited
 latur_bank,Латур Альянс Банк,bank,банк,KZ,5,Латур Альянс Банк
 lavion,Lavion Enterprises Ltd,foreign_company,прочее,,1,
-lavrentev,Лаврентьев,person,,,9,Лаврентьев
+lavrentev,Лаврентьев,person,,,10,Лаврентьев
 lebedinskii_gok,Лебединский ГОК,foreign_company,металлы и добыча,RU,1,Лебединский ГОК
 legista,Легиста,company,,KZ,1,Легиста
 legprom,Легпром,company,прочее,KZ,2,Легпром
 leninogorskii_polimetallicheskii_kombinat,Лениногорский полиметаллический комбинат,company,металлы и добыча,KZ,5,Лениногорский полиметаллический комбинат
+leucadia_national,Leucadia National,foreign_company,инвестиции,US,1,
 leviev_group,Группа Леваева,group,металлы и добыча,IL,3,группа Леваева;Л. Леваев
 lfi,ЛФИ,company,,KZ,1,ЛФИ
 lg_electronics_kazakhstan,LG Electronics Казахстан,company,торговля,KZ,2,
 lg_group,LG Group,foreign_company,прочее,KR,1,
 limnotex,Limnotex,foreign_company,связь,,8,Limnotex
-lisakovsk,Лисаковский ГОК,company,металлы и добыча,KZ,4,Лисаковский ГОК
+lisakovsk,Лисаковский ГОК,company,металлы и добыча,KZ,5,Лисаковский ГОК
 lizingovyi_tsentr,Лизинговый центр,company,инвестиции,KZ,4,Лизинговый центр
 lnm_group,LNM Group,group,металлы и добыча,,1,
+lnm_holdings_nv,LNM Holdings N.V.,foreign_company,металлы и добыча,NL,1,
 logic_systems,Logic Systems,company,прочее,,1,
 logistic_technopark,Логистик Технопарк,company,инвестиции,KZ,2,
 lomtadze,Ломтадзе,person,,,2,Ломтадзе;Ломтадзе М.Н.
@@ -1290,10 +1363,13 @@ lorgate_management,Lorgate Management Inc.,foreign_company,инвестиции,
 lotte_confectionery,Lotte Confectionery,foreign_company,пищевая,KR,2,
 lovou_b_v,Lovou B.V.,foreign_company,инвестиции,NL,8,Lovou B.V.
 lucent_technologies,Lucent Technologies,foreign_company,связь,US,2,
-lukarco,LUKARCO,foreign_company,нефть и газ,NL,2,
-lukoil,ЛУКОЙЛ,foreign_company,нефть и газ,RU,29,ЛУКОЙЛ
+lukarco,LUKARCO,foreign_company,нефть и газ,NL,6,
+lukoil,ЛУКОЙЛ,foreign_company,нефть и газ,RU,54,ЛУКОЙЛ
+lukoil_finance_bv,LUKOIL Finance B.V.,foreign_company,инвестиции,NL,1,
+lukoil_intl_upstream_holding,LUKOIL International Upstream Holding B.V.,foreign_company,нефть и газ,NL,1,
 lukoil_kazakhstan,Лукойл-Казахстан,company,нефть и газ,KZ,1,Лукойл-Казахстан
-lukoil_overseas,LUKOIL Overseas,foreign_company,нефть и газ,,7,LUKOIL Overseas
+lukoil_overseas,LUKOIL Overseas,foreign_company,нефть и газ,,13,LUKOIL Overseas
+lukoil_overseas_karachaganak,LUKOIL Overseas Karachaganak B.V.,foreign_company,нефть и газ,NL,3,
 lux_service,Люкс Сервис KZ,company,прочее,KZ,1,Люкс Сервис KZ
 luxor_plus,Luxor-plus,company,,KZ,1,Luxor-plus
 m_abyzov,М. Абызов,person,,,1,
@@ -1309,7 +1385,8 @@ m_kunaev,М. Кунаев,person,,,4,
 m_mukhambetov,М. Мухамбетов,person,,,11,Мухамбетов;М. Мухамбетов
 m_nukenov,М. Нукенов,person,,,1,М. Нукенов
 m_ospanov,М. Оспанов,person,,,2,М. Оспанов
-m_rakhanov,М. Раханов,person,,,3,М. Раханов
+m_povalishin,М. Повалишин,person,,,2,
+m_rakhanov,М. Раханов,person,,,4,М. Раханов
 m_salikhov,М. Салихов,person,,,1,М. Салихов
 m_seisembaev,М. Сейсембаев,person,,,11,М. Сейсембаев
 m_tarenov,М. Таренов,person,,,1,М. Таренов
@@ -1337,10 +1414,12 @@ maktaaral,Мактаарал,company,,KZ,2,Мактаарал;«Мактаара
 maktashi,Макташи,company,прочее,KZ,2,
 mamin,Мамин,person,,,1,Мамин
 mandiev_e_o,Мандиев Е.О.,person,,,1,Мандиев Е.О.
+mangistau_investments_bv,Mangistau Investments B.V.,foreign_company,нефть и газ,NL,4,
 mangistau_terra_international,Mangistau Terra International,company,нефть и газ,KZ,7,Mangistau Terra International
 mangistauneftegazgeologiya,Мангистаунефтегазгеология,company,нефть и газ,KZ,1,
 mangyshlakneft,Мангышлакнефть,company,нефть и газ,KZ,1,Мангышлакнефть
 marchenko,Г. Марченко,person,,,34,Г. Марченко;Марченко
+marine_operation_services,Марин Оперейшн Сервисиз,company,прочее,RU,1,
 marubeni,Марубени,foreign_company,инвестиции,JP,1,Марубени
 masalsky_gok,ТОО «Масальский ГОК»,company,металлы и добыча,KZ,1,
 mashkevich,Машкевич,person,,,13,Машкевич;А. Машкевич;Машкевич А.
@@ -1348,12 +1427,13 @@ mashkevich_alla,Машкевич Алла А.,person,,,2,Машкевич Алл
 mashkevich_anna,Машкевич Анна А.,person,,,2,Машкевич Анна А.
 mashkevich_heirs,Наследники А. Машкевича,family,,,1,
 mashkevich_larisa,Машкевич Лариса В.,person,,,2,Машкевич Лариса В.
-massimov,К. Масимов,person,,,37,К. Масимов;Масимов
+massimov,К. Масимов,person,,,39,К. Масимов;Масимов
 matin,Матен Петролеум,company,нефть и газ,KZ,6,Матен Петролеум
+maverick_dev,Maverick Development Corp.,foreign_company,инвестиции,US,1,
 mazhibaev_k_k,Мажибаев К.К.,person,,,1,Мажибаев К.К.
 mb_invest,MB-Invest LLC,company,инвестиции,KZ,3,BMB Munai LLC
 mcm_consulting,MCM Consulting,company,инвестиции,KZ,3,
-md_mt_group,MD MT Group,company,,,1,MD MT Group
+md_mt_group,MD MT Group,company,,,2,MD MT Group
 med_shipping_and_trading_s_a,MED Shipping and Trading S.A.,foreign_company,инвестиции,LR,2,MED Shipping and Trading S.A.
 med_shipping_usturt_petroleum,MED Shipping Usturt Petroleum,foreign_company,нефть и газ,,1,MED Shipping Usturt Petroleum
 medco,Medco Energy,foreign_company,нефть и газ,ID,19,Medco Energi;Medco Energy
@@ -1399,29 +1479,30 @@ mgu,МГУ,school,прочее,RU,3,МГУ
 mid,Министерство иностранных дел,state,государство,KZ,1,МИД
 miga,MIGA,ifi,страхование и пенсии,INT,4,
 migros_turk,Migros Turk,foreign_company,торговля,TR,2,Migros Turk
-minenergo,Министерство энергетики,state,государство,KZ,6,Минэнерго
+minenergo,Министерство энергетики,state,государство,KZ,7,Минэнерго;Минэнерго Казахстана
 minerais,Minerais,foreign_company,металлы и добыча,,1,Minerais
-minfin,Министерство финансов,state,государство,KZ,118,Минфин
+minfin,Министерство финансов,state,государство,KZ,120,Минфин
 ministerstvo_promyshlennosti_i_torgovli,Министерство промышленности и торговли,state,государство,KZ,7,Министерство промышленности и торговли
 ministerstvo_stroitelstva_zhilya_i_zastroiki_territorii,"Министерство строительства, жилья и застройки территорий",state,государство,KZ,1,"Министерство строительства, жилья и застройки территорий"
 minproc_holdings,Minproc Holdings,foreign_company,металлы и добыча,AU,1,
 mintransstroi,Минтрансстрой,company,торговля,KZ,1,Минтрансстрой
 missmira_investments_n_v,Missmira Investments N.V.,foreign_company,инвестиции,,2,Missmira Investments N.V.
 mitsui,Mitsui,foreign_company,инвестиции,JP,3,Mitsui
-mittal_investments,Mittal Investments,foreign_company,инвестиции,LU,1,
+mittal_investments,Mittal Investments,foreign_company,инвестиции,LU,3,
 mizek,Мизек,asset,металлы и добыча,KZ,1,
+mkm,MKM,foreign_company,металлы и добыча,DE,1,
 mma_holding,ТОО «MMA Holding»,company,инвестиции,KZ,2,
-mmg,Мангистаумунайгаз,company,нефть и газ,KZ,210,Мангистаумунайгаз
-mmg_consortium,"Консорциум с Мангистаумунайгазом, ноябрь 2001 года",group,инвестиции,KZ,162,Консорциум с Мангистаумунайгазом;консорциум с Мангистаумунайгазом;Мангистаумунайгаз и партнёры;консорциум
+mmg,Мангистаумунайгаз,company,нефть и газ,KZ,214,Мангистаумунайгаз
+mmg_consortium,"Консорциум с Мангистаумунайгазом, ноябрь 2001 года",group,инвестиции,KZ,168,Консорциум с Мангистаумунайгазом;консорциум с Мангистаумунайгазом;Мангистаумунайгаз и партнёры;консорциум
 mmg_head_after,Руководитель Мангистаумунайгаза после продажи,unknown_party,нефть и газ,KZ,1,руководитель Мангистаумунайгаза после продажи
 mmg_head_before,Руководитель Мангистаумунайгаза до продажи,unknown_party,нефть и газ,KZ,1,руководитель Мангистаумунайгаза до продажи
-mobil,Mobil,foreign_company,нефть и газ,US,14,Mobil;Mobil Oil
+mobil,Mobil,foreign_company,нефть и газ,US,15,Mobil;Mobil Oil
 mobile_telecom_service,Mobile Telecom Service,company,связь,KZ,1,Mobile Telecom Service
 mohul_nominees,Mohul Nominees Ltd,foreign_company,инвестиции,JE,1,
 mol,MOL,foreign_company,нефть и газ,HU,1,
 molodezhnyi_fond_zhaksylyk,молодёжный фонд Жаксылык,association,прочее,KZ,1,молодёжный фонд Жаксылык
 molodezhnyi_fond_zhastar,молодёжный фонд Жастар,association,прочее,KZ,1,молодёжный фонд Жастар
-money_experts,Money Experts,company,инвестиции,KZ,1,
+money_experts,Money Experts,company,инвестиции,KZ,2,
 montazhmalikmunai,МонтажМаликМунай,company,нефть и газ,KZ,1,
 morgan_stanley_re_fund,Morgan Stanley Real Estate Fund,fund,инвестиции,US,1,
 morning_star_holdings,Morning Star Holdings,foreign_company,инвестиции,,1,Morning Star Holdings
@@ -1435,10 +1516,11 @@ munai_damu,Мунай Даму,company,,KZ,1,Мунай Даму
 munai_impeks,Мунай-Импэкс,company,нефть и газ,KZ,9,Мунай-Импэкс
 munai_impex_holding_gesmbh,Munai-Impex Holding GesMBH,foreign_company,нефть и газ,AT,1,Munai-Impex Holding GesMBH
 munai_impex_holding_sa,Munai-Impex Holding SA,foreign_company,нефть и газ,,1,Munai-Impex Holding SA
-munai_jv_1991,СП «Мунай»,company,,KZ,43,
+munai_jv_1991,СП «Мунай»,company,,KZ,52,
 munaigaz,Мунайгаз,company,нефть и газ,KZ,7,
 munaigaz_1997,Мунайгаз (владелец Шахармунайгаза),company,нефть и газ,KZ,1,
-munaitas,МунайТас,company,нефть и газ,KZ,12,МунайТас
+munaisystem_inc,Мунайсистем Инк.,company,нефть и газ,KZ,2,
+munaitas,МунайТас,company,нефть и газ,KZ,13,МунайТас
 munaitelekom,Мунайтелеком,company,связь,KZ,1,Мунайтелеком
 munivac,Munivac Global Ventures,foreign_company,инвестиции,VG,2,
 mutalip,Муталип,person,,,4,Муталип
@@ -1446,22 +1528,25 @@ mvs,Министерство внешнеэкономических связей
 myrzakent,Мырзакент,company,,KZ,11,Мырзакент
 n_abykaev,Н. Абыкаев,person,,,3,Н. Абыкаев
 n_aliyev,Н. Алиев,person,,,15,Н. Алиев
-n_balgimbaev,Н. Балгимбаев,person,,,10,Балгимбаев;Нурлан Балгимбаев;Н. Балгимбаев
+n_balgimbaev,Н. Балгимбаев,person,,,11,Балгимбаев;Нурлан Балгимбаев;Н. Балгимбаев
+n_bekshenov,Н. Бекшенов,person,,KZ,1,
 n_belyatskiy,Н. Беляцкий,person,,,1,
 n_bizakov,Н. Бизаков,person,,,1,
 n_ermekbaev,Н. Ермекбаев,person,,,1,Н. Ермекбаев
 n_galmor,Н. Гальмор,person,,,2,
 n_kadyrov,Н. Кадыров,person,,,1,
 n_kakenov,Н. Какенов,person,,,1,Н. Какенов
+n_kamalov,Н. Камалов,person,,KZ,1,
 n_kapparov,Н. Каппаров,person,,,39,Н. Каппаров
 n_khilchuk,Н. Хильчук,person,пищевая,KZ,1,
 n_klinchev,Н. Клинчев,person,,,3,
 n_matakov,Н. Матаков,person,,,7,Н. Матаков
 n_moldakhmetov,Н. Молдахметов,person,,,2,Н. Молдахметов
-n_nazarbayev,Н. Назарбаев,person,,,32,Н. Назарбаев
+n_nazarbayev,Н. Назарбаев,person,,,35,Н. Назарбаев
 n_sarsenov_turan,"Н. Сарсенов (ФПГ «Туран», Шымкент)",person,,,1,
 n_semenova,Н. Семенова,person,,,1,Н. Семенова
 n_subkhanberdin,Н. Субханбердин,person,,,41,Н. Субханбердин;Субханбердин
+n_sultan,Н. Султан,person,,,1,
 n_tungushbaeva,Н. Тунгушбаева,person,,,1,Н. Тунгушбаева
 n_varenko,Н. Варенко,person,,,2,Н. Варенко
 nadash,Nadash,foreign_company,связь,,1,Nadash
@@ -1479,14 +1564,16 @@ nauryz_sk,Наурыз Сервис Консалтинг Компаниясы,co
 nauryzkapital,ТОО «Наурызкапитал»,company,инвестиции,KZ,1,
 nbk,Национальный банк Казахстана,state,государство,KZ,249,"Нацбанк;Центральный банк, по Всемирному банку"
 nbkr,Нацбанк Кыргызстана,foreign_state,банк,KG,1,Нацбанк Кыргызстана
+ncoc_partners_2005,Партнёры по Северо-Каспийскому проекту,group,нефть и газ,,1,
 ndfz_kooperativ,ПК «НДФЗ» (в банкротстве),company,прочее,KZ,1,
 neal_holding,Neal Holding N.V.,foreign_company,инвестиции,NL,2,
 neftebank,Нефтебанк,bank,банки,KZ,4,
 neftekhimbank_moscow,Нефтехимбанк (Москва),bank,банк,RU,1,
 neftekhimbank_shymkent,Нефтехимбанк (Шымкент),bank,банк,KZ,4,
-nelson,Nelson Resources,foreign_company,нефть и газ,,47,Nelson Resources
+nelson,Nelson Resources,foreign_company,нефть и газ,,50,Nelson Resources;Caspian Investment Resources
 nelson_gold,Nelson Gold,foreign_company,нефть и газ,,13,Nelson Gold
 neowice_llp,NEOWICE LLP,foreign_company,инвестиции,,4,NEOWICE LLP
+nettrader,Неттрейдер,company,инвестиции,RU,1,
 nevada_semipalatinsk_centre,Коммерческий центр движения «Невада – Семипалатинск»,company,торговля,KZ,2,
 new_asia_investment_group,New Asia Investment Group,foreign_company,инвестиции,,1,
 new_century_holding,New Century Holding,fund,инвестиции,US,3,
@@ -1498,18 +1585,21 @@ new_tech,ТОО «New Tech»,company,связь,KZ,6,New Tech
 new_tech_distribution,New Tech Distribution,company,связь,KZ,1,New Tech Distribution
 new_wave_ventures,New Wave Ventures,foreign_company,инвестиции,,1,New Wave Ventures
 newtech_1997,Newtech,company,связь,KZ,3,Newtech
-nika_company,NIKA,company,инвестиции,KZ,1,
+nika_company,NIKA,company,инвестиции,KZ,2,
+nimir_petroleum,Nimir Petroleum,foreign_company,нефть и газ,SA,2,
 nippon_avto,Ниппон-Авто,company,,KZ,2,
 nippon_paint,Nippon Paint,foreign_company,строительство,,1,Nippon Paint
 nk_cayman,NK Cayman Limited,foreign_company,инвестиции,KY,3,
 nodfos,Нодфос,company,прочее,KZ,3,
+nomad_finance,Nomad Finance,company,инвестиции,KZ,3,
 nomad_ins,Номад Иншуранс,company,страхование и пенсии,KZ,1,Номад Иншуранс
 nomad_life,Nomad Life,company,страхование и пенсии,KZ,1,Nomad Life
 nord_holding,ОАО «Норд-Холдинг»,company,инвестиции,KZ,1,
 nordex,Nordex,foreign_company,металлы и добыча,,1,Nordex
 north_caspian_project,Северо-Каспийский проект,asset,нефть и газ,KZ,1,
 nostrum,Nostrum,foreign_company,нефть и газ,,2,Nostrum
-novachuk,Новачук,person,,,9,Новачук;О. Новачук
+nova_resources_ag,Nova Resources AG,foreign_company,металлы и добыча,,2,
+novachuk,Новачук,person,,,10,Новачук;О. Новачук
 novaport,Новапорт,foreign_company,прочее,RU,1,
 novaya_investitsionnaya_kompaniya,Новая инвестиционная компания,company,инвестиции,KZ,2,Новая инвестиционная компания
 novoalekseevskaya_ptf,Новоалексеевская птицефабрика,company,пищевая,KZ,1,
@@ -1528,10 +1618,10 @@ npf_ularumit,НПФ УларУмит,fund,страхование и пенсии
 ns_too,ТОО «НС»,company,,KZ,1,
 nsbk_grupp,НСБК-групп,company,инвестиции,KZ,5,НСБК-групп
 nuker,Нукер,company,,KZ,1,Нукер
-nurbank,Нурбанк,bank,банк,KZ,58,Нурбанк
+nurbank,Нурбанк,bank,банк,KZ,59,Нурбанк
 nurbulak,МНПП «Нурбулак»,company,торговля,KZ,1,
 nurieva,Нуриева,person,,,6,Нуриева
-nurkadilov,Нуркадилов,person,,,7,Нуркадилов;З. Нуркадилов
+nurkadilov,Нуркадилов,person,,,8,Нуркадилов;З. Нуркадилов
 nursat,Нурсат,company,связь,KZ,6,Нурсат
 nurzhanov,Нуржанов,person,,,2,Нуржанов
 o_erzhanov,О. Ержанов,person,,,2,О. Ержанов
@@ -1540,7 +1630,7 @@ o_nam,О. Нам,person,,,5,О. Нам
 o_tishchenko,О. Тищенко,person,,,1,О. Тищенко
 odak,Одак,company,металлы и добыча,KZ,1,
 offshore17,Семнадцать офшорных заёмщиков БТА,unknown_party,,,1,семнадцать офшорных компаний
-ogay,Огай,person,,,8,Огай;Огай Э.В.
+ogay,Огай,person,,,9,Огай;Огай Э.В.
 ogay_ee,Огай Э.Э.,person,,,1,Огай Э.Э.
 ogay_ve,Огай В.Э.,person,,,1,Огай В.Э.
 oil_ins,Нефтяная страховая компания,company,страхование и пенсии,KZ,1,Нефтяная страховая компания
@@ -1565,7 +1655,8 @@ ordzhonikidze_elevator,Орджоникидзевский элеватор,compa
 orgkomitet_festivalya_altyn_alma_1989_goda,оргкомитет фестиваля «Алтын-Алма» 1989 года,association,прочее,KZ,2,оргкомитет фестиваля «Алтын-Алма» 1989 года
 orix,ORIX,foreign_company,инвестиции,JP,1,
 orix_pakistan,ORIX Leasing Pakistan,foreign_company,инвестиции,PK,1,
-orken_oao,ОАО «Оркен»,company,инвестиции,KZ,1,
+orken_oao,ОАО «Оркен»,company,инвестиции,KZ,2,
+orken_too_lisakovsk,ТОО «Оркен» (Лисаковск),company,металлы и добыча,KZ,1,
 ormat,Ormat,foreign_company,энергетика,IL,4,
 orsu_metals,Orsu Metals,foreign_company,металлы и добыча,GB,1,
 oryx_energy,Oryx Energy,foreign_company,нефть и газ,US,7,
@@ -1586,6 +1677,7 @@ panigoro_family,Семья Панигоро,family,,ID,1,семья Паниго
 panorama_capital_malta,Panorama Capital (Мальта),foreign_company,инвестиции,MT,1,Panorama Capital (Мальта)
 panorpa_holding_b_v,Panorpa Holding B.V.,foreign_company,инвестиции,NL,2,Panorpa Holding B.V.
 pasar,PASAR Holding,foreign_company,металлы и добыча,,1,PASAR Holding (69% у Glencore)
+pavlodar_emz,Павлодарский электрометаллургический завод,company,металлы и добыча,KZ,1,
 pavlodar_rek,Павлодарская РЭК,company,энергетика,KZ,1,
 pavlodar_tec1,Павлодарская ТЭЦ-1,asset,энергетика,KZ,4,
 pavlodar_tets23,Павлодарские ТЭЦ-2 и ТЭЦ-3,asset,энергетика,KZ,1,
@@ -1594,12 +1686,13 @@ pavlodarskaya_oblast,Павлодарская область,state,госуда�
 pavlodarskii_khimzavod,Павлодарский химзавод,company,прочее,KZ,1,
 pavlodarskii_traktornyi_zavod,Павлодарский тракторный завод,company,прочее,KZ,1,Павлодарский тракторный завод
 pavlodartraktor,Павлодартрактор,company,прочее,KZ,3,Павлодартрактор
-pavlov,Павлов,person,,,16,Павлов;А. Павлов
+pavlov,Павлов,person,,,17,Павлов;А. Павлов
 paybox,PayBox Technologies,company,прочее,KZ,1,PayBox Technologies
 paz,Павлодарский алюминиевый завод,company,металлы и добыча,KZ,11,Павлодарский алюминиевый завод
 pegasus_gold,Pegasus Gold,foreign_company,металлы и добыча,US,1,
+pepsico,PepsiCo,foreign_company,пищевая,US,1,
 perfetto_investments_b_v,Perfetto Investments B.V.,foreign_company,инвестиции,NL,3,Perfetto Investments B.V.
-perry,Perry Partners S.A.,foreign_company,инвестиции,,10,Perry Partners;Perry Partners S.A.
+perry,Perry Partners S.A.,foreign_company,инвестиции,,13,Perry Partners;Perry Partners S.A.
 pervomaiskie_prudy,Первомайские пруды,company,,KZ,16,Первомайские пруды
 petrochina,PetroChina,foreign_company,нефть и газ,CN,3,
 petroinvest_corp,Petroinvest Corporation Limited,foreign_company,нефть и газ,GB,1,
@@ -1614,7 +1707,8 @@ petropavlovskii_zavod_ispolnitelnykh_mekhanizmov,Петропавловский 
 petropavlovskii_zavod_malolitrazhnykh_dvigatelei,Петропавловский завод малолитражных двигателей,company,прочее,KZ,3,Петропавловский завод малолитражных двигателей
 petropavlovskii_zavod_tyazhelogo_mashinostroeniya,Петропавловский завод тяжёлого машиностроения,company,прочее,KZ,2,Петропавловский завод тяжёлого машиностроения
 petrosun,Petrosun,company,нефть и газ,KZ,1,Petrosun
-philip_morris,Philip Morris,foreign_company,пищевая,US,4,
+philip_morris,Philip Morris,foreign_company,пищевая,US,28,
+philip_morris_holland,Philip Morris Holland B.V.,foreign_company,пищевая,NL,3,
 phsng,ПХСНГ,company,нефть и газ,KZ,1,ПХСНГ
 phystech2,Phystech II,company,нефть и газ,KZ,1,Phystech II
 pirmatov,Пирматов,person,,,1,Пирматов
@@ -1650,9 +1744,11 @@ pt_medco_duta,PT Medco Duta,foreign_company,нефть и газ,ID,1,PT Medco D
 pt_medco_intidinamika,PT Medco Intidinamika,foreign_company,нефть и газ,ID,1,PT Medco Intidinamika
 pt_rekasaran_utama,PT Rekasaran Utama,foreign_company,инвестиции,ID,2,PT Rekasaran Utama
 pttepo,PTTEPO,foreign_company,нефть и газ,TH,1,PTTEPO
-qarmet,"Qarmet, бывший ArcelorMittal Temirtau",company,металлы и добыча,KZ,1,"Qarmet, бывший ArcelorMittal Temirtau"
+qarmet,"Qarmet, бывший ArcelorMittal Temirtau",company,металлы и добыча,KZ,6,"Qarmet, бывший ArcelorMittal Temirtau;АО «АрселорМиттал Темиртау»"
 qazaq_iron,ТОО «Qazaq Iron»,company,металлы и добыча,KZ,1,
-qic,"QIC, государственная инвестиционная компания",fund,инвестиции,KZ,1,QIC
+qazaqstan_investment_corporation,Qazaqstan Investment Corporation,company,государство,KZ,1,
+qazaqstan_steel_group,Qazaqstan Steel Group,company,металлы и добыча,KZ,1,
+qic,"QIC, государственная инвестиционная компания",fund,инвестиции,KZ,2,QIC
 quantum_stem,Quantum STEM,company,прочее,KZ,2,Quantum STEM
 r_aliyev,Р. Алиев,person,,,79,Р. Алиев
 r_azimov,Р. Азимов,person,,,4,Р. Азимов
@@ -1663,13 +1759,13 @@ r_gapparov,Р. Гаппаров,person,,,9,Р. Гаппаров
 r_hayat,Р. Хаят,person,металлы и добыча,,1,
 r_kuzembaev,Р. Кузембаев,person,,,3,Р. Кузембаев
 r_moldabekov,Р. Молдабеков,person,пищевая,KZ,4,
-r_sarsenov,Р. Сарсенов,person,,,26,Р. Сарсенов
+r_sarsenov,Р. Сарсенов,person,,,27,Р. Сарсенов
 race_evolutions_limited,Race Evolutions Limited,foreign_company,инвестиции,,1,Race Evolutions Limited
 raiffeisen,Raiffeisen Zentralbank,bank,банк,AT,4,Raiffeisen Zentralbank
 raimbek_bottlers,Raimbek Bottlers,company,пищевая,KZ,10,Raimbek Bottlers
-raimbek_firm,Фирма «Раимбек»,company,торговля,KZ,15,Фирма «Раимбек»
+raimbek_firm,Фирма «Раимбек»,company,торговля,KZ,16,Фирма «Раимбек»
 raimbek_grain,Raimbek Grain,company,пищевая,KZ,1,
-raimbek_ipf,ИПФ «Раимбек»,fund,инвестиции,KZ,16,«Раимбек»
+raimbek_ipf,ИПФ «Раимбек»,fund,инвестиции,KZ,17,«Раимбек»
 rainbow_paint,Rainbow Paint,company,прочее,KZ,1,
 rakhat,Рахат,company,пищевая,KZ,11,«Рахат»
 rakhat_shymkent,Рахат-Шымкент,company,пищевая,KZ,2,Рахат-Шымкент
@@ -1687,6 +1783,7 @@ raushan_sagdieva,Раушан Сагдиева,person,,,4,Раушан Сагд�
 rbnt_securities,RBNT Securities,company,инвестиции,KZ,1,RBNT Securities
 rbs_kazzinc_syndicate,банки во главе с RBS,group,банк,,1,
 realti_akses,Реалти Аксес,company,инвестиции,KZ,2,Реалти Аксес
+reemtsma,Reemtsma,foreign_company,пищевая,DE,1,
 refinery_company_rt,Refinery Company RT,company,нефть и газ,KZ,3,Refinery Company RT
 rego_inc,Rego Inc.,foreign_company,инвестиции,,2,Rego Inc.;Rego International (Невис)
 rehab_bank,Государственный Реабилитационный банк,bank,банк,KZ,36,Реабилитационный банк;государственный реабилитационный банк
@@ -1708,13 +1805,14 @@ rg_brands_ao_2004,RG Brands,company,пищевая,KZ,4,
 rg_brands_too_1997,ТОО «RG Brands»,company,пищевая,KZ,4,
 rg_gold,RG Gold,company,металлы и добыча,KZ,1,RG Gold
 rg_securities,RG Securities,company,инвестиции,KZ,4,RG Securities
+richmond_investment_holdings,Richmond Investment Holdings Limited,foreign_company,инвестиции,,1,
 ridder_invest,Риддер-Инвест,company,инвестиции,KZ,1,Риддер-Инвест
 rikhard_benishek,Рихард Бенишек,person,,,1,Рихард Бенишек
 rimeks,Римекс,company,,KZ,1,Римекс
 rink_invest,Ринк-Инвест,company,инвестиции,KZ,3,Ринк-Инвест
 ritts,РИТЦ,company,,KZ,2,РИТЦ
 river_international,River International SA,foreign_company,металлы и добыча,CH,4,
-rj_reynolds_int,R.J. Reynolds Tobacco International,foreign_company,пищевая,US,2,
+rj_reynolds_int,R.J. Reynolds Tobacco International,foreign_company,пищевая,US,6,
 rjr_nabisco,RJR Nabisco,foreign_company,пищевая,US,2,
 rjr_tobacco_kz,РДжР Тобако Казахстан,company,пищевая,KZ,1,
 robertson_stephens,Robertson Stephens,foreign_company,инвестиции,US,1,
@@ -1725,7 +1823,7 @@ romanshorn_lc_ag,Romanshorn LC AG,foreign_company,инвестиции,US,1,
 romat,Ромат,company,прочее,KZ,2,
 rosdale_pte_ltd,Rosdale Pte. Ltd.,foreign_company,металлы и добыча,SG,1,
 roskontrakt,Росконтракт,foreign_company,торговля,RU,2,Росконтракт
-rosneft,Роснефть,foreign_company,нефть и газ,RU,1,Роснефть
+rosneft,Роснефть,foreign_company,нефть и газ,RU,4,Роснефть
 roxi_petroleum,Roxi Petroleum,foreign_company,нефть и газ,GB,1,
 rozinov,Розинов,person,,,3,Розинов
 rr_ktf,СП «РР Казахстан — торговля и финансирование» (RR-KTF),company,торговля,KZ,12,СП «РР Казахстан — торговля и финансирование»;RR-KTF (СП «РР Казахстан — торговля и финансирование») — 30% активов «без долгов»;РР Казахстан — торговля и финансирование
@@ -1735,7 +1833,7 @@ rumeli,Rumeli,foreign_company,связь,TR,12,Rumeli
 russkaya_mednaya_kompaniya,Русская медная компания,foreign_company,металлы и добыча,RU,1,
 rustam_ukg,"Рустам, Усть-Каменогорск",company,пищевая,KZ,1,
 ruza,РУЗА,company,,KZ,2,РУЗА
-ryadom,Рядом,company,торговля,KZ,7,«Рядом»
+ryadom,Рядом,company,торговля,KZ,8,«Рядом»
 s_abdrakhmanov,С. Абдрахманов,person,,,1,С. Абдрахманов
 s_abishev,С. Абишев,person,,,5,С. Абишев
 s_abishev_mvs,"С. Абишев, министр внешнеэкономических связей",person,,,1,С. Абишев (министр)
@@ -1745,7 +1843,7 @@ s_artygalin,С. Артыгалин,person,,,2,С. Артыгалин
 s_darmenbaev,С. Дарменбаев,person,,,1,С. Дарменбаев
 s_dolgikh,С. Долгих,person,,,3,С. Долгих
 s_gehler,С. Гелер,person,металлы и добыча,,1,
-s_kalmurzaev,С. Калмурзаев,person,,,5,С. Калмурзаев
+s_kalmurzaev,С. Калмурзаев,person,,,7,С. Калмурзаев
 s_kamel,С. Камель,person,,,1,С. Камель
 s_kan,С. Кан,person,,,4,С. Кан
 s_kharunoglu,С. Харуноглу,person,,,1,С. Харуноглу
@@ -1766,21 +1864,21 @@ sagdieva,Сагдиева,person,,,21,Сагдиева;Р. Сагдиева
 sagintaev,Сагинтаев,person,,,1,Сагинтаев
 saidenov,А. Сайденов,person,,,9,А. Сайденов;Сайденов
 salamat,Salamat,foreign_company,инвестиции,,3,Salamat
-salimov,Салимов,person,,,2,Салимов
+salimov,Салимов,person,,,2,Салимов;Э. Салимов
 samal_farm,Самал-Фарм,company,прочее,KZ,2,Самал-Фарм
 samal_invest,Samal Invest,company,,KZ,1,Samal Invest
 samal_properties,Samal Properties,company,строительство,KZ,2,
 samal_towers,Samal Towers,asset,строительство,KZ,2,
 samgau,холдинг «Самгау»,holding,государство,KZ,1,
-samruk,Фонд «Самрук-Казына»,fund,государство,KZ,96,Самрук-Казына;Самрук-Қазына;государство («Самрук-Казына»)
-samruk_energo,Самрук-Энерго,company,энергетика,KZ,3,
-samruk_holding,Холдинг «Самрук»,state,государство,KZ,70,Самрук
-samsung,Samsung,foreign_company,металлы и добыча,KR,63,Samsung;Samsung (продажа части пакета)
+samruk,Фонд «Самрук-Казына»,fund,государство,KZ,101,Самрук-Казына;Самрук-Қазына;государство («Самрук-Казына»)
+samruk_energo,Самрук-Энерго,company,энергетика,KZ,11,
+samruk_holding,Холдинг «Самрук»,state,государство,KZ,79,Самрук
+samsung,Samsung,foreign_company,металлы и добыча,KR,85,Samsung;Samsung (продажа части пакета)
 samsung_almaty_service_co,Samsung Almaty Service Co.,company,прочее,KZ,1,Samsung Almaty Service Co.
-samsung_ct,Samsung C&T,foreign_company,металлы и добыча,KR,18,Samsung C&T
-samsung_de,Samsung Deutschland,foreign_company,металлы и добыча,DE,9,Samsung Deutschland
+samsung_ct,Samsung C&T,foreign_company,металлы и добыча,KR,25,Samsung C&T
+samsung_de,Samsung Deutschland,foreign_company,металлы и добыча,DE,19,Samsung Deutschland
 samsung_el,Samsung Electronics,foreign_company,связь,KR,1,Samsung Electronics
-samsung_hk,Samsung Hong Kong,foreign_company,металлы и добыча,HK,6,Samsung Hong Kong
+samsung_hk,Samsung Hong Kong,foreign_company,металлы и добыча,HK,7,Samsung Hong Kong
 sanur_bank,Санур,bank,банк,KZ,1,
 sapainvestment,SapaInvestment,company,инвестиции,KZ,1,SapaInvestment
 sarsenov_er,Сарсенов Э.Р.,person,,,2,Сарсенов Э.Р.
@@ -1794,12 +1892,13 @@ sastobe_cement,Састобе-Цемент,company,строительство,KZ
 sastyubcement,АО «Састюбцемент»,company,строительство,KZ,1,
 sat_company,SAT & Company,company,инвестиции,KZ,5,САТ Ко
 satbaev,Сатбаев,person,,,1,Сатбаев
-satkaliev,Саткалиев,person,,,1,Саткалиев
+satkaliev,Саткалиев,person,,,2,Саткалиев;А. Саткалиев
 satori,Сатори,company,,KZ,1,Сатори
 saur,ОАО «Саур»,company,инвестиции,KZ,3,Саур
 savola,Savola Group,foreign_company,пищевая,SA,1,
 saya_astana,ТОО «Сая»,company,инвестиции,KZ,4,«Сая»
 saya_invest,Сая-Инвест,company,инвестиции,KZ,2,
+sazankurak,Сазанкурак,company,нефть и газ,KZ,1,
 sberbank_russia,Сбербанк России,bank,банк,RU,2,
 sbs_agro,СБС-Агро,bank,банк,RU,3,
 scat,SCAT,company,прочее,KZ,2,SCAT
@@ -1822,6 +1921,7 @@ sellers_2906,Продавцы блока 29.06.2004,unknown_party,,KZ,3,Неиз
 selvart,Selvart Management Inc,foreign_company,металлы и добыча,VG,4,
 sembaev,Д. Сембаев,person,,,10,Д. Сембаев;Сембаев
 sembekov_a_k,Сембеков А.К.,person,,,1,Сембеков А.К.
+semei_komir,Семей-Комир,company,металлы и добыча,KZ,1,
 semey_fpg,ФПГ «Семей»,company,,KZ,6,ФПГ «Семей»
 semey_stake_manager,Управляющий пакетом ФПГ «Семей»,unknown_party,,KZ,1,
 semipal_city_bank,Семипалатинский городской акционерный банк,bank,банк,KZ,3,
@@ -1834,7 +1934,7 @@ senim,ОАПФ «Сенім»,fund,страхование и пенсии,KZ,2,�
 serene,Serene Universe Limited,foreign_company,инвестиции,,3,Serene Universe;Serene Universe Limited
 serikbai_d,Серікбай Д.,person,,,1,Серікбай Д.
 setdco,Setdco Group,group,нефть и газ,ID,6,Setdco;Setdco Group
-seven_rivers_capital,Seven Rivers Capital,company,инвестиции,KZ,19,Seven Rivers Capital
+seven_rivers_capital,Seven Rivers Capital,company,инвестиции,KZ,25,Seven Rivers Capital;Фридом Финанс (Казахстан)
 severny,Разрез «Северный»,asset,металлы и добыча,KZ,4,Разрез «Северный»
 severstal,Северсталь,foreign_company,металлы и добыча,RU,1,
 sez_atyrau,СЭЗ в Атырауской области,state,государство,KZ,1,СЭЗ Атырау
@@ -1854,7 +1954,7 @@ shubarkol_premium,Шубарколь Премиум,company,металлы и д
 shubarkul_komir,Шубаркуль Комир,company,металлы и добыча,KZ,2,
 shugar_prodakshn,Шугар Продакшн ЛТД,company,пищевая,KZ,1,
 shukeev,Шукеев,person,,,5,Шукеев
-shymkent_confectionery,Шымкентская кондитерская фабрика,company,пищевая,KZ,3,Кабиско
+shymkent_confectionery,Шымкентская кондитерская фабрика,company,пищевая,KZ,5,Кабиско
 shymkent_lead,Шымкентский свинцовый завод,company,металлы и добыча,KZ,11,Шымкентский свинцовый завод;Шымкентский свинцовый завод (банкрот)
 shymkent_makaron_oao,ОАО «Шымкентская макаронная фабрика»,company,пищевая,KZ,1,Шымкентская макаронная фабрика
 shymkent_makaron_too,ТОО «Шымкентская макаронная фабрика»,company,,KZ,2,ТОО «Шымкентская макаронная фабрика» за ОАО;доверительный управляющий акциями Шымкентской макаронной фабрики
@@ -1864,10 +1964,11 @@ shymkentcement,Шымкентцемент,company,прочее,KZ,1,
 shymkentinvest,Шымкентинвест,company,инвестиции,KZ,1,
 sibakadembank,Сибакадембанк,foreign_company,банк,RU,5,Сибакадембанк
 sibmashkholding,Сибмашхолдинг,foreign_company,инвестиции,RU,6,Сибмашхолдинг
-sidelkovskii,Сидельковский,person,,,1,Сидельковский
-siemens,Siemens,foreign_company,связь,DE,2,
+sidelkovskii,Сидельковский,person,,,1,Сидельковский;В. Сидельковский
+siemens,Siemens,foreign_company,связь,DE,3,Siemens AG
 silverstand_bay_ltd,Silverstand Bay Ltd,foreign_company,инвестиции,,1,Silverstand Bay Ltd
 sino_science_nl,Sino-Science Netherlands Energy Group,foreign_company,инвестиции,NL,1,
+sinopec,Sinopec,foreign_company,нефть и газ,CN,5,
 sistema,Система,company,,KZ,1,Система
 sitibank,Ситибанк,bank,банк,US,7,Ситибанк
 sitibank_kazakhstan,Ситибанк Казахстан,bank,банк,KZ,5,Ситибанк Казахстан
@@ -1904,7 +2005,7 @@ st_aktiv,СТ-Актив,company,,KZ,1,СТ-Актив;«СТ-Актив»
 standard_life,Standard Life,company,страхование и пенсии,KZ,2,Standard Life
 start_management_consulting_gmbh,START Management Consulting GmbH,foreign_company,инвестиции,AT,4,START Management Consulting GmbH
 state_bank_of_india,State Bank of India,bank,банк,IN,1,State Bank of India
-state_kz,Государство (Республика Казахстан),state,государство,KZ,880,Государство;государство;Государство (купонный аукцион);Государство (после реабилитации);бюджет;Правительство;Правительство РК;правительство Казахстана;Кабинет Министров;Кабинет министров РК
+state_kz,Государство (Республика Казахстан),state,государство,KZ,941,Государство;государство;Государство (купонный аукцион);Государство (после реабилитации);бюджет;Правительство;Правительство РК;правительство Казахстана;Кабинет Министров;Кабинет министров РК
 state_uranium_unnamed,"Урановая компания Казахстана, не названа",unknown_party,металлы и добыча,KZ,1,урановая компания Казахстана (не названа)
 statoil,Statoil,foreign_company,нефть и газ,NO,2,
 steiner_and_zingermann,Steiner and Zingermann,foreign_company,инвестиции,,1,Steiner and Zingermann
@@ -1928,7 +2029,7 @@ sultanov_min,Султанов (министр финансов),person,,,3,Су�
 sumeru_gold_bv,Sumeru Gold B.V.,foreign_company,металлы и добыча,NL,2,
 sumitomo_fujikura_consortium,Sumitomo–Fujikura Consortium,foreign_company,инвестиции,JP,1,Sumitomo–Fujikura Consortium
 suntree_power_bv,Suntree Power B.V.,foreign_company,энергетика,NL,1,
-suntree_power_il,Suntree Power,foreign_company,энергетика,IL,4,
+suntree_power_il,Suntree Power,foreign_company,энергетика,IL,5,
 sverdlovenergo,Свердловэнерго,foreign_company,энергетика,RU,2,
 svyatov,С. Святов,person,,,11,Святов;С. Святов
 swift_bright_capital_malta,Swift Bright Capital (Мальта),foreign_company,инвестиции,MT,1,Swift Bright Capital (Мальта)
@@ -1936,12 +2037,14 @@ swiss_seller_anpz,"Швейцарская компания, продавец 45%
 syrgabekova,А. Сыргабекова,person,,,12,А. Сыргабекова;Сыргабекова
 sytnik,Сытник,person,,,1,Сытник
 t_bergaliev,Т. Бергалиев,person,,,1,Т. Бергалиев
+t_dnishev,Т. Днишев,person,,KZ,2,
 t_dzhumadillaev,Т. Джумадиллаев,person,,,1,Т. Джумадиллаев
 t_isataev,Т. Исатаев,person,,,4,Т. Исатаев
-t_kulibayev,Т. Кулибаев,person,,,300,Т. Кулибаев;Кулибаев Т.А.
+t_kulibayev,Т. Кулибаев,person,,,301,Т. Кулибаев;Кулибаев Т.А.
 t_li,Т. Ли,person,,,1,Т. Ли
+t_medeushev,Т. Медеушев,person,,KZ,1,
 t_suleimenov,Т. Сулейменов,person,,,2,Т. Сулейменов
-t_tolmakov,Т. Толмаков,person,,,3,
+t_tolmakov,Т. Толмаков,person,,,4,
 tabigi_gaz,Табиги газ,company,нефть и газ,KZ,1,
 tagam,Тагам,company,,KZ,4,Тагам
 takiev,Такиев,person,,,1,Такиев
@@ -1950,16 +2053,18 @@ tamgrit,ТОО «Тамгрит»,company,прочее,KZ,1,
 tamozhennyi_komitet,Таможенный комитет,state,государство,KZ,3,Таможенный комитет
 tanah_merah_ltd,Tanah Merah Ltd,foreign_company,инвестиции,,1,Tanah Merah Ltd
 tara_invest,Тара-Инвест,company,,KZ,23,Tara-Invest;Тара-Инвест
+tarazenergo_2005,ТОО «Таразэнерго-2005»,company,энергетика,KZ,2,
 tarazskii_metallurgicheskii_zavod,Таразский металлургический завод,company,металлы и добыча,KZ,1,Таразский металлургический завод
 target_industrial_holdings,Target Industrial Holdings LLC,foreign_company,инвестиции,US,1,
-tasmagambetov,Тасмагамбетов,person,,,5,Тасмагамбетов
+tasmagambetov,Тасмагамбетов,person,,,6,Тасмагамбетов
 tau_capital,Tau Capital,fund,инвестиции,KZ,1,Tau Capital
 tau_ken_samruk,АО «Тау-Кен Самрук»,company,металлы и добыча,KZ,2,
+tau_orda,Тау Орда,company,инвестиции,KZ,2,
 tau_power,Tau Power B.V.,foreign_company,энергетика,NL,3,
 tauran,Tauran Insurance,company,страхование и пенсии,KZ,1,Tauran Insurance
 taxi_park_3,3-й таксомоторный парк,company,прочее,KZ,1,
 tbn,ТБН,company,,KZ,5,ТБН
-tco,Тенгизшевройл,company,нефть и газ,KZ,18,Тенгизшевройл
+tco,Тенгизшевройл,company,нефть и газ,KZ,19,Тенгизшевройл
 td_kmg,ТД «КазМунайГаз»,company,нефть и газ,KZ,1,
 teck_consortium_1996,"консорциум Teck, First Dynasty и Bakyrchik Gold",group,металлы и добыча,CA,1,
 tek_almaty,ТЭК-Алматы,company,нефть и газ,KZ,1,ТЭК-Алматы
@@ -1991,13 +2096,14 @@ tengizneftegaz,Тенгизнефтегаз,company,нефть и газ,KZ,2,Т
 tengri_bank,Tengri Bank,bank,банк,KZ,1,Tengri Bank
 tenizservice,ТенизСервис,company,нефть и газ,KZ,3,ТенизСервис
 teoi_aktobe,TEOI,company,пищевая,KZ,1,
-tereshchenko,Терещенко,person,,,4,Терещенко
+tereshchenko,Терещенко,person,,,6,Терещенко;С. Терещенко
 terminal_too_ularumit,ТОО «Терминал»,company,инвестиции,KZ,2,
 terra_holding_llp,Terra Holding LLP,company,инвестиции,KZ,1,
 terra_kholding,ТЕРРА-Холдинг,company,инвестиции,KZ,4,ТЕРРА-Холдинг
 terra_menedzhment,Терра менеджмент,company,инвестиции,KZ,1,Терра менеджмент
 tesmec_spa,Tesmec SpA,foreign_company,строительство,IT,1,Tesmec SpA
-texakabank,Texakabank,bank,банк,KZ,1,
+texaco,Texaco,foreign_company,нефть и газ,US,5,
+texakabank,Texakabank,bank,банк,KZ,2,Дочерний банк Сбербанка (Казахстан)
 texakabank_owners,Бывшие владельцы Texakabank,group,банк,KZ,1,
 texuna_chemicals,Texuna Chemicals Inc.,foreign_company,прочее,VG,4,
 tgk,Целинный горно-химический комбинат,company,металлы и добыча,KZ,8,Целинный горно-химический комбинат;Целинный комбинат
@@ -2012,7 +2118,7 @@ tka_corporation,TKA Corporation,foreign_company,инвестиции,VG,6,
 tm_suleimenov,Т.М. Сулейменов,person,,,2,Т.М. Сулейменов
 tng,НК «Транспорт нефти и газа»,company,нефть и газ,KZ,13,Транспорт нефти и газа
 tns_plus,TNS+,company,связь,KZ,1,TNS+
-tokaev,Токаев,person,,,4,Токаев
+tokaev,Токаев,person,,,5,Токаев
 toktogulov_t,Т. Токтогулов,person,,KZ,1,
 tolukpaev,Толукпаев,person,,,2,Толукпаев
 tomskii,Томский,person,,,1,Томский
@@ -2050,18 +2156,21 @@ tsesna_corp,Корпорация «Цесна»,holding,инвестиции,KZ,
 tsesna_corporation,корпорация «Цесна»,company,инвестиции,KZ,1,
 tsesnabank,Цеснабанк,bank,банк,KZ,5,Цеснабанк
 ttg_group,TTG Group,foreign_company,прочее,NL,3,
-tulpar_munai,Тулпар Мунай,company,нефть и газ,KZ,1,
+tulebaev_r,Р. Тулебаев,person,металлы и добыча,KZ,1,
+tulpar_munai,Тулпар Мунай,company,нефть и газ,KZ,2,Тулпар-Мунай
 turan_agro,Туран Агро,company,,KZ,4,Туран Агро
 turan_bank,Туран Банк,bank,банк,KZ,18,Туран Банк до слияния 1997 года;Туран Банк
 turanalem,Банк ТуранАлем (с 2008 года БТА Банк),bank,банк,KZ,173,Банк ТуранАлем;Банк ТуранАлем (БТА);БТА;БТА Банк
 turanalem_consortium,"Консорциум казахстанских инвесторов, март 1998 года",group,инвестиции,KZ,10,«Консорциум казахстанских инвесторов»;консорциум казахстанских инвесторов;группа казахстанских компаний;М. Аблязов и консорциум
 turanbank_insiders,Инвесторы из окружения руководства Туран Банка,unknown_party,,KZ,2,инвесторы из окружения руководства банка (не названы);Акционеры Туран Банка (не названы)
-turgai_petroleum,Тургай Петролеум,company,нефть и газ,KZ,2,
+turgai_petroleum,Тургай Петролеум,company,нефть и газ,KZ,11,Кумколь-ЛУКойл
 turgaiskoe_boksitovoe_rudoupravlenie,Тургайское бокситовое рудоуправление,company,металлы и добыча,KZ,1,Тургайское бокситовое рудоуправление
 turkcell,Turkcell,foreign_company,связь,TR,4,
 turkish_petroleum,Turkish Petroleum,foreign_company,нефть и газ,TR,5,Turkish Petroleum;Türkiye Petrolleri (ТПАО);ТПАО
-turlov,Турлов,person,,,15,Турлов;Турлов Тимур Русланович
-u_dzhandosov,У. Джандосов,person,,,2,У. Джандосов
+turlov,Турлов,person,,,41,Турлов;Турлов Тимур Русланович
+turlov_private_holding,Turlov Private Holding,company,инвестиции,KZ,2,
+tyub_karagan_operating,Тюб-Караган Оперейтинг Компани,foreign_company,нефть и газ,NL,1,
+u_dzhandosov,У. Джандосов,person,,,3,У. Джандосов
 u_karabalin,У. Карабалин,person,,,1,У. Карабалин
 u_khairov,У. Хаиров,person,,,2,У. Хаиров
 u_ksembaev,У. Ксембаев,person,,,3,У. Ксембаев;У. Ксемаев
@@ -2072,7 +2181,7 @@ uc_rusal,UC RUSAL,foreign_company,металлы и добыча,RU,8,
 ugs41,41 UGS Inc,foreign_company,инвестиции,PA,2,
 uij,UIJ,foreign_company,инвестиции,GB,1,
 uk_compass,УК Compass,company,инвестиции,KZ,3,УК Compass
-uk_shulba_hpp,Усть-Каменогорская и Шульбинская ГЭС,asset,энергетика,KZ,2,
+uk_shulba_hpp,Усть-Каменогорская и Шульбинская ГЭС,asset,энергетика,KZ,3,
 ukaz_armatura,Усть-Каменогорский арматурный завод,company,прочее,KZ,2,
 ukpf,УКПФ,company,прочее,KZ,5,УКПФ;Усть-Каменогорская птицефабрика
 uktmp,Усть-Каменогорский титано-магниевый комбинат,company,металлы и добыча,KZ,11,Усть-Каменогорский титано-магниевый
@@ -2085,7 +2194,7 @@ unit_telecom,Unit Telecom,company,связь,KZ,6,Unit Telecom
 united_global_bank,United Global Bank,bank,банк,,3,
 united_steel_management,United Steel Management,foreign_company,металлы и добыча,US,4,
 united_world_trade,United World Trade,foreign_company,нефть и газ,,1,United World Trade
-universal_supply,Universal Supply,foreign_company,прочее,PA,1,
+universal_supply,Universal Supply,foreign_company,прочее,PA,2,
 unk_alliance_2004,"Неназванный покупатель 1,85% Альянс Банка",unknown_party,,,1,
 ural_oil_gas,Урал Ойл энд Газ,company,нефть и газ,KZ,1,
 ural_poliplast,Урал-Полипласт,company,прочее,KZ,1,Урал-Полипласт
@@ -2134,14 +2243,14 @@ visor_capital,Visor Capital,company,инвестиции,KZ,3,Visor Capital
 visor_growth_fund_b_v,Visor Growth Fund B.V.,foreign_company,инвестиции,NL,2,Visor Growth Fund B.V.
 visor_investment_services_ltd,Visor Investment Services Ltd,foreign_company,инвестиции,,4,Visor Investment Services Ltd
 visor_investments_co_peratief_u_a,Visor Investments Coöperatief U.A.,foreign_company,инвестиции,NL,1,Visor Investments Coöperatief U.A.
-visor_is,VISOR Investment Solutions,company,инвестиции,KZ,23,VISOR Investment Solutions
+visor_is,VISOR Investment Solutions,company,инвестиции,KZ,24,VISOR Investment Solutions
 visor_ng,VISOR Новые Границы,company,инвестиции,KZ,5,VISOR Новые Границы
 vita_oil,VITA,company,пищевая,KZ,1,
 vitino,Порт Витино,company,прочее,RU,1,Порт Витино
 vitol,Витол,foreign_company,нефть и газ,,3,Витол
 vivendi_water,Generale des Eaux,foreign_company,прочее,FR,1,
 vk_rec,Восточно-Казахстанские распределительные сети,asset,энергетика,KZ,1,
-vl_kim,Вл. Ким,person,,,37,Вл. Ким;В. Ким;Владимир Ким;Ким В.С.
+vl_kim,Вл. Ким,person,,,44,Вл. Ким;В. Ким;Владимир Ким;Ким В.С.
 vladislav_kim,Владислав Ким,person,,,1,Владислав Ким
 vneshekonombank_kz,Казахстанское отделение Внешэкономбанка,bank,банк,KZ,1,казахстанское отделение Внешэкономбанка
 vneshinvest_too,ТОО «Внешинвест»,company,инвестиции,KZ,2,
@@ -2150,7 +2259,7 @@ voest_alpine,Voest Alpine,foreign_company,металлы и добыча,AT,4,Vo
 voest_alpine_intertrading,Voest Alpine Intertrading,foreign_company,металлы и добыча,AT,4,Voest Alpine Intertrading
 volozh,Волож,person,,,4,Волож
 vostochno_kazakhstanskii_medno_khimicheskii_kombinat,Восточно-Казахстанский медно-химический комбинат,company,энергетика,KZ,4,Восточно-Казахстанский медно-химический комбинат
-vostochny,Разрез «Восточный»,asset,металлы и добыча,KZ,2,Разрез «Восточный»
+vostochny,Разрез «Восточный»,asset,металлы и добыча,KZ,3,Разрез «Восточный»
 vremya_publishing,Издательство «Время»,company,прочее,KZ,1,
 vtb_pension_funds,пенсионные фонды (Валют-Транзит Банк),unknown_party,,KZ,1,
 vtorma,Вторма,company,прочее,KZ,5,Вторма
@@ -2161,11 +2270,12 @@ white_hill,White Hill,foreign_company,инвестиции,,2,White Hill
 whiteswan_ltd,Whiteswan Ltd.,foreign_company,инвестиции,VG,2,
 whiteswan_ww,Whiteswan Worldwide,foreign_company,металлы и добыча,VG,18,"Whiteswan;Whiteswan: Trans World и группа Шодиева, по 50%;Whiteswan Worldwide"
 widley_worldwide,Widley Worldwide,foreign_company,инвестиции,VG,1,
-world_bank,Всемирный банк,ifi,инвестиции,,33,Всемирный банк;МБРР
+world_bank,Всемирный банк,ifi,инвестиции,,39,Всемирный банк;МБРР
 world_wide_minerals,World Wide Minerals,foreign_company,металлы и добыча,CA,6,World Wide Minerals
 wtc,Wireless Technology Corporation,foreign_company,связь,,1,Wireless Technology Corporation
 ya_klebanov,Я. Клебанов,person,,,2,Я. Клебанов
 ya_tskhai,Я. Цхай,person,,,31,Я. Цхай
+yaponskaya_firma_1992,Японская фирма (не названа),unknown_party,прочее,JP,1,
 yasy,Ясы,company,,KZ,2,Ясы;«Ясы»;«Яссы»
 ydyrys_m_zh,Ыдырыс М.Ж.,person,,,1,Ыдырыс М.Ж.
 ye_dosaev,Е. Досаев,person,,,22,Е. Досаев
@@ -2185,7 +2295,7 @@ yuliya_llp,ТОО «Юлия»,company,инвестиции,KZ,3,
 yumer,ТОО «ЮМЕР»,company,,KZ,2,ЮМЕР;Юмер
 yurkin_v_b,Юркин В.Б.,person,,,1,Юркин В.Б.
 yuzhkazneftegaz,Южказнефтегаз,company,нефть и газ,KZ,3,Южказнефтегаз
-yuzhneftegaz,Южнефтегаз,company,нефть и газ,KZ,7,Южнефтегаз
+yuzhneftegaz,Южнефтегаз,company,нефть и газ,KZ,11,Южнефтегаз
 yuzhnefteprovod,Южнефтепровод,company,нефть и газ,KZ,2,
 yuzhny_holding,ТОО «Южный Холдинг» (прежде АО «АИФРИ „Южный“»),company,инвестиции,KZ,2,АИФРИ Южный;Южный Холдинг
 yuzhpolimetall,ПК «Южполиметалл»,company,металлы и добыча,KZ,14,«Южполиметалл»;АО «ПК „Южполиметалл“» (на базе Шымкентского свинцового завода);Южполиметалл
@@ -2194,8 +2304,10 @@ zairov,Заиров,person,,,1,Заиров
 zalogbank,Залогбанк,bank,банк,,1,
 zaman_aozt_atyrau,АОЗТ «Заман»,company,нефть и газ,KZ,1,
 zaman_bank,Заман-Банк,bank,банк,KZ,1,Заман-Банк
-zangar,Зангар,company,торговля,KZ,7,Зангар
-zangar_invest,Зангар-Инвест,company,инвестиции,KZ,2,
+zangar,Зангар,company,торговля,KZ,12,Зангар
+zangar_invest,Зангар-Инвест,company,инвестиции,KZ,6,
+zangar_invest_aidan,Зангар-Инвест (акционер Ай-Дан Мунай),company,инвестиции,KZ,1,
+zangar_invest_group,Зангар Инвест Груп,company,инвестиции,KZ,2,
 zao_kaspiyskiy,«Аль-Барака Казахстан» — ЗАО «Банк Каспийский»,bank,банк,KZ,81,Аль-Барака Казахстан;ЗАО «Банк Каспийский»
 zavod_bakhus,завод Бахус,company,пищевая,KZ,1,завод Бахус
 zavod_petrovskogo,АО «ЗиП»,company,нефть и газ,KZ,2,
@@ -2212,18 +2324,18 @@ zhalagash_elevator,Жалагашский рисовый элеватор,compan
 zhamaubaev,Жамаубаев,person,,,4,Жамаубаев
 zhambyl_cement,Жамбылская цементная компания,company,строительство,KZ,1,
 zhambyl_cement_syndicate,Синдикат кредиторов цементного завода,unknown_party,банк,,1,
-zhambyl_gres,Жамбылская ГРЭС,company,энергетика,KZ,1,
+zhambyl_gres,Жамбылская ГРЭС,company,энергетика,KZ,3,
 zhambylskaya_oblast,Жамбылская область,state,государство,KZ,1,Жамбылская область
 zhamishev,Жамишев,person,,,1,Жамишев
 zhana_arai,ТОО «Жана Арай»,company,инвестиции,KZ,3,
 zhana_gasyr,Жана Гасыр — НС,company,,KZ,3,Жана Гасыр — НС
-zhandosov,Жандосов,person,,,5,Жандосов;О. Жандосов
+zhandosov,Жандосов,person,,,6,Жандосов;О. Жандосов
 zharkyn,Жаркын,company,нефть и газ,KZ,9,
 zhelaevskiy_khp,Желаевский комбинат хлебопродуктов,company,пищевая,KZ,3,Желаевский КХП;Желаевский комбинат хлебопродуктов
 zhemis,Жемис,company,торговля,KZ,3,Жемис
 zhetymshoky,СП «Жетымшокы»,company,металлы и добыча,KZ,1,СП «Жетымшокы»
 zhezkazgan_rek,Жезказганская электросеть,company,энергетика,KZ,1,
-zhezkent,Жезкент,company,металлы и добыча,KZ,2,Жезкент;Жезкентский ГОК
+zhezkent,Жезкент,company,металлы и добыча,KZ,3,Жезкент;Жезкентский ГОК
 zhilstroybank,Жилстройбанк,bank,банк,KZ,7,Жилстройбанк
 zhilstroybank_ussr,Жилстройбанк СССР,bank,банк,KZ,1,Жилстройбанк СССР
 zhitikara_khlebprodukt,Житикаринский комбинат хлебопродуктов,company,пищевая,KZ,1,

@@ -1777,3 +1777,14 @@ def test_step119_new_sections_and_selective_enforcement():
     d = L("selective_enforcement"); assert len(d["participants"]) == 25 and all(c["outcome"] for c in d["cases"])
     assert not any("цель" in x["claim"].lower() and x["verdict"] == "показано" for x in d["ladder"])   # мотив не подтверждён документом
     assert all(m["for"] and m["against"] for m in d["models"]) and "нейтральн" in " ".join(d["method"])
+
+
+def test_step120_industries_are_told_from_the_enterprise():
+    """Промышленные империи: правки с причиной, обещанное не выдано за уплаченное, новые истории без рабочих кодов."""
+    C = {c["id"]: c for c in L("historical_claims")}; S = {s["id"]: s for s in L("source_dependency")["sources"]}
+    r = json.loads((R/"code/history/state/round120.json").read_text(encoding="utf-8")); fx = json.loads((R/"code/history/state/fixes120.json").read_text(encoding="utf-8"))
+    for f in fx: assert any(x["why"] == f["why"] for x in C[f["claim_id"]]["corrections"]), f["claim_id"]
+    for e in r["source_edits"]: assert any(x["old"] == e["old"] and x["new"] == e["new"] and x["why"] for x in S[e["id"]]["corrections"]), e
+    assert set(r["sources"]) <= {c[3] for c in r["claims"]} | {f["new"] for f in fx if f["field"] == "source"} and all("Ограничение:" in c[4] for c in r["claims"])
+    X = json.loads((R/"code/graph/input/expansion.json").read_text(encoding="utf-8")); assert not re.search(r"S120[A-Z]+_|\bG_[A-Z]\b", json.dumps(X, ensure_ascii=False)) and len(X["timelines"]) == len({t["subject"] for t in X["timelines"]})
+    m = json.loads((R/"code/graph/input/center_sectors.json").read_text(encoding="utf-8")); ids = [i for v in m.values() for i in v]; assert len(m) == 7 and set(ids) <= set(C) and len(ids) == len(set(ids))
