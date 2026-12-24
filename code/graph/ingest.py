@@ -103,12 +103,23 @@ def structured():
         if x["layer"] in ("aid", "procure"): s, d = d, s   # в исходной таблице стрелка идёт от получателя к государству
         E("elite_edges", s, d, rel, a=x["event_date"] or str(x["start"] or ""), b=str(x["end"] or x["last_confirmed"] or ""), sources=["elite:" + i for i in x["source_ids"]], grade=x["reliability"], read="original" if x["evidence_class"] == "primary" else "extract",
           modality="party" if x["evidence_class"] == "testimony" else "calc" if x["evidence_class"] == "derived" else "fact", event="elite:" + x["id"], note=x["fact"], shown=x.get("observed_years"))
+    # Таблица рейтингов приписывает сделки компаний их акционерам. В графе сторона сделки — та, которую называет источник:
+    # банк или публичная компания не равны своему владельцу, а связь владельца с ними показана отдельно.
+    LEGAL = {("ERG / ENRC", "2013-11", "sellers"): (["Вл. Ким"], "Kazakhmys PLC"), ("БТА Банк", "2014-07-04", "buyers"): (["Субханбердин"], "Казкоммерцбанк"),
+             ("Казкоммерцбанк", "2017-07", "buyers"): (["Т. Кулибаев", "Д. Кулибаева"], "Halyk Bank"), ("Halyk Bank Кыргызстан", "2024-04", "sellers"): (["Т. Кулибаев", "Д. Кулибаева"], "Halyk Bank"),
+             ("Tenge Bank, Узбекистан", "2025-10", "sellers"): (["Т. Кулибаев", "Д. Кулибаева"], "Halyk Bank")}
+    seen = set()
     for x in L("elite/deal_details.json"):
+        for side in ("sellers", "buyers"):
+            k = (x["asset"], x["date"], side)
+            if k in LEGAL:
+                people, firm = LEGAL[k]; assert set(people) <= set(x[side]), k; seen.add(k); x = {**x, side: [firm] + [p for p in x[side] if p not in people]}
         g = "A" if "первичн" in x["document_level"] else "C"; ev = "elite_deal:" + x["id"]; one = len(x["sellers"]) <= 1 and len(x["buyers"]) <= 1
         kw = dict(tx=x["date"], amount=x["price_usd_m"] if one else None, currency="USD млн" if x["price_usd_m"] and one else None, pct=x["stake_pct"], sources=["elite:" + i for i in x["source_ids"]], grade=g, event=ev, asset="elite:" + x["asset"], note=f"{x['asset']}: {x['stake_text'] or ''}")
         for b in x["buyers"]:
             for s in x["sellers"]: E("elite_deals", s, b, "privatization" if s.startswith("Государство") else "sale", **kw)
             E("elite_deals", b, x["asset"], "acquire", **kw)
+    assert seen == set(LEGAL), set(LEGAL) - seen
     for x in L("beyond/owners.json"):
         for c in x["companies"]: E("beyond_owners", x["person"], c, "own", a=str(x["year"]), b=str(x["year"]), sources=["beyond:" + i for i in x["source_ids"]], grade="C", note=x["frame"])
     return out

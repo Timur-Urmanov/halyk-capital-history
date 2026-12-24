@@ -1510,5 +1510,110 @@
   "case": "F10",
   "operation": "иностранный продавец в конце цепочки",
   "why": "Помогает увидеть, у кого осталась прибыль от перепродажи"
+ },
+ {
+  "hypothesis": "H-EKIB-BONUS-IS-PRICE",
+  "take": true,
+  "case": "X05",
+  "operation": "что именно оплачено по договору",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-EKIB-COAL-IN-SUAL-SHARE",
+  "take": true,
+  "case": "X05",
+  "operation": "вклад угля в обмен на долю",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-EKIB-OLD-DEBT",
+  "take": true,
+  "case": "X05",
+  "operation": "судьба старых долгов",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-RIVER-60-NOT-CLOSED",
+  "take": true,
+  "case": "X08",
+  "operation": "продажа без торгов",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-KAZZINC-2008-MIXED",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-AMEGA-KAZAKHMYS",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-NKCAYMAN-2000-SELLER",
+  "take": true,
+  "case": "X09",
+  "operation": "обязательство выдать акции",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-ECOLO-AFTER-PURCHASE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-BCC-PACKETS-1999",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-KAZDOR-MAJORITY",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-SEMEY-ALLIANCE-ROOT",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-TURAN-INSIDER-NOMINAL",
+  "take": true,
+  "case": "F02",
+  "operation": "покупка акций через номинальных лиц",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-KATGOR-TKA-MUKASHEV",
+  "take": true,
+  "case": "X11",
+  "operation": "кто стоял за кредитором",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-LAMANE-RENOVA",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-CHARALTYN-LOAN-2004",
+  "take": true,
+  "case": "X11",
+  "operation": "заём и обмен долга на акции",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
  }
 ]

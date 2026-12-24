@@ -63,3 +63,11 @@ def test_summary_numbers_are_filled(): t = (R / "reports/graph/SUMMARY.md").read
 def test_tv_channel_is_not_the_fuel_company():
     """«КТК» — и телеканал, и топливная фирма; акционером банка была фирма (ошибка шага 113)."""
     assert not [e for e in G if "ktk" in (e["source_id"], e["target_id"]) and "kaspi_bank" in (e["source_id"], e["target_id"])]
+
+
+def test_company_deals_are_not_personal_deals():
+    """Сделка банка или публичной компании не записана на её акционера."""
+    G = [e for e in json.loads((D / "multigraph.json").read_text(encoding="utf-8"))["edges"] if "elite_deals" in e["tables"]]
+    P = {(e["source_id"], e["target_id"]) for e in G}
+    assert ("rakishev", "halyk") in P and ("halyk", "kkb") in P and ("t_kulibayev", "kkb") not in P and ("d_kulibayeva", "kkb") not in P
+    assert ("t_kulibayev", "karibzhanov") not in P and ("vl_kim", "eurasia_gold") not in P and ("n_subkhanberdin", "turanalem") not in P

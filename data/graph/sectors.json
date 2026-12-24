@@ -5,37 +5,42 @@
     {
      "source": "инвестиции",
      "target": "банк",
-     "edges": 214
+     "edges": 217
     },
     {
      "source": "нефть и газ",
      "target": "нефть и газ",
-     "edges": 140
+     "edges": 156
     },
     {
      "source": "металлы и добыча",
      "target": "металлы и добыча",
-     "edges": 126
+     "edges": 139
     },
     {
      "source": "банк",
      "target": "банк",
-     "edges": 69
-    },
-    {
-     "source": "нефть и газ",
-     "target": "банк",
-     "edges": 62
-    },
-    {
-     "source": "государство",
-     "target": "банк",
-     "edges": 61
+     "edges": 76
     },
     {
      "source": "инвестиции",
      "target": "металлы и добыча",
-     "edges": 61
+     "edges": 69
+    },
+    {
+     "source": "государство",
+     "target": "банк",
+     "edges": 63
+    },
+    {
+     "source": "нефть и газ",
+     "target": "банк",
+     "edges": 63
+    },
+    {
+     "source": "инвестиции",
+     "target": "нефть и газ",
+     "edges": 46
     },
     {
      "source": "связь",
@@ -44,13 +49,8 @@
     },
     {
      "source": "инвестиции",
-     "target": "нефть и газ",
-     "edges": 45
-    },
-    {
-     "source": "инвестиции",
      "target": "инвестиции",
-     "edges": 44
+     "edges": 45
     },
     {
      "source": "банк",
@@ -60,12 +60,12 @@
     {
      "source": "государство",
      "target": "металлы и добыча",
-     "edges": 33
+     "edges": 35
     },
     {
      "source": "государство",
      "target": "торговля",
-     "edges": 32
+     "edges": 34
     },
     {
      "source": "инвестиции",
@@ -93,6 +93,11 @@
      "edges": 23
     },
     {
+     "source": "инвестиции",
+     "target": "пищевая",
+     "edges": 23
+    },
+    {
      "source": "государство",
      "target": "прочее",
      "edges": 21
@@ -110,12 +115,12 @@
     {
      "source": "банк",
      "target": "металлы и добыча",
-     "edges": 18
+     "edges": 19
     },
     {
      "source": "металлы и добыча",
      "target": "банк",
-     "edges": 18
+     "edges": 19
     },
     {
      "source": "банк",
@@ -128,19 +133,39 @@
      "edges": 17
     },
     {
-     "source": "инвестиции",
-     "target": "пищевая",
-     "edges": 15
-    },
-    {
      "source": "страхование и пенсии",
      "target": "банк",
-     "edges": 14
+     "edges": 16
+    },
+    {
+     "source": "государство",
+     "target": "инвестиции",
+     "edges": 13
+    },
+    {
+     "source": "прочее",
+     "target": "банк",
+     "edges": 13
     },
     {
      "source": "прочее",
      "target": "прочее",
      "edges": 13
+    },
+    {
+     "source": "банк",
+     "target": "связь",
+     "edges": 12
+    },
+    {
+     "source": "металлы и добыча",
+     "target": "инвестиции",
+     "edges": 12
+    },
+    {
+     "source": "нефть и газ",
+     "target": "инвестиции",
+     "edges": 12
     },
     {
      "source": "торговля",
@@ -153,16 +178,6 @@
      "edges": 11
     },
     {
-     "source": "банк",
-     "target": "связь",
-     "edges": 11
-    },
-    {
-     "source": "государство",
-     "target": "инвестиции",
-     "edges": 11
-    },
-    {
      "source": "инвестиции",
      "target": "страхование и пенсии",
      "edges": 11
@@ -174,21 +189,6 @@
     },
     {
      "source": "нефть и газ",
-     "target": "инвестиции",
-     "edges": 11
-    },
-    {
-     "source": "прочее",
-     "target": "банк",
-     "edges": 11
-    },
-    {
-     "source": "металлы и добыча",
-     "target": "инвестиции",
-     "edges": 10
-    },
-    {
-     "source": "нефть и газ",
      "target": "связь",
      "edges": 10
     },
@@ -198,23 +198,23 @@
      "edges": 9
     },
     {
+     "source": "государство",
+     "target": "связь",
+     "edges": 9
+    },
+    {
      "source": "строительство",
      "target": "строительство",
      "edges": 9
     },
     {
-     "source": "государство",
-     "target": "связь",
-     "edges": 8
+     "source": "торговля",
+     "target": "металлы и добыча",
+     "edges": 9
     },
     {
      "source": "пищевая",
      "target": "пищевая",
-     "edges": 8
-    },
-    {
-     "source": "торговля",
-     "target": "металлы и добыча",
      "edges": 8
     },
     {
@@ -228,13 +228,18 @@
      "edges": 7
     },
     {
-     "source": "металлы и добыча",
-     "target": "энергетика",
-     "edges": 6
-    },
-    {
      "source": "торговля",
      "target": "инвестиции",
+     "edges": 7
+    },
+    {
+     "source": "энергетика",
+     "target": "металлы и добыча",
+     "edges": 7
+    },
+    {
+     "source": "металлы и добыча",
+     "target": "энергетика",
      "edges": 6
     },
     {
@@ -245,6 +250,11 @@
     {
      "source": "инвестиции",
      "target": "государство",
+     "edges": 5
+    },
+    {
+     "source": "металлы и добыча",
+     "target": "прочее",
      "edges": 5
     },
     {
@@ -298,6 +308,11 @@
      "edges": 3
     },
     {
+     "source": "государство",
+     "target": "энергетика",
+     "edges": 3
+    },
+    {
      "source": "металлы и добыча",
      "target": "государство",
      "edges": 3
@@ -320,6 +335,11 @@
     {
      "source": "страхование и пенсии",
      "target": "страхование и пенсии",
+     "edges": 3
+    },
+    {
+     "source": "энергетика",
+     "target": "энергетика",
      "edges": 3
     },
     {
@@ -333,11 +353,6 @@
      "edges": 2
     },
     {
-     "source": "металлы и добыча",
-     "target": "прочее",
-     "edges": 2
-    },
-    {
      "source": "нефть и газ",
      "target": "строительство",
      "edges": 2
@@ -350,6 +365,11 @@
     {
      "source": "нефть и газ",
      "target": "энергетика",
+     "edges": 2
+    },
+    {
+     "source": "пищевая",
+     "target": "инвестиции",
      "edges": 2
     },
     {
@@ -388,23 +408,8 @@
      "edges": 2
     },
     {
-     "source": "энергетика",
-     "target": "металлы и добыча",
-     "edges": 2
-    },
-    {
-     "source": "энергетика",
-     "target": "энергетика",
-     "edges": 2
-    },
-    {
      "source": "банки",
      "target": "банк",
-     "edges": 1
-    },
-    {
-     "source": "государство",
-     "target": "энергетика",
      "edges": 1
     },
     {
@@ -418,11 +423,6 @@
      "edges": 1
     },
     {
-     "source": "пищевая",
-     "target": "инвестиции",
-     "edges": 1
-    },
-    {
      "source": "прочее",
      "target": "государство",
      "edges": 1
@@ -430,6 +430,11 @@
     {
      "source": "прочее",
      "target": "торговля",
+     "edges": 1
+    },
+    {
+     "source": "страхование и пенсии",
+     "target": "металлы и добыча",
      "edges": 1
     },
     {
@@ -453,8 +458,8 @@
      "edges": 1
     }
    ],
-   "assortativity_sector": 0.2295,
-   "assortativity_type": -0.0133,
+   "assortativity_sector": 0.2309,
+   "assortativity_type": -0.0041,
    "known_sector_share": 0.746
   },
   "C": {
@@ -462,47 +467,47 @@
     {
      "source": "инвестиции",
      "target": "банк",
-     "edges": 257
+     "edges": 261
     },
     {
      "source": "нефть и газ",
      "target": "нефть и газ",
-     "edges": 160
+     "edges": 178
     },
     {
      "source": "металлы и добыча",
      "target": "металлы и добыча",
-     "edges": 158
+     "edges": 173
     },
     {
      "source": "инвестиции",
      "target": "металлы и добыча",
-     "edges": 90
+     "edges": 98
     },
     {
      "source": "банк",
      "target": "банк",
-     "edges": 82
+     "edges": 92
     },
     {
      "source": "государство",
      "target": "банк",
-     "edges": 80
+     "edges": 82
     },
     {
      "source": "инвестиции",
      "target": "инвестиции",
-     "edges": 74
+     "edges": 77
     },
     {
      "source": "нефть и газ",
      "target": "банк",
-     "edges": 66
+     "edges": 67
     },
     {
      "source": "инвестиции",
      "target": "нефть и газ",
-     "edges": 58
+     "edges": 59
     },
     {
      "source": "связь",
@@ -512,22 +517,27 @@
     {
      "source": "банк",
      "target": "инвестиции",
-     "edges": 45
+     "edges": 46
     },
     {
      "source": "государство",
      "target": "торговля",
-     "edges": 38
+     "edges": 40
     },
     {
      "source": "инвестиции",
      "target": "прочее",
-     "edges": 38
+     "edges": 39
     },
     {
      "source": "государство",
      "target": "металлы и добыча",
-     "edges": 35
+     "edges": 37
+    },
+    {
+     "source": "банк",
+     "target": "металлы и добыча",
+     "edges": 31
     },
     {
      "source": "торговля",
@@ -541,11 +551,6 @@
     },
     {
      "source": "банк",
-     "target": "металлы и добыча",
-     "edges": 29
-    },
-    {
-     "source": "банк",
      "target": "нефть и газ",
      "edges": 29
     },
@@ -555,9 +560,14 @@
      "edges": 29
     },
     {
+     "source": "инвестиции",
+     "target": "пищевая",
+     "edges": 28
+    },
+    {
      "source": "банк",
      "target": "прочее",
-     "edges": 24
+     "edges": 26
     },
     {
      "source": "государство",
@@ -565,14 +575,14 @@
      "edges": 22
     },
     {
-     "source": "пищевая",
+     "source": "металлы и добыча",
      "target": "банк",
      "edges": 22
     },
     {
-     "source": "металлы и добыча",
+     "source": "пищевая",
      "target": "банк",
-     "edges": 21
+     "edges": 22
     },
     {
      "source": "государство",
@@ -585,6 +595,16 @@
      "edges": 19
     },
     {
+     "source": "государство",
+     "target": "инвестиции",
+     "edges": 18
+    },
+    {
+     "source": "страхование и пенсии",
+     "target": "банк",
+     "edges": 18
+    },
+    {
      "source": "банк",
      "target": "государство",
      "edges": 17
@@ -595,38 +615,28 @@
      "edges": 17
     },
     {
-     "source": "инвестиции",
-     "target": "пищевая",
-     "edges": 17
-    },
-    {
-     "source": "государство",
+     "source": "металлы и добыча",
      "target": "инвестиции",
-     "edges": 16
-    },
-    {
-     "source": "страхование и пенсии",
-     "target": "банк",
      "edges": 16
     },
     {
      "source": "нефть и газ",
      "target": "инвестиции",
-     "edges": 15
+     "edges": 16
     },
     {
      "source": "банк",
      "target": "связь",
-     "edges": 14
-    },
-    {
-     "source": "металлы и добыча",
-     "target": "инвестиции",
-     "edges": 14
+     "edges": 15
     },
     {
      "source": "прочее",
      "target": "прочее",
+     "edges": 15
+    },
+    {
+     "source": "прочее",
+     "target": "банк",
      "edges": 14
     },
     {
@@ -640,8 +650,8 @@
      "edges": 12
     },
     {
-     "source": "прочее",
-     "target": "банк",
+     "source": "торговля",
+     "target": "металлы и добыча",
      "edges": 12
     },
     {
@@ -650,18 +660,13 @@
      "edges": 12
     },
     {
-     "source": "торговля",
-     "target": "металлы и добыча",
+     "source": "государство",
+     "target": "связь",
      "edges": 11
     },
     {
      "source": "банк",
      "target": "строительство",
-     "edges": 10
-    },
-    {
-     "source": "государство",
-     "target": "связь",
      "edges": 10
     },
     {
@@ -680,6 +685,11 @@
      "edges": 8
     },
     {
+     "source": "торговля",
+     "target": "инвестиции",
+     "edges": 8
+    },
+    {
      "source": "металлы и добыча",
      "target": "государство",
      "edges": 7
@@ -690,8 +700,8 @@
      "edges": 7
     },
     {
-     "source": "торговля",
-     "target": "инвестиции",
+     "source": "энергетика",
+     "target": "металлы и добыча",
      "edges": 7
     },
     {
@@ -717,6 +727,11 @@
     {
      "source": "банк",
      "target": "энергетика",
+     "edges": 5
+    },
+    {
+     "source": "металлы и добыча",
+     "target": "прочее",
      "edges": 5
     },
     {
@@ -775,6 +790,11 @@
      "edges": 3
     },
     {
+     "source": "государство",
+     "target": "энергетика",
+     "edges": 3
+    },
+    {
      "source": "нефть и газ",
      "target": "государство",
      "edges": 3
@@ -800,6 +820,11 @@
      "edges": 3
     },
     {
+     "source": "энергетика",
+     "target": "энергетика",
+     "edges": 3
+    },
+    {
      "source": "государство",
      "target": "банки",
      "edges": 2
@@ -810,11 +835,6 @@
      "edges": 2
     },
     {
-     "source": "металлы и добыча",
-     "target": "прочее",
-     "edges": 2
-    },
-    {
      "source": "нефть и газ",
      "target": "строительство",
      "edges": 2
@@ -822,6 +842,11 @@
     {
      "source": "нефть и газ",
      "target": "энергетика",
+     "edges": 2
+    },
+    {
+     "source": "пищевая",
+     "target": "инвестиции",
      "edges": 2
     },
     {
@@ -855,23 +880,8 @@
      "edges": 2
     },
     {
-     "source": "энергетика",
-     "target": "металлы и добыча",
-     "edges": 2
-    },
-    {
-     "source": "энергетика",
-     "target": "энергетика",
-     "edges": 2
-    },
-    {
      "source": "банки",
      "target": "банк",
-     "edges": 1
-    },
-    {
-     "source": "государство",
-     "target": "энергетика",
      "edges": 1
     },
     {
@@ -885,11 +895,6 @@
      "edges": 1
     },
     {
-     "source": "пищевая",
-     "target": "инвестиции",
-     "edges": 1
-    },
-    {
      "source": "прочее",
      "target": "государство",
      "edges": 1
@@ -897,6 +902,11 @@
     {
      "source": "прочее",
      "target": "торговля",
+     "edges": 1
+    },
+    {
+     "source": "страхование и пенсии",
+     "target": "металлы и добыча",
      "edges": 1
     },
     {
@@ -913,19 +923,24 @@
      "source": "энергетика",
      "target": "нефть и газ",
      "edges": 1
+    },
+    {
+     "source": "энергетика",
+     "target": "прочее",
+     "edges": 1
     }
    ],
-   "assortativity_sector": 0.2306,
-   "assortativity_type": -0.0007,
+   "assortativity_sector": 0.2328,
+   "assortativity_type": 0.0071,
    "known_sector_share": 0.751
   }
  },
  "concentration": [
   {
    "relation": "own",
-   "edges": 1373,
-   "subjects": 753,
-   "gini": 0.5957,
+   "edges": 1428,
+   "subjects": 790,
+   "gini": 0.5943,
    "top": [
     [
      "halyk",
@@ -941,24 +956,24 @@
     ],
     [
      "state_kz",
-     82
+     86
     ],
     [
      "atf",
      52
     ]
    ],
-   "top5_share": 0.185
+   "top5_share": 0.179
   },
   {
    "relation": "beneficial",
-   "edges": 64,
-   "subjects": 59,
-   "gini": 0.4341,
+   "edges": 66,
+   "subjects": 62,
+   "gini": 0.4333,
    "top": [
     [
      "t_kulibayev",
-     20
+     21
     ],
     [
      "halyk",
@@ -977,17 +992,17 @@
      5
     ]
    ],
-   "top5_share": 0.359
+   "top5_share": 0.356
   },
   {
    "relation": "nominee",
-   "edges": 50,
-   "subjects": 36,
-   "gini": 0.5,
+   "edges": 52,
+   "subjects": 38,
+   "gini": 0.498,
    "top": [
     [
      "halyk",
-     17
+     18
     ],
     [
      "centraldep",
@@ -1006,13 +1021,13 @@
      4
     ]
    ],
-   "top5_share": 0.51
+   "top5_share": 0.5
   },
   {
    "relation": "control",
-   "edges": 80,
-   "subjects": 69,
-   "gini": 0.4688,
+   "edges": 87,
+   "subjects": 81,
+   "gini": 0.4488,
    "top": [
     [
      "halyk",
@@ -1035,13 +1050,13 @@
      5
     ]
    ],
-   "top5_share": 0.375
+   "top5_share": 0.345
   },
   {
    "relation": "found",
-   "edges": 118,
-   "subjects": 149,
-   "gini": 0.3104,
+   "edges": 139,
+   "subjects": 177,
+   "gini": 0.305,
    "top": [
     [
      "mvs",
@@ -1064,21 +1079,21 @@
      6
     ]
    ],
-   "top5_share": 0.153
+   "top5_share": 0.129
   },
   {
    "relation": "sale",
-   "edges": 310,
-   "subjects": 290,
-   "gini": 0.4349,
+   "edges": 323,
+   "subjects": 312,
+   "gini": 0.4279,
    "top": [
     [
      "halyk",
-     19
+     21
     ],
     [
      "rakishev",
-     19
+     18
     ],
     [
      "almex",
@@ -1089,21 +1104,21 @@
      16
     ],
     [
-     "vl_kim",
-     14
+     "mmg_consortium",
+     12
     ]
    ],
-   "top5_share": 0.137
+   "top5_share": 0.13
   },
   {
    "relation": "acquire",
-   "edges": 396,
-   "subjects": 390,
-   "gini": 0.4135,
+   "edges": 410,
+   "subjects": 406,
+   "gini": 0.4129,
    "top": [
     [
      "halyk",
-     43
+     44
     ],
     [
      "almex",
@@ -1122,13 +1137,13 @@
      11
     ]
    ],
-   "top5_share": 0.12
+   "top5_share": 0.117
   },
   {
    "relation": "issue",
-   "edges": 35,
-   "subjects": 37,
-   "gini": 0.4131,
+   "edges": 37,
+   "subjects": 41,
+   "gini": 0.3962,
    "top": [
     [
      "halyk",
@@ -1151,17 +1166,17 @@
      3
     ]
    ],
-   "top5_share": 0.471
+   "top5_share": 0.446
   },
   {
    "relation": "privatization",
-   "edges": 74,
-   "subjects": 58,
-   "gini": 0.5748,
+   "edges": 77,
+   "subjects": 59,
+   "gini": 0.5809,
    "top": [
     [
      "state_kz",
-     74
+     77
     ],
     [
      "cap",
@@ -1172,21 +1187,21 @@
      3
     ],
     [
-     "samsung",
+     "nakosta",
      3
     ],
     [
-     "access",
-     2
+     "samsung",
+     3
     ]
    ],
-   "top5_share": 0.581
+   "top5_share": 0.584
   },
   {
    "relation": "loan",
-   "edges": 221,
-   "subjects": 190,
-   "gini": 0.4858,
+   "edges": 230,
+   "subjects": 201,
+   "gini": 0.4804,
    "top": [
     [
      "halyk",
@@ -1194,7 +1209,7 @@
     ],
     [
      "kkb",
-     35
+     36
     ],
     [
      "turanalem",
@@ -1205,17 +1220,17 @@
      12
     ],
     [
-     "nbk",
+     "atf",
      10
     ]
    ],
-   "top5_share": 0.24
+   "top5_share": 0.233
   },
   {
    "relation": "deposit",
-   "edges": 29,
-   "subjects": 21,
-   "gini": 0.4647,
+   "edges": 30,
+   "subjects": 23,
+   "gini": 0.4638,
    "top": [
     [
      "halyk",
@@ -1238,13 +1253,13 @@
      4
     ]
    ],
-   "top5_share": 0.586
+   "top5_share": 0.567
   },
   {
    "relation": "payment",
-   "edges": 61,
-   "subjects": 70,
-   "gini": 0.374,
+   "edges": 68,
+   "subjects": 82,
+   "gini": 0.3503,
    "top": [
     [
      "state_kz",
@@ -1267,13 +1282,13 @@
      4
     ]
    ],
-   "top5_share": 0.336
+   "top5_share": 0.301
   },
   {
    "relation": "invest",
-   "edges": 48,
+   "edges": 49,
    "subjects": 63,
-   "gini": 0.295,
+   "gini": 0.3003,
    "top": [
     [
      "turanalem",
@@ -1296,13 +1311,13 @@
      4
     ]
    ],
-   "top5_share": 0.26
+   "top5_share": 0.255
   },
   {
    "relation": "pledge",
-   "edges": 14,
-   "subjects": 17,
-   "gini": 0.3319,
+   "edges": 16,
+   "subjects": 21,
+   "gini": 0.3006,
    "top": [
     [
      "halyk",
@@ -1321,11 +1336,11 @@
      2
     ],
     [
-     "caih",
+     "agroservis_almaty_kus",
      1
     ]
    ],
-   "top5_share": 0.571
+   "top5_share": 0.5
   },
   {
    "relation": "guarantee",
@@ -1387,9 +1402,9 @@
   },
   {
    "relation": "joint",
-   "edges": 79,
-   "subjects": 72,
-   "gini": 0.3921,
+   "edges": 82,
+   "subjects": 76,
+   "gini": 0.3893,
    "top": [
     [
      "kazakhstanskii_investor",
@@ -1412,13 +1427,13 @@
      7
     ]
    ],
-   "top5_share": 0.259
+   "top5_share": 0.25
   },
   {
    "relation": "manage",
-   "edges": 811,
-   "subjects": 513,
-   "gini": 0.5391,
+   "edges": 830,
+   "subjects": 526,
+   "gini": 0.5354,
    "top": [
     [
      "halyk",
@@ -1441,7 +1456,7 @@
      25
     ]
    ],
-   "top5_share": 0.136
+   "top5_share": 0.133
   },
   {
    "relation": "kin",
@@ -1474,9 +1489,9 @@
   },
   {
    "relation": "succession",
-   "edges": 53,
-   "subjects": 81,
-   "gini": 0.1908,
+   "edges": 59,
+   "subjects": 90,
+   "gini": 0.1893,
    "top": [
     [
      "altyn_alma",
@@ -1499,17 +1514,17 @@
      3
     ]
    ],
-   "top5_share": 0.151
+   "top5_share": 0.136
   },
   {
    "relation": "permit",
-   "edges": 59,
-   "subjects": 51,
-   "gini": 0.5191,
+   "edges": 65,
+   "subjects": 57,
+   "gini": 0.5166,
    "top": [
     [
      "state_kz",
-     38
+     42
     ],
     [
      "halyk",
@@ -1525,20 +1540,20 @@
     ],
     [
      "nbk",
-     3
+     4
     ]
    ],
-   "top5_share": 0.534
+   "top5_share": 0.523
   },
   {
    "relation": "aid",
-   "edges": 42,
-   "subjects": 48,
-   "gini": 0.3874,
+   "edges": 44,
+   "subjects": 50,
+   "gini": 0.3936,
    "top": [
     [
      "state_kz",
-     21
+     23
     ],
     [
      "nbk",
@@ -1557,13 +1572,13 @@
      2
     ]
    ],
-   "top5_share": 0.417
+   "top5_share": 0.42
   },
   {
    "relation": "affiliate",
-   "edges": 83,
-   "subjects": 84,
-   "gini": 0.4455,
+   "edges": 84,
+   "subjects": 86,
+   "gini": 0.4413,
    "top": [
     [
      "halyk",
@@ -1586,7 +1601,7 @@
      6
     ]
    ],
-   "top5_share": 0.38
+   "top5_share": 0.375
   },
   {
    "relation": "professional",
@@ -1619,9 +1634,9 @@
   },
   {
    "relation": "suspected",
-   "edges": 119,
-   "subjects": 112,
-   "gini": 0.4687,
+   "edges": 123,
+   "subjects": 119,
+   "gini": 0.4604,
    "top": [
     [
      "halyk",
@@ -1644,7 +1659,7 @@
      9
     ]
    ],
-   "top5_share": 0.366
+   "top5_share": 0.354
   }
  ]
 }

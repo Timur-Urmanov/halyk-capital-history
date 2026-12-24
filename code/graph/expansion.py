@@ -31,10 +31,12 @@ def bias(f):
 def shift(s, nm):
     foc = [(nm(i), cond.get(p, p), rank(v["before"]), rank(v["after"])) for p in ("all", "economic", "money", "ownership") if p in s["focus"] for i, v in s["focus"][p].items()]
     mv = s["moved"]["economic"]; L = lambda a: "; ".join(f"{x.get('label') or nm(x['id'])} ({x['before'] or '—'} → {x['after'] or '—'})" for x in [y for y in a if y['before'] != y['after']][:12]) or "нет"
+    tr = json.loads((pathlib.Path(__file__).parent / "input/trail.json").read_text(encoding="utf-8"))["steps"]; tr = [x for x in tr if x["step"] < RP.L("summary.json")["step"]] + [dict(step=RP.L("summary.json")["step"], nodes=s["nodes"][1], edges=s["edges"][1], focus={k: {i: v["after"] for i, v in f.items()} for k, f in s["focus"].items()})]
     cb, ca = s["components"]["economic"]["before"], s["components"]["economic"]["after"]
     RP.put("14_SHIFT.md", "Что изменилось после расширения",
         f"Сравнение со снимком шага {s['baseline_step']}. Субъектов было {s['nodes'][0]}, стало {s['nodes'][1]}; связей было {s['edges'][0]}, стало {s['edges'][1]}. Новое место в списке не ошибка и не вывод: оно показывает, как прежний выбор материала влиял на картину.",
         "## Место посредника у главных субъектов", RP.tab(["Субъект", "Какие связи", "Было", "Стало"], foc),
+        "## По шагам", "Собственность и деньги вместе. Столбец последнего шага — нынешний граф.", RP.tab(["", *(f"Шаг {x['step']}" for x in tr)], [("Субъектов", *(x["nodes"] for x in tr)), ("Связей", *(x["edges"] for x in tr))] + [(nm(i), *(rank(x["focus"]["economic"].get(i)) for x in tr)) for i in s["focus"]["economic"]]),
         "## Кто сдвинулся (собственность и деньги)", f"Поднялись: {L(mv['up'])}.", f"Опустились: {L(mv['down'])}.", f"Новые в первых тридцати: {', '.join(x if isinstance(x, str) and ' ' in x else (nm(x) if isinstance(x, str) else x.get('label') or nm(x['id'])) for x in mv['new_in_top30']) or 'нет'}.",
         "## Отдельные части сети", RP.tab(["", "Было", "Стало"], [("Субъектов в сети собственности и денег", cb["nodes"], ca["nodes"]), ("Не связанных между собой частей", cb["weak_components"], ca["weak_components"]), ("Доля самой большой части", share(cb["largest_share"]), share(ca["largest_share"]))]),
         "Части, не связанные с остальными, оставлены отдельными: искусственных мостов между группами мы не строим.",

@@ -1,33 +1,33 @@
 {
  "windows": {
   "12": [
-   47,
+   48,
    44
   ],
   "24": [
-   88,
-   98
+   89,
+   99
   ],
   "36": [
-   122,
-   147
+   126,
+   146
   ],
   "60": [
-   197,
-   247
+   204,
+   248
   ]
  },
- "money_edges": 502,
- "possible_pairs": 774,
- "observed": 140,
- "same_month": 18,
- "forward": 122,
- "reverse": 147,
- "expected": 98.9,
- "null_min": 51,
- "null_max": 135,
- "p_value": 0.002,
- "subjects": 24,
+ "money_edges": 527,
+ "possible_pairs": 834,
+ "observed": 145,
+ "same_month": 19,
+ "forward": 126,
+ "reverse": 146,
+ "expected": 107.4,
+ "null_min": 75,
+ "null_max": 151,
+ "p_value": 0.01,
+ "subjects": 26,
  "both_amounts_known": 26,
  "rows": [
   {
@@ -959,6 +959,15 @@
   },
   {
    "subject": "kazakhmys_plc",
+   "inflow": "G388fff620b",
+   "purchase": "Gda5cec046d",
+   "gap_months": 32,
+   "inflow_usd": null,
+   "purchase_usd": 260.0,
+   "enough": null
+  },
+  {
+   "subject": "kazakhmys_plc",
    "inflow": "G4ab5c01a31",
    "purchase": "G89cb06c905",
    "gap_months": 36,
@@ -968,11 +977,29 @@
   },
   {
    "subject": "kazakhmys_plc",
+   "inflow": "G4ab5c01a31",
+   "purchase": "Gda5cec046d",
+   "gap_months": 32,
+   "inflow_usd": null,
+   "purchase_usd": 260.0,
+   "enough": null
+  },
+  {
+   "subject": "kazakhmys_plc",
    "inflow": "Gb3aa312fad",
    "purchase": "G89cb06c905",
    "gap_months": 36,
    "inflow_usd": null,
    "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "kazakhmys_plc",
+   "inflow": "Gb3aa312fad",
+   "purchase": "Gda5cec046d",
+   "gap_months": 32,
+   "inflow_usd": null,
+   "purchase_usd": 260.0,
    "enough": null
   },
   {
@@ -1053,6 +1080,15 @@
    "purchase": "G8a9ae1d95e",
    "gap_months": 9,
    "inflow_usd": 10,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "komirbank",
+   "inflow": "Geddaa31dfd",
+   "purchase": "G20e81ba156",
+   "gap_months": 12,
+   "inflow_usd": null,
    "purchase_usd": null,
    "enough": null
   },
@@ -1277,6 +1313,15 @@
    "inflow": "G2b011261bb",
    "purchase": "G6c4238ccec",
    "gap_months": 12,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "uc_rusal",
+   "inflow": "G948d6604d4",
+   "purchase": "G61647a3853",
+   "gap_months": 0,
    "inflow_usd": null,
    "purchase_usd": null,
    "enough": null
