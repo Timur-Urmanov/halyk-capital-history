@@ -2,11 +2,13 @@
  {
   "rule": "broker",
   "key": "broker:alliance_bank",
-  "what": "Альянс Банк, прежде Иртышбизнесбанк: место 8 по посредничеству при 32 записях (медиана первых 50 — 37)",
+  "what": "Альянс Банк, прежде Иртышбизнесбанк: место 8 по посредничеству при 37 записях (медиана первых 50 — 38)",
   "edges": [
    "G0da9d7554b",
    "G10f0f3d9ff",
    "G192b8ff03b",
+   "G1a292fbb12",
+   "G1c3b7dc923",
    "G293fa33724",
    "G4198b1922f",
    "G475b29ae25",
@@ -16,7 +18,6 @@
    "G58c9bd7ca1",
    "G6447f92dda",
    "G64704f9d91",
-   "G6fb0d3fb81",
    "G761d03487b",
    "G79bbedf2e1",
    "G7a2e41e817",
@@ -34,6 +35,7 @@
    "Gb1314d4adb",
    "Gb386047fe4",
    "Gc29633afa3",
+   "Gc2e5a5f2e8",
    "Gc37b29737d",
    "Gc7b902f67d",
    "Gc9d7bde32e",
@@ -73,32 +75,15 @@
   ]
  },
  {
-  "rule": "broker",
-  "key": "broker:centraldep",
-  "what": "Центральный депозитарий: место 13 по посредничеству при 35 записях (медиана первых 50 — 37)",
+  "rule": "short_lived",
+  "key": "short_lived:astana_finance",
+  "what": "Астана-Финанс: участвует в сделке не позже чем через два года после учреждения",
   "edges": [
-   "G0070728f1a",
-   "G0b170c64d3",
-   "G2f701be7ab",
-   "G3497a7da86",
-   "G4a2721d802",
-   "G5bf0c13c9b",
-   "G860c0dc0e0",
-   "G86fed32c34",
-   "G89c7ddc4fb",
-   "G927b28852e",
-   "Ga19d3e63a5",
-   "Gacab52afc1",
-   "Gb0c6a6d939",
-   "Gb45bf9ff83",
-   "Gb92925d0fa",
-   "Gbc9605457e",
-   "Gd47ff563ba"
+   "Gc143cc6fe1"
   ],
   "subjects": [
-   "centraldep"
-  ],
-  "dismissed": "депозитарий хранит чужие акции на своём счёте; он не участник сделок"
+   "astana_finance"
+  ]
  },
  {
   "rule": "short_lived",
@@ -379,6 +364,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:cnpc_international:2005-10-26:4080",
+  "what": "CNPC International: покупка 4080 млн долларов, 2005-10-26; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G878a26c463"
+  ],
+  "subjects": [
+   "cnpc_international"
+  ],
+  "price_usd_m": 4080.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:enrc_ipo_investors:2007-12-12:3100",
   "what": "Инвесторы размещения ENRC 2007 года: покупка 3100 млн долларов, 2007-12-12; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -388,6 +386,20 @@
    "enrc_ipo_investors"
   ],
   "price_usd_m": 3100.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:cnpc_exploration_development:2006-12-28:2735",
+  "what": "CNPC Exploration and Development: покупка 2735 млн долларов, 2006-12-28; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G28b5e32408",
+   "G7557d4bc77"
+  ],
+  "subjects": [
+   "cnpc_exploration_development"
+  ],
+  "price_usd_m": 2735.0,
   "found_usd_m": 0
  },
  {
@@ -417,6 +429,20 @@
   "price_usd_m": 2117,
   "found_usd_m": 0,
   "dismissed": "одна покупка АТФБанка, записанная на материнский и дочерний банк; у крупного банка деньги обычные"
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:kazakhmys_plc:2008-05-29:1264",
+  "what": "Kazakhmys PLC: покупка 1264 млн долларов, 2008-05-29; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G20a64e6bcd"
+  ],
+  "subjects": [
+   "kazakhmys_plc"
+  ],
+  "price_usd_m": 1264.0,
+  "found_usd_m": 0,
+  "dismissed": "крупная компания, которой хватает своих денег и займов; в наших таблицах их просто нет"
  },
  {
   "rule": "funding_gap",
@@ -506,6 +532,32 @@
   "price_usd_m": 1050,
   "found_usd_m": 0,
   "dismissed": "крупная компания, которой хватает своих денег и займов; в наших таблицах их просто нет"
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:mittal_investments:2007-04:980",
+  "what": "Mittal Investments: покупка 980 млн долларов, 2007-04; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G2e4a4f4707"
+  ],
+  "subjects": [
+   "mittal_investments"
+  ],
+  "price_usd_m": 980.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:kmg_ep:2007-04:962",
+  "what": "Разведка Добыча «КазМунайГаз»: покупка 962 млн долларов, 2007-04; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G8e104955cc"
+  ],
+  "subjects": [
+   "kmg_ep"
+  ],
+  "price_usd_m": 962.48,
+  "found_usd_m": 0
  },
  {
   "rule": "funding_gap",
@@ -600,6 +652,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:chevron:2000-08-29:450",
+  "what": "Chevron: покупка 450 млн долларов, 2000-08-29; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Gcd0d2cec5e"
+  ],
+  "subjects": [
+   "chevron"
+  ],
+  "price_usd_m": 450.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:glencore:2012-10-11:400",
   "what": "Glencore International AG: покупка 400 млн долларов, 2012-10-11; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -690,6 +755,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:urasia_energy:2005-11-07:350",
+  "what": "UrAsia Energy: покупка 350 млн долларов, 2005-11-07; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G78a58a02cc"
+  ],
+  "subjects": [
+   "urasia_energy"
+  ],
+  "price_usd_m": 350.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:samruk_energo:2008-12:345",
   "what": "Самрук-Энерго: покупка 345 млн долларов, 2008-12; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -717,10 +795,10 @@
  },
  {
   "rule": "funding_gap",
-  "key": "funding_gap:cnpc:1997:325",
-  "what": "CNPC: покупка 325 млн долларов, 1997; в графе за три года найдено поступлений 0 млн",
+  "key": "funding_gap:cnpc:1997-06:325",
+  "what": "CNPC: покупка 325 млн долларов, 1997-06; в графе за три года найдено поступлений 0 млн",
   "edges": [
-   "G0e6d8f0c06"
+   "G25975e2ac3"
   ],
   "subjects": [
    "cnpc"
@@ -1122,6 +1200,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:kmg_ep:2009-12-23:100",
+  "what": "Разведка Добыча «КазМунайГаз»: покупка 100 млн долларов, 2009-12-23; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Gb26d6e5180"
+  ],
+  "subjects": [
+   "kmg_ep"
+  ],
+  "price_usd_m": 100.5,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:samgau:2008-03-21:100",
   "what": "холдинг «Самгау»: покупка 100 млн долларов, 2008-03-21; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -1131,6 +1222,19 @@
    "samgau"
   ],
   "price_usd_m": 100.413,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:daewoo:1997-05:100",
+  "what": "Daewoo: покупка 100 млн долларов, 1997-05; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Ga2df364363"
+  ],
+  "subjects": [
+   "daewoo"
+  ],
+  "price_usd_m": 100.0,
   "found_usd_m": 0
  },
  {
@@ -1207,6 +1311,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:lukoil_overseas:2006-09-29:89",
+  "what": "LUKOIL Overseas: покупка 89 млн долларов, 2006-09-29; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G5a5d8be243"
+  ],
+  "subjects": [
+   "lukoil_overseas"
+  ],
+  "price_usd_m": 88.6,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:b_utemuratov:2025-12:87",
   "what": "Б. Утемуратов: покупка 87 млн долларов, 2025-12; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -1246,6 +1363,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:urasia_energy:2005:75",
+  "what": "UrAsia Energy: покупка 75 млн долларов, 2005; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G50f9a480d0"
+  ],
+  "subjects": [
+   "urasia_energy"
+  ],
+  "price_usd_m": 75.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:gas_development:2008-01-04:75",
   "what": "GAS DEVELOPMENT: покупка 75 млн долларов, 2008-01-04; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -1279,6 +1409,19 @@
    "H122",
    "H350"
   ]
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:ctc_media:2008-02-29:65",
+  "what": "СТС Медиа: покупка 65 млн долларов, 2008-02-29; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G14928e5f34"
+  ],
+  "subjects": [
+   "ctc_media"
+  ],
+  "price_usd_m": 65.3,
+  "found_usd_m": 0
  },
  {
   "rule": "funding_gap",
@@ -1346,6 +1489,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:intergaz_tsentralnaya_aziya:2006-05:52",
+  "what": "Интергаз Центральная Азия: покупка 52 млн долларов, 2006-05; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G89aa84bd78"
+  ],
+  "subjects": [
+   "intergaz_tsentralnaya_aziya"
+  ],
+  "price_usd_m": 52.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:hurricane:2000-03-30:51",
   "what": "Hurricane Hydrocarbons: покупка 51 млн долларов, 2000-03-30; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -1358,6 +1514,19 @@
   "price_usd_m": 51,
   "found_usd_m": 0,
   "dismissed": "одна и та же покупка, записанная несколько раз с разной ценой"
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:sberbank_russia:2006:50",
+  "what": "Сбербанк России: покупка 50 млн долларов, 2006; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Gbd1597afaf"
+  ],
+  "subjects": [
+   "sberbank_russia"
+  ],
+  "price_usd_m": 50.0,
+  "found_usd_m": 0
  },
  {
   "rule": "funding_gap",
@@ -1573,6 +1742,32 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:efpk:2009-03-11:27",
+  "what": "Евразийская финансово-промышленная компания: покупка 27 млн долларов, 2009-03-11; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Gf8035f5bb3"
+  ],
+  "subjects": [
+   "efpk"
+  ],
+  "price_usd_m": 27.119,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:severstal:2008-08:27",
+  "what": "Северсталь: покупка 27 млн долларов, 2008-08; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G6b3b7c2efc"
+  ],
+  "subjects": [
+   "severstal"
+  ],
+  "price_usd_m": 26.6,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:karison_ag:2005-08-08:26",
   "what": "Karison AG: покупка 26 млн долларов, 2005-08-08; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -1582,6 +1777,33 @@
    "karison_ag"
   ],
   "price_usd_m": 26.3,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:astana_finance:2001-01:26",
+  "what": "Астана-Финанс: покупка 26 млн долларов, 2001-01; в графе за три года найдено поступлений 1 млн",
+  "edges": [
+   "G82816388f0",
+   "Gc143cc6fe1"
+  ],
+  "subjects": [
+   "astana_finance"
+  ],
+  "price_usd_m": 25.761,
+  "found_usd_m": 0.7
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:altai_chp_buyer_2017:2017-04-07:24",
+  "what": "не названный покупатель алтайских ТЭЦ: покупка 24 млн долларов, 2017-04-07; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G2b68f05ce9"
+  ],
+  "subjects": [
+   "altai_chp_buyer_2017"
+  ],
+  "price_usd_m": 24.0,
   "found_usd_m": 0
  },
  {
@@ -1626,6 +1848,32 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:corica:2003-04-15:21",
+  "what": "Corica AG: покупка 21 млн долларов, 2003-04-15; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G1c7c14896a"
+  ],
+  "subjects": [
+   "corica"
+  ],
+  "price_usd_m": 21.33,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:cvci:2007-06-16:20",
+  "what": "Citi Venture Capital International: покупка 20 млн долларов, 2007-06-16; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G00aa9bea83"
+  ],
+  "subjects": [
+   "cvci"
+  ],
+  "price_usd_m": 20.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:sonera_holding_b_v:2012:20",
   "what": "Sonera Holding B.V.: покупка 20 млн долларов, 2012; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -1647,6 +1895,19 @@
   ],
   "subjects": [
    "lovou_b_v"
+  ],
+  "price_usd_m": 20.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:polymetal_ru:2009-06:20",
+  "what": "Полиметалл: покупка 20 млн долларов, 2009-06; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G72ed06f4fa"
+  ],
+  "subjects": [
+   "polymetal_ru"
   ],
   "price_usd_m": 20.0,
   "found_usd_m": 0
@@ -1689,6 +1950,19 @@
    "bna_development"
   ],
   "price_usd_m": 17.302,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:aspekt_ru:2005-10-19:17",
+  "what": "Аспект (Россия): покупка 17 млн долларов, 2005-10-19; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Gea006d8207"
+  ],
+  "subjects": [
+   "aspekt_ru"
+  ],
+  "price_usd_m": 16.907,
   "found_usd_m": 0
  },
  {
@@ -1811,9 +2085,8 @@
   "key": "history_gap:aktobemunaigas:1997-2001",
   "what": "Актобемунайгаз: между 1997 и 2001 годом владельцы не показаны ни одной записью",
   "edges": [
-   "G0e6d8f0c06",
+   "G25975e2ac3",
    "G8058b0b344",
-   "Gd1bae97b34",
    "Ge80a718ce6"
   ],
   "subjects": [
@@ -2006,14 +2279,50 @@
  },
  {
   "rule": "history_gap",
-  "key": "history_gap:arna:1994-2001",
-  "what": "ЗАО «Арна»: между 1994 и 2001 годом владельцы не показаны ни одной записью",
+  "key": "history_gap:arna:1994-1998",
+  "what": "ЗАО «Арна»: между 1994 и 1998 годом владельцы не показаны ни одной записью",
   "edges": [
-   "G5e6ff7166a",
+   "G48c7e7e18f",
+   "G5e6ff7166a"
+  ],
+  "subjects": [
+   "arna"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:arna:1998-2001",
+  "what": "ЗАО «Арна»: между 1998 и 2001 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G48c7e7e18f",
    "Ge02aedd3cc"
   ],
   "subjects": [
    "arna"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:arna_sprint:1994-1998",
+  "what": "Arna-Sprint Data Communications: между 1994 и 1998 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "Gac79f93c39",
+   "Gb4da1fad51"
+  ],
+  "subjects": [
+   "arna_sprint"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:arna_sprint:1998-2001",
+  "what": "Arna-Sprint Data Communications: между 1998 и 2001 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G20bbfe298b",
+   "Gb4da1fad51"
+  ],
+  "subjects": [
+   "arna_sprint"
   ]
  },
  {
@@ -2027,6 +2336,24 @@
   ],
   "subjects": [
    "asia_invest_nickel"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:astana_finance:2002-2006",
+  "what": "Астана-Финанс: между 2002 и 2006 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G124e3c82ed",
+   "G439750b8db",
+   "G54d6ac0bae",
+   "G63bef49608",
+   "G936021afab",
+   "Gac636f3102",
+   "Gd4b41c1f9c",
+   "Gf0f118b1c8"
+  ],
+  "subjects": [
+   "astana_finance"
   ]
  },
  {
@@ -2459,6 +2786,33 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:chaparral:2003-2006",
+  "what": "Chaparral Resources: между 2003 и 2006 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G5a5d8be243",
+   "G8458d81e34",
+   "Gd5ad65d606"
+  ],
+  "subjects": [
+   "chaparral"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:efpk:2004-2009",
+  "what": "Евразийская финансово-промышленная компания: между 2004 и 2009 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G10e4cbea86",
+   "G1dd9a44a35",
+   "G36fd1bb307",
+   "G4e385495af"
+  ],
+  "subjects": [
+   "efpk"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:erg:1994-2008",
   "what": "ERG (Евразийская Группа): между 1994 и 2008 годом владельцы не показаны ни одной записью",
   "edges": [
@@ -2565,11 +2919,11 @@
  },
  {
   "rule": "history_gap",
-  "key": "history_gap:eurasian_bank:2007-2013",
-  "what": "Евразийский банк: между 2007 и 2013 годом владельцы не показаны ни одной записью",
+  "key": "history_gap:eurasian_bank:2009-2013",
+  "what": "Евразийский банк: между 2009 и 2013 годом владельцы не показаны ни одной записью",
   "edges": [
-   "Gdc9bffa9a6",
-   "Gdeb4f2335b"
+   "Gca0cec395f",
+   "Gdc9bffa9a6"
   ],
   "subjects": [
    "eurasian_bank"
@@ -2621,6 +2975,21 @@
    "fortebank"
   ],
   "dismissed": "данные известны из других записей или легко находятся; в таблицы не внесены"
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:gres1:1996-2010",
+  "what": "Экибастузская ГРЭС-1: между 1996 и 2010 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G1982d0beb5",
+   "G1a21a0710b",
+   "G72ec3cf284",
+   "G745b34f4a1",
+   "Gbe9a88ca22"
+  ],
+  "subjects": [
+   "gres1"
+  ]
  },
  {
   "rule": "history_gap",
@@ -2683,6 +3052,19 @@
    "halyk"
   ],
   "dismissed": "данные известны из других записей или легко находятся; в таблицы не внесены"
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:home_credit:2008-2025",
+  "what": "Home Credit Bank: между 2008 и 2025 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G139cda63f0",
+   "G720ffe10d4",
+   "Gae75c97bdf"
+  ],
+  "subjects": [
+   "home_credit"
+  ]
  },
  {
   "rule": "history_gap",
@@ -2890,6 +3272,30 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:kazakhaltyn:2000-2005",
+  "what": "Казахалтын: между 2000 и 2005 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G44102ffbd3",
+   "G82ca6090b2"
+  ],
+  "subjects": [
+   "kazakhaltyn"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:kazakhaltyn:2005-2020",
+  "what": "Казахалтын: между 2005 и 2020 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G82ca6090b2",
+   "Gf093276b95"
+  ],
+  "subjects": [
+   "kazakhaltyn"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:kazakhmys_corp:2004-2014",
   "what": "Казахмыс: между 2004 и 2014 годом владельцы не показаны ни одной записью",
   "edges": [
@@ -3044,6 +3450,19 @@
   ],
   "subjects": [
    "kazakhtelecom"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:kazakhturkmunai:2003-2014",
+  "what": "Казахтуркмунай: между 2003 и 2014 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G034f3eb1e3",
+   "G0840feea1d",
+   "Ge5b4c8bf4d"
+  ],
+  "subjects": [
+   "kazakhturkmunai"
   ]
  },
  {
@@ -3490,6 +3909,9 @@
    "G57e3e94d06",
    "G5b6958ff72",
    "G69f38d3e70",
+   "G845d1e963c",
+   "Gc1a964a76d",
+   "Gc756d471d6",
    "Gda60b5ea97",
    "Ge28efb28d5"
   ],
@@ -3547,6 +3969,23 @@
   ],
   "subjects": [
    "ssgpo"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:tco:1997-2009",
+  "what": "Тенгизшевройл: между 1997 и 2009 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G047356020e",
+   "G26ae12079e",
+   "G64705e5881",
+   "Ga50ca01b6e",
+   "Gd7e4cbcd36",
+   "Gdce5c6b814",
+   "Gf1c77d202f"
+  ],
+  "subjects": [
+   "tco"
   ]
  },
  {
@@ -3866,6 +4305,20 @@
  },
  {
   "rule": "shared_head",
+  "key": "shared_head:a_orazbaev",
+  "what": "А. Оразбаев: 2001–2001, одновременно Бизнесбанк (Алматы), Концерн «Елрово»",
+  "edges": [
+   "G5764060011",
+   "Ge6b48bc7f4"
+  ],
+  "subjects": [
+   "a_orazbaev",
+   "biznesbank_almaty",
+   "elrovo"
+  ]
+ },
+ {
+  "rule": "shared_head",
   "key": "shared_head:a_saddeki",
   "what": "А. Саддеки: 2002–2002, одновременно Central Asia Petroleum Ltd., CityView, Falcon Oil",
   "edges": [
@@ -3892,6 +4345,20 @@
    "a_tiku",
    "energy_investments_international",
    "nelson"
+  ]
+ },
+ {
+  "rule": "shared_head",
+  "key": "shared_head:ablyazov",
+  "what": "М. Аблязов: 2001–2001, одновременно «Казахстан Эйрлайнз», Темирбанк",
+  "edges": [
+   "G3906beff05",
+   "G3a37a14c72"
+  ],
+  "subjects": [
+   "ablyazov",
+   "kazakhstan_airlines",
+   "temirbank"
   ]
  },
  {
@@ -4193,20 +4660,6 @@
  },
  {
   "rule": "shared_head",
-  "key": "shared_head:n_kapparov",
-  "what": "Н. Каппаров: 1998–1998, одновременно КазТрансОйл, ННК «Казахойл»",
-  "edges": [
-   "G2f9b551b50",
-   "G3f8c258b4b"
-  ],
-  "subjects": [
-   "n_kapparov",
-   "kaztransoil",
-   "kazakhoil"
-  ]
- },
- {
-  "rule": "shared_head",
   "key": "shared_head:n_matakov",
   "what": "Н. Матаков: 2004–2004, одновременно Алмэкс, Народный банк Казахстана (Halyk)",
   "edges": [
@@ -4342,6 +4795,20 @@
  },
  {
   "rule": "shared_head",
+  "key": "shared_head:sagdieva",
+  "what": "Сагдиева: 2006–2006, одновременно KazTransCom, Алатау",
+  "edges": [
+   "G7f21a37680",
+   "Gd9a64dc3a1"
+  ],
+  "subjects": [
+   "sagdieva",
+   "kaztranscom",
+   "alatau"
+  ]
+ },
+ {
+  "rule": "shared_head",
   "key": "shared_head:svyatov",
   "what": "С. Святов: 2002–2003, одновременно АТФБанк, Народный банк Казахстана (Halyk)",
   "edges": [
@@ -4411,7 +4878,6 @@
    "G88863a2071",
    "G8f78c57c6e",
    "G90428e0396",
-   "G95fca3c62f",
    "G97982d1f5a",
    "G985881af48",
    "G99f7f613a1",
@@ -4665,6 +5131,30 @@
   "subjects": [
    "almex",
    "kipros"
+  ]
+ },
+ {
+  "rule": "address",
+  "key": "address:Gdeafa04ab4",
+  "what": "ТОО «A-Mega Trading» и Казахмыс: общий адрес, 2014-02-19",
+  "edges": [
+   "Gdeafa04ab4"
+  ],
+  "subjects": [
+   "amega",
+   "kazakhmys_corp"
+  ]
+ },
+ {
+  "rule": "address",
+  "key": "address:G443fb2ec0f",
+  "what": "ТОО «A-Mega Trading» и Vertex: общий адрес, 2014-02-19",
+  "edges": [
+   "G443fb2ec0f"
+  ],
+  "subjects": [
+   "amega",
+   "vertex_almaty"
   ]
  },
  {

@@ -4,10 +4,19 @@
 Утверждения лежат в общем реестре (state/round86.json); здесь — классы свидетельств D1–D5 и сведения о чтении архива.
 Гриф депеши достоверность не повышает; несколько депеш со слов одного собеседника — один источник.
 """
+import re
 import research_state as RSN
 
 CLASSES = {"D1": "слова участника события", "D2": "названный осведомлённый источник", "D3": "оценка автора депеши", "D4": "пересказ открытых источников", "D5": "слух или источник не установлен", "DOC": "документ, а не депеша"}
 RELATIONS = ("подтверждает", "ослабляет", "противоречит", "новое", "указатель")
+
+
+def before(c):
+    """Текст записи до правок, сохранённых в её истории."""
+    t = c["note"] or ""
+    for x in reversed(c.get("corrections", [])):
+        if x["field"] == "note" and x["old"] and x["new"]: t = t.replace(x["new"], x["old"], 1)
+    return t
 
 
 def data(claims, register):
@@ -25,6 +34,9 @@ def data(claims, register):
     for e in d["evidence"]:  # каждое свидетельство есть в общем реестре утверждений
         if e.get("claim"): assert known[e["claim"]] == e["source"], e; continue
         hit = [c["id"] for c in note.get(e["source"], []) if e["statement"] in (c["note"] or "")]
+        if not hit:   # запись позже исправлена: ищем по прежнему тексту, показываем нынешний
+            hit = [c["id"] for c in note.get(e["source"], []) if e["statement"] in before(c)]
+            if hit: e["statement"] = re.sub(r"^\[\w+\] ", "", next(c["note"] for c in claims if c["id"] == hit[0])).split(" Ограничение:")[0].strip()
         assert hit, (e["source"], e["statement"][:80]); e["claim"] = hit[0]
     for e in d["edges"] + d["actors"]: assert e["source"] in docs, e
     d["class_labels"] = CLASSES; d["counts"] = {k: sum(e["class"] == k for e in d["evidence"]) for k in CLASSES}

@@ -2,11 +2,11 @@
  "baseline_step": 113,
  "nodes": [
   1514,
-  1994
+  2239
  ],
  "edges": [
   4119,
-  5099
+  5477
  ],
  "focus": {
   "all": {
@@ -17,7 +17,7 @@
     ],
     "after": [
      2,
-     0.20422
+     0.18223
     ]
    },
    "almex": {
@@ -27,7 +27,7 @@
     ],
     "after": [
      13,
-     0.03159
+     0.02737
     ]
    },
    "t_kulibayev": {
@@ -37,7 +37,7 @@
     ],
     "after": [
      4,
-     0.10025
+     0.08834
     ]
    },
    "kkb": {
@@ -47,7 +47,7 @@
     ],
     "after": [
      3,
-     0.10174
+     0.10984
     ]
    },
    "state_kz": {
@@ -57,7 +57,7 @@
     ],
     "after": [
      1,
-     0.3413
+     0.34318
     ]
    }
   },
@@ -69,7 +69,7 @@
     ],
     "after": [
      2,
-     0.20829
+     0.18009
     ]
    },
    "almex": {
@@ -78,8 +78,8 @@
      0.05597
     ],
     "after": [
-     11,
-     0.04078
+     12,
+     0.03475
     ]
    },
    "t_kulibayev": {
@@ -89,7 +89,7 @@
     ],
     "after": [
      4,
-     0.06817
+     0.06033
     ]
    },
    "kkb": {
@@ -99,7 +99,7 @@
     ],
     "after": [
      3,
-     0.1347
+     0.14277
     ]
    },
    "state_kz": {
@@ -109,7 +109,7 @@
     ],
     "after": [
      1,
-     0.28463
+     0.30299
     ]
    }
   },
@@ -120,8 +120,8 @@
      0.15923
     ],
     "after": [
-     2,
-     0.1442
+     3,
+     0.11025
     ]
    },
    "almex": {
@@ -130,8 +130,8 @@
      0.02555
     ],
     "after": [
-     24,
-     0.01612
+     25,
+     0.01304
     ]
    },
    "t_kulibayev": {
@@ -140,8 +140,8 @@
      0.02589
     ],
     "after": [
-     27,
-     0.01525
+     32,
+     0.01125
     ]
    },
    "kkb": {
@@ -150,8 +150,8 @@
      0.13073
     ],
     "after": [
-     3,
-     0.13365
+     2,
+     0.13897
     ]
    },
    "state_kz": {
@@ -161,7 +161,7 @@
     ],
     "after": [
      1,
-     0.25561
+     0.25973
     ]
    }
   },
@@ -173,7 +173,7 @@
     ],
     "after": [
      2,
-     0.14308
+     0.12992
     ]
    },
    "almex": {
@@ -183,7 +183,7 @@
     ],
     "after": [
      10,
-     0.0568
+     0.04878
     ]
    },
    "t_kulibayev": {
@@ -193,7 +193,7 @@
     ],
     "after": [
      3,
-     0.12269
+     0.10581
     ]
    },
    "kkb": {
@@ -203,7 +203,7 @@
     ],
     "after": [
      5,
-     0.07893
+     0.07843
     ]
    },
    "state_kz": {
@@ -213,7 +213,7 @@
     ],
     "after": [
      1,
-     0.25666
+     0.25653
     ]
    }
   },
@@ -225,7 +225,7 @@
     ],
     "after": [
      1,
-     0.18591
+     0.16798
     ]
    },
    "almex": {
@@ -234,8 +234,8 @@
      0.0212
     ],
     "after": [
-     46,
-     0.01767
+     47,
+     0.01589
     ]
    },
    "t_kulibayev": {
@@ -245,7 +245,7 @@
     ],
     "after": [
      2,
-     0.09403
+     0.08557
     ]
    },
    "kkb": {
@@ -254,8 +254,8 @@
      0.05548
     ],
     "after": [
-     11,
-     0.04436
+     12,
+     0.0398
     ]
    },
    "state_kz": {
@@ -264,8 +264,8 @@
      0.01581
     ],
     "after": [
-     12,
-     0.04331
+     13,
+     0.03919
     ]
    }
   }
@@ -278,105 +278,105 @@
      "before": 1,
      "after": 1,
      "share_before": 0.30292,
-     "share_after": 0.3413
+     "share_after": 0.34318
     },
     {
      "id": "ebrd",
      "before": 115,
-     "after": 17,
+     "after": 19,
      "share_before": 0.00461,
-     "share_after": 0.02407
+     "share_after": 0.02285
+    },
+    {
+     "id": "matin",
+     "before": 542,
+     "after": 34,
+     "share_before": 0.0,
+     "share_after": 0.01203
     },
     {
      "id": "alliance_bank",
      "before": 22,
      "after": 9,
      "share_before": 0.02291,
-     "share_after": 0.03922
+     "share_after": 0.03415
+    },
+    {
+     "id": "kkb",
+     "before": 4,
+     "after": 3,
+     "share_before": 0.09952,
+     "share_after": 0.10984
     },
     {
      "id": "bmb_munai",
      "before": 742,
-     "after": 40,
+     "after": 45,
      "share_before": 0.0,
-     "share_after": 0.01114
-    },
-    {
-     "id": "abuov",
-     "before": 42,
-     "after": 20,
-     "share_before": 0.01131,
-     "share_after": 0.02123
-    },
-    {
-     "id": "matin",
-     "before": 542,
-     "after": 52,
-     "share_before": 0.0,
-     "share_after": 0.00922
-    },
-    {
-     "id": "tsesnabank",
-     "before": 1410,
-     "after": 54,
-     "share_before": 0.0,
-     "share_after": 0.00915
-    },
-    {
-     "id": "kazakhmys_plc",
-     "before": 114,
-     "after": 33,
-     "share_before": 0.00462,
-     "share_after": 0.01281
-    },
-    {
-     "id": "yu_tskhai",
-     "before": 34,
-     "after": 21,
-     "share_before": 0.01278,
-     "share_after": 0.02093
-    },
-    {
-     "id": "seimar_concern",
-     "before": 469,
-     "after": 64,
-     "share_before": 7e-05,
-     "share_after": 0.00804
-    },
-    {
-     "id": "karazhanbas",
-     "before": 554,
-     "after": 71,
-     "share_before": 0.0,
-     "share_after": 0.0073
+     "share_after": 0.00968
     },
     {
      "id": "prodcorp",
      "before": 1235,
-     "after": 72,
+     "after": 49,
      "share_before": 0.0,
-     "share_after": 0.00721
+     "share_after": 0.0089
     },
     {
-     "id": "altynalmas",
-     "before": 57,
-     "after": 30,
-     "share_before": 0.00838,
-     "share_after": 0.01524
+     "id": "kazatomprom",
+     "before": 103,
+     "after": 31,
+     "share_before": 0.00492,
+     "share_after": 0.01354
+    },
+    {
+     "id": "tsesnabank",
+     "before": 1410,
+     "after": 59,
+     "share_before": 0.0,
+     "share_after": 0.00784
     },
     {
      "id": "kazphosphate",
      "before": 1004,
-     "after": 78,
+     "after": 64,
      "share_before": 0.0,
-     "share_after": 0.00682
+     "share_after": 0.00761
     },
     {
-     "id": "uktmp",
-     "before": 228,
-     "after": 61,
-     "share_before": 0.00164,
-     "share_after": 0.0083
+     "id": "abuov",
+     "before": 42,
+     "after": 22,
+     "share_before": 0.01131,
+     "share_after": 0.01828
+    },
+    {
+     "id": "seimar_concern",
+     "before": 469,
+     "after": 70,
+     "share_before": 7e-05,
+     "share_after": 0.00687
+    },
+    {
+     "id": "kazakhmys_plc",
+     "before": 114,
+     "after": 36,
+     "share_before": 0.00462,
+     "share_after": 0.01142
+    },
+    {
+     "id": "karazhanbas",
+     "before": 554,
+     "after": 76,
+     "share_before": 0.0,
+     "share_after": 0.00645
+    },
+    {
+     "id": "d_idrisov",
+     "before": 110,
+     "after": 37,
+     "share_before": 0.00487,
+     "share_after": 0.01113
     }
    ],
    "down": [
@@ -385,321 +385,334 @@
      "before": 2,
      "after": 2,
      "share_before": 0.23839,
-     "share_after": 0.20422
+     "share_after": 0.18223
     },
     {
      "id": "t_kulibayev",
      "before": 3,
      "after": 4,
      "share_before": 0.12826,
-     "share_after": 0.10025
+     "share_after": 0.08834
     },
     {
      "id": "kaspi_bank",
      "before": 5,
-     "after": 7,
+     "after": 8,
      "share_before": 0.06409,
-     "share_after": 0.04556
+     "share_after": 0.03866
     },
     {
      "id": "almex",
      "before": 9,
      "after": 13,
      "share_before": 0.0427,
-     "share_after": 0.03159
+     "share_after": 0.02737
     },
     {
      "id": "mmg",
      "before": 8,
-     "after": 10,
+     "after": 11,
      "share_before": 0.04601,
-     "share_after": 0.0354
+     "share_after": 0.0311
     },
     {
      "id": "kmg",
      "before": 15,
-     "after": 23,
+     "after": 20,
      "share_before": 0.02917,
-     "share_after": 0.01934
-    },
-    {
-     "id": "temirbank",
-     "before": 12,
-     "after": 18,
-     "share_before": 0.03155,
-     "share_after": 0.02375
-    },
-    {
-     "id": "cap",
-     "before": 16,
-     "after": 22,
-     "share_before": 0.02701,
-     "share_after": 0.02019
-    },
-    {
-     "id": "turanalem",
-     "before": 6,
-     "after": 6,
-     "share_before": 0.05219,
-     "share_after": 0.04565
+     "share_after": 0.02016
     },
     {
      "id": "astel",
      "before": 19,
-     "after": 26,
+     "after": 27,
      "share_before": 0.02332,
-     "share_after": 0.01688
+     "share_after": 0.01472
+    },
+    {
+     "id": "atf",
+     "before": 7,
+     "after": 6,
+     "share_before": 0.05186,
+     "share_after": 0.04387
     },
     {
      "id": "kaztranscom",
      "before": 21,
-     "after": 25,
+     "after": 26,
      "share_before": 0.02309,
-     "share_after": 0.01725
+     "share_after": 0.01523
     },
     {
      "id": "minfin",
      "before": 23,
-     "after": 27,
+     "after": 28,
      "share_before": 0.0224,
-     "share_after": 0.01677
+     "share_after": 0.01457
+    },
+    {
+     "id": "cap",
+     "before": 16,
+     "after": 21,
+     "share_before": 0.02701,
+     "share_after": 0.01954
     },
     {
      "id": "kuat",
      "before": 39,
-     "after": 86,
+     "after": 101,
      "share_before": 0.01184,
-     "share_after": 0.00645
+     "share_after": 0.0051
     },
     {
-     "id": "global_pharm",
-     "before": 41,
-     "after": 90,
-     "share_before": 0.01159,
-     "share_after": 0.00623
+     "id": "rehab_bank",
+     "before": 26,
+     "after": 44,
+     "share_before": 0.01643,
+     "share_after": 0.00991
+    },
+    {
+     "id": "b_utemuratov",
+     "before": 14,
+     "after": 18,
+     "share_before": 0.02935,
+     "share_after": 0.02316
+    },
+    {
+     "id": "altyn_alma",
+     "before": 25,
+     "after": 39,
+     "share_before": 0.01664,
+     "share_after": 0.01048
     }
    ],
    "new_in_top30": [],
-   "new_subjects": 480,
+   "new_subjects": 725,
    "gone": 0
   },
   "economic": {
    "up": [
     {
-     "id": "ebrd",
-     "before": 118,
-     "after": 14,
-     "share_before": 0.00445,
-     "share_after": 0.03148
-    },
-    {
-     "id": "alliance_bank",
-     "before": 14,
-     "after": 8,
-     "share_before": 0.03519,
-     "share_after": 0.04905
-    },
-    {
-     "id": "abuov",
-     "before": 41,
-     "after": 20,
-     "share_before": 0.01022,
-     "share_after": 0.02242
-    },
-    {
-     "id": "matin",
-     "before": 386,
-     "after": 40,
-     "share_before": 0.0,
-     "share_after": 0.01082
-    },
-    {
-     "id": "bmb_munai",
-     "before": 176,
-     "after": 35,
-     "share_before": 0.00197,
-     "share_after": 0.01205
-    },
-    {
      "id": "state_kz",
      "before": 1,
      "after": 1,
      "share_before": 0.27471,
-     "share_after": 0.28463
+     "share_after": 0.30299
+    },
+    {
+     "id": "ebrd",
+     "before": 118,
+     "after": 14,
+     "share_before": 0.00445,
+     "share_after": 0.02915
     },
     {
      "id": "kkb",
      "before": 3,
      "after": 3,
      "share_before": 0.12506,
-     "share_after": 0.1347
+     "share_after": 0.14277
     },
     {
-     "id": "uktmp",
-     "before": 148,
-     "after": 37,
-     "share_before": 0.00298,
-     "share_after": 0.0119
-    },
-    {
-     "id": "seimar_concern",
-     "before": 961,
-     "after": 56,
+     "id": "matin",
+     "before": 386,
+     "after": 29,
      "share_before": 0.0,
-     "share_after": 0.00863
+     "share_after": 0.01388
     },
     {
-     "id": "shnos",
-     "before": 267,
-     "after": 57,
-     "share_before": 0.00061,
-     "share_after": 0.00862
-    },
-    {
-     "id": "kazakhmys_plc",
-     "before": 103,
-     "after": 32,
-     "share_before": 0.00526,
-     "share_after": 0.01321
-    },
-    {
-     "id": "kazphosphate",
-     "before": 168,
-     "after": 44,
-     "share_before": 0.00214,
-     "share_after": 0.01002
-    },
-    {
-     "id": "bogatyr_akses_komir",
-     "before": 237,
-     "after": 52,
-     "share_before": 0.0015,
-     "share_after": 0.00903
-    },
-    {
-     "id": "altynalmas",
-     "before": 35,
-     "after": 23,
-     "share_before": 0.01194,
-     "share_after": 0.01906
+     "id": "abuov",
+     "before": 41,
+     "after": 21,
+     "share_before": 0.01022,
+     "share_after": 0.01896
     },
     {
      "id": "kazazot",
      "before": 60,
-     "after": 29,
+     "after": 23,
      "share_before": 0.00806,
-     "share_after": 0.01475
+     "share_after": 0.01678
+    },
+    {
+     "id": "bmb_munai",
+     "before": 176,
+     "after": 39,
+     "share_before": 0.00197,
+     "share_after": 0.0103
+    },
+    {
+     "id": "kazphosphate",
+     "before": 168,
+     "after": 38,
+     "share_before": 0.00214,
+     "share_after": 0.0104
+    },
+    {
+     "id": "seimar_concern",
+     "before": 961,
+     "after": 57,
+     "share_before": 0.0,
+     "share_after": 0.00801
+    },
+    {
+     "id": "alliance_bank",
+     "before": 14,
+     "after": 8,
+     "share_before": 0.03519,
+     "share_after": 0.04242
+    },
+    {
+     "id": "ablazimov",
+     "before": 254,
+     "after": 58,
+     "share_before": 0.00095,
+     "share_after": 0.00788
+    },
+    {
+     "id": "kazakhmys_plc",
+     "before": 103,
+     "after": 34,
+     "share_before": 0.00526,
+     "share_after": 0.01213
+    },
+    {
+     "id": "kazzinc",
+     "before": 31,
+     "after": 20,
+     "share_before": 0.01316,
+     "share_after": 0.01991
+    },
+    {
+     "id": "d_idrisov",
+     "before": 158,
+     "after": 47,
+     "share_before": 0.00247,
+     "share_after": 0.00881
+    },
+    {
+     "id": "bogatyr_akses_komir",
+     "before": 237,
+     "after": 59,
+     "share_before": 0.0015,
+     "share_after": 0.00783
     }
    ],
    "down": [
+    {
+     "id": "halyk",
+     "before": 2,
+     "after": 2,
+     "share_before": 0.22051,
+     "share_after": 0.18009
+    },
     {
      "id": "kaspi_bank",
      "before": 5,
      "after": 7,
      "share_before": 0.07711,
-     "share_after": 0.05472
+     "share_after": 0.04666
     },
     {
      "id": "almex",
      "before": 8,
-     "after": 11,
+     "after": 12,
      "share_before": 0.05597,
-     "share_after": 0.04078
+     "share_after": 0.03475
     },
     {
      "id": "t_kulibayev",
      "before": 4,
      "after": 4,
      "share_before": 0.08126,
-     "share_after": 0.06817
-    },
-    {
-     "id": "temirbank",
-     "before": 11,
-     "after": 15,
-     "share_before": 0.04291,
-     "share_after": 0.03061
-    },
-    {
-     "id": "halyk",
-     "before": 2,
-     "after": 2,
-     "share_before": 0.22051,
-     "share_after": 0.20829
-    },
-    {
-     "id": "esenov",
-     "before": 23,
-     "after": 91,
-     "share_before": 0.01781,
-     "share_after": 0.00611
-    },
-    {
-     "id": "astel",
-     "before": 13,
-     "after": 18,
-     "share_before": 0.03567,
-     "share_after": 0.02417
-    },
-    {
-     "id": "cap",
-     "before": 16,
-     "after": 19,
-     "share_before": 0.03403,
-     "share_after": 0.02291
-    },
-    {
-     "id": "jusan",
-     "before": 39,
-     "after": 410,
-     "share_before": 0.01072,
-     "share_after": 0.00041
-    },
-    {
-     "id": "kazakhtelecom",
-     "before": 12,
-     "after": 16,
-     "share_before": 0.03843,
-     "share_after": 0.02857
+     "share_after": 0.06033
     },
     {
      "id": "mmg",
      "before": 9,
-     "after": 10,
+     "after": 13,
      "share_before": 0.04993,
-     "share_after": 0.04093
+     "share_after": 0.0339
     },
     {
-     "id": "kps_funds",
-     "before": 51,
-     "after": 373,
-     "share_before": 0.00908,
-     "share_after": 0.00083
-    },
-    {
-     "id": "nakosta",
-     "before": 22,
-     "after": 43,
-     "share_before": 0.01809,
-     "share_after": 0.01004
-    },
-    {
-     "id": "turanalem",
-     "before": 7,
-     "after": 6,
-     "share_before": 0.06348,
-     "share_after": 0.05629
+     "id": "astel",
+     "before": 13,
+     "after": 19,
+     "share_before": 0.03567,
+     "share_after": 0.02057
     },
     {
      "id": "atf",
      "before": 6,
-     "after": 5,
+     "after": 6,
      "share_before": 0.0666,
-     "share_after": 0.06046
+     "share_after": 0.05158
+    },
+    {
+     "id": "esenov",
+     "before": 23,
+     "after": 109,
+     "share_before": 0.01781,
+     "share_after": 0.00489
+    },
+    {
+     "id": "cap",
+     "before": 16,
+     "after": 18,
+     "share_before": 0.03403,
+     "share_after": 0.02208
+    },
+    {
+     "id": "jusan",
+     "before": 39,
+     "after": 480,
+     "share_before": 0.01072,
+     "share_after": 0.00029
+    },
+    {
+     "id": "kazakhtelecom",
+     "before": 12,
+     "after": 15,
+     "share_before": 0.03843,
+     "share_after": 0.02908
+    },
+    {
+     "id": "nakosta",
+     "before": 22,
+     "after": 46,
+     "share_before": 0.01809,
+     "share_after": 0.00887
+    },
+    {
+     "id": "eurasian_bank",
+     "before": 18,
+     "after": 27,
+     "share_before": 0.02477,
+     "share_after": 0.01558
+    },
+    {
+     "id": "kps_funds",
+     "before": 51,
+     "after": 429,
+     "share_before": 0.00908,
+     "share_after": 0.00081
+    },
+    {
+     "id": "temirbank",
+     "before": 11,
+     "after": 11,
+     "share_before": 0.04291,
+     "share_after": 0.03522
     }
    ],
-   "new_in_top30": [],
-   "new_subjects": 448,
+   "new_in_top30": [
+    {
+     "id": "astana_finance",
+     "after": 24,
+     "share_after": 0.01654
+    }
+   ],
+   "new_subjects": 683,
    "gone": 0
   },
   "money": {
@@ -709,456 +722,455 @@
      "before": 18,
      "after": 5,
      "share_before": 0.02247,
-     "share_after": 0.0481
+     "share_after": 0.03837
     },
     {
      "id": "ya_tskhai",
      "before": 413,
-     "after": 13,
+     "after": 21,
      "share_before": 0.0,
-     "share_after": 0.02494
+     "share_after": 0.01361
     },
     {
      "id": "ktz",
      "before": 131,
-     "after": 19,
+     "after": 24,
      "share_before": 7e-05,
-     "share_after": 0.01817
+     "share_after": 0.01314
+    },
+    {
+     "id": "chevron",
+     "before": 214,
+     "after": 33,
+     "share_before": 0.0,
+     "share_after": 0.01092
     },
     {
      "id": "agroprombank",
      "before": 153,
-     "after": 40,
+     "after": 38,
      "share_before": 0.0,
-     "share_after": 0.01155
+     "share_after": 0.00947
     },
     {
-     "id": "rakishev",
-     "before": 11,
-     "after": 8,
-     "share_before": 0.03172,
-     "share_after": 0.04261
+     "id": "aes",
+     "before": 152,
+     "after": 43,
+     "share_before": 0.0,
+     "share_after": 0.00889
     },
     {
      "id": "d_nazarbayeva",
      "before": 104,
-     "after": 31,
+     "after": 30,
      "share_before": 0.00349,
-     "share_after": 0.01407
+     "share_after": 0.01177
     },
     {
-     "id": "ispat_karmet",
-     "before": 129,
-     "after": 45,
-     "share_before": 9e-05,
-     "share_after": 0.00973
+     "id": "kkb",
+     "before": 3,
+     "after": 2,
+     "share_before": 0.13073,
+     "share_after": 0.13897
     },
     {
      "id": "bmb_munai",
      "before": 204,
-     "after": 52,
+     "after": 51,
      "share_before": 0.0,
-     "share_after": 0.00913
+     "share_after": 0.0074
     },
     {
      "id": "access",
      "before": 150,
-     "after": 55,
+     "after": 56,
      "share_before": 0.0,
-     "share_after": 0.0086
-    },
-    {
-     "id": "telf_ag",
-     "before": 73,
-     "after": 38,
-     "share_before": 0.0044,
-     "share_after": 0.01181
-    },
-    {
-     "id": "kazchrome",
-     "before": 90,
-     "after": 41,
-     "share_before": 0.00362,
-     "share_after": 0.01052
-    },
-    {
-     "id": "kazakhmys_plc",
-     "before": 50,
-     "after": 32,
-     "share_before": 0.00779,
-     "share_after": 0.01403
-    },
-    {
-     "id": "altynalmas",
-     "before": 170,
-     "after": 73,
-     "share_before": 0.0,
-     "share_after": 0.0057
+     "share_after": 0.00726
     },
     {
      "id": "kazzinc",
      "before": 93,
-     "after": 54,
+     "after": 35,
      "share_before": 0.00362,
-     "share_after": 0.00906
+     "share_after": 0.01017
     },
     {
-     "id": "yu_tskhai",
-     "before": 115,
-     "after": 70,
-     "share_before": 0.00095,
-     "share_after": 0.00621
+     "id": "bcc",
+     "before": 71,
+     "after": 34,
+     "share_before": 0.00465,
+     "share_after": 0.0106
+    },
+    {
+     "id": "kazakhtelecom",
+     "before": 89,
+     "after": 41,
+     "share_before": 0.00362,
+     "share_after": 0.00924
+    },
+    {
+     "id": "telf_ag",
+     "before": 73,
+     "after": 36,
+     "share_before": 0.0044,
+     "share_after": 0.00957
     }
    ],
    "down": [
+    {
+     "id": "halyk",
+     "before": 2,
+     "after": 3,
+     "share_before": 0.15923,
+     "share_after": 0.11025
+    },
     {
      "id": "samruk",
      "before": 4,
      "after": 4,
      "share_before": 0.10063,
-     "share_after": 0.06407
+     "share_after": 0.05441
+    },
+    {
+     "id": "vl_kim",
+     "before": 7,
+     "after": 11,
+     "share_before": 0.05787,
+     "share_after": 0.0221
+    },
+    {
+     "id": "caih",
+     "before": 8,
+     "after": 18,
+     "share_before": 0.04301,
+     "share_after": 0.01624
+    },
+    {
+     "id": "kmg",
+     "before": 5,
+     "after": 7,
+     "share_before": 0.06312,
+     "share_after": 0.03725
+    },
+    {
+     "id": "atf",
+     "before": 6,
+     "after": 8,
+     "share_before": 0.06006,
+     "share_after": 0.03511
     },
     {
      "id": "state_kz",
      "before": 1,
      "after": 1,
      "share_before": 0.27766,
-     "share_after": 0.25561
-    },
-    {
-     "id": "vl_kim",
-     "before": 7,
-     "after": 10,
-     "share_before": 0.05787,
-     "share_after": 0.03708
-    },
-    {
-     "id": "kmg",
-     "before": 5,
-     "after": 6,
-     "share_before": 0.06312,
-     "share_after": 0.04499
-    },
-    {
-     "id": "atf",
-     "before": 6,
-     "after": 7,
-     "share_before": 0.06006,
-     "share_after": 0.04385
-    },
-    {
-     "id": "halyk",
-     "before": 2,
-     "after": 2,
-     "share_before": 0.15923,
-     "share_after": 0.1442
-    },
-    {
-     "id": "caih",
-     "before": 8,
-     "after": 11,
-     "share_before": 0.04301,
-     "share_after": 0.02839
-    },
-    {
-     "id": "d_kulibayeva",
-     "before": 38,
-     "after": 314,
-     "share_before": 0.01141,
-     "share_after": 0.0
-    },
-    {
-     "id": "b_utemuratov",
-     "before": 10,
-     "after": 12,
-     "share_before": 0.03638,
-     "share_after": 0.02561
+     "share_after": 0.25973
     },
     {
      "id": "t_kulibayev",
      "before": 13,
-     "after": 27,
+     "after": 32,
      "share_before": 0.02589,
-     "share_after": 0.01525
+     "share_after": 0.01125
     },
     {
-     "id": "almex",
-     "before": 15,
-     "after": 24,
-     "share_before": 0.02555,
-     "share_after": 0.01612
+     "id": "kartel",
+     "before": 20,
+     "after": 53,
+     "share_before": 0.02148,
+     "share_after": 0.0074
+    },
+    {
+     "id": "b_utemuratov",
+     "before": 10,
+     "after": 10,
+     "share_before": 0.03638,
+     "share_after": 0.02265
     },
     {
      "id": "artykbaev",
      "before": 12,
-     "after": 15,
+     "after": 14,
      "share_before": 0.0314,
-     "share_after": 0.02202
+     "share_after": 0.01787
+    },
+    {
+     "id": "almex",
+     "before": 15,
+     "after": 25,
+     "share_before": 0.02555,
+     "share_after": 0.01304
+    },
+    {
+     "id": "daewoo",
+     "before": 33,
+     "after": 165,
+     "share_before": 0.01358,
+     "share_after": 0.0011
     },
     {
      "id": "mmg_consortium",
      "before": 17,
-     "after": 30,
+     "after": 29,
      "share_before": 0.02372,
-     "share_after": 0.01439
+     "share_after": 0.0119
     },
     {
-     "id": "altynalmas_too",
-     "before": 45,
-     "after": 159,
-     "share_before": 0.00981,
-     "share_after": 0.00106
-    },
-    {
-     "id": "v_dzhumanbaev",
-     "before": 22,
-     "after": 42,
-     "share_before": 0.01871,
-     "share_after": 0.01003
+     "id": "asia_invest",
+     "before": 27,
+     "after": 71,
+     "share_before": 0.01685,
+     "share_after": 0.00516
     }
    ],
    "new_in_top30": [
     {
      "id": "gornoe_buro",
-     "after": 14,
-     "share_after": 0.02415
+     "after": 12,
+     "share_after": 0.01954
     },
     {
      "id": "eagle_kazakhstan_fund",
-     "after": 17,
-     "share_after": 0.02043
+     "after": 13,
+     "share_after": 0.01838
     },
     {
      "id": "kazphosphate",
      "after": 22,
-     "share_after": 0.01664
+     "share_after": 0.01352
     },
     {
      "id": "kazphosphate_limited_uk",
      "after": 28,
-     "share_after": 0.01523
+     "share_after": 0.01217
     }
    ],
-   "new_subjects": 217,
+   "new_subjects": 331,
    "gone": 1
   },
   "ownership": {
    "up": [
     {
-     "id": "alliance_bank",
-     "before": 15,
-     "after": 9,
-     "share_before": 0.03438,
-     "share_after": 0.05915
-    },
-    {
      "id": "samruk",
      "before": 9,
-     "after": 6,
+     "after": 4,
      "share_before": 0.05376,
-     "share_after": 0.07499
+     "share_after": 0.08137
     },
     {
      "id": "kazzinc",
      "before": 25,
      "after": 14,
      "share_before": 0.02049,
-     "share_after": 0.04122
+     "share_after": 0.03966
     },
     {
-     "id": "abuov",
-     "before": 52,
-     "after": 18,
-     "share_before": 0.01204,
-     "share_after": 0.03201
+     "id": "alliance_bank",
+     "before": 15,
+     "after": 9,
+     "share_before": 0.03438,
+     "share_after": 0.05327
     },
     {
      "id": "zhairem",
      "before": 263,
-     "after": 28,
+     "after": 30,
      "share_before": 7e-05,
-     "share_after": 0.01943
+     "share_after": 0.01672
     },
     {
-     "id": "tsesnabank",
-     "before": 62,
-     "after": 26,
-     "share_before": 0.01038,
-     "share_after": 0.02145
+     "id": "abuov",
+     "before": 52,
+     "after": 19,
+     "share_before": 0.01204,
+     "share_after": 0.02751
+    },
+    {
+     "id": "almaty_kus",
+     "before": 183,
+     "after": 44,
+     "share_before": 0.00174,
+     "share_after": 0.01197
+    },
+    {
+     "id": "shnos",
+     "before": 159,
+     "after": 47,
+     "share_before": 0.00254,
+     "share_after": 0.01163
     },
     {
      "id": "uktmp",
      "before": 153,
-     "after": 41,
+     "after": 43,
      "share_before": 0.00305,
-     "share_after": 0.01399
-    },
-    {
-     "id": "esenov",
-     "before": 18,
-     "after": 15,
-     "share_before": 0.03058,
-     "share_after": 0.0409
-    },
-    {
-     "id": "jusan",
-     "before": 43,
-     "after": 23,
-     "share_before": 0.01365,
-     "share_after": 0.02381
+     "share_after": 0.01214
     },
     {
      "id": "matin",
      "before": 311,
      "after": 66,
      "share_before": 0.0,
-     "share_after": 0.01013
+     "share_after": 0.0087
     },
     {
      "id": "zao_kaspiyskiy",
      "before": 269,
      "after": 64,
      "share_before": 4e-05,
-     "share_after": 0.01015
+     "share_after": 0.00872
     },
     {
-     "id": "almaty_kus",
-     "before": 183,
-     "after": 54,
-     "share_before": 0.00174,
-     "share_after": 0.01141
+     "id": "gres1",
+     "before": 526,
+     "after": 73,
+     "share_before": 0.0,
+     "share_after": 0.00762
     },
     {
-     "id": "shnos",
-     "before": 159,
-     "after": 53,
-     "share_before": 0.00254,
-     "share_after": 0.01174
+     "id": "tsesnabank",
+     "before": 62,
+     "after": 29,
+     "share_before": 0.01038,
+     "share_after": 0.01784
     },
     {
      "id": "bmb_munai",
      "before": 438,
-     "after": 73,
+     "after": 76,
      "share_before": 0.0,
-     "share_after": 0.00825
+     "share_after": 0.00709
     },
     {
-     "id": "bcc",
-     "before": 20,
-     "after": 16,
-     "share_before": 0.02583,
-     "share_after": 0.03386
+     "id": "akbakaiskii_gorno_obogatitelnyi_kombinat",
+     "before": 348,
+     "after": 83,
+     "share_before": 0.0,
+     "share_after": 0.00658
+    },
+    {
+     "id": "bogatyr_akses_komir",
+     "before": 440,
+     "after": 85,
+     "share_before": 0.0,
+     "share_after": 0.00654
     }
    ],
    "down": [
     {
+     "id": "t_kulibayev",
+     "before": 3,
+     "after": 3,
+     "share_before": 0.13642,
+     "share_after": 0.10581
+    },
+    {
      "id": "kaspi_bank",
      "before": 4,
-     "after": 8,
+     "after": 7,
      "share_before": 0.08512,
-     "share_after": 0.06939
+     "share_after": 0.06009
     },
     {
      "id": "almex",
      "before": 8,
      "after": 10,
      "share_before": 0.07235,
-     "share_after": 0.0568
+     "share_after": 0.04878
     },
     {
-     "id": "t_kulibayev",
-     "before": 3,
-     "after": 3,
-     "share_before": 0.13642,
-     "share_after": 0.12269
+     "id": "halyk",
+     "before": 2,
+     "after": 2,
+     "share_before": 0.14755,
+     "share_after": 0.12992
+    },
+    {
+     "id": "atf",
+     "before": 7,
+     "after": 8,
+     "share_before": 0.0725,
+     "share_after": 0.05746
+    },
+    {
+     "id": "kazakhtelecom",
+     "before": 5,
+     "after": 6,
+     "share_before": 0.08497,
+     "share_after": 0.07001
     },
     {
      "id": "cap",
      "before": 14,
      "after": 22,
      "share_before": 0.03887,
-     "share_after": 0.02692
+     "share_after": 0.02415
     },
     {
      "id": "temirbank",
      "before": 13,
-     "after": 17,
+     "after": 16,
      "share_before": 0.04389,
-     "share_after": 0.03301
+     "share_after": 0.02973
+    },
+    {
+     "id": "mmg",
+     "before": 11,
+     "after": 13,
+     "share_before": 0.05162,
+     "share_after": 0.04001
+    },
+    {
+     "id": "esenov",
+     "before": 18,
+     "after": 25,
+     "share_before": 0.03058,
+     "share_after": 0.01971
+    },
+    {
+     "id": "kaztranscom",
+     "before": 19,
+     "after": 28,
+     "share_before": 0.0278,
+     "share_after": 0.0179
     },
     {
      "id": "kazakhmys_corp",
      "before": 10,
      "after": 12,
      "share_before": 0.05269,
-     "share_after": 0.04318
+     "share_after": 0.04304
+    },
+    {
+     "id": "jusan",
+     "before": 43,
+     "after": 125,
+     "share_before": 0.01365,
+     "share_after": 0.00442
     },
     {
      "id": "b_utemuratov",
      "before": 21,
-     "after": 32,
+     "after": 31,
      "share_before": 0.02543,
-     "share_after": 0.01684
-    },
-    {
-     "id": "turanalem",
-     "before": 12,
-     "after": 13,
-     "share_before": 0.05056,
-     "share_after": 0.04229
-    },
-    {
-     "id": "kaztranscom",
-     "before": 19,
-     "after": 27,
-     "share_before": 0.0278,
-     "share_after": 0.01966
+     "share_after": 0.01667
     },
     {
      "id": "ktk",
      "before": 67,
-     "after": 228,
+     "after": 251,
      "share_before": 0.00931,
-     "share_after": 0.00158
-    },
-    {
-     "id": "kaz_samsung",
-     "before": 58,
-     "after": 168,
-     "share_before": 0.01056,
-     "share_after": 0.00308
-    },
-    {
-     "id": "state_kz",
-     "before": 1,
-     "after": 1,
-     "share_before": 0.26378,
-     "share_after": 0.25666
-    },
-    {
-     "id": "mmg",
-     "before": 11,
-     "after": 11,
-     "share_before": 0.05162,
-     "share_after": 0.04482
-    },
-    {
-     "id": "d_kulibayeva",
-     "before": 53,
-     "after": 92,
-     "share_before": 0.01199,
-     "share_after": 0.00668
-    },
-    {
-     "id": "kramds_nak",
-     "before": 26,
-     "after": 43,
-     "share_before": 0.01898,
-     "share_after": 0.01389
+     "share_after": 0.00134
     }
    ],
-   "new_in_top30": [],
-   "new_subjects": 327,
+   "new_in_top30": [
+    {
+     "id": "astana_finance",
+     "after": 15,
+     "share_after": 0.03034
+    }
+   ],
+   "new_subjects": 487,
    "gone": 0
   },
   "people_org": {
@@ -1166,42 +1178,28 @@
     {
      "id": "state_kz",
      "before": 58,
-     "after": 12,
+     "after": 13,
      "share_before": 0.01581,
-     "share_after": 0.04331
+     "share_after": 0.03919
     },
     {
      "id": "a_esimov",
      "before": 120,
-     "after": 64,
+     "after": 66,
      "share_before": 0.00471,
-     "share_after": 0.01195
+     "share_after": 0.01073
     },
     {
      "id": "kaniev",
      "before": 323,
-     "after": 91,
+     "after": 92,
      "share_before": 0.0,
-     "share_after": 0.00642
-    },
-    {
-     "id": "kazakhmys_corp",
-     "before": 79,
-     "after": 50,
-     "share_before": 0.01001,
-     "share_after": 0.01604
+     "share_after": 0.00577
     },
     {
      "id": "shymkent_lead",
      "before": 440,
      "after": 98,
-     "share_before": 0.0,
-     "share_after": 0.00549
-    },
-    {
-     "id": "karakudukmunai",
-     "before": 328,
-     "after": 112,
      "share_before": 0.0,
      "share_after": 0.0051
     }
@@ -1212,109 +1210,109 @@
      "before": 1,
      "after": 1,
      "share_before": 0.25369,
-     "share_after": 0.18591
+     "share_after": 0.16798
     },
     {
      "id": "a_nalibaev",
      "before": 3,
      "after": 6,
      "share_before": 0.09331,
-     "share_after": 0.05474
+     "share_after": 0.0504
     },
     {
      "id": "r_aliyev",
      "before": 6,
      "after": 7,
      "share_before": 0.07907,
-     "share_after": 0.05382
-    },
-    {
-     "id": "kazakhskii_torgovyi_dom_v_avstrii",
-     "before": 11,
-     "after": 21,
-     "share_before": 0.05532,
-     "share_after": 0.03544
-    },
-    {
-     "id": "massimov",
-     "before": 7,
-     "after": 8,
-     "share_before": 0.06734,
-     "share_after": 0.04802
-    },
-    {
-     "id": "altyn_alma",
-     "before": 5,
-     "after": 5,
-     "share_before": 0.08045,
-     "share_after": 0.06249
+     "share_after": 0.05004
     },
     {
      "id": "pm_office",
      "before": 4,
      "after": 3,
      "share_before": 0.09156,
-     "share_after": 0.07411
+     "share_after": 0.06667
+    },
+    {
+     "id": "altyn_alma",
+     "before": 5,
+     "after": 5,
+     "share_before": 0.08045,
+     "share_after": 0.0561
+    },
+    {
+     "id": "massimov",
+     "before": 7,
+     "after": 9,
+     "share_before": 0.06734,
+     "share_after": 0.04348
+    },
+    {
+     "id": "kazakhskii_torgovyi_dom_v_avstrii",
+     "before": 11,
+     "after": 20,
+     "share_before": 0.05532,
+     "share_after": 0.03286
     },
     {
      "id": "ye_dosaev",
      "before": 17,
      "after": 25,
      "share_before": 0.04752,
-     "share_after": 0.03143
+     "share_after": 0.02874
     },
     {
      "id": "rr_ktf",
      "before": 9,
      "after": 10,
      "share_before": 0.06152,
-     "share_after": 0.04563
+     "share_after": 0.04288
     },
     {
-     "id": "president_admin",
-     "before": 36,
-     "after": 62,
-     "share_before": 0.0277,
-     "share_after": 0.01252
+     "id": "t_kulibayev",
+     "before": 2,
+     "after": 2,
+     "share_before": 0.10361,
+     "share_after": 0.08557
     },
     {
      "id": "nbk",
      "before": 18,
      "after": 23,
      "share_before": 0.04745,
-     "share_after": 0.033
+     "share_after": 0.0298
     },
     {
-     "id": "nalog_policiya",
-     "before": 28,
-     "after": 41,
-     "share_before": 0.03279,
-     "share_after": 0.0206
+     "id": "president_admin",
+     "before": 36,
+     "after": 61,
+     "share_before": 0.0277,
+     "share_after": 0.01139
     },
     {
-     "id": "atf",
-     "before": 26,
-     "after": 30,
-     "share_before": 0.03612,
-     "share_after": 0.02417
+     "id": "kkb",
+     "before": 10,
+     "after": 12,
+     "share_before": 0.05548,
+     "share_after": 0.0398
     },
     {
      "id": "minfin",
      "before": 21,
      "after": 22,
      "share_before": 0.04607,
-     "share_after": 0.03431
+     "share_after": 0.0309
     },
     {
-     "id": "mvs",
-     "before": 55,
-     "after": 94,
-     "share_before": 0.01776,
-     "share_after": 0.00607
+     "id": "atf",
+     "before": 26,
+     "after": 31,
+     "share_before": 0.03612,
+     "share_after": 0.02189
     }
    ],
    "new_in_top30": [],
-   "new_subjects": 83,
+   "new_subjects": 116,
    "gone": 0
   }
  },
@@ -1324,17 +1322,17 @@
    "name": "Государство · Министерство внешнеэкономических связей · Алем Банк",
    "size": 111,
    "was_stable": true,
-   "now": "K02",
-   "overlap": 0.658,
-   "now_stable": true
+   "now": "K01",
+   "overlap": 0.539,
+   "now_stable": false
   },
   {
    "id": "K02",
    "name": "Народный банк Казахстана (Halyk) · Алмэкс · Казахстан темир жолы",
    "size": 82,
    "was_stable": false,
-   "now": "K01",
-   "overlap": 0.531,
+   "now": "K02",
+   "overlap": 0.616,
    "now_stable": false
   },
   {
@@ -1342,8 +1340,8 @@
    "name": "Казкоммерцбанк · Казахтелеком · Central Asian Industrial Holdings",
    "size": 76,
    "was_stable": false,
-   "now": "K03",
-   "overlap": 0.618,
+   "now": "K04",
+   "overlap": 0.398,
    "now_stable": false
   },
   {
@@ -1351,17 +1349,17 @@
    "name": "Банк Каспийский / Kaspi Bank · Аль-Барака Казахстан · Агромашхолдинг",
    "size": 71,
    "was_stable": true,
-   "now": "K04",
-   "overlap": 0.812,
-   "now_stable": true
+   "now": "K05",
+   "overlap": 0.731,
+   "now_stable": false
   },
   {
    "id": "K05",
    "name": "АТФБанк · Турлов · Казцинк",
    "size": 62,
    "was_stable": false,
-   "now": "K05",
-   "overlap": 0.565,
+   "now": "K06",
+   "overlap": 0.52,
    "now_stable": false
   },
   {
@@ -1369,8 +1367,8 @@
    "name": "Мангистаумунайгаз · Central Asia Petroleum Ltd. · Нурбанк",
    "size": 61,
    "was_stable": true,
-   "now": "K06",
-   "overlap": 0.776,
+   "now": "K11",
+   "overlap": 0.488,
    "now_stable": false
   },
   {
@@ -1378,8 +1376,8 @@
    "name": "Банк ТуранАлем · Темирбанк · ТОО «Астана-Холдинг»",
    "size": 58,
    "was_stable": false,
-   "now": "K07",
-   "overlap": 0.684,
+   "now": "K03",
+   "overlap": 0.418,
    "now_stable": false
   },
   {
@@ -1387,26 +1385,26 @@
    "name": "Казахмыс · Вл. Ким · Samsung",
    "size": 56,
    "was_stable": true,
-   "now": "K09",
-   "overlap": 0.538,
-   "now_stable": false
+   "now": "K07",
+   "overlap": 0.424,
+   "now_stable": true
   },
   {
    "id": "K09",
    "name": "Евразийский банк · НАК «КРАМДС» · ERG (Евразийская Группа)",
    "size": 55,
    "was_stable": false,
-   "now": "K10",
-   "overlap": 0.803,
-   "now_stable": true
+   "now": "K08",
+   "overlap": 0.716,
+   "now_stable": false
   },
   {
    "id": "K10",
    "name": "Т. Кулибаев · ТОО «Кипрос» · АК «Алтыналмас»",
    "size": 53,
    "was_stable": false,
-   "now": "K14",
-   "overlap": 0.373,
+   "now": "K18",
+   "overlap": 0.368,
    "now_stable": false
   },
   {
@@ -1414,8 +1412,8 @@
    "name": "НК «КазМунайГаз» · KazTransCom · КазТрансОйл",
    "size": 40,
    "was_stable": false,
-   "now": "K13",
-   "overlap": 0.171,
+   "now": "K10",
+   "overlap": 0.597,
    "now_stable": false
   },
   {
@@ -1423,7 +1421,7 @@
    "name": "KazStroyService PLC · KazStroyService Global B.V. · А. Тику",
    "size": 37,
    "was_stable": false,
-   "now": "K11",
+   "now": "K13",
    "overlap": 0.593,
    "now_stable": false
   },
@@ -1432,8 +1430,8 @@
    "name": "Альянс Банк, прежде Иртышбизнесбанк · ПК «Южполиметалл» · Алматы Кус",
    "size": 26,
    "was_stable": true,
-   "now": "K08",
-   "overlap": 0.388,
+   "now": "K09",
+   "overlap": 0.377,
    "now_stable": true
   },
   {
@@ -1441,8 +1439,8 @@
    "name": "ASTEL · Arna-Sprint Data Communications · ТОО «New Tech»",
    "size": 20,
    "was_stable": false,
-   "now": "K17",
-   "overlap": 0.667,
+   "now": "K12",
+   "overlap": 0.339,
    "now_stable": false
   },
   {
@@ -1450,8 +1448,8 @@
    "name": "Банк ЦентрКредит · Standard Life · Альжанов Т.К.",
    "size": 17,
    "was_stable": false,
-   "now": "K16",
-   "overlap": 0.459,
+   "now": "K17",
+   "overlap": 0.415,
    "now_stable": true
   },
   {
@@ -1468,17 +1466,17 @@
    "name": "КаР-Тел · Investel · VimpelCom",
    "size": 14,
    "was_stable": true,
-   "now": "K20",
+   "now": "K21",
    "overlap": 0.7,
-   "now_stable": true
+   "now_stable": false
   },
   {
    "id": "K18",
    "name": "Nelson Resources · ЛУКОЙЛ · Тенгизшевройл",
    "size": 14,
    "was_stable": false,
-   "now": "K13",
-   "overlap": 0.333,
+   "now": "K04",
+   "overlap": 0.107,
    "now_stable": false
   },
   {
@@ -1486,8 +1484,8 @@
    "name": "Казпотребсоюз · Nakosta AG · Пять ИПФ Казпотребсоюза",
    "size": 13,
    "was_stable": true,
-   "now": "K15",
-   "overlap": 0.351,
+   "now": "K14",
+   "overlap": 0.265,
    "now_stable": false
   },
   {
@@ -1495,8 +1493,8 @@
    "name": "А. Карибжанов · Visor, инвестиционная группа · Актобемунайгаз",
    "size": 10,
    "was_stable": false,
-   "now": "K21",
-   "overlap": 0.526,
+   "now": "K14",
+   "overlap": 0.135,
    "now_stable": false
   },
   {
@@ -1504,8 +1502,8 @@
    "name": "ЦАТЭК · С. Кан · Circle Maritime",
    "size": 7,
    "was_stable": false,
-   "now": "K18",
-   "overlap": 0.259,
+   "now": "K15",
+   "overlap": 0.163,
    "now_stable": false
   },
   {
@@ -1513,8 +1511,8 @@
    "name": "Access Industries · Комирбанк · Богатырь Аксес Комир",
    "size": 6,
    "was_stable": false,
-   "now": "K18",
-   "overlap": 0.222,
+   "now": "K15",
+   "overlap": 0.14,
    "now_stable": false
   },
   {
@@ -1522,7 +1520,7 @@
    "name": "АО «Алматинский ликеро-водочный завод» · Бином-С · Нукер",
    "size": 6,
    "was_stable": false,
-   "now": "K26",
+   "now": "K27",
    "overlap": 1.0,
    "now_stable": false
   },
@@ -1533,15 +1531,15 @@
    "was_stable": false,
    "now": "K23",
    "overlap": 0.545,
-   "now_stable": true
+   "now_stable": false
   },
   {
    "id": "K25",
    "name": "Азия Авто · Балушкин · Семья Джаксыбековых",
    "size": 6,
    "was_stable": false,
-   "now": "K12",
-   "overlap": 0.136,
+   "now": "K19",
+   "overlap": 0.171,
    "now_stable": false
   },
   {
@@ -1549,18 +1547,18 @@
    "name": "Галаз и Компания · Kusto Group · Копбаев",
    "size": 5,
    "was_stable": true,
-   "now": "K30",
+   "now": "K28",
    "overlap": 1.0,
-   "now_stable": false
+   "now_stable": true
   },
   {
    "id": "K27",
    "name": "Hanwha Dostar · Фирма «Достар» · Hanwha Energy",
    "size": 4,
    "was_stable": false,
-   "now": "K04",
-   "overlap": 0.048,
-   "now_stable": true
+   "now": "K05",
+   "overlap": 0.044,
+   "now_stable": false
   }
  ],
  "components": {
@@ -1572,10 +1570,10 @@
     "largest_share": 0.9159
    },
    "after": {
-    "nodes": 1967,
-    "edges": 3291,
-    "weak_components": 68,
-    "largest_share": 0.91
+    "nodes": 2212,
+    "edges": 3601,
+    "weak_components": 90,
+    "largest_share": 0.891
    }
   },
   "economic": {
@@ -1586,10 +1584,10 @@
     "largest_share": 0.8409
    },
    "after": {
-    "nodes": 1554,
-    "edges": 2144,
-    "weak_components": 88,
-    "largest_share": 0.8449
+    "nodes": 1789,
+    "edges": 2429,
+    "weak_components": 109,
+    "largest_share": 0.8329
    }
   },
   "full": {
@@ -1600,10 +1598,10 @@
     "largest_share": 0.9159
    },
    "after": {
-    "nodes": 1967,
-    "edges": 3291,
-    "weak_components": 68,
-    "largest_share": 0.91
+    "nodes": 2212,
+    "edges": 3601,
+    "weak_components": 90,
+    "largest_share": 0.891
    }
   },
   "money": {
@@ -1614,10 +1612,10 @@
     "largest_share": 0.756
    },
    "after": {
-    "nodes": 634,
-    "edges": 713,
-    "weak_components": 70,
-    "largest_share": 0.7256
+    "nodes": 748,
+    "edges": 825,
+    "weak_components": 92,
+    "largest_share": 0.6939
    }
   },
   "ownership": {
@@ -1628,10 +1626,10 @@
     "largest_share": 0.7967
    },
    "after": {
-    "nodes": 1242,
-    "edges": 1456,
-    "weak_components": 90,
-    "largest_share": 0.7907
+    "nodes": 1402,
+    "edges": 1614,
+    "weak_components": 114,
+    "largest_share": 0.7668
    }
   },
   "people_org": {
@@ -1642,10 +1640,10 @@
     "largest_share": 0.7907
    },
    "after": {
-    "nodes": 556,
-    "edges": 644,
-    "weak_components": 58,
-    "largest_share": 0.7104
+    "nodes": 589,
+    "edges": 664,
+    "weak_components": 71,
+    "largest_share": 0.6774
    }
   }
  }

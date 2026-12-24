@@ -1720,5 +1720,54 @@
   "case": null,
   "operation": null,
   "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-ASTFIN-PRIVATE-MAJORITY",
+  "take": true,
+  "case": "X29",
+  "operation": "продажа акций и раздача прибыли новыми акциями",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-ELROVO-ATANSOR-SETTLEMENT",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-ASTANA-FINANCE-RING",
+  "take": true,
+  "case": "X31",
+  "operation": "кредит на покупку фонда и вложение фонда в кредитора",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-PKZ-NOTES-2009",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-DAEWOO-BILLION",
+  "take": true,
+  "case": "X32",
+  "operation": "обещанные вложения и платёж деньгами",
+  "why": "Есть последовательность операций, которую можно проверить по счетам"
+ },
+ {
+  "hypothesis": "H-REK-DEBT-ROUTE",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
+ },
+ {
+  "hypothesis": "H-SELECTIVE-ENFORCEMENT-LOYALTY",
+  "take": false,
+  "case": null,
+  "operation": null,
+  "why": "Вопрос о том, кто владел или кто продал; движения денег и долгов в записях нет"
  }
 ]

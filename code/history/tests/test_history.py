@@ -1757,9 +1757,23 @@ def test_step118_sources_refused_by_mistake():
     r = json.loads((R/"code/history/state/round118.json").read_text(encoding="utf-8")); fx = json.loads((R/"code/history/state/fixes118.json").read_text(encoding="utf-8"))
     for f in fx: assert any(x["why"] == f["why"] for x in C[f["claim_id"]]["corrections"]), f["claim_id"]
     for e in r["source_edits"]:
-        assert S[e["id"]][{"publisher": "publisher"}.get(e["field"], e["field"])] == e["new"] and any(x["old"] == e["old"] and x["why"] for x in S[e["id"]]["corrections"]), e
+        assert S[e["id"]][{"publisher": "publisher"}.get(e["field"], e["field"])] in (e["new"], *[y["new"] for y in S[e["id"]]["corrections"] if y["step"] > 118 and y["field"] == e["field"]]) and any(x["old"] == e["old"] and x["why"] for x in S[e["id"]]["corrections"]), e
     assert set(r["sources"]) <= {c[3] for c in r["claims"]} | {f["new"] for f in fx if f["field"] == "source"} and all("Ограничение:" in c[4] for c in r["claims"])
     assert C["H4063"]["source"] == "S117V_OC_MER" and C["H4063"]["published"] == S["S117V_OC_MER"]["published"]
     assert "Прежняя формулировка" in (R/"data/history/almex_origin_map.json").read_text(encoding="utf-8")
     X = json.loads((R/"code/graph/input/expansion.json").read_text(encoding="utf-8")); assert not re.search(r"S11[78][V-Z]_|\bG_[V-Z]\b", json.dumps(X, ensure_ascii=False))
     assert len([t["subject"] for t in X["timelines"]]) == len({t["subject"] for t in X["timelines"]})
+
+
+def test_step119_new_sections_and_selective_enforcement():
+    """Непрочитанная «Панорама», распродажи и выступление 2001 года: правки с причиной, у каждого дела указан исход, угроза не выдана за доказанную цель."""
+    C = {c["id"]: c for c in L("historical_claims")}; S = {s["id"]: s for s in L("source_dependency")["sources"]}
+    r = json.loads((R/"code/history/state/round119.json").read_text(encoding="utf-8")); fx = json.loads((R/"code/history/state/fixes119.json").read_text(encoding="utf-8"))
+    for f in fx: assert any(x["why"] == f["why"] for x in C[f["claim_id"]]["corrections"]), f["claim_id"]
+    for e in r["source_edits"]: assert any(x["old"] == e["old"] and x["new"] == e["new"] and x["why"] for x in S[e["id"]]["corrections"]), e
+    assert set(r["sources"]) <= {c[3] for c in r["claims"]} | {f["new"] for f in fx if f["field"] == "source"} and all("Ограничение:" in c[4] for c in r["claims"])
+    X = json.loads((R/"code/graph/input/expansion.json").read_text(encoding="utf-8")); assert not re.search(r"S119[A-Z]+_|\bG_[A-Z]\b", json.dumps(X, ensure_ascii=False))
+    assert len([t["subject"] for t in X["timelines"]]) == len({t["subject"] for t in X["timelines"]})
+    d = L("selective_enforcement"); assert len(d["participants"]) == 25 and all(c["outcome"] for c in d["cases"])
+    assert not any("цель" in x["claim"].lower() and x["verdict"] == "показано" for x in d["ladder"])   # мотив не подтверждён документом
+    assert all(m["for"] and m["against"] for m in d["models"]) and "нейтральн" in " ".join(d["method"])

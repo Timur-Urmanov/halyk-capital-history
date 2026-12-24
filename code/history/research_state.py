@@ -97,8 +97,10 @@ def apply_source_edits(src):
     for n in sorted(ROUNDS):
         for e in load(f"round{n}").get("source_edits", []):
             k, i, row = e["id"], names.index(e["field"]), list(src[e["id"]])
-            assert row[i] in (e["old"], e["new"]), (n, k, e["field"], row[i])   # повторный вызов безопасен
-            row[i] = e["new"]; src[k] = tuple(row)
+            later = [x["new"] for m in sorted(ROUNDS) if m > n for x in load(f"round{m}").get("source_edits", []) if x["id"] == k and x["field"] == e["field"]]
+            assert row[i] in (e["old"], e["new"], *later), (n, k, e["field"], row[i])   # повторный вызов безопасен
+            if row[i] not in later: row[i] = e["new"]   # более поздняя правка уже внесена
+            src[k] = tuple(row)
             for d in (B3.SRC3, FN.NEW_SRC, DT.SRC):   # общий реестр собирают и build.py, и report.py
                 if k in d: d[k] = tuple(row)
             if e["field"] == "read_as" and B3.CLS(k) == "D" and row[4] in READ.values() and row[4] != READ["SNIP"]:
@@ -150,7 +152,7 @@ def matrix(register, models):
         for k in MATRIX_FIELDS: assert x.get(k) not in (None, "", []) or k in ("evidence_against", "evidence_for"), (i, k)
         for d in x["decisive_documents"]: assert d["probability"] in ("высокая", "средняя", "низкая") and 1 <= d["priority"] <= 5, i
         out.append(dict(id=i, kind="модель" if i in mod else "гипотеза", module=st[i]["module"] if i in st else "accumulation",
-                        register_status=st[i]["status"] if i in st else "обобщающая модель; победитель не выбран", **{k: x.get(k) for k in MATRIX_FIELDS},
+                        register_status=st[i]["status"] if i in st else "обобщающая модель; победитель не выбран", **{k: x.get(k) for k in MATRIX_FIELDS}, **({"neutral": x["neutral"]} if x.get("neutral") else {}),
                         reviewed_in_pass=x.get("reviewed_in_pass", 1), new_in_run=i in EXTRA, extended=EXTRA.get(i), merged_into=mg.get(i, {}).get("into"), merge_reason=mg.get(i, {}).get("why")))
     return out
 
@@ -198,7 +200,7 @@ def revision_report(M):
     o += ["", "## Карточки"]
     for x in M:
         o += ["", f"### {x['id']}" + (f" → подпункт {x['merged_into']}" if x["merged_into"] else ""), "", f"**Формулировка.** {x['formulation']}", "", f"**Статус в реестре.** {x['register_status']}", "",
-              "**Проверяемые утверждения.** " + _l(x["sub_claims"]), "", "**За.** " + _l(x["evidence_for"]), "", "**Против.** " + _l(x["evidence_against"]), "",
+              "**Проверяемые утверждения.** " + _l(x["sub_claims"]), "", "**За.** " + _l(x["evidence_for"]), "", "**Против.** " + _l(x["evidence_against"]), "", *(["**Нейтральные сведения** о делах и судах: ни за, ни против. " + _l(x["neutral"]), ""] if x.get("neutral") else []),
               f"**Происхождение и независимость источников.** {x['source_independence']}", "", f"**Достаточность.** {x['sufficiency']}", "",
               f"**Подтверждается, если:** {x['confirm_if']}", "", f"**Опровергается, если:** {x['refute_if']}", "",
               "**Отсутствующие звенья.** " + _l(x["missing_links"]), "", "**Альтернативные объяснения.** " + _l(x["alternatives"]), "", "**Решающие документы.**", ""]

@@ -17,6 +17,11 @@ def test_proof_needs_documents():
 def test_missing_document_is_not_an_argument():
     for h in D["hypotheses"]:
         for a in h["against"]: assert not re.match(r"(Документ\w* не найден|Нет документ|Доказательств нет)", a["text"]), (h["id"], a["text"])
+def test_missing_prosecution_is_neutral():
+    """Нет дела, приговора или решения суда — не довод ни за, ни против, и не слабость версии."""
+    w = r"(уголовн\w+ дел\w*|приговор\w*|решени\w+ суда|следстви\w+|\bдел[ао]\b)"; bad = re.compile(rf"{w}[^.]*\b(нет|не было|не найден\w*|не возбужд\w*)\b|\b(нет|не было|не найден\w*)\b[^.]*{w}", re.I)
+    for h in D["hypotheses"]:
+        for t in [a["text"] for a in h["against"] + h["for"]] + [x for s in h["scenarios"] for x in s["does_not_fit"] + s["fits"]] + list(h["rating_notes"].values()): assert not bad.search(t), (h["id"], t)
 def test_contours_are_separate():
     for k, v in D["flows"].items(): assert set(v) >= {"assets", "cash", "liabilities", "unlinked"} and v["unlinked"], k
 def test_reconstruction_arithmetic():
