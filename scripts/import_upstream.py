@@ -10,7 +10,8 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "UPSTREAM_SNAPSHOT.json"
 UPSTREAM = "https://github.com/Timur-Urmanov/kazakhstan-elite-network"
 BRANCH = "research/privatization-archives"
-PREFIXES = ("code/history/", "data/history/", "reports/history/", "docs/history/")
+PREFIXES = ("code/history/", "data/history/", "reports/history/", "docs/history/",
+            "code/graph/", "data/graph/", "reports/graph/", "docs/graph/")
 DEPENDENCIES = {
     ".gitignore", "LICENSE", "LICENSE-DATA.md", "THIRD_PARTY.md",
     "requirements.txt", "data/elite/privatisation_events.json",
@@ -35,7 +36,7 @@ def manifest(commit, files):
     }
 
 
-def validate_snapshot(doc, root=ROOT):
+def validate_snapshot(doc, root=ROOT, prefixes=PREFIXES):
     errors = []
     if doc.get("schema_version") != 1 or doc.get("repository") != UPSTREAM:
         errors.append("Unexpected snapshot schema or upstream repository")
@@ -58,7 +59,7 @@ def validate_snapshot(doc, root=ROOT):
     missing_deps = DEPENDENCIES - seen
     if missing_deps:
         errors.append(f"Missing declared dependencies: {sorted(missing_deps)}")
-    for prefix in PREFIXES:
+    for prefix in prefixes:
         if not any(x.startswith(prefix) for x in seen):
             errors.append(f"Empty required upstream directory: {prefix}")
     return errors
@@ -101,7 +102,9 @@ def main():
     parser.add_argument("--apply", action="store_true", help="Write the reviewed snapshot")
     args = parser.parse_args()
     old = json.loads(MANIFEST.read_text(encoding="utf-8"))
-    errors = validate_snapshot(old)
+    # A newly allowed directory cannot be in the previous snapshot yet.
+    covered = [p for p in PREFIXES if any(f["path"].startswith(p) for f in old["files"])]
+    errors = validate_snapshot(old, prefixes=covered)
     if errors:
         raise SystemExit("Refusing to overwrite modified snapshot:\n" + "\n".join(errors))
     new, blobs = extract(args.upstream, args.ref)

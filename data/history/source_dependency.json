@@ -931,7 +931,7 @@
   },
   {
    "id": "HAL04E",
-   "title": "Проспект еврооблигаций Народного банка на $200 млн, 2009",
+   "title": "Проспект еврооблигаций Народного банка на $200 млн со сроком в 2009 году, 05.10.2004",
    "publisher": "Народный банк / KASE",
    "published": "2004-10-05",
    "doc_class": "первичный документ",
@@ -3157,9 +3157,9 @@
    "publisher": "Народный банк / KASE",
    "published": "2007",
    "doc_class": "первичный документ",
-   "read_as": "выдержка в поиске",
+   "read_as": "автоматическая выписка",
    "url": "https://kase.kz/files/emitters/HSBK/hsbkf4_2007_03.pdf",
-   "locator": "таблица крупных акционеров (выдержка в поиске)",
+   "locator": "п. 18, 21, 22 прочитаны (с. 31–32); таблица крупных акционеров (выдержка в поиске)",
    "depends_on": []
   },
   {
@@ -3250,7 +3250,9 @@
    "read_as": "автоматическая выписка",
    "url": "https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Claimants'%20documents/CL%20-%20Exhibits/CL-0268.pdf",
    "locator": "п. 78–80, 99, 104–107, 134–137, 156",
-   "depends_on": []
+   "depends_on": [
+    "ICSID08R"
+   ]
   },
   {
    "id": "KASEW040629",
@@ -3287,9 +3289,9 @@
   },
   {
    "id": "HALIPO06",
-   "title": "Halyk Savings Bank of Kazakhstan, Prospectus (Global Offer of GDRs by Holding Group Almex JSC), ноябрь 2006, с финансовой отчётностью за 2005 и 2004 годы",
+   "title": "Halyk Savings Bank of Kazakhstan, Prospectus (Global Offer of GDRs by Holding Group Almex JSC), 14 декабря 2006 года, с финансовой отчётностью за 2005 и 2004 годы",
    "publisher": "Halyk Bank",
-   "published": "2006-11-27",
+   "published": "2006-12-14",
    "doc_class": "первичный документ",
    "read_as": "автоматическая выписка",
    "url": "https://halykbank.com/storage/187/IPO-2006.pdf",
@@ -3305,7 +3307,9 @@
    "read_as": "выдержка в поиске",
    "url": "https://kase.kz/files/emitters/HSBK/hsbkf7e4_2009.pdf",
    "locator": "раздел об акционерах (выдержка поисковика); текст самого постановления не найден",
-   "depends_on": []
+   "depends_on": [
+    "KASE104077"
+   ]
   },
   {
    "id": "ALMXFS05",
@@ -4064,7 +4068,9 @@
    "read_as": "выдержка в поиске",
    "url": "https://kase.kz/files/emitters/ALMX/almxf6_2004e.pdf",
    "locator": "[ТОЛЬКО ПОИСКОВЫЙ ИНДЕКС: оригинал на KASE не скачивается, визуальной сверки нет] прим. 11 (ассоциированные компании, графа 2002), баланс",
-   "depends_on": []
+   "depends_on": [
+    "ALMXFS04"
+   ]
   },
   {
    "id": "KASEHSBK03",
@@ -6708,7 +6714,7 @@
   },
   {
    "id": "ALMXFS04FULL",
-   "title": "Almex LLP Consolidated Financial Statements 2004 — полный извлечённый текст",
+   "title": "Almex LLP Consolidated Financial Statements 2004 — фрагменты из поискового индекса; файл не открывается (404)",
    "publisher": "Алмэкс / KASE",
    "published": "2005",
    "doc_class": "первичный документ",
@@ -27449,6 +27455,17 @@
    "url": "https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/office-of-the-chief-economist/transition-report-archive/transition-report-2002/Transition-Report-2002-Agriculture-and-Regional-Transition-English.pdf",
    "locator": "раздел «Казахстан», с. 163 и 164; предисловие подписано 18.10.2002: оценки не обязательно совпадают с позицией ЕБРР",
    "depends_on": []
+  },
+  {
+   "id": "S112R3_KISOTCHET12",
+   "title": "Отчёт о практике в страховой компании АО «Казахинстрах» (студенческая работа 2012 года с историей компании; слабый источник)",
+   "publisher": "freepapers.ru; Алматинская академия экономики и статистики",
+   "published": "2012-04-05",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://www.freepapers.ru/103/otchet-po-praktike-v-strahovoj/183801.1100568.list1.html",
+   "locator": "раздел 1, история компании и таблицы акционеров на 06.06.2002 и 01.01.2003",
+   "depends_on": []
   }
  ],
  "upstream": {
@@ -27567,6 +27584,21 @@
    "source": "HSBK04C",
    "depends_on": "HAL04E",
    "basis": "русский текст того же циркуляра"
+  },
+  {
+   "source": "ICSID08",
+   "depends_on": "ICSID08R",
+   "basis": "то же решение арбитража"
+  },
+  {
+   "source": "ALMXFS04B",
+   "depends_on": "ALMXFS04",
+   "basis": "тот же файл"
+  },
+  {
+   "source": "NB337",
+   "depends_on": "KASE104077",
+   "basis": "то же согласие со слов банка"
   },
   {
    "source": "USGS98",
@@ -27851,7 +27883,7 @@
   {
    "source": "ALMXFS04FULL",
    "depends_on": "ALMXFS04",
-   "basis": "тот же аудит, теперь прочитан полный извлечённый текст; не независимый источник"
+   "basis": "тот же файл; полный текст недоступен; не независимый источник"
   },
   {
    "source": "KZT01AUC",

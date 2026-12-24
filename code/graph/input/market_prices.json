@@ -1,0 +1,96 @@
+{
+ "source": "World Bank Commodity Price Data (The Pink Sheet), среднегодовые номинальные цены, обновление 02.09.2026",
+ "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Annual.xlsx",
+ "accessed": "2026-12-24",
+ "units": {
+  "oil": "долл. за баррель, средняя",
+  "copper": "долл. за тонну",
+  "zinc": "долл. за тонну"
+ },
+ "prices": {
+  "oil": {
+   "2000": 28.2,
+   "2009": 61.8
+  },
+  "copper": {
+   "2001": 1578,
+   "2010": 7535,
+   "2002": 1559
+  },
+  "zinc": {
+   "2005": 1381,
+   "2011": 2194
+  }
+ },
+ "pairs": [
+  {
+   "asset": "Мангистаумунайгаз",
+   "good": "oil",
+   "first": {
+    "year": 2000,
+    "pct": 30,
+    "usd_m": 115,
+    "claim": "H2750"
+   },
+   "back": {
+    "year": 2009,
+    "pct": 100,
+    "usd_m": [
+     2750,
+     3300
+    ],
+    "claim": "H601"
+   }
+  },
+  {
+   "asset": "Казцинк",
+   "good": "zinc",
+   "first": {
+    "year": 2005,
+    "pct": 22.65,
+    "usd_m": 110,
+    "claim": "H605"
+   },
+   "back": {
+    "year": 2011,
+    "pct": 29,
+    "usd_m": [
+     1650
+    ],
+    "claim": "H606"
+   }
+  },
+  {
+   "asset": "Казахмыс",
+   "good": "copper",
+   "first": {
+    "year": 2001,
+    "pct": 10,
+    "usd_m": 63.15,
+    "claim": "H245"
+   },
+   "back": {
+    "year": 2010,
+    "pct": 11,
+    "usd_m": [
+     1300
+    ],
+    "claim": "H228"
+   },
+   "first_alternatives": [
+    {
+     "year": 2002,
+     "pct": 24.65,
+     "usd_m": 199.1,
+     "claim": "H1925, H1926"
+    },
+    {
+     "year": 2002,
+     "pct": 20,
+     "usd_m": 184.0,
+     "claim": "H1925"
+    }
+   ]
+  }
+ ]
+}

@@ -34,7 +34,8 @@ def local_target(document, target):
 
 
 def main():
-    documents = sorted(p for p in ROOT.rglob("*.md") if not set(p.relative_to(ROOT).parts) & {".git", ".venv", ".pytest_cache", "private", "_site"})
+    # code/graph/input holds fragments rendered into reports/graph; links are checked there.
+    documents = sorted(p for p in ROOT.rglob("*.md") if not set(p.relative_to(ROOT).parts) & {".git", ".venv", ".pytest_cache", "private", "_site"} and not p.is_relative_to(ROOT / "code/graph/input"))
     errors = []
     count = 0
     external = set()

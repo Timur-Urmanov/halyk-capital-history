@@ -1697,3 +1697,17 @@ def test_step111_key_records_match_originals():
     assert C["H400"]["check"]=="подтверждено другим документом" and "не открывается" in C["H400"]["note"] and "404" in S["KZIS03P"]["locator"]
     # один файл под разными ключами — не независимые свидетельства
     assert not build.independent("HSBK04MD","HAL04M") and not build.independent("HSBK04C","HAL04E") and build.independent("HAL04B","HAL04E")
+
+
+def test_step112_second_check_of_key_records():
+    C={c["id"]:c for c in L("historical_claims")}; o=L("hypothesis_overview")
+    # пять счетов биржи — участники обеих серий, а не покупатели пакета
+    assert "не более чем двум покупателям" in C["H456"]["note"] and "пяти счетам" not in C["H456"]["note"] and "не больше двух" in next(x for x in o["chain"] if x["date"]=="21.09.2004")["buyer"]
+    # фрагменты из поиска не выдаются за сверенный оригинал
+    assert all(C[h]["check"]=="не подтверждено при сверке" for h in ("H408","H429","H436","H2258","H477"))
+    assert "полный извлечённый текст" not in json.dumps(L("source_dependency"),ensure_ascii=False)
+    # доля государства в 1999 году и доля «Алмэкса» в таблице проспекта 2006 года
+    assert "около 80%" in C["H533"]["note"] and round(736122100/899016660*100,2)==81.88 and round(13020620/(61453848+13020620)*100,1)==17.5
+    assert not build.independent("ICSID08","ICSID08R") and not build.independent("ALMXFS04B","ALMXFS04")
+    # выпуск ноября 2000 года не записан как покупка «Алмэкса»
+    assert "лмэкс" not in C["H1113"]["buyer"].lower() and C["H456"]["seller"] is None

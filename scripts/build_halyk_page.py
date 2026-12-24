@@ -65,7 +65,7 @@ def build_data():
                           parties="Стороны в биржевом обзоре не названы"))
     issue = byid["H409"]
     issue_shares = integer(extract(r"(\d[\d ]*\d) новых простых акций", issue["note"])[1])
-    issue_amount = integer(extract(r"(\d[\d ]*\d) тыс\. ₸ из отчётности", issue["note"])[1]) / 1000
+    issue_amount = integer(extract(r"(\d[\d ]*\d) тыс\. ₸ поступлений от выпуска", issue["note"])[1]) / 1000
     deals.append(dict(date="2004-09-27", shares=issue_shares, price=issue_amount*1000000/issue_shares,
                       amount_m=issue_amount, source=issue["source"], claim=issue["id"],
                       kind="issue", parties="Новые акции банка → «Алмэкс»"))

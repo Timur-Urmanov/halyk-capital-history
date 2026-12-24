@@ -1,0 +1,3566 @@
+{
+ "years": [
+  {
+   "year": 1990,
+   "edges": 8,
+   "nodes": 10,
+   "weak_components": 2,
+   "largest_share": 0.8,
+   "new_edges": 8,
+   "relations": {
+    "собственность": 7,
+    "финансирование": 1
+   },
+   "sectors": {
+    "банк": 2,
+    "инвестиции": 1,
+    "не указан": 4,
+    "нефть и газ": 1,
+    "торговля": 2
+   },
+   "top_betweenness": [
+    [
+     "kkb",
+     0.5833
+    ]
+   ],
+   "top_degree": [
+    [
+     "kkb",
+     7
+    ],
+    [
+     "astana_holding",
+     1
+    ],
+    [
+     "butya_firm",
+     1
+    ],
+    [
+     "kazakhstan_kommertsiya",
+     1
+    ],
+    [
+     "kinko",
+     1
+    ],
+    [
+     "nelson",
+     1
+    ],
+    [
+     "raimbek_firm",
+     1
+    ],
+    [
+     "ramsay",
+     1
+    ]
+   ],
+   "foreign": 1,
+   "privatization": 0,
+   "degree_gini": 0.3375
+  },
+  {
+   "year": 1991,
+   "edges": 11,
+   "nodes": 16,
+   "weak_components": 5,
+   "largest_share": 0.3125,
+   "new_edges": 11,
+   "relations": {
+    "правопреемство": 1,
+    "собственность": 10
+   },
+   "sectors": {
+    "банк": 6,
+    "государство": 1,
+    "не указан": 3,
+    "нефть и газ": 2,
+    "прочее": 1,
+    "торговля": 3
+   },
+   "top_betweenness": [
+    [
+     "zao_kaspiyskiy",
+     0.0571
+    ],
+    [
+     "birzha_tengiz",
+     0.0286
+    ],
+    [
+     "kkb",
+     0.0095
+    ]
+   ],
+   "top_degree": [
+    [
+     "zao_kaspiyskiy",
+     4
+    ],
+    [
+     "birzha_tengiz",
+     3
+    ],
+    [
+     "kkb",
+     2
+    ],
+    [
+     "alem_bank",
+     1
+    ],
+    [
+     "alshinbaev",
+     1
+    ],
+    [
+     "dallah_al_baraka_holding",
+     1
+    ],
+    [
+     "embaneft",
+     1
+    ],
+    [
+     "halyk_ssr",
+     1
+    ]
+   ],
+   "foreign": 0,
+   "privatization": 0,
+   "degree_gini": 0.233
+  },
+  {
+   "year": 1992,
+   "edges": 28,
+   "nodes": 33,
+   "weak_components": 5,
+   "largest_share": 0.4545,
+   "new_edges": 28,
+   "relations": {
+    "обеспечение": 12,
+    "правопреемство": 1,
+    "собственность": 14,
+    "финансирование": 1
+   },
+   "sectors": {
+    "банк": 2,
+    "государство": 5,
+    "инвестиции": 2,
+    "металлы и добыча": 5,
+    "не указан": 7,
+    "пищевая": 1,
+    "прочее": 3,
+    "торговля": 7,
+    "энергетика": 1
+   },
+   "top_betweenness": [
+    [
+     "state_kz",
+     0.1815
+    ],
+    [
+     "kaz_samsung",
+     0.0504
+    ],
+    [
+     "alem_bank",
+     0.0262
+    ],
+    [
+     "fond_kulturnyi",
+     0.0242
+    ],
+    [
+     "altyn_alma",
+     0.0141
+    ],
+    [
+     "respublikanskii_torgovyi_dom_yntymak",
+     0.006
+    ],
+    [
+     "astana_holding",
+     0.002
+    ]
+   ],
+   "top_degree": [
+    [
+     "state_kz",
+     13
+    ],
+    [
+     "kaz_samsung",
+     6
+    ],
+    [
+     "respublikanskii_torgovyi_dom_yntymak",
+     3
+    ],
+    [
+     "alem_bank",
+     2
+    ],
+    [
+     "altyn_alma",
+     2
+    ],
+    [
+     "astana_holding",
+     2
+    ],
+    [
+     "fond_kulturnyi",
+     2
+    ],
+    [
+     "ak_lada",
+     1
+    ]
+   ],
+   "foreign": 1,
+   "privatization": 0,
+   "degree_gini": 0.369
+  },
+  {
+   "year": 1993,
+   "edges": 62,
+   "nodes": 71,
+   "weak_components": 12,
+   "largest_share": 0.4648,
+   "new_edges": 62,
+   "relations": {
+    "обеспечение": 13,
+    "правопреемство": 8,
+    "собственность": 31,
+    "совместные действия": 4,
+    "финансирование": 6
+   },
+   "sectors": {
+    "банк": 7,
+    "государство": 3,
+    "инвестиции": 6,
+    "металлы и добыча": 6,
+    "не указан": 12,
+    "нефть и газ": 2,
+    "пищевая": 5,
+    "прочее": 5,
+    "связь": 4,
+    "торговля": 21
+   },
+   "top_betweenness": [
+    [
+     "state_kz",
+     0.1714
+    ],
+    [
+     "mvs",
+     0.1089
+    ],
+    [
+     "ulan",
+     0.1039
+    ],
+    [
+     "agrosauda",
+     0.0128
+    ],
+    [
+     "halyk",
+     0.0128
+    ],
+    [
+     "kazakhstan_sauda",
+     0.0128
+    ],
+    [
+     "kazkontrakt",
+     0.0128
+    ],
+    [
+     "otrar_vneshnetorgovaya_kompaniya",
+     0.0128
+    ]
+   ],
+   "top_degree": [
+    [
+     "state_kz",
+     17
+    ],
+    [
+     "mvs",
+     9
+    ],
+    [
+     "arna_sprint",
+     4
+    ],
+    [
+     "samsung",
+     4
+    ],
+    [
+     "altyn_alma_juice",
+     3
+    ],
+    [
+     "astana_holding",
+     3
+    ],
+    [
+     "tekhnopolisbank",
+     3
+    ],
+    [
+     "ulan",
+     3
+    ]
+   ],
+   "foreign": 7,
+   "privatization": 0,
+   "degree_gini": 0.3533
+  },
+  {
+   "year": 1994,
+   "edges": 54,
+   "nodes": 55,
+   "weak_components": 8,
+   "largest_share": 0.3818,
+   "new_edges": 53,
+   "relations": {
+    "контроль": 4,
+    "обеспечение": 12,
+    "правопреемство": 3,
+    "сделки": 4,
+    "собственность": 28,
+    "финансирование": 3
+   },
+   "sectors": {
+    "банк": 7,
+    "государство": 1,
+    "инвестиции": 5,
+    "металлы и добыча": 11,
+    "не указан": 12,
+    "нефть и газ": 1,
+    "прочее": 10,
+    "связь": 3,
+    "строительство": 1,
+    "торговля": 4
+   },
+   "top_betweenness": [
+    [
+     "state_kz",
+     0.1293
+    ],
+    [
+     "kramds_nak",
+     0.0629
+    ],
+    [
+     "paz",
+     0.0377
+    ],
+    [
+     "whiteswan_ww",
+     0.0252
+    ],
+    [
+     "trans_world",
+     0.0189
+    ],
+    [
+     "alem_bank",
+     0.0133
+    ],
+    [
+     "kazeksportastyk_vneshnetorgovaya_kompaniya",
+     0.0133
+    ],
+    [
+     "kps_funds",
+     0.0133
+    ]
+   ],
+   "top_degree": [
+    [
+     "state_kz",
+     17
+    ],
+    [
+     "kramds_nak",
+     10
+    ],
+    [
+     "fond_ekonomicheskikh_i_sotsialnykh_reform_kazakhstana",
+     4
+    ],
+    [
+     "alem_bank",
+     3
+    ],
+    [
+     "erg",
+     3
+    ],
+    [
+     "paz",
+     3
+    ],
+    [
+     "trans_world",
+     3
+    ],
+    [
+     "kazakhtelecom",
+     2
+    ]
+   ],
+   "foreign": 5,
+   "privatization": 2,
+   "degree_gini": 0.383
+  },
+  {
+   "year": 1995,
+   "edges": 68,
+   "nodes": 69,
+   "weak_components": 11,
+   "largest_share": 0.5507,
+   "new_edges": 66,
+   "relations": {
+    "обеспечение": 8,
+    "правопреемство": 5,
+    "сделки": 12,
+    "собственность": 32,
+    "совместные действия": 1,
+    "финансирование": 10
+   },
+   "sectors": {
+    "банк": 10,
+    "государство": 5,
+    "инвестиции": 9,
+    "металлы и добыча": 17,
+    "не указан": 10,
+    "нефть и газ": 5,
+    "прочее": 3,
+    "страхование и пенсии": 1,
+    "строительство": 1,
+    "торговля": 8
+   },
+   "top_betweenness": [
+    [
+     "state_kz",
+     0.2713
+    ],
+    [
+     "trans_world",
+     0.0448
+    ],
+    [
+     "turanbank_insiders",
+     0.0448
+    ],
+    [
+     "kazchrome",
+     0.0393
+    ],
+    [
+     "japan_chrome",
+     0.0312
+    ],
+    [
+     "ispat",
+     0.0307
+    ],
+    [
+     "turan_bank",
+     0.0307
+    ],
+    [
+     "whiteswan_ww",
+     0.0307
+    ]
+   ],
+   "top_degree": [
+    [
+     "state_kz",
+     22
+    ],
+    [
+     "atf",
+     7
+    ],
+    [
+     "kazchrome",
+     5
+    ],
+    [
+     "japan_chrome",
+     3
+    ],
+    [
+     "minfin",
+     3
+    ],
+    [
+     "trans_world",
+     3
+    ],
+    [
+     "akcept",
+     2
+    ],
+    [
+     "alem_bank",
+     2
+    ]
+   ],
+   "foreign": 13,
+   "privatization": 4,
+   "degree_gini": 0.3672
+  },
+  {
+   "year": 1996,
+   "edges": 91,
+   "nodes": 74,
+   "weak_components": 10,
+   "largest_share": 0.6081,
+   "new_edges": 87,
+   "relations": {
+    "контроль": 1,
+    "правопреемство": 1,
+    "сделки": 44,
+    "собственность": 28,
+    "финансирование": 17
+   },
+   "sectors": {
+    "банк": 10,
+    "государство": 3,
+    "инвестиции": 9,
+    "металлы и добыча": 30,
+    "не указан": 5,
+    "нефть и газ": 9,
+    "прочее": 3,
+    "связь": 1,
+    "торговля": 1,
+    "энергетика": 3
+   },
+   "top_betweenness": [
+    [
+     "state_kz",
+     0.3427
+    ],
+    [
+     "whiteswan_ww",
+     0.0776
+    ],
+    [
+     "kazzinc",
+     0.0479
+    ],
+    [
+     "japan_chrome",
+     0.0398
+    ],
+    [
+     "nakosta",
+     0.0323
+    ],
+    [
+     "access",
+     0.0238
+    ],
+    [
+     "aes",
+     0.0164
+    ],
+    [
+     "htd",
+     0.0164
+    ]
+   ],
+   "top_degree": [
+    [
+     "state_kz",
+     23
+    ],
+    [
+     "whiteswan_ww",
+     5
+    ],
+    [
+     "astana_interotel",
+     4
+    ],
+    [
+     "japan_chrome",
+     4
+    ],
+    [
+     "kazzinc",
+     4
+    ],
+    [
+     "kkb",
+     4
+    ],
+    [
+     "access",
+     3
+    ],
+    [
+     "atf",
+     3
+    ]
+   ],
+   "foreign": 21,
+   "privatization": 18,
+   "degree_gini": 0.3707
+  },
+  {
+   "year": 1997,
+   "edges": 95,
+   "nodes": 78,
+   "weak_components": 11,
+   "largest_share": 0.6667,
+   "new_edges": 91,
+   "relations": {
+    "контроль": 2,
+    "правопреемство": 4,
+    "сделки": 46,
+    "собственность": 31,
+    "совместные действия": 1,
+    "финансирование": 11
+   },
+   "sectors": {
+    "банк": 11,
+    "государство": 3,
+    "инвестиции": 8,
+    "металлы и добыча": 15,
+    "не указан": 6,
+    "нефть и газ": 27,
+    "пищевая": 1,
+    "прочее": 1,
+    "связь": 3,
+    "торговля": 2,
+    "энергетика": 1
+   },
+   "top_betweenness": [
+    [
+     "state_kz",
+     0.3976
+    ],
+    [
+     "munai_impeks",
+     0.1401
+    ],
+    [
+     "kazakhoil",
+     0.1364
+    ],
+    [
+     "cap",
+     0.082
+    ],
+    [
+     "tco",
+     0.0813
+    ],
+    [
+     "turanalem",
+     0.0504
+    ],
+    [
+     "kazzinc",
+     0.034
+    ],
+    [
+     "atyrau_npz",
+     0.0338
+    ]
+   ],
+   "top_degree": [
+    [
+     "state_kz",
+     18
+    ],
+    [
+     "cap",
+     6
+    ],
+    [
+     "turanalem",
+     6
+    ],
+    [
+     "kazakhoil",
+     5
+    ],
+    [
+     "tco",
+     5
+    ],
+    [
+     "kazzinc",
+     4
+    ],
+    [
+     "atyrau_npz",
+     3
+    ],
+    [
+     "cnpc",
+     3
+    ]
+   ],
+   "foreign": 26,
+   "privatization": 14,
+   "degree_gini": 0.362
+  },
+  {
+   "year": 1998,
+   "edges": 116,
+   "nodes": 89,
+   "weak_components": 12,
+   "largest_share": 0.6292,
+   "new_edges": 112,
+   "relations": {
+    "контроль": 3,
+    "обеспечение": 14,
+    "правопреемство": 1,
+    "сделки": 34,
+    "собственность": 44,
+    "совместные действия": 2,
+    "финансирование": 18
+   },
+   "sectors": {
+    "банк": 8,
+    "государство": 2,
+    "инвестиции": 12,
+    "металлы и добыча": 16,
+    "не указан": 13,
+    "нефть и газ": 11,
+    "пищевая": 1,
+    "прочее": 11,
+    "связь": 9,
+    "страхование и пенсии": 1,
+    "строительство": 1,
+    "торговля": 2,
+    "энергетика": 2
+   },
+   "top_betweenness": [
+    [
+     "state_kz",
+     0.3223
+    ],
+    [
+     "kazakhtelecom",
+     0.1154
+    ],
+    [
+     "kkb",
+     0.0978
+    ],
+    [
+     "atyrau_npz",
+     0.0797
+    ],
+    [
+     "kartel",
+     0.0789
+    ],
+    [
+     "turanalem",
+     0.0736
+    ],
+    [
+     "ebrd",
+     0.042
+    ],
+    [
+     "caih",
+     0.0326
+    ]
+   ],
+   "top_degree": [
+    [
+     "state_kz",
+     26
+    ],
+    [
+     "turanalem",
+     6
+    ],
+    [
+     "atyrau_npz",
+     5
+    ],
+    [
+     "caih",
+     4
+    ],
+    [
+     "investel",
+     4
+    ],
+    [
+     "kartel",
+     4
+    ],
+    [
+     "kkb",
+     4
+    ],
+    [
+     "akcept",
+     3
+    ]
+   ],
+   "foreign": 18,
+   "privatization": 3,
+   "degree_gini": 0.3853
+  },
+  {
+   "year": 1999,
+   "edges": 118,
+   "nodes": 99,
+   "weak_components": 17,
+   "largest_share": 0.4444,
+   "new_edges": 111,
+   "relations": {
+    "контроль": 4,
+    "обеспечение": 6,
+    "правопреемство": 3,
+    "сделки": 28,
+    "собственность": 63,
+    "финансирование": 14
+   },
+   "sectors": {
+    "банк": 10,
+    "государство": 1,
+    "инвестиции": 19,
+    "металлы и добыча": 16,
+    "не указан": 11,
+    "нефть и газ": 10,
+    "пищевая": 7,
+    "прочее": 7,
+    "связь": 12,
+    "страхование и пенсии": 1,
+    "строительство": 1,
+    "торговля": 4
+   },
+   "top_betweenness": [
+    [
+     "state_kz",
+     0.1419
+    ],
+    [
+     "asia_invest",
+     0.0884
+    ],
+    [
+     "kkb",
+     0.0854
+    ],
+    [
+     "shnos",
+     0.0846
+    ],
+    [
+     "t_kulibayev",
+     0.0763
+    ],
+    [
+     "kazakhoil",
+     0.0563
+    ],
+    [
+     "atf",
+     0.0286
+    ],
+    [
+     "mmg",
+     0.0286
+    ]
+   ],
+   "top_degree": [
+    [
+     "state_kz",
+     19
+    ],
+    [
+     "halyk",
+     7
+    ],
+    [
+     "kazakhoil",
+     7
+    ],
+    [
+     "r_aliyev",
+     5
+    ],
+    [
+     "atyrau_npz",
+     4
+    ],
+    [
+     "ramstor",
+     4
+    ],
+    [
+     "t_kulibayev",
+     4
+    ],
+    [
+     "altyn_den",
+     3
+    ]
+   ],
+   "foreign": 17,
+   "privatization": 5,
+   "degree_gini": 0.3539
+  },
+  {
+   "year": 2000,
+   "edges": 144,
+   "nodes": 113,
+   "weak_components": 13,
+   "largest_share": 0.6903,
+   "new_edges": 137,
+   "relations": {
+    "контроль": 4,
+    "правопреемство": 1,
+    "сделки": 32,
+    "собственность": 80,
+    "совместные действия": 4,
+    "финансирование": 23
+   },
+   "sectors": {
+    "банк": 15,
+    "государство": 2,
+    "инвестиции": 25,
+    "металлы и добыча": 12,
+    "не указан": 20,
+    "нефть и газ": 18,
+    "пищевая": 2,
+    "прочее": 4,
+    "связь": 9,
+    "страхование и пенсии": 3,
+    "торговля": 3
+   },
+   "top_betweenness": [
+    [
+     "halyk",
+     0.2559
+    ],
+    [
+     "caih",
+     0.2335
+    ],
+    [
+     "kkb",
+     0.227
+    ],
+    [
+     "nelson_gold",
+     0.2169
+    ],
+    [
+     "state_kz",
+     0.2143
+    ],
+    [
+     "korinth_trade_investment_corp",
+     0.204
+    ],
+    [
+     "kfw",
+     0.1673
+    ],
+    [
+     "atf",
+     0.0822
+    ]
+   ],
+   "top_degree": [
+    [
+     "halyk",
+     11
+    ],
+    [
+     "kkb",
+     9
+    ],
+    [
+     "state_kz",
+     9
+    ],
+    [
+     "atf",
+     8
+    ],
+    [
+     "bcc",
+     7
+    ],
+    [
+     "caih",
+     6
+    ],
+    [
+     "cap",
+     5
+    ],
+    [
+     "temirbank",
+     5
+    ]
+   ],
+   "foreign": 23,
+   "privatization": 3,
+   "degree_gini": 0.381
+  },
+  {
+   "year": 2001,
+   "edges": 216,
+   "nodes": 168,
+   "weak_components": 18,
+   "largest_share": 0.6369,
+   "new_edges": 210,
+   "relations": {
+    "контроль": 5,
+    "обеспечение": 4,
+    "правопреемство": 3,
+    "сделки": 58,
+    "собственность": 111,
+    "совместные действия": 1,
+    "финансирование": 34
+   },
+   "sectors": {
+    "банк": 16,
+    "государство": 5,
+    "инвестиции": 32,
+    "металлы и добыча": 11,
+    "не указан": 34,
+    "нефть и газ": 33,
+    "пищевая": 8,
+    "прочее": 8,
+    "связь": 14,
+    "страхование и пенсии": 1,
+    "строительство": 1,
+    "торговля": 4,
+    "энергетика": 1
+   },
+   "top_betweenness": [
+    [
+     "halyk",
+     0.2353
+    ],
+    [
+     "state_kz",
+     0.1999
+    ],
+    [
+     "kkb",
+     0.1903
+    ],
+    [
+     "turanalem",
+     0.0938
+    ],
+    [
+     "cap",
+     0.0571
+    ],
+    [
+     "kazakhmys_corp",
+     0.0514
+    ],
+    [
+     "mmg",
+     0.047
+    ],
+    [
+     "atf",
+     0.0445
+    ]
+   ],
+   "top_degree": [
+    [
+     "halyk",
+     23
+    ],
+    [
+     "kkb",
+     22
+    ],
+    [
+     "turanalem",
+     15
+    ],
+    [
+     "state_kz",
+     14
+    ],
+    [
+     "atf",
+     9
+    ],
+    [
+     "kazakhmys_corp",
+     9
+    ],
+    [
+     "mmg_consortium",
+     8
+    ],
+    [
+     "temirbank",
+     8
+    ]
+   ],
+   "foreign": 30,
+   "privatization": 8,
+   "degree_gini": 0.4448
+  },
+  {
+   "year": 2002,
+   "edges": 227,
+   "nodes": 162,
+   "weak_components": 15,
+   "largest_share": 0.5617,
+   "new_edges": 215,
+   "relations": {
+    "контроль": 3,
+    "обеспечение": 3,
+    "правопреемство": 3,
+    "сделки": 41,
+    "собственность": 160,
+    "совместные действия": 1,
+    "финансирование": 16
+   },
+   "sectors": {
+    "банк": 14,
+    "государство": 2,
+    "инвестиции": 30,
+    "металлы и добыча": 18,
+    "не указан": 51,
+    "нефть и газ": 19,
+    "пищевая": 8,
+    "прочее": 4,
+    "связь": 6,
+    "страхование и пенсии": 4,
+    "строительство": 1,
+    "торговля": 5
+   },
+   "top_betweenness": [
+    [
+     "halyk",
+     0.2578
+    ],
+    [
+     "kmg",
+     0.1155
+    ],
+    [
+     "karakudukmunai",
+     0.1019
+    ],
+    [
+     "kkb",
+     0.0904
+    ],
+    [
+     "kaspi_bank",
+     0.0836
+    ],
+    [
+     "ebrd",
+     0.0739
+    ],
+    [
+     "kazakhmys_corp",
+     0.0727
+    ],
+    [
+     "state_kz",
+     0.06
+    ]
+   ],
+   "top_degree": [
+    [
+     "halyk",
+     19
+    ],
+    [
+     "kaspi_bank",
+     14
+    ],
+    [
+     "temirbank",
+     14
+    ],
+    [
+     "alliance_bank",
+     12
+    ],
+    [
+     "kkb",
+     10
+    ],
+    [
+     "turanalem",
+     9
+    ],
+    [
+     "atf",
+     8
+    ],
+    [
+     "state_kz",
+     8
+    ]
+   ],
+   "foreign": 29,
+   "privatization": 1,
+   "degree_gini": 0.4138
+  },
+  {
+   "year": 2003,
+   "edges": 197,
+   "nodes": 145,
+   "weak_components": 15,
+   "largest_share": 0.6966,
+   "new_edges": 176,
+   "relations": {
+    "обеспечение": 11,
+    "сделки": 15,
+    "собственность": 152,
+    "финансирование": 19
+   },
+   "sectors": {
+    "банк": 12,
+    "государство": 1,
+    "инвестиции": 31,
+    "металлы и добыча": 9,
+    "не указан": 37,
+    "нефть и газ": 15,
+    "пищевая": 8,
+    "прочее": 13,
+    "связь": 5,
+    "страхование и пенсии": 5,
+    "строительство": 4,
+    "торговля": 5
+   },
+   "top_betweenness": [
+    [
+     "halyk",
+     0.3808
+    ],
+    [
+     "almex",
+     0.1661
+    ],
+    [
+     "kaspi_bank",
+     0.1591
+    ],
+    [
+     "atf",
+     0.1103
+    ],
+    [
+     "kkb",
+     0.0573
+    ],
+    [
+     "temirbank",
+     0.0557
+    ],
+    [
+     "kazakhmys_corp",
+     0.0485
+    ],
+    [
+     "centraldep",
+     0.0342
+    ]
+   ],
+   "top_degree": [
+    [
+     "halyk",
+     29
+    ],
+    [
+     "almex",
+     22
+    ],
+    [
+     "kaspi_bank",
+     17
+    ],
+    [
+     "atf",
+     14
+    ],
+    [
+     "alliance_bank",
+     8
+    ],
+    [
+     "kazakhmys_corp",
+     8
+    ],
+    [
+     "kkb",
+     7
+    ],
+    [
+     "centraldep",
+     4
+    ]
+   ],
+   "foreign": 21,
+   "privatization": 2,
+   "degree_gini": 0.4426
+  },
+  {
+   "year": 2004,
+   "edges": 212,
+   "nodes": 130,
+   "weak_components": 12,
+   "largest_share": 0.6385,
+   "new_edges": 196,
+   "relations": {
+    "контроль": 10,
+    "обеспечение": 4,
+    "сделки": 46,
+    "собственность": 127,
+    "финансирование": 25
+   },
+   "sectors": {
+    "банк": 13,
+    "государство": 4,
+    "инвестиции": 41,
+    "металлы и добыча": 8,
+    "не указан": 19,
+    "нефть и газ": 17,
+    "пищевая": 3,
+    "прочее": 3,
+    "связь": 10,
+    "страхование и пенсии": 4,
+    "строительство": 5,
+    "торговля": 3
+   },
+   "top_betweenness": [
+    [
+     "halyk",
+     0.3294
+    ],
+    [
+     "kmg",
+     0.1536
+    ],
+    [
+     "eurasian_bank",
+     0.1282
+    ],
+    [
+     "centraldep",
+     0.1123
+    ],
+    [
+     "kazakhmys_corp",
+     0.0824
+    ],
+    [
+     "almex",
+     0.0457
+    ],
+    [
+     "kkb",
+     0.0438
+    ],
+    [
+     "efpk",
+     0.0291
+    ]
+   ],
+   "top_degree": [
+    [
+     "halyk",
+     26
+    ],
+    [
+     "kmg",
+     14
+    ],
+    [
+     "almex",
+     13
+    ],
+    [
+     "kaspi_bank",
+     10
+    ],
+    [
+     "kazakhmys_corp",
+     9
+    ],
+    [
+     "eurasian_bank",
+     7
+    ],
+    [
+     "kkb",
+     5
+    ],
+    [
+     "perry",
+     5
+    ]
+   ],
+   "foreign": 32,
+   "privatization": 1,
+   "degree_gini": 0.4246
+  },
+  {
+   "year": 2005,
+   "edges": 108,
+   "nodes": 104,
+   "weak_components": 22,
+   "largest_share": 0.2115,
+   "new_edges": 102,
+   "relations": {
+    "контроль": 2,
+    "обеспечение": 1,
+    "сделки": 27,
+    "собственность": 65,
+    "финансирование": 13
+   },
+   "sectors": {
+    "банк": 11,
+    "государство": 4,
+    "инвестиции": 25,
+    "металлы и добыча": 9,
+    "не указан": 24,
+    "нефть и газ": 11,
+    "пищевая": 1,
+    "прочее": 3,
+    "связь": 7,
+    "страхование и пенсии": 2,
+    "строительство": 5,
+    "энергетика": 2
+   },
+   "top_betweenness": [
+    [
+     "halyk",
+     0.0367
+    ],
+    [
+     "lukoil",
+     0.012
+    ],
+    [
+     "centraldep",
+     0.0103
+    ],
+    [
+     "nelson",
+     0.008
+    ],
+    [
+     "temirbank",
+     0.0074
+    ],
+    [
+     "astel",
+     0.0072
+    ],
+    [
+     "kazakhinstrakh",
+     0.0072
+    ],
+    [
+     "energy_investments_international",
+     0.0044
+    ]
+   ],
+   "top_degree": [
+    [
+     "halyk",
+     13
+    ],
+    [
+     "kaspi_bank",
+     5
+    ],
+    [
+     "kazakhmys_plc",
+     5
+    ],
+    [
+     "lukoil",
+     5
+    ],
+    [
+     "nelson",
+     5
+    ],
+    [
+     "kaztranscom",
+     4
+    ],
+    [
+     "energy_investments_international",
+     3
+    ],
+    [
+     "harper_finance",
+     3
+    ]
+   ],
+   "foreign": 28,
+   "privatization": 2,
+   "degree_gini": 0.3134
+  },
+  {
+   "year": 2006,
+   "edges": 105,
+   "nodes": 80,
+   "weak_components": 14,
+   "largest_share": 0.1875,
+   "new_edges": 97,
+   "relations": {
+    "контроль": 3,
+    "обеспечение": 3,
+    "сделки": 21,
+    "собственность": 59,
+    "совместные действия": 1,
+    "финансирование": 18
+   },
+   "sectors": {
+    "банк": 8,
+    "инвестиции": 27,
+    "металлы и добыча": 4,
+    "не указан": 19,
+    "нефть и газ": 6,
+    "прочее": 1,
+    "связь": 7,
+    "страхование и пенсии": 4,
+    "строительство": 3,
+    "энергетика": 1
+   },
+   "top_betweenness": [
+    [
+     "halyk",
+     0.0216
+    ],
+    [
+     "kaspi_bank",
+     0.0208
+    ],
+    [
+     "baring",
+     0.0179
+    ],
+    [
+     "caspian_group_b_v",
+     0.0107
+    ],
+    [
+     "almex",
+     0.0093
+    ],
+    [
+     "t_kulibayev",
+     0.0078
+    ],
+    [
+     "vl_kim",
+     0.0049
+    ],
+    [
+     "credit_suisse_trust",
+     0.0042
+    ]
+   ],
+   "top_degree": [
+    [
+     "halyk",
+     10
+    ],
+    [
+     "baring",
+     7
+    ],
+    [
+     "almex",
+     6
+    ],
+    [
+     "kaspi_bank",
+     6
+    ],
+    [
+     "vl_kim",
+     5
+    ],
+    [
+     "kazstroyservice",
+     4
+    ],
+    [
+     "astel",
+     3
+    ],
+    [
+     "atf",
+     3
+    ]
+   ],
+   "foreign": 20,
+   "privatization": 0,
+   "degree_gini": 0.3391
+  },
+  {
+   "year": 2007,
+   "edges": 98,
+   "nodes": 79,
+   "weak_components": 13,
+   "largest_share": 0.2405,
+   "new_edges": 89,
+   "relations": {
+    "контроль": 3,
+    "сделки": 17,
+    "собственность": 63,
+    "финансирование": 15
+   },
+   "sectors": {
+    "банк": 9,
+    "государство": 2,
+    "инвестиции": 13,
+    "металлы и добыча": 8,
+    "не указан": 30,
+    "нефть и газ": 3,
+    "пищевая": 1,
+    "прочее": 5,
+    "связь": 2,
+    "строительство": 5,
+    "энергетика": 1
+   },
+   "top_betweenness": [
+    [
+     "halyk",
+     0.0313
+    ],
+    [
+     "t_kulibayev",
+     0.0203
+    ],
+    [
+     "kss_plc",
+     0.02
+    ],
+    [
+     "enrc",
+     0.0188
+    ],
+    [
+     "atf",
+     0.0142
+    ],
+    [
+     "merix",
+     0.011
+    ],
+    [
+     "vl_kim",
+     0.0083
+    ],
+    [
+     "balykshi",
+     0.0057
+    ]
+   ],
+   "top_degree": [
+    [
+     "atf",
+     10
+    ],
+    [
+     "enrc",
+     8
+    ],
+    [
+     "halyk",
+     7
+    ],
+    [
+     "kss_plc",
+     7
+    ],
+    [
+     "t_kulibayev",
+     6
+    ],
+    [
+     "r_aliyev",
+     5
+    ],
+    [
+     "d_nazarbayeva",
+     4
+    ],
+    [
+     "vl_kim",
+     4
+    ]
+   ],
+   "foreign": 15,
+   "privatization": 0,
+   "degree_gini": 0.3605
+  },
+  {
+   "year": 2008,
+   "edges": 45,
+   "nodes": 39,
+   "weak_components": 8,
+   "largest_share": 0.4103,
+   "new_edges": 44,
+   "relations": {
+    "контроль": 4,
+    "сделки": 7,
+    "собственность": 29,
+    "финансирование": 5
+   },
+   "sectors": {
+    "банк": 3,
+    "инвестиции": 16,
+    "металлы и добыча": 6,
+    "не указан": 5,
+    "нефть и газ": 2,
+    "прочее": 2,
+    "связь": 1,
+    "строительство": 4
+   },
+   "top_betweenness": [
+    [
+     "kss_plc",
+     0.0967
+    ],
+    [
+     "t_kulibayev",
+     0.0839
+    ],
+    [
+     "kss_holding_bvi",
+     0.0797
+    ],
+    [
+     "almex",
+     0.0697
+    ],
+    [
+     "credit_suisse",
+     0.0199
+    ],
+    [
+     "troika_dialog",
+     0.0199
+    ],
+    [
+     "turanalem",
+     0.0085
+    ],
+    [
+     "latimer_assets",
+     0.005
+    ]
+   ],
+   "top_degree": [
+    [
+     "kss_plc",
+     7
+    ],
+    [
+     "almex",
+     4
+    ],
+    [
+     "turanalem",
+     4
+    ],
+    [
+     "kipros",
+     3
+    ],
+    [
+     "kss_holding_bvi",
+     3
+    ],
+    [
+     "latimer_assets",
+     3
+    ],
+    [
+     "t_kulibayev",
+     3
+    ],
+    [
+     "a_tiku",
+     2
+    ]
+   ],
+   "foreign": 15,
+   "privatization": 0,
+   "degree_gini": 0.3092
+  },
+  {
+   "year": 2009,
+   "edges": 68,
+   "nodes": 51,
+   "weak_components": 9,
+   "largest_share": 0.3922,
+   "new_edges": 60,
+   "relations": {
+    "контроль": 5,
+    "сделки": 20,
+    "собственность": 31,
+    "совместные действия": 1,
+    "финансирование": 11
+   },
+   "sectors": {
+    "банк": 6,
+    "государство": 3,
+    "инвестиции": 16,
+    "металлы и добыча": 2,
+    "не указан": 8,
+    "нефть и газ": 6,
+    "связь": 3,
+    "страхование и пенсии": 1,
+    "строительство": 4,
+    "торговля": 1,
+    "энергетика": 1
+   },
+   "top_betweenness": [
+    [
+     "samruk",
+     0.1061
+    ],
+    [
+     "turanalem",
+     0.0645
+    ],
+    [
+     "kkb",
+     0.0539
+    ],
+    [
+     "almex",
+     0.0286
+    ],
+    [
+     "halyk",
+     0.0286
+    ],
+    [
+     "kss_plc",
+     0.0261
+    ],
+    [
+     "alliance_bank",
+     0.0147
+    ],
+    [
+     "a_tiku",
+     0.0114
+    ]
+   ],
+   "top_degree": [
+    [
+     "kss_plc",
+     6
+    ],
+    [
+     "turanalem",
+     6
+    ],
+    [
+     "kkb",
+     5
+    ],
+    [
+     "samruk",
+     5
+    ],
+    [
+     "almex",
+     4
+    ],
+    [
+     "halyk",
+     4
+    ],
+    [
+     "kmg",
+     3
+    ],
+    [
+     "a_tiku",
+     2
+    ]
+   ],
+   "foreign": 18,
+   "privatization": 0,
+   "degree_gini": 0.3233
+  },
+  {
+   "year": 2010,
+   "edges": 35,
+   "nodes": 34,
+   "weak_components": 8,
+   "largest_share": 0.3235,
+   "new_edges": 27,
+   "relations": {
+    "контроль": 3,
+    "сделки": 9,
+    "собственность": 20,
+    "финансирование": 3
+   },
+   "sectors": {
+    "банк": 6,
+    "государство": 1,
+    "инвестиции": 12,
+    "металлы и добыча": 3,
+    "не указан": 8,
+    "нефть и газ": 2,
+    "строительство": 2
+   },
+   "top_betweenness": [
+    [
+     "halyk",
+     0.0663
+    ],
+    [
+     "samruk",
+     0.0455
+    ],
+    [
+     "kss_plc",
+     0.0379
+    ],
+    [
+     "t_kulibayev",
+     0.0303
+    ],
+    [
+     "b_utemuratov",
+     0.017
+    ],
+    [
+     "kkb",
+     0.017
+    ],
+    [
+     "a_tiku",
+     0.0114
+    ],
+    [
+     "kipros",
+     0.0019
+    ]
+   ],
+   "top_degree": [
+    [
+     "kss_plc",
+     6
+    ],
+    [
+     "halyk",
+     4
+    ],
+    [
+     "samruk",
+     4
+    ],
+    [
+     "nurbank",
+     3
+    ],
+    [
+     "sofya_sarsenova",
+     3
+    ],
+    [
+     "a_tiku",
+     2
+    ],
+    [
+     "b_utemuratov",
+     2
+    ],
+    [
+     "d_nazarbayeva",
+     2
+    ]
+   ],
+   "foreign": 13,
+   "privatization": 0,
+   "degree_gini": 0.2983
+  },
+  {
+   "year": 2011,
+   "edges": 51,
+   "nodes": 41,
+   "weak_components": 7,
+   "largest_share": 0.2927,
+   "new_edges": 42,
+   "relations": {
+    "контроль": 2,
+    "сделки": 16,
+    "собственность": 30,
+    "финансирование": 3
+   },
+   "sectors": {
+    "банк": 3,
+    "государство": 1,
+    "инвестиции": 16,
+    "металлы и добыча": 3,
+    "не указан": 13,
+    "связь": 1,
+    "страхование и пенсии": 1,
+    "строительство": 2,
+    "торговля": 1
+   },
+   "top_betweenness": [
+    [
+     "kss_global",
+     0.0551
+    ],
+    [
+     "halyk",
+     0.0449
+    ],
+    [
+     "t_kulibayev",
+     0.0397
+    ],
+    [
+     "samruk",
+     0.0244
+    ],
+    [
+     "aquila",
+     0.0231
+    ],
+    [
+     "almex",
+     0.0128
+    ],
+    [
+     "kazakhmys_plc",
+     0.0128
+    ],
+    [
+     "kss_holding_b_v",
+     0.0115
+    ]
+   ],
+   "top_degree": [
+    [
+     "kss_global",
+     8
+    ],
+    [
+     "kazakhmys_plc",
+     5
+    ],
+    [
+     "halyk",
+     4
+    ],
+    [
+     "samruk",
+     4
+    ],
+    [
+     "almex",
+     3
+    ],
+    [
+     "aquila",
+     3
+    ],
+    [
+     "caic",
+     3
+    ],
+    [
+     "t_kulibayev",
+     3
+    ]
+   ],
+   "foreign": 14,
+   "privatization": 0,
+   "degree_gini": 0.3329
+  },
+  {
+   "year": 2012,
+   "edges": 42,
+   "nodes": 44,
+   "weak_components": 10,
+   "largest_share": 0.3182,
+   "new_edges": 41,
+   "relations": {
+    "обеспечение": 1,
+    "сделки": 6,
+    "собственность": 30,
+    "совместные действия": 1,
+    "финансирование": 4
+   },
+   "sectors": {
+    "банк": 3,
+    "государство": 1,
+    "инвестиции": 8,
+    "металлы и добыча": 3,
+    "не указан": 14,
+    "нефть и газ": 3,
+    "прочее": 6,
+    "связь": 4,
+    "страхование и пенсии": 1,
+    "торговля": 1
+   },
+   "top_betweenness": [
+    [
+     "kipros",
+     0.072
+    ],
+    [
+     "almex",
+     0.0432
+    ],
+    [
+     "halyk",
+     0.0255
+    ],
+    [
+     "mercury_1999",
+     0.0244
+    ],
+    [
+     "almapharm_invest",
+     0.0155
+    ],
+    [
+     "kazburgaz",
+     0.0133
+    ],
+    [
+     "rodnik",
+     0.01
+    ],
+    [
+     "global_pharm",
+     0.0055
+    ]
+   ],
+   "top_degree": [
+    [
+     "kipros",
+     7
+    ],
+    [
+     "almapharm_invest",
+     5
+    ],
+    [
+     "rodnik",
+     5
+    ],
+    [
+     "almex",
+     3
+    ],
+    [
+     "halyk",
+     3
+    ],
+    [
+     "b_utemuratov",
+     2
+    ],
+    [
+     "dostar_oil_service",
+     2
+    ],
+    [
+     "global_pharm",
+     2
+    ]
+   ],
+   "foreign": 5,
+   "privatization": 0,
+   "degree_gini": 0.3037
+  },
+  {
+   "year": 2013,
+   "edges": 40,
+   "nodes": 58,
+   "weak_components": 21,
+   "largest_share": 0.1034,
+   "new_edges": 32,
+   "relations": {
+    "правопреемство": 2,
+    "сделки": 9,
+    "собственность": 29
+   },
+   "sectors": {
+    "банк": 10,
+    "инвестиции": 9,
+    "металлы и добыча": 4,
+    "не указан": 25,
+    "нефть и газ": 1,
+    "пищевая": 1,
+    "прочее": 5,
+    "связь": 1,
+    "строительство": 1,
+    "торговля": 1
+   },
+   "top_betweenness": [
+    [
+     "t_kulibayev",
+     0.005
+    ],
+    [
+     "erg",
+     0.0031
+    ],
+    [
+     "ibragimov_family",
+     0.0031
+    ],
+    [
+     "altynalmas",
+     0.0025
+    ],
+    [
+     "halyk",
+     0.0025
+    ],
+    [
+     "ik_fridom_finans",
+     0.0019
+    ],
+    [
+     "astel",
+     0.0006
+    ],
+    [
+     "b_utemuratov",
+     0.0006
+    ]
+   ],
+   "top_degree": [
+    [
+     "erg",
+     3
+    ],
+    [
+     "ibragimov_family",
+     3
+    ],
+    [
+     "ik_fridom_finans",
+     3
+    ],
+    [
+     "t_kulibayev",
+     3
+    ],
+    [
+     "altynalmas",
+     2
+    ],
+    [
+     "astel",
+     2
+    ],
+    [
+     "b_utemuratov",
+     2
+    ],
+    [
+     "esenov",
+     2
+    ]
+   ],
+   "foreign": 6,
+   "privatization": 0,
+   "degree_gini": 0.1887
+  },
+  {
+   "year": 2014,
+   "edges": 37,
+   "nodes": 38,
+   "weak_components": 9,
+   "largest_share": 0.3158,
+   "new_edges": 32,
+   "relations": {
+    "контроль": 6,
+    "обеспечение": 1,
+    "сделки": 11,
+    "собственность": 17,
+    "финансирование": 2
+   },
+   "sectors": {
+    "банк": 8,
+    "государство": 1,
+    "инвестиции": 5,
+    "металлы и добыча": 2,
+    "не указан": 16,
+    "нефть и газ": 1,
+    "прочее": 3,
+    "связь": 1,
+    "строительство": 1
+   },
+   "top_betweenness": [
+    [
+     "samruk",
+     0.0541
+    ],
+    [
+     "b_utemuratov",
+     0.0405
+    ],
+    [
+     "kkb",
+     0.018
+    ],
+    [
+     "n_subkhanberdin",
+     0.018
+    ],
+    [
+     "kss_global",
+     0.015
+    ],
+    [
+     "kazakhmys_plc",
+     0.0075
+    ],
+    [
+     "vl_kim",
+     0.0045
+    ],
+    [
+     "rakishev",
+     0.003
+    ]
+   ],
+   "top_degree": [
+    [
+     "kss_global",
+     5
+    ],
+    [
+     "samruk",
+     5
+    ],
+    [
+     "b_utemuratov",
+     4
+    ],
+    [
+     "kkb",
+     4
+    ],
+    [
+     "n_subkhanberdin",
+     4
+    ],
+    [
+     "kazakhmys_plc",
+     3
+    ],
+    [
+     "turanalem",
+     3
+    ],
+    [
+     "astel",
+     2
+    ]
+   ],
+   "foreign": 4,
+   "privatization": 0,
+   "degree_gini": 0.315
+  },
+  {
+   "year": 2015,
+   "edges": 27,
+   "nodes": 33,
+   "weak_components": 10,
+   "largest_share": 0.2121,
+   "new_edges": 12,
+   "relations": {
+    "правопреемство": 2,
+    "сделки": 4,
+    "собственность": 21
+   },
+   "sectors": {
+    "банк": 7,
+    "инвестиции": 4,
+    "не указан": 18,
+    "нефть и газ": 1,
+    "прочее": 1,
+    "строительство": 1,
+    "энергетика": 1
+   },
+   "top_betweenness": [
+    [
+     "kkb",
+     0.0171
+    ],
+    [
+     "caic",
+     0.0101
+    ],
+    [
+     "catec",
+     0.006
+    ],
+    [
+     "eurasian_bank",
+     0.006
+    ],
+    [
+     "fortebank",
+     0.002
+    ],
+    [
+     "kaspi_bank",
+     0.002
+    ],
+    [
+     "lancaster",
+     0.002
+    ],
+    [
+     "matin",
+     0.002
+    ]
+   ],
+   "top_degree": [
+    [
+     "kkb",
+     5
+    ],
+    [
+     "caic",
+     3
+    ],
+    [
+     "catec",
+     3
+    ],
+    [
+     "eurasian_bank",
+     3
+    ],
+    [
+     "n_subkhanberdin",
+     3
+    ],
+    [
+     "rakishev",
+     3
+    ],
+    [
+     "fortebank",
+     2
+    ],
+    [
+     "kaspi_bank",
+     2
+    ]
+   ],
+   "foreign": 2,
+   "privatization": 0,
+   "degree_gini": 0.2727
+  },
+  {
+   "year": 2016,
+   "edges": 17,
+   "nodes": 17,
+   "weak_components": 5,
+   "largest_share": 0.3529,
+   "new_edges": 14,
+   "relations": {
+    "сделки": 5,
+    "собственность": 12
+   },
+   "sectors": {
+    "банк": 1,
+    "инвестиции": 1,
+    "не указан": 10,
+    "прочее": 1,
+    "связь": 3,
+    "строительство": 1
+   },
+   "top_betweenness": [
+    [
+     "mercury_properties",
+     0.0542
+    ],
+    [
+     "sp_rakhat_otel",
+     0.0333
+    ],
+    [
+     "kazakhtelecom",
+     0.0167
+    ],
+    [
+     "d_kulibayeva",
+     0.0125
+    ],
+    [
+     "t_kulibayev",
+     0.0125
+    ],
+    [
+     "kaz_cam_centre_ltd",
+     0.0042
+    ]
+   ],
+   "top_degree": [
+    [
+     "kazakhtelecom",
+     3
+    ],
+    [
+     "mercury_properties",
+     3
+    ],
+    [
+     "d_kulibayeva",
+     2
+    ],
+    [
+     "kaz_cam_centre_ltd",
+     2
+    ],
+    [
+     "klebanov",
+     2
+    ],
+    [
+     "nurbank",
+     2
+    ],
+    [
+     "nurieva",
+     2
+    ],
+    [
+     "sarsenov_family",
+     2
+    ]
+   ],
+   "foreign": 1,
+   "privatization": 0,
+   "degree_gini": 0.1882
+  },
+  {
+   "year": 2017,
+   "edges": 32,
+   "nodes": 30,
+   "weak_components": 7,
+   "largest_share": 0.3,
+   "new_edges": 27,
+   "relations": {
+    "сделки": 15,
+    "собственность": 17
+   },
+   "sectors": {
+    "банк": 3,
+    "инвестиции": 4,
+    "металлы и добыча": 1,
+    "не указан": 16,
+    "прочее": 3,
+    "связь": 1,
+    "строительство": 1,
+    "торговля": 1
+   },
+   "top_betweenness": [
+    [
+     "rakishev",
+     0.0394
+    ],
+    [
+     "rodnik",
+     0.0222
+    ],
+    [
+     "d_kulibayeva",
+     0.0172
+    ],
+    [
+     "magnum",
+     0.0172
+    ],
+    [
+     "kkb",
+     0.0123
+    ],
+    [
+     "lovou_b_v",
+     0.0099
+    ],
+    [
+     "t_kulibayev",
+     0.0049
+    ],
+    [
+     "dzhaksybekov_family",
+     0.0025
+    ]
+   ],
+   "top_degree": [
+    [
+     "rakishev",
+     5
+    ],
+    [
+     "kkb",
+     4
+    ],
+    [
+     "rodnik",
+     4
+    ],
+    [
+     "bank_rbk",
+     3
+    ],
+    [
+     "d_kulibayeva",
+     3
+    ],
+    [
+     "magnum",
+     3
+    ],
+    [
+     "t_kulibayev",
+     3
+    ],
+    [
+     "vl_kim",
+     3
+    ]
+   ],
+   "foreign": 4,
+   "privatization": 0,
+   "degree_gini": 0.2789
+  },
+  {
+   "year": 2018,
+   "edges": 28,
+   "nodes": 29,
+   "weak_components": 7,
+   "largest_share": 0.3103,
+   "new_edges": 21,
+   "relations": {
+    "правопреемство": 1,
+    "сделки": 17,
+    "собственность": 10
+   },
+   "sectors": {
+    "банк": 6,
+    "инвестиции": 1,
+    "не указан": 14,
+    "нефть и газ": 1,
+    "пищевая": 2,
+    "прочее": 2,
+    "связь": 1,
+    "строительство": 1,
+    "энергетика": 1
+   },
+   "top_betweenness": [
+    [
+     "k_satybaldy",
+     0.0503
+    ],
+    [
+     "klebanov",
+     0.0397
+    ],
+    [
+     "kaspi_bank",
+     0.0344
+    ],
+    [
+     "dzhaksybekov_family",
+     0.0172
+    ],
+    [
+     "jusan",
+     0.0106
+    ],
+    [
+     "amirkhanov",
+     0.0079
+    ],
+    [
+     "catec",
+     0.0079
+    ],
+    [
+     "d_kulibayeva",
+     0.0053
+    ]
+   ],
+   "top_degree": [
+    [
+     "amirkhanov",
+     3
+    ],
+    [
+     "catec",
+     3
+    ],
+    [
+     "dzhaksybekov_family",
+     3
+    ],
+    [
+     "k_satybaldy",
+     3
+    ],
+    [
+     "kaspi_bank",
+     3
+    ],
+    [
+     "klebanov",
+     3
+    ],
+    [
+     "add_invest",
+     2
+    ],
+    [
+     "baiseitov",
+     2
+    ]
+   ],
+   "foreign": 0,
+   "privatization": 0,
+   "degree_gini": 0.24
+  },
+  {
+   "year": 2019,
+   "edges": 6,
+   "nodes": 11,
+   "weak_components": 5,
+   "largest_share": 0.2727,
+   "new_edges": 4,
+   "relations": {
+    "правопреемство": 1,
+    "сделки": 2,
+    "собственность": 3
+   },
+   "sectors": {
+    "банк": 2,
+    "не указан": 4,
+    "пищевая": 1,
+    "прочее": 1,
+    "связь": 1,
+    "строительство": 1,
+    "торговля": 1
+   },
+   "top_betweenness": [
+    [
+     "ogay",
+     0.0222
+    ]
+   ],
+   "top_degree": [
+    [
+     "ogay",
+     2
+    ],
+    [
+     "d_kulibayeva",
+     1
+    ],
+    [
+     "jusan",
+     1
+    ],
+    [
+     "ktz",
+     1
+    ],
+    [
+     "magnum",
+     1
+    ],
+    [
+     "mercury_properties",
+     1
+    ],
+    [
+     "transtelecom",
+     1
+    ],
+    [
+     "tsesnabank",
+     1
+    ]
+   ],
+   "foreign": 0,
+   "privatization": 0,
+   "degree_gini": 0.0758
+  },
+  {
+   "year": 2020,
+   "edges": 64,
+   "nodes": 80,
+   "weak_components": 21,
+   "largest_share": 0.15,
+   "new_edges": 58,
+   "relations": {
+    "сделки": 5,
+    "собственность": 59
+   },
+   "sectors": {
+    "банк": 7,
+    "государство": 1,
+    "инвестиции": 1,
+    "металлы и добыча": 6,
+    "не указан": 48,
+    "нефть и газ": 3,
+    "пищевая": 2,
+    "прочее": 3,
+    "связь": 3,
+    "строительство": 4,
+    "торговля": 2
+   },
+   "top_betweenness": [
+    [
+     "mercury_properties",
+     0.011
+    ],
+    [
+     "kazazot",
+     0.0107
+    ],
+    [
+     "t_kulibayev",
+     0.0097
+    ],
+    [
+     "ya_tskhai",
+     0.0088
+    ],
+    [
+     "karazhyra",
+     0.0078
+    ],
+    [
+     "ogay",
+     0.0042
+    ],
+    [
+     "ablazimov",
+     0.0032
+    ],
+    [
+     "erg",
+     0.0032
+    ]
+   ],
+   "top_degree": [
+    [
+     "erg",
+     5
+    ],
+    [
+     "karazhyra",
+     5
+    ],
+    [
+     "tengri_bank",
+     5
+    ],
+    [
+     "aziya_avto",
+     4
+    ],
+    [
+     "kazazot",
+     4
+    ],
+    [
+     "ya_tskhai",
+     4
+    ],
+    [
+     "b_utemuratov",
+     3
+    ],
+    [
+     "kusto",
+     3
+    ]
+   ],
+   "foreign": 1,
+   "privatization": 0,
+   "degree_gini": 0.2744
+  },
+  {
+   "year": 2021,
+   "edges": 27,
+   "nodes": 30,
+   "weak_components": 9,
+   "largest_share": 0.2,
+   "new_edges": 22,
+   "relations": {
+    "сделки": 19,
+    "собственность": 8
+   },
+   "sectors": {
+    "банк": 1,
+    "инвестиции": 3,
+    "металлы и добыча": 2,
+    "не указан": 18,
+    "прочее": 5,
+    "строительство": 1
+   },
+   "top_betweenness": [
+    [
+     "v_dzhumanbaev",
+     0.016
+    ],
+    [
+     "kz_petrochem",
+     0.0148
+    ],
+    [
+     "amros",
+     0.0099
+    ],
+    [
+     "kanashev",
+     0.0037
+    ],
+    [
+     "vetiul",
+     0.0037
+    ],
+    [
+     "business_fm",
+     0.0025
+    ],
+    [
+     "ogay",
+     0.0025
+    ],
+    [
+     "seitzhanov_family",
+     0.0025
+    ]
+   ],
+   "top_degree": [
+    [
+     "kz_petrochem",
+     4
+    ],
+    [
+     "kazphosphate",
+     3
+    ],
+    [
+     "v_dzhumanbaev",
+     3
+    ],
+    [
+     "vl_kim",
+     3
+    ],
+    [
+     "a_esim",
+     2
+    ],
+    [
+     "altynalmas",
+     2
+    ],
+    [
+     "amros",
+     2
+    ],
+    [
+     "business_fm",
+     2
+    ]
+   ],
+   "foreign": 1,
+   "privatization": 0,
+   "degree_gini": 0.2458
+  },
+  {
+   "year": 2022,
+   "edges": 26,
+   "nodes": 33,
+   "weak_components": 8,
+   "largest_share": 0.1515,
+   "new_edges": 24,
+   "relations": {
+    "сделки": 18,
+    "собственность": 8
+   },
+   "sectors": {
+    "государство": 1,
+    "инвестиции": 3,
+    "металлы и добыча": 1,
+    "не указан": 14,
+    "нефть и газ": 3,
+    "прочее": 4,
+    "связь": 3,
+    "страхование и пенсии": 1,
+    "строительство": 1,
+    "торговля": 2
+   },
+   "top_betweenness": [
+    [
+     "vl_kim",
+     0.0121
+    ],
+    [
+     "astel",
+     0.0101
+    ],
+    [
+     "kmg",
+     0.0101
+    ],
+    [
+     "rakishev",
+     0.0081
+    ],
+    [
+     "abdrakhmanov",
+     0.006
+    ],
+    [
+     "fincraft_seven",
+     0.006
+    ],
+    [
+     "galaz",
+     0.006
+    ],
+    [
+     "golubev",
+     0.006
+    ]
+   ],
+   "top_degree": [
+    [
+     "vl_kim",
+     4
+    ],
+    [
+     "astel",
+     3
+    ],
+    [
+     "galaz",
+     3
+    ],
+    [
+     "kmg",
+     3
+    ],
+    [
+     "turlov",
+     3
+    ],
+    [
+     "abdrakhmanov",
+     2
+    ],
+    [
+     "fincraft_seven",
+     2
+    ],
+    [
+     "golubev",
+     2
+    ]
+   ],
+   "foreign": 1,
+   "privatization": 0,
+   "degree_gini": 0.2517
+  },
+  {
+   "year": 2023,
+   "edges": 28,
+   "nodes": 35,
+   "weak_components": 9,
+   "largest_share": 0.2571,
+   "new_edges": 24,
+   "relations": {
+    "правопреемство": 1,
+    "сделки": 14,
+    "собственность": 13
+   },
+   "sectors": {
+    "банк": 1,
+    "государство": 2,
+    "инвестиции": 1,
+    "металлы и добыча": 4,
+    "не указан": 15,
+    "нефть и газ": 3,
+    "прочее": 2,
+    "связь": 2,
+    "строительство": 2,
+    "торговля": 3
+   },
+   "top_betweenness": [
+    [
+     "lavrentev",
+     0.0446
+    ],
+    [
+     "business_fm",
+     0.0125
+    ],
+    [
+     "qarmet",
+     0.0125
+    ],
+    [
+     "tbn",
+     0.0089
+    ],
+    [
+     "esenov",
+     0.0053
+    ],
+    [
+     "minfin",
+     0.0053
+    ],
+    [
+     "turlov",
+     0.0053
+    ],
+    [
+     "s_kan",
+     0.0018
+    ]
+   ],
+   "top_degree": [
+    [
+     "lavrentev",
+     6
+    ],
+    [
+     "tbn",
+     4
+    ],
+    [
+     "esenov",
+     3
+    ],
+    [
+     "minfin",
+     3
+    ],
+    [
+     "turlov",
+     3
+    ],
+    [
+     "allur",
+     2
+    ],
+    [
+     "business_fm",
+     2
+    ],
+    [
+     "d_kulibayeva",
+     2
+    ]
+   ],
+   "foreign": 1,
+   "privatization": 0,
+   "degree_gini": 0.2857
+  },
+  {
+   "year": 2024,
+   "edges": 36,
+   "nodes": 36,
+   "weak_components": 9,
+   "largest_share": 0.3056,
+   "new_edges": 29,
+   "relations": {
+    "контроль": 1,
+    "сделки": 24,
+    "собственность": 11
+   },
+   "sectors": {
+    "банк": 1,
+    "государство": 1,
+    "инвестиции": 4,
+    "металлы и добыча": 3,
+    "не указан": 17,
+    "нефть и газ": 1,
+    "прочее": 2,
+    "связь": 3,
+    "строительство": 4
+   },
+   "top_betweenness": [
+    [
+     "t_kulibayev",
+     0.0443
+    ],
+    [
+     "tbn",
+     0.0277
+    ],
+    [
+     "karibzhanov",
+     0.0193
+    ],
+    [
+     "ibragimov_family",
+     0.0126
+    ],
+    [
+     "rakishev",
+     0.0126
+    ],
+    [
+     "d_idrisov",
+     0.0084
+    ],
+    [
+     "d_kulibayeva",
+     0.0067
+    ],
+    [
+     "kazmetalinvest",
+     0.005
+    ]
+   ],
+   "top_degree": [
+    [
+     "t_kulibayev",
+     4
+    ],
+    [
+     "tbn",
+     4
+    ],
+    [
+     "d_idrisov",
+     3
+    ],
+    [
+     "d_kulibayeva",
+     3
+    ],
+    [
+     "ibragimov_family",
+     3
+    ],
+    [
+     "karibzhanov",
+     3
+    ],
+    [
+     "rakishev",
+     3
+    ],
+    [
+     "a_utemuratov",
+     2
+    ]
+   ],
+   "foreign": 4,
+   "privatization": 0,
+   "degree_gini": 0.2466
+  },
+  {
+   "year": 2025,
+   "edges": 64,
+   "nodes": 61,
+   "weak_components": 12,
+   "largest_share": 0.1639,
+   "new_edges": 52,
+   "relations": {
+    "сделки": 43,
+    "собственность": 21
+   },
+   "sectors": {
+    "банк": 4,
+    "государство": 1,
+    "инвестиции": 5,
+    "металлы и добыча": 5,
+    "не указан": 29,
+    "нефть и газ": 1,
+    "пищевая": 4,
+    "прочее": 2,
+    "связь": 4,
+    "строительство": 2,
+    "торговля": 4
+   },
+   "top_betweenness": [
+    [
+     "b_utemuratov",
+     0.0186
+    ],
+    [
+     "tbn",
+     0.0153
+    ],
+    [
+     "mercury_properties",
+     0.0102
+    ],
+    [
+     "esenov",
+     0.0093
+    ],
+    [
+     "d_kulibayeva",
+     0.0079
+    ],
+    [
+     "dostar_kommerts",
+     0.0079
+    ],
+    [
+     "dostar_invest",
+     0.0045
+    ],
+    [
+     "eldik_bank",
+     0.0045
+    ]
+   ],
+   "top_degree": [
+    [
+     "b_utemuratov",
+     6
+    ],
+    [
+     "esenov",
+     6
+    ],
+    [
+     "rakishev",
+     4
+    ],
+    [
+     "tbn",
+     4
+    ],
+    [
+     "tolukpaev",
+     4
+    ],
+    [
+     "artykbaev",
+     3
+    ],
+    [
+     "d_kulibayeva",
+     3
+    ],
+    [
+     "kazakhmys_corp",
+     3
+    ]
+   ],
+   "foreign": 3,
+   "privatization": 0,
+   "degree_gini": 0.2646
+  },
+  {
+   "year": 2026,
+   "edges": 128,
+   "nodes": 131,
+   "weak_components": 31,
+   "largest_share": 0.1145,
+   "new_edges": 83,
+   "relations": {
+    "сделки": 12,
+    "собственность": 116
+   },
+   "sectors": {
+    "банк": 12,
+    "государство": 2,
+    "инвестиции": 4,
+    "металлы и добыча": 6,
+    "не указан": 71,
+    "нефть и газ": 1,
+    "пищевая": 1,
+    "прочее": 7,
+    "связь": 4,
+    "страхование и пенсии": 17,
+    "строительство": 2,
+    "торговля": 2,
+    "энергетика": 2
+   },
+   "top_betweenness": [
+    [
+     "t_kulibayev",
+     0.0041
+    ],
+    [
+     "artykbaev",
+     0.0041
+    ],
+    [
+     "shodiev",
+     0.0036
+    ],
+    [
+     "turlov",
+     0.0035
+    ],
+    [
+     "eurasian_bank",
+     0.0033
+    ],
+    [
+     "vyach_kim",
+     0.0027
+    ],
+    [
+     "standard_life",
+     0.0026
+    ],
+    [
+     "erg",
+     0.0022
+    ]
+   ],
+   "top_degree": [
+    [
+     "artykbaev",
+     7
+    ],
+    [
+     "eurasian_bank",
+     7
+    ],
+    [
+     "eurasia_ins",
+     6
+    ],
+    [
+     "eurasia_life",
+     6
+    ],
+    [
+     "t_kulibayev",
+     6
+    ],
+    [
+     "turlov",
+     6
+    ],
+    [
+     "shodiev",
+     5
+    ],
+    [
+     "erg",
+     4
+    ]
+   ],
+   "foreign": 1,
+   "privatization": 0,
+   "degree_gini": 0.3166
+  }
+ ],
+ "periods": [
+  {
+   "start": 1991,
+   "end": 1995,
+   "relations": {
+    "контроль": 0.015,
+    "обеспечение": 0.196,
+    "правопреемство": 0.077,
+    "сделки": 0.05,
+    "собственность": 0.58,
+    "совместные действия": 0.016,
+    "финансирование": 0.067
+   },
+   "edges": 220
+  },
+  {
+   "start": 1996,
+   "end": 1998,
+   "relations": {
+    "контроль": 0.019,
+    "обеспечение": 0.04,
+    "правопреемство": 0.021,
+    "сделки": 0.42,
+    "собственность": 0.338,
+    "совместные действия": 0.009,
+    "финансирование": 0.153
+   },
+   "edges": 290
+  },
+  {
+   "start": 1999,
+   "end": 2020,
+   "relations": {
+    "контроль": 0.031,
+    "обеспечение": 0.011,
+    "правопреемство": 0.018,
+    "сделки": 0.247,
+    "собственность": 0.611,
+    "совместные действия": 0.004,
+    "финансирование": 0.079
+   },
+   "edges": 1747
+  },
+  {
+   "start": 2021,
+   "end": 2024,
+   "relations": {
+    "контроль": 0.007,
+    "обеспечение": 0.0,
+    "правопреемство": 0.009,
+    "сделки": 0.641,
+    "собственность": 0.343,
+    "совместные действия": 0.0,
+    "финансирование": 0.0
+   },
+   "edges": 99
+  }
+ ],
+ "period_choice": {
+  "1": -1032.7,
+  "2": -1077.3,
+  "3": -1086.8,
+  "4": -1093.6,
+  "5": -1077.1,
+  "6": -1044.9,
+  "7": -1010.1
+ }
+}

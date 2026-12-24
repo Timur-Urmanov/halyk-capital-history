@@ -71,6 +71,8 @@ Generated from `code/history/state`; hypotheses are open questions, and unverifi
 - [Одиннадцатый проход: деньги декабря 1999 года и документы зарубежных кредиторов](reports/history/OPEN_TASKS_108.md), [аудит шага 108](reports/history/AUDIT_STEP108.md).
 - [Двенадцатый проход: льготы экспортёров 1993–1995 годов и зарубежные доклады](reports/history/OPEN_TASKS_109.md), [аудит шага 109](reports/history/AUDIT_STEP109.md).
 - [Сверка опорных записей с оригиналами, шаг 111](reports/history/AUDIT_STEP111.md).
+- [Сверка ещё 31 опорной записи, шаг 112](reports/history/AUDIT_STEP112.md).
+- [Весь граф капитала: что видно по всей сети](reports/graph/SUMMARY.md), [интерактивная страница](docs/graph/index.html), [все отчёты анализа](reports/graph/README.md), [метод](code/graph/METHOD.md).
 - [Прежние выводы обзора, до шага 110](reports/history/HYPOTHESIS_OVERVIEW_ARCHIVE.md).
 - [Матрица ревизии гипотез](reports/history/HYPOTHESIS_REVISION.md).
 - [Очередь исследования и журнал проходов](reports/history/RESEARCH_QUEUE.md).

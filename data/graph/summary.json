@@ -1,0 +1,716 @@
+{
+ "step": 113,
+ "raw": 5118,
+ "edges": 4119,
+ "nodes": 1514,
+ "tiers": {
+  "A": 1713,
+  "B": 1491,
+  "C": 759,
+  "D": 156
+ },
+ "clusters": 27,
+ "stable_clusters": 8,
+ "patterns": {
+  "all": {
+   "sales": 275,
+   "sales_price_known": 84,
+   "sales_money_shown": 33,
+   "local_sales": 85,
+   "local_sales_owner_shown": 30,
+   "local_sales_list": [],
+   "deals": 317,
+   "price_known": 82,
+   "money_shown": 33,
+   "legal_buyers": 195,
+   "owner_shown": 53,
+   "person_or_state_shown": 38,
+   "local_buyers": 106,
+   "local_owner_shown": 32
+  },
+  "state": {
+   "sales": 41,
+   "sales_price_known": 19,
+   "sales_money_shown": 6,
+   "local_sales": 6,
+   "local_sales_owner_shown": 4,
+   "local_sales_list": [
+    {
+     "object": "altynalmas",
+     "year": 1997,
+     "buyers": [
+      "altynalmas_too"
+     ],
+     "owner_shown": false
+    },
+    {
+     "object": "turanalem",
+     "year": 1998,
+     "buyers": [
+      "astana_holding"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "halyk",
+     "year": 1998,
+     "buyers": [
+      "delta"
+     ],
+     "owner_shown": false
+    },
+    {
+     "object": "tekeli_kombinat",
+     "year": 1998,
+     "buyers": [
+      "kazzinc"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "halyk",
+     "year": 1999,
+     "buyers": [
+      "komirbank",
+      "asia_invest",
+      "akb_almaty"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "halyk",
+     "year": 2001,
+     "buyers": [
+      "rakhimzhan",
+      "raimbek_bottlers",
+      "mmg",
+      "mercury",
+      "altyn_taraz"
+     ],
+     "owner_shown": true
+    }
+   ],
+   "deals": 49,
+   "price_known": 18,
+   "money_shown": 6,
+   "legal_buyers": 39,
+   "owner_shown": 7,
+   "person_or_state_shown": 3,
+   "local_buyers": 12,
+   "local_owner_shown": 4
+  },
+  "banks": {
+   "sales": 59,
+   "sales_price_known": 15,
+   "sales_money_shown": 11,
+   "local_sales": 29,
+   "local_sales_owner_shown": 15,
+   "local_sales_list": [
+    {
+     "object": "zao_kaspiyskiy",
+     "year": 1996,
+     "buyers": [
+      "md_mt_group",
+      "lukoil_kazakhstan"
+     ],
+     "owner_shown": false
+    },
+    {
+     "object": "turanalem",
+     "year": 1998,
+     "buyers": [
+      "astana_holding"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "zhilstroybank",
+     "year": 1998,
+     "buyers": [
+      "bcc"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "halyk",
+     "year": 1998,
+     "buyers": [
+      "delta"
+     ],
+     "owner_shown": false
+    },
+    {
+     "object": "turanalem",
+     "year": 1998,
+     "buyers": [
+      "kustanayasbest_oao"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "halyk",
+     "year": 1998,
+     "buyers": [
+      "novaya_investitsionnaya_kompaniya"
+     ],
+     "owner_shown": false
+    },
+    {
+     "object": "halyk",
+     "year": 1999,
+     "buyers": [
+      "delta"
+     ],
+     "owner_shown": false
+    },
+    {
+     "object": "halyk",
+     "year": 1999,
+     "buyers": [
+      "komirbank",
+      "asia_invest",
+      "akb_almaty"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "halyk",
+     "year": 2000,
+     "buyers": [
+      "asia_invest"
+     ],
+     "owner_shown": false
+    },
+    {
+     "object": "kazprombank",
+     "year": 2001,
+     "buyers": [
+      "atf"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "halyk",
+     "year": 2001,
+     "buyers": [
+      "kkb"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "halyk",
+     "year": 2001,
+     "buyers": [
+      "rakhimzhan",
+      "raimbek_bottlers",
+      "mmg",
+      "mercury",
+      "altyn_taraz"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "halyk",
+     "year": 2001,
+     "buyers": [
+      "tara_invest",
+      "karat24",
+      "dakot",
+      "atf",
+      "almex",
+      "agys"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "alliance_bank",
+     "year": 2001,
+     "buyers": [
+      "zhana_gasyr",
+      "bayt",
+      "astyk_astana",
+      "almaty_kus"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "apogey_bank",
+     "year": 2002,
+     "buyers": [
+      "atf"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "halyk",
+     "year": 2002,
+     "buyers": [
+      "tara_invest",
+      "karat24",
+      "dakot",
+      "atf",
+      "agys",
+      "almex"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "temirbank",
+     "year": 2002,
+     "buyers": [
+      "visor_ng"
+     ],
+     "owner_shown": false
+    },
+    {
+     "object": "halyk",
+     "year": 2003,
+     "buyers": [
+      "almex"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "halyk",
+     "year": 2004,
+     "buyers": [
+      "almex"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "eximbank_kz",
+     "year": 2005,
+     "buyers": [
+      "catec"
+     ],
+     "owner_shown": false
+    },
+    {
+     "object": "halyk",
+     "year": 2007,
+     "buyers": [
+      "almex"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "atf",
+     "year": 2007,
+     "buyers": [
+      "bank_austria"
+     ],
+     "owner_shown": false
+    },
+    {
+     "object": "halyk",
+     "year": 2009,
+     "buyers": [
+      "almex"
+     ],
+     "owner_shown": true
+    },
+    {
+     "object": "alliance_bank",
+     "year": 2009,
+     "buyers": [
+      "samruk"
+     ],
+     "owner_shown": false
+    },
+    {
+     "object": "halyk",
+     "year": 2009,
+     "buyers": [
+      "samruk"
+     ],
+     "owner_shown": false
+    },
+    {
+     "object": "kkb",
+     "year": 2009,
+     "buyers": [
+      "samruk"
+     ],
+     "owner_shown": false
+    },
+    {
+     "object": "turanalem",
+     "year": 2009,
+     "buyers": [
+      "samruk"
+     ],
+     "owner_shown": false
+    },
+    {
+     "object": "halyk",
+     "year": 2011,
+     "buyers": [
+      "almex"
+     ],
+     "owner_shown": false
+    },
+    {
+     "object": "tsesnabank",
+     "year": 2018,
+     "buyers": [
+      "jusan"
+     ],
+     "owner_shown": false
+    }
+   ],
+   "deals": 87,
+   "price_known": 14,
+   "money_shown": 11,
+   "legal_buyers": 54,
+   "owner_shown": 17,
+   "person_or_state_shown": 14,
+   "local_buyers": 49,
+   "local_owner_shown": 17
+  },
+  "by_period": {
+   "1991–1995": {
+    "sales": 7,
+    "sales_price_known": 3,
+    "sales_money_shown": 2,
+    "local_sales": 0,
+    "local_sales_owner_shown": 0,
+    "local_sales_list": [],
+    "deals": 7,
+    "price_known": 3,
+    "money_shown": 2,
+    "legal_buyers": 5,
+    "owner_shown": 2,
+    "person_or_state_shown": 0,
+    "local_buyers": 0,
+    "local_owner_shown": 0
+   },
+   "1996–1998": {
+    "sales": 59,
+    "sales_price_known": 13,
+    "sales_money_shown": 7,
+    "local_sales": 18,
+    "local_sales_owner_shown": 4,
+    "local_sales_list": [
+     {
+      "object": "zao_kaspiyskiy",
+      "year": 1996,
+      "buyers": [
+       "md_mt_group",
+       "lukoil_kazakhstan"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "kustanayasbest_oao",
+      "year": 1997,
+      "buyers": [
+       "aina_company"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "altynalmas",
+      "year": 1997,
+      "buyers": [
+       "altynalmas_too"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "kustanayasbest_oao",
+      "year": 1997,
+      "buyers": [
+       "astana_holding"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "atyraubalyk",
+      "year": 1997,
+      "buyers": [
+       "kavimpeks"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "karakudukmunai",
+      "year": 1997,
+      "buyers": [
+       "kazakhoil"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "karavan",
+      "year": 1998,
+      "buyers": [
+       "akcept"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "ktk",
+      "year": 1998,
+      "buyers": [
+       "akcept"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "turanalem",
+      "year": 1998,
+      "buyers": [
+       "astana_holding"
+      ],
+      "owner_shown": true
+     },
+     {
+      "object": "zhilstroybank",
+      "year": 1998,
+      "buyers": [
+       "bcc"
+      ],
+      "owner_shown": true
+     },
+     {
+      "object": "kazakhtelecom",
+      "year": 1998,
+      "buyers": [
+       "caih"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "shnos",
+      "year": 1998,
+      "buyers": [
+       "caih"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "halyk",
+      "year": 1998,
+      "buyers": [
+       "delta"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "tekeli_kombinat",
+      "year": 1998,
+      "buyers": [
+       "kazzinc"
+      ],
+      "owner_shown": true
+     },
+     {
+      "object": "kazakhtelecom",
+      "year": 1998,
+      "buyers": [
+       "kkb"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "turanalem",
+      "year": 1998,
+      "buyers": [
+       "kustanayasbest_oao"
+      ],
+      "owner_shown": true
+     },
+     {
+      "object": "halyk",
+      "year": 1998,
+      "buyers": [
+       "novaya_investitsionnaya_kompaniya"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "almatinskii_zavod_tyazhelogo_mashinostroeniya",
+      "year": 1998,
+      "buyers": [
+       "temir_kon"
+      ],
+      "owner_shown": false
+     }
+    ],
+    "deals": 62,
+    "price_known": 13,
+    "money_shown": 7,
+    "legal_buyers": 54,
+    "owner_shown": 5,
+    "person_or_state_shown": 3,
+    "local_buyers": 19,
+    "local_owner_shown": 4
+   },
+   "1999–2011": {
+    "sales": 121,
+    "sales_price_known": 42,
+    "sales_money_shown": 23,
+    "local_sales": 57,
+    "local_sales_owner_shown": 25,
+    "local_sales_list": [],
+    "deals": 149,
+    "price_known": 41,
+    "money_shown": 23,
+    "legal_buyers": 119,
+    "owner_shown": 45,
+    "person_or_state_shown": 34,
+    "local_buyers": 77,
+    "local_owner_shown": 27
+   },
+   "2012–2025": {
+    "sales": 82,
+    "sales_price_known": 22,
+    "sales_money_shown": 1,
+    "local_sales": 9,
+    "local_sales_owner_shown": 1,
+    "local_sales_list": [
+     {
+      "object": "seven_rivers_capital",
+      "year": 2013,
+      "buyers": [
+       "ik_fridom_finans"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "tsesnabank",
+      "year": 2018,
+      "buyers": [
+       "jusan"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "kbtu",
+      "year": 2018,
+      "buyers": [
+       "kmg"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "ivolga",
+      "year": 2018,
+      "buyers": [
+       "olzha_agro"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "kazazot",
+      "year": 2021,
+      "buyers": [
+       "kz_petrochem"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "petrosun",
+      "year": 2022,
+      "buyers": [
+       "kmg"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "aktobe_oil_equipment",
+      "year": 2024,
+      "buyers": [
+       "kazmetalinvest"
+      ],
+      "owner_shown": false
+     },
+     {
+      "object": "abr_plus",
+      "year": 2025,
+      "buyers": [
+       "bank_rbk"
+      ],
+      "owner_shown": true
+     },
+     {
+      "object": "sky_mobile",
+      "year": 2025,
+      "buyers": [
+       "eldik_bank"
+      ],
+      "owner_shown": false
+     }
+    ],
+    "deals": 93,
+    "price_known": 21,
+    "money_shown": 1,
+    "legal_buyers": 16,
+    "owner_shown": 1,
+    "person_or_state_shown": 1,
+    "local_buyers": 9,
+    "local_owner_shown": 1
+   }
+  },
+  "foreign_buyers": {
+   "1991–1995": 5,
+   "1996–1998": 35,
+   "1999–2011": 43,
+   "2012–2025": 7
+  },
+  "foreign_exits": {
+   "1991–1995": 0,
+   "1996–1998": 2,
+   "1999–2011": 1,
+   "2012–2025": 7
+  }
+ },
+ "holding": {
+  "cases": 34,
+  "median_years": 4.0,
+  "up_to_2": 14
+ },
+ "stable_subjects": [
+  "state_kz",
+  "halyk",
+  "kkb",
+  "t_kulibayev",
+  "kaspi_bank",
+  "atf",
+  "turanalem",
+  "almex",
+  "mmg",
+  "kazakhmys_corp",
+  "temirbank",
+  "alliance_bank"
+ ],
+ "anomalies": {
+  "broker": 2,
+  "short_lived": 4,
+  "cycle": 5,
+  "sync_change": 1,
+  "funding_gap": 62,
+  "history_gap": 120,
+  "shared_head": 33,
+  "repeat_intermediary": 1,
+  "address": 19
+ },
+ "time_order": {
+  "observed": 123,
+  "same_month": 15,
+  "forward": 108,
+  "reverse": 122,
+  "expected": 94.0,
+  "p_value": 0.02,
+  "subjects": 22
+ },
+ "structure_economic_C": {
+  "nodes": 1106,
+  "edges": 1517,
+  "weak_components": 69,
+  "largest_share": 0.8409,
+  "articulation_points": 217,
+  "bridges": 685
+ }
+}

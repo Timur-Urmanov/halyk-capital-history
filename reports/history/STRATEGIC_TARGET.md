@@ -44,7 +44,7 @@
 | обзор того времени | 1999-05-28 | сам банк поставлен в «нефтяную группу»; рядом стоят госкомпании, то есть речь о руководстве, а не об акциях | [Разделенная элита (с комментариями читателя)](https://www.neweurasia.info/archive/1999/analitica/05_28_press1.html) |
 | пресса того времени | 2000-10-10 | Korinth, по словам участников сделки, под контролем Т. Кулибаева, у неё большая доля банка; источник фразы о доле не назван | [Kazak clan makes its presence known: Family of President moves into international deals with Nelson Gold bid (The Wall Street Journal, 10.10.2000, S. LeVine) — архивная копия](https://www.neweurasia.info/archive/2000/press_en/10_10_Kazakclan_eng.htm) |
 | слова участника | не найдены | слов Т. Кулибаева о банке до покупки нет | — |
-| документ о покупке | 2001-12 | «Алмэкс» впервые покупает акции, 9,96% (в проспекте — 9,9%) | [Halyk Savings Bank of Kazakhstan, Prospectus (Global Offer of GDRs by Holding Group Almex JSC), ноябрь 2006, с финансовой отчётностью за 2005 и 2004 годы](https://halykbank.com/storage/187/IPO-2006.pdf) |
+| документ о покупке | 2001-12 | «Алмэкс» впервые покупает акции, 9,96% (в проспекте — 9,9%) | [Halyk Savings Bank of Kazakhstan, Prospectus (Global Offer of GDRs by Holding Group Almex JSC), 14 декабря 2006 года, с финансовой отчётностью за 2005 и 2004 годы](https://halykbank.com/storage/187/IPO-2006.pdf) |
 
 ## Модели
 
