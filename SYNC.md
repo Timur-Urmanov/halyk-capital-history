@@ -15,7 +15,8 @@ python scripts/verify_snapshot.py
 python code/history/build.py
 python code/history/report.py
 python scripts/build_halyk_page.py
-python -m pytest -q code/history/tests code/halyk/tests code/graph/tests code/forensic/tests --deselect code/graph/tests/test_graph_real.py::test_all_names_are_resolved_exactly_once
+python -m pytest -q code/history/tests code/halyk/tests code/graph/tests --deselect code/graph/tests/test_graph_real.py::test_all_names_are_resolved_exactly_once
+python -m pytest -q code/forensic/tests
 node code/halyk/tests/dashboard_smoke.cjs
 python scripts/check_docs.py
 python scripts/verify_snapshot.py
