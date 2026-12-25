@@ -185,7 +185,7 @@
 | 2007-06-20 | Алматы Бизнес Групп | KazTransCom | 7,8% голосующих | акционер | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztc_resh_030707.pdf#page=1) |
 | 2007-06-20 | Родник Инк | KazTransCom | 72,7% голосующих | акционер | [KazTransCom / KASE](https://kase.kz/files/emitters/KZTC/kztc_resh_030707.pdf#page=1) |
 | 1997 | Сейтжагипар Артыгалин | Newtech | Участник создания (свидетель) | сообщение, не реестр | [А. Ляхов](https://lyakhov.kz/pancakes/02/020610.shtml) |
-| 1999-03 | Тимур Кулибаев | КазТрансОйл | Президент | должность | [Казатомпром / KASE](https://old.kase.kz/files/emitters/KZAP/kzapf9e1_2010_eng.pdf#page=122) |
+| 1999-03 | Тимур Кулибаев | КазТрансОйл | Президент | должность | [Казатомпром / KASE](https://kase.kz/files/emitters/KZAP/kzapf9e1_2010_eng.pdf) |
 | 2000-05 | Мурат Абдрахманов | КазТрансОйл | Исполнительный директор | должность | [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12) |
 | 2002 | Тимур Кулибаев | КазМунайГаз | Первый вице-президент | должность | [КМГ / KASE](https://kase.kz/files/emitters/KMGZ/kmgzf9_2004.pdf#page=9) |
 | 2003-04-21 | Мурат Абдрахманов | КазМунайГаз | Руководитель ИТ | должность | [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12) |
@@ -841,7 +841,7 @@
 
 Не утверждается, что Кулибаев назначил Артыгалина; не объединять Анвара и Мурата Абдрахмановых.
 
-Источники: [Казатомпром / KASE](https://old.kase.kz/files/emitters/KZAP/kzapf9e1_2010_eng.pdf#page=122); [КМГ / KASE](https://kase.kz/files/emitters/KMGZ/kmgzf9_2004.pdf#page=9); [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12); [КМГ / Номад](https://nomad.su/?a=19-200401070012); [А. Ляхов](https://lyakhov.kz/pancakes/02/020610.shtml); [А. Ляхов](https://lyakhov.kz/editorial/08/e0812.shtml); [РД КМГ / KASE](https://kase.kz/files/emitters/RDGZ/rdgzf71cp_2010.pdf#page=28); [KazTransCom (файл KASE)](https://kase.kz/files/emitters/KZTC/kztcf7_2004.pdf); [Forbes Kazakhstan](https://forbes.kz/articles/na_kapitanskom_mostike_1634525490); [Посольство США в Астане, депеша, опубликована WikiLeaks](https://wikileaks.org/plusd/cables/08ASTANA1121_a.html); [centrasia.org](https://centrasia.org/person2.php?st=1082191694).
+Источники: [Казатомпром / KASE](https://kase.kz/files/emitters/KZAP/kzapf9e1_2010_eng.pdf); [КМГ / KASE](https://kase.kz/files/emitters/KMGZ/kmgzf9_2004.pdf#page=9); [KazTransCom / KASE](https://old.kase.kz/files/emitters/KZTC/kztcf7_2004.pdf#page=12); [КМГ / Номад](https://nomad.su/?a=19-200401070012); [А. Ляхов](https://lyakhov.kz/pancakes/02/020610.shtml); [А. Ляхов](https://lyakhov.kz/editorial/08/e0812.shtml); [РД КМГ / KASE](https://kase.kz/files/emitters/RDGZ/rdgzf71cp_2010.pdf#page=28); [KazTransCom (файл KASE)](https://kase.kz/files/emitters/KZTC/kztcf7_2004.pdf); [Forbes Kazakhstan](https://forbes.kz/articles/na_kapitanskom_mostike_1634525490); [Посольство США в Астане, депеша, опубликована WikiLeaks](https://wikileaks.org/plusd/cables/08ASTANA1121_a.html); [centrasia.org](https://centrasia.org/person2.php?st=1082191694).
 
 ### H-KTC-PRIV
 Проверить переход от управления государственным телеком-активом к частному владению и условия продажи.

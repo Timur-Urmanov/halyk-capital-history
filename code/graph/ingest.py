@@ -107,7 +107,10 @@ def structured():
     # банк или публичная компания не равны своему владельцу, а связь владельца с ними показана отдельно.
     LEGAL = {("ERG / ENRC", "2013-11", "sellers"): (["Вл. Ким"], "Kazakhmys PLC"), ("БТА Банк", "2014-07-04", "buyers"): (["Субханбердин"], "Казкоммерцбанк"),
              ("Казкоммерцбанк", "2017-07", "buyers"): (["Т. Кулибаев", "Д. Кулибаева"], "Halyk Bank"), ("Halyk Bank Кыргызстан", "2024-04", "sellers"): (["Т. Кулибаев", "Д. Кулибаева"], "Halyk Bank"),
-             ("Tenge Bank, Узбекистан", "2025-10", "sellers"): (["Т. Кулибаев", "Д. Кулибаева"], "Halyk Bank")}
+             ("Tenge Bank, Узбекистан", "2025-10", "sellers"): (["Т. Кулибаев", "Д. Кулибаева"], "Halyk Bank"),
+             ("КазАзот", "2021-12-10", "sellers"): (["Т. Кулибаев"], "Joint Resources")}
+    # Доля каждого продавца, если документ её называет: иначе вся доля сделки приписывается каждому.
+    PART = {("КазАзот", "2021-12-10"): {"Joint Resources": 50.0, "Идрисов": 30.0, "Достыбаев": 5.0}}
     seen = set()
     for x in L("elite/deal_details.json"):
         for side in ("sellers", "buyers"):
@@ -118,7 +121,7 @@ def structured():
         kw = dict(tx=x["date"], amount=x["price_usd_m"] if one else None, currency="USD млн" if x["price_usd_m"] and one else None, pct=x["stake_pct"], sources=["elite:" + i for i in x["source_ids"]], grade=g, event=ev, asset="elite:" + x["asset"], note=f"{x['asset']}: {x['stake_text'] or ''}")
         if (x["asset"], x["date"]) == ("24,5% «Казахтелекома»", "2016-07"): kw.update(modality="reported", note="24,5% «Казахтелекома»: две версии. Forbes называл владельцем пакета Нуриеву и писал о продаже. Биржа со слов эмитента назвала сделку передачей внутри одной группы и владельцем всех трёх фирм — Александра Клебанова.")
         for b in x["buyers"]:
-            for s in ([] if x["asset"].startswith("Qarmet") else x["sellers"]): E("elite_deals", s, b, "privatization" if s.startswith("Государство") else "sale", **kw)
+            for s in ([] if x["asset"].startswith("Qarmet") else x["sellers"]): E("elite_deals", s, b, "privatization" if s.startswith("Государство") else "sale", **{**kw, "pct": PART.get((x["asset"], x["date"]), {}).get(s, kw["pct"])})
             E("elite_deals", b, x["asset"], "acquire", **kw)
     assert seen == set(LEGAL), set(LEGAL) - seen
     for x in L("beyond/owners.json"):

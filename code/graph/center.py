@@ -41,6 +41,12 @@ def verdict(runs, who="halyk"):
     if pos(main) <= 3 and all(pos(x) <= 3 for x in less): return "место банка устойчиво к составу отраслей"
     return "место банка зависит от состава изученных отраслей"
 
+def order(runs, a="kkb", b="halyk", gap=0.01):
+    """Кто из двух впереди. Порядок считаем показанным, только если разрыв не меньше gap и ни одна отрасль его не меняет."""
+    share = lambda r, v: (r["economic"]["focus"][v] or [0, 0.0])[1]; d = {k: share(r, a) - share(r, b) for k, r in runs.items() if k == "всё вместе" or k.startswith("без отрасли: ")}; m = d["всё вместе"]
+    if abs(m) < gap or any(x * m <= 0 for x in d.values()): return None
+    return a if m > 0 else b
+
 _JOB = []
 def _one(i):
     es, p = _JOB[i]; t = table(es, p); return dict(focus=focus(t), top=top(t), subjects=len(t))
@@ -77,6 +83,8 @@ def text(d, name, pre, later=()):
         "## Как читать", "- Расчёт «до конца 2012 года» не включает связи без даты, поэтому его доли сравнивают только между собой.\n- «Без отрасли» убирает связи, которые держатся только на записях этой отрасли в этом круге. Прежние записи о ней остаются.\n- Проверка убирает только записи этого круга. Сбор начинался с Народного банка, и о банках собрано больше документов, чем о заводах. Поэтому устойчивость к отраслям не исключает перекоса самого собрания.\n- Условия: [center_prereg_120.json](../../code/graph/input/center_prereg_120.json)."]
     for step, x, pr in later:   # следующий круг: другие отрасли, то же правило
         b = pr["baseline"]; out += [f"## Круг шага {step}: другие отрасли", f"Правило прежнее, записано до сбора. **Вывод: {x['verdict']}.**"]
+        if step != later[-1][0]: out += ["Места пересчитаны на нынешнем графе, поэтому в них вошли и записи следующих кругов."]
+        if "order_rule" in pr: o = order(x["runs"]); out += [f"Кто второй после государства: {'впереди ' + name[o] if o else 'порядок двух банков не различается'}. Правило: {pr['order_rule']}"]
         for q in PROJ:
             out += [f"### {title[q]}", tab(["Расчёт", *who[1:]], [[f"До круга, шаг {b['step']}", *(p(b[q].get(v)) for v in FOCUS[1:])]] + [[k, *(p(r[q]["focus"][v]) for v in FOCUS[1:])] for k, r in x["runs"].items() if not k.startswith("только связи")])]
         s = x["separate"]; out += [f"Новых субъектов, известных только по этому кругу: {s['new_subjects']}. Не соединены с самой большой частью сети: {s['new_outside_core']}. Полностью новых отдельных частей: {s['new_independent_parts']}.", f"Условия: [center_prereg_{step}.json](../../code/graph/input/center_prereg_{step}.json)."]

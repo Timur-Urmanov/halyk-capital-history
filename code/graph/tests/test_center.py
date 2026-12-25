@@ -24,3 +24,8 @@ def test_later_rounds_use_the_same_rule():
         assert f"Круг шага {k}" in (R / "reports/graph/18_CENTER.md").read_text(encoding="utf-8") and q["baseline"]["step"] == int(k) - 1
     pre = L("code/graph/input/center_prereg_122.json"); name = {e["id"]: e["label"] for e in L("data/graph/entities.json")["entities"]}
     assert "До круга, шаг 121" in C.text(D, name, P, [(122, D, pre)])
+def test_order_of_two_banks_needs_a_clear_gap():
+    """Близкие места не объявляются порядком: нужен разрыв и согласие всех расчётов без одной отрасли."""
+    r = lambda *x: {k: {"economic": {"focus": {"kkb": [2, a], "halyk": [3, b]}}} for k, (a, b) in zip(("всё вместе", "без отрасли: а", "без государства"), x)}
+    assert C.order(r((.20, .10), (.18, .10), (.1, .2))) == "kkb" and C.order(r((.10, .20), (.10, .18), (.1, .2))) == "halyk"
+    assert C.order(r((.167, .164), (.17, .16), (.1, .2))) is None and C.order(r((.20, .10), (.10, .11), (.2, .1))) is None

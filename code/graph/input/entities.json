@@ -683,7 +683,8 @@
    "aliases": [
     "Агропромбанк, затем Наурыз Банк",
     "Агропромбанк, выкуп собственных акций",
-    "Агропромбанк"
+    "Агропромбанк",
+    "Наурыз Банк Казахстана"
    ],
    "basis": "Вторая запись — сам банк как покупатель своих акций (H160)",
    "active_from": null,
@@ -3105,19 +3106,6 @@
    "active_to": null
   },
   {
-   "id": "mainkain",
-   "name": "Майнкаинзолото",
-   "type": "company",
-   "sector": "металлы и добыча",
-   "country": "KZ",
-   "aliases": [
-    "Майнкаинзолото"
-   ],
-   "basis": "elite_deals, 2025",
-   "active_from": null,
-   "active_to": null
-  },
-  {
    "id": "rense",
    "name": "Rense Enterprises",
    "type": "foreign_company",
@@ -4006,7 +3994,7 @@
    "aliases": [
     "ТОО Kazakhstan Petrochemicals"
    ],
-   "basis": "elite_deals, 2021",
+   "basis": "Покупатель 85% «КазАзота» 10 декабря 2021 года. Не ТОО «PetroChemicalCompany» и не ТОО «SBPetrochemical» 2014 года.",
    "active_from": null,
    "active_to": null
   },
@@ -5113,7 +5101,7 @@
    "aliases": [
     "RG Brands Kazakhstan"
    ],
-   "basis": "beyond, 2020",
+   "basis": "Дочерняя компания АО «RG Brands» по его отчёту за первое полугодие 2026 года; отдельная фирма",
    "active_from": null,
    "active_to": null
   },
@@ -6043,9 +6031,10 @@
    "aliases": [
     "Идрисов",
     "Идрисов Д.А.",
-    "Д. Идрисов"
+    "Д. Идрисов",
+    "Динмухамет Идрисов"
    ],
-   "basis": "beyond: КазАзот, 2020",
+   "basis": "Динмухамет Идрисов, основатель и акционер «Ордабасы». Журнал Forbes 2014 года называет его и продавцом «Матен Петролеум», и покупателем Банка RBK.",
    "active_from": null,
    "active_to": null
   },
@@ -11967,8 +11956,8 @@
    "id": "u_sarsenov",
    "name": "У. Сарсенов",
    "type": "person",
-   "sector": null,
-   "country": null,
+   "sector": "торговля",
+   "country": "KZ",
    "aliases": [
     "У. Сарсенов"
    ],
@@ -13074,7 +13063,7 @@
    "id": "akvest",
    "name": "Аквест",
    "type": "company",
-   "sector": null,
+   "sector": "торговля",
    "country": "KZ",
    "aliases": [
     "Аквест"
@@ -13529,7 +13518,7 @@
    "id": "kamkor_kholding",
    "name": "Камкор-Холдинг",
    "type": "holding",
-   "sector": null,
+   "sector": "торговля",
    "country": "KZ",
    "aliases": [
     "Камкор-Холдинг"
@@ -13594,12 +13583,13 @@
    "id": "kazakhstan_kommertsiya",
    "name": "Казахстан-Коммерция",
    "type": "company",
-   "sector": null,
+   "sector": "торговля",
    "country": "KZ",
    "aliases": [
-    "Казахстан-Коммерция"
+    "Казахстан-Коммерция",
+    "Казахстан-Коммерция (внешнеэкономическая ассоциация)"
    ],
-   "basis": "Единственное написание; записи: H2278",
+   "basis": "Названа среди учредителей «Медеу-банка» (H2278). По интервью главы 2001 года — внешнеэкономическая ассоциация, зарегистрированная 15 сентября 1989 года.",
    "active_from": null,
    "active_to": null
   },
@@ -15000,12 +14990,13 @@
    "id": "fintraco",
    "name": "Fintraco",
    "type": "foreign_company",
-   "sector": "инвестиции",
-   "country": null,
+   "sector": "строительство",
+   "country": "TR",
    "aliases": [
-    "Fintraco"
+    "Fintraco",
+    "Финтрако"
    ],
-   "basis": "Единственное написание; записи: H2533",
+   "basis": "Распоряжения премьер-министра № 469-р 1996 года и № 201-р 1998 года называют «Финтрако» турецкой фирмой и подрядчиком стройки. В записи H2533 Fintraco — тоже строительная компания",
    "active_from": null,
    "active_to": null
   },
@@ -15979,7 +15970,8 @@
    "sector": "инвестиции",
    "country": "JP",
    "aliases": [
-    "Марубени"
+    "Марубени",
+    "Marubeni"
    ],
    "basis": "Единственное написание; записи: H2718",
    "active_from": null,
@@ -16982,7 +16974,8 @@
    "sector": "прочее",
    "country": "KZ",
    "aliases": [
-    "Алматинский завод Поршень"
+    "Алматинский завод Поршень",
+    "Алматинский завод «Поршень»"
    ],
    "basis": "Единственное написание; записи: H1220",
    "active_from": null,
@@ -17216,9 +17209,10 @@
    "sector": "прочее",
    "country": "KZ",
    "aliases": [
-    "Металлист"
+    "Металлист",
+    "Уральский завод «Металлист»"
    ],
-   "basis": "Единственное написание; записи: H1220",
+   "basis": "Уральский оборонный завод; в 1996 году передан Реабилитационному банку, в 2000–2002 годах на 90% государственный.",
    "active_from": null,
    "active_to": null
   },
@@ -17229,22 +17223,10 @@
    "sector": "прочее",
    "country": "KZ",
    "aliases": [
-    "Павлодарский тракторный завод"
-   ],
-   "basis": "Единственное написание; записи: H2840",
-   "active_from": null,
-   "active_to": null
-  },
-  {
-   "id": "pavlodartraktor",
-   "name": "Павлодартрактор",
-   "type": "company",
-   "sector": "прочее",
-   "country": "KZ",
-   "aliases": [
+    "Павлодарский тракторный завод",
     "Павлодартрактор"
    ],
-   "basis": "Единственное написание; записи: H2888, H2895, H2896",
+   "basis": "Постановления 1995–1998 годов называют его АО «Павлодартрактор».",
    "active_from": null,
    "active_to": null
   },
@@ -18022,7 +18004,8 @@
    "sector": "металлы и добыча",
    "country": "KZ",
    "aliases": [
-    "Актюбинский хромовый завод"
+    "Актюбинский хромовый завод",
+    "Актюбинский завод хромовых соединений"
    ],
    "basis": "Единственное написание; записи: H1605",
    "active_from": null,
@@ -18812,28 +18795,16 @@
    "active_to": null
   },
   {
-   "id": "otrar_vneshnetorgovaya_kompaniya",
-   "name": "Отрар (внешнеторговая компания)",
-   "type": "company",
-   "sector": "торговля",
-   "country": "KZ",
-   "aliases": [
-    "Отрар (внешнеторговая компания)"
-   ],
-   "basis": "Единственное написание; записи: H3794",
-   "active_from": null,
-   "active_to": null
-  },
-  {
    "id": "otyrar",
    "name": "Отырар",
    "type": "company",
    "sector": "торговля",
    "country": "KZ",
    "aliases": [
-    "Отырар"
+    "Отырар",
+    "Отрар (внешнеторговая компания)"
    ],
-   "basis": "Единственное написание; записи: H2823, H2888, H3804",
+   "basis": "Государственная внешнеторговая компания при министерстве внешнеэкономических связей. «Отрар» — другое написание (H3794, H2888, H3804, постановление № 1309 от 29 декабря 1993 года).",
    "active_from": null,
    "active_to": null
   },
@@ -21726,11 +21697,13 @@
    "id": "maikainzoloto",
    "name": "Майкаинзолото",
    "type": "company",
-   "aliases": [],
+   "aliases": [
+    "Майнкаинзолото"
+   ],
    "country": "KZ",
    "sector": "металлы и добыча",
    "confidence": "established",
-   "basis": "В реестре узла нет; «Майкаинский ГОК» в прессе — то же предприятие."
+   "basis": "«Майкаинский ГОК» в прессе и «Майнкаинзолото» в обзоре Forbes — то же предприятие: один продавец, месяц и доля сделки 2025 года"
   },
   {
    "id": "east_point_holdings",
@@ -21940,7 +21913,7 @@
    "country": "KZ",
    "sector": "инвестиции",
    "confidence": "established",
-   "basis": "казахстанское АО; не путать с узлом Joint Technologies"
+   "basis": "Казахстанское АО; продавец 50% «КазАзота» в 2021 году. Не путать с узлом Joint Technologies и с самим Т. Кулибаевым."
   },
   {
    "id": "gerat",
@@ -24207,7 +24180,9 @@
    "id": "resmi_group",
    "name": "Resmi Group",
    "type": "holding",
-   "aliases": [],
+   "aliases": [
+    "ТОО «Resmi Group Ltd»"
+   ],
    "country": "KZ",
    "sector": "инвестиции",
    "confidence": "established",
@@ -24221,7 +24196,7 @@
    "country": "KZ",
    "sector": "пищевая",
    "confidence": "established",
-   "basis": "регистрация 25.06.1997; правопреемство не показано"
+   "basis": "Первая регистрация 25 июня 1997 или 22 июня 1998 года: источники расходятся. 27 марта 2001 года перерегистрировано в открытое общество"
   },
   {
    "id": "prg_bottlers",
@@ -24726,10 +24701,10 @@
    "name": "Goldbelt Resources",
    "type": "foreign_company",
    "aliases": [],
-   "country": null,
+   "country": "CA",
    "sector": "металлы и добыча",
    "confidence": "established",
-   "basis": "страна в заметке не указана"
+   "basis": "Канадская компания: годовой отчёт за 2003 финансовый год"
   },
   {
    "id": "andas_altyn",
@@ -26109,7 +26084,7 @@
    "country": "KZ",
    "sector": "пищевая",
    "confidence": "established",
-   "basis": "АО 2004 года; преемство с ТОО 1997 года и с фирмой 2020 года документом не показано, пока не сливать"
+   "basis": "Акционерное общество, преемник ТОО «RG Brands» с 27 марта 2001 года по сообщению биржи"
   },
   {
    "id": "kosmis",
@@ -26135,7 +26110,9 @@
    "id": "bta_asset_mgmt",
    "name": "BTA Asset Management",
    "type": "company",
-   "aliases": [],
+   "aliases": [
+    "Premier Asset Management"
+   ],
    "country": "KZ",
    "sector": "страхование и пенсии",
    "confidence": "established",
@@ -26245,11 +26222,14 @@
    "id": "abs_balkhash",
    "name": "АБС-Балхаш",
    "type": "company",
-   "aliases": [],
+   "aliases": [
+    "ГРК «Балхаш»",
+    "ГРК «АБС-Балхаш»"
+   ],
    "country": "KZ",
    "sector": "металлы и добыча",
    "confidence": "established",
-   "basis": "Золотодобывающая фирма, банкрот"
+   "basis": "Золотодобывающая фирма, раньше горнорудная компания «Балхаш»; банкрот с 23 февраля 2005 года"
   },
   {
    "id": "odak",
@@ -26811,7 +26791,9 @@
    "id": "doszhan_temir_zholy",
    "name": "Досжан темир жолы",
    "type": "company",
-   "aliases": [],
+   "aliases": [
+    "Досжан темир жолы (ДТЖ)"
+   ],
    "country": "KZ",
    "sector": "строительство",
    "confidence": "established",
@@ -29321,7 +29303,9 @@
    "id": "polymetal_international",
    "name": "Polymetal International plc",
    "type": "foreign_company",
-   "aliases": [],
+   "aliases": [
+    "Polymetal International"
+   ],
    "country": "GB",
    "sector": "металлы и добыча",
    "confidence": "established",
@@ -29857,7 +29841,7 @@
    "country": "KZ",
    "sector": "инвестиции",
    "confidence": "established",
-   "basis": "Владельцы не названы"
+   "basis": "Владельцем в 2005/06 году отчёт Max Petroleum называет Г. Качшапова. На 2003 год владелец не показан."
   },
   {
    "id": "max_petroleum",
@@ -30477,7 +30461,7 @@
    "country": null,
    "sector": "инвестиции",
    "confidence": "established",
-   "basis": "зарубежный фонд; страна регистрации в прочитанном тексте не названа"
+   "basis": "Закрытый фонд, акции в списке Ирландской биржи, по документу 2005 года. Страна регистрации не названа."
   },
   {
    "id": "kazakhstan_asset_management",
@@ -30487,7 +30471,7 @@
    "country": "VG",
    "sector": "инвестиции",
    "confidence": "established",
-   "basis": "по газете, зарегистрирована на Британских Виргинских островах, владелец из Малайзии"
+   "basis": "Кредитор прежнего держателя 51% карагандинского завода. По газете, зарегистрирована на Британских Виргинских островах."
   },
   {
    "id": "central_asia_cement",
@@ -30507,7 +30491,7 @@
    "country": "MY",
    "sector": "строительство",
    "confidence": "established",
-   "basis": "создана в Лабуане; не Steppe Capital"
+   "basis": "Создана 17 сентября 2004 года в Лабуане, Малайзия. С 2005 года в Лондоне, на площадке AIM. Не Steppe Capital."
   },
   {
    "id": "asian_investment_mgmt_services",
@@ -30523,7 +30507,9 @@
    "id": "azmi_wan_hamzah",
    "name": "Тан Шри Азми Ван Хамза",
    "type": "person",
-   "aliases": [],
+   "aliases": [
+    "Азми Ван Хамза"
+   ],
    "country": "MY",
    "sector": null,
    "confidence": "established",
@@ -30859,7 +30845,2187 @@
    "country": "US",
    "sector": "инвестиции",
    "confidence": "established",
-   "basis": "Собственный отчёт 2024 года; тождество с New Century Holding — гипотеза."
+   "basis": "Собственный отчёт 2024 года. Тождество с New Century Holding — гипотеза: Forbes Kazakhstan раскрывает так сокращение NCH, документа самой компании нет"
+  },
+  {
+   "id": "shymkentfosfor_zao",
+   "name": "ЗАО «Шымкентфосфор»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Дочернее общество АО «Фосфор», выделено в начале 1998 года; с самим «Фосфором» не сливать."
+  },
+  {
+   "id": "yutek_lukoil",
+   "name": "ЮТЭК-ЛУКойл",
+   "type": "company",
+   "aliases": [],
+   "country": null,
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Газета называет её казахстанско-российско-узбекской; с «ЛУКОЙЛом» не сливать."
+  },
+  {
+   "id": "zhambyl_phosphorus_plants",
+   "name": "Фосфорные предприятия Жамбылской области",
+   "type": "group",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Собирательный узел: «Каратау», «Нодфос», суперфосфатный завод и связанные предприятия. С «Казфосфором» и «Казфосфатом» не сливать."
+  },
+  {
+   "id": "inekon_group",
+   "name": "Инекон Групп",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "CZ",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "В реестре такого узла нет; имя взято из документа."
+  },
+  {
+   "id": "kasex_sa",
+   "name": "KASEX S.A.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Страна в документе не названа."
+  },
+  {
+   "id": "texuna_international",
+   "name": "Texuna International Limited",
+   "type": "foreign_company",
+   "aliases": [
+    "«Тексуна Интернешнл Лимитед»"
+   ],
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "В документе имя дано по-русски: «Тексуна Интернешнл Лимитед». Это владелец Texuna Chemicals, а не она сама."
+  },
+  {
+   "id": "special_chemical_li",
+   "name": "Special Chemical Incorporation",
+   "type": "foreign_company",
+   "aliases": [
+    "Spesial Chemical Incorporation"
+   ],
+   "country": "LI",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "Имя в документе напечатано с опечаткой."
+  },
+  {
+   "id": "kazazot_bv",
+   "name": "Kazazot B.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "NL",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Нидерландская фирма, с заводом «КазАзот» не сливать."
+  },
+  {
+   "id": "toex_bv",
+   "name": "Toex B.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "NL",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "В реестре такого узла нет; имя взято из документа."
+  },
+  {
+   "id": "carina_properties_bv",
+   "name": "Carina Properties Holdings B.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "NL",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Страна следует из формы B.V."
+  },
+  {
+   "id": "petrochemicalcompany_too",
+   "name": "ТОО «PetroChemicalCompany»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Не путать с ТОО Kazakhstan Petrochemicals."
+  },
+  {
+   "id": "sbpetrochemical_too",
+   "name": "ТОО «SBPetrochemical»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "В реестре такого узла нет; имя взято из документа."
+  },
+  {
+   "id": "b_dzholshiev",
+   "name": "Б. Джолшиев",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "Прежний держатель 30% завода по годовому отчёту."
+  },
+  {
+   "id": "amg_management_too",
+   "name": "ТОО «AMG Management»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Доверительный управляющий, не владелец."
+  },
+  {
+   "id": "kazazot_prime",
+   "name": "ТОО «KazAzot Prime»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Связанная фирма, не сам завод."
+  },
+  {
+   "id": "chromachem",
+   "name": "Chromachem",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "BE",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Бельгийской её называет газета."
+  },
+  {
+   "id": "capella_invest",
+   "name": "Capella Invest",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "BE",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Бельгийской её называет газета."
+  },
+  {
+   "id": "valmore_commercial",
+   "name": "Valmore Commercial",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "BE",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Бельгийской её называет газета."
+  },
+  {
+   "id": "kaustik_pavlodar",
+   "name": "АО «Каустик» (Павлодар)",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "АО на базе Павлодарского химзавода; газета называет его в августе 2002 года. Документа о переходе имущества нет."
+  },
+  {
+   "id": "tsentrstroyenergo_too",
+   "name": "ТОО «Центрстройэнерго»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "В реестре такого узла нет; имя взято из документа."
+  },
+  {
+   "id": "oht_trading_house",
+   "name": "ТОО «Торговый дом „Объединенные химические технологии“»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "В реестре такого узла нет; имя взято из документа."
+  },
+  {
+   "id": "technoart_cz",
+   "name": "Техноарт",
+   "type": "foreign_company",
+   "aliases": [
+    "ТесhnоАRТ"
+   ],
+   "country": "CZ",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Чешская строительная фирма, в перечне 1997 года записана как ТесhnоАRТ."
+  },
+  {
+   "id": "fund_novaya_stolitsa",
+   "name": "Фонд «Новая столица»",
+   "type": "fund",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "государство",
+   "confidence": "established",
+   "basis": "Внебюджетный фонд, 1995–1998 годы."
+  },
+  {
+   "id": "upravlenie_delami_prezidenta",
+   "name": "Управление делами Президента",
+   "type": "state",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "государство",
+   "confidence": "established",
+   "basis": "Отдельный орган; с Администрацией президента не сливать."
+  },
+  {
+   "id": "k_dorstroy",
+   "name": "К-Дорстрой",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Не сливать с «Казахдорстроем»."
+  },
+  {
+   "id": "kazakhdorstroy",
+   "name": "Казахдорстрой",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Товарищество; с российским «Каздорстроем» не сливать."
+  },
+  {
+   "id": "afdan",
+   "name": "Afdan",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Казахстанский участник дорожного контракта 1997 года."
+  },
+  {
+   "id": "zhezkazgan_zholdary",
+   "name": "Жезказган жолдары",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Казахстанский участник дорожного контракта 1997 года."
+  },
+  {
+   "id": "balfour_beatty",
+   "name": "Balfour Beatty",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "GB",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Британская строительная компания."
+  },
+  {
+   "id": "mensel",
+   "name": "Mensel",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "TR",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Турецкая строительная компания."
+  },
+  {
+   "id": "balfour_mensel_group_1997",
+   "name": "Balfour Beatty — Mensel — Afdan — Жезказган жолдары",
+   "type": "group",
+   "aliases": [],
+   "country": null,
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Подрядчики одного контракта; получатель платежей назван вместе, без разбивки."
+  },
+  {
+   "id": "todini",
+   "name": "Todini Costruzioni Generali",
+   "type": "foreign_company",
+   "aliases": [
+    "Todini"
+   ],
+   "country": "IT",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Итальянская строительная компания."
+  },
+  {
+   "id": "webuild",
+   "name": "WeBuild",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "IT",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Итальянская строительная компания."
+  },
+  {
+   "id": "corporation_abe",
+   "name": "Корпорация ABE",
+   "type": "company",
+   "aliases": [
+    "Корпорация АВЕ",
+    "ABE Corporation"
+   ],
+   "country": "KZ",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "В «Панораме» название дано кириллицей, «АВЕ»; проспект и отчётность называют то же общество и тот же «Желдорстрой»."
+  },
+  {
+   "id": "zheldorstroy",
+   "name": "Желдорстрой",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "На конец 2009 года дочерняя компания корпорации ABE."
+  },
+  {
+   "id": "vostochny_express_kz",
+   "name": "Восточный экспресс KZ",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Товарищество, 80 акций концессионера в октябре 2007 года."
+  },
+  {
+   "id": "kazzhol_invest",
+   "name": "КАЗЖОЛ ИНВЕСТ",
+   "type": "company",
+   "aliases": [
+    "Казжол-Инвест",
+    "Казжол Инвест"
+   ],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Не сливать с фирмой «Казжол курылыс» 1996 года: общего признака нет."
+  },
+  {
+   "id": "batys_transit",
+   "name": "Батыс транзит",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "Концессионер линии электропередачи."
+  },
+  {
+   "id": "mekhenergostroy",
+   "name": "Мехэнергострой",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Товарищество, держатель 80% «Батыс транзита»."
+  },
+  {
+   "id": "transstroymost",
+   "name": "Трансстроймост",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Мостостроительное общество из Капшагая."
+  },
+  {
+   "id": "punj_lloyd_kazakhstan",
+   "name": "Punj Lloyd Kazakhstan",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Казахстанская фирма индийской Punj Lloyd."
+  },
+  {
+   "id": "m_sedov",
+   "name": "М. Седов",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Назван в проспекте 2005 года как член правления; других признаков не переносить."
+  },
+  {
+   "id": "dtj_bond_buyers",
+   "name": "Неназванные покупатели облигаций «Досжан темир жолы»",
+   "type": "unknown_party",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "страхование и пенсии",
+   "confidence": "established",
+   "basis": "Большей частью пенсионные фонды, поимённо не названы."
+  },
+  {
+   "id": "john_laing",
+   "name": "John Laing",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "GB",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Строитель терминала аэропорта Астаны."
+  },
+  {
+   "id": "alarko",
+   "name": "Alarko",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "TR",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Турецкая строительная группа."
+  },
+  {
+   "id": "express_dtj_shareholder",
+   "name": "Экспресс (акционер «Досжан темир жолы»)",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Держать отдельно до документа о смене названия или передаче акций."
+  },
+  {
+   "id": "kulibaev_aa_transstroymost",
+   "name": "Кулибаев А. А. (акционер «Трансстроймоста», 2006 год)",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Назван в выписке из реестра акционеров на 1 июля 2006 года; полное имя не раскрыто, тождество с другими людьми открыто."
+  },
+  {
+   "id": "kazzoloto",
+   "name": "Каззолото",
+   "type": "association",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "советское объединение, предшественник «Алтыналмаса»"
+  },
+  {
+   "id": "kazalmazzoloto",
+   "name": "Казалмаззолото",
+   "type": "association",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "государственный консорциум, предшественник «Алтыналмаса»"
+  },
+  {
+   "id": "a_begalinov",
+   "name": "А. Бегалинов",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "президент «Алтыналмаса» в 1995 году и глава Orient Gold в 2000 году; тождество подтверждает вопрос журналиста о прежней должности"
+  },
+  {
+   "id": "orient_gold",
+   "name": "Orient Gold",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "инвестиционно-промышленная компания, глава — А. Бегалинов"
+  },
+  {
+   "id": "artel_balkhash",
+   "name": "Старательская артель «Балхаш»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "советская артель, из которой выросла «ГРК „Балхаш“»"
+  },
+  {
+   "id": "b_luzin",
+   "name": "Б. Лузин",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "президент «ГРК „Балхаш“» в 1997 году; с однофамильцами не объединять"
+  },
+  {
+   "id": "kazakhgold",
+   "name": "KazakhGold",
+   "type": "foreign_company",
+   "aliases": [
+    "KazakhGold Group Limited",
+    "Polyus Gold International"
+   ],
+   "country": "GB",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "KazakhGold Group Limited, с июля 2011 года Polyus Gold International; в реестре упоминалась только в тексте. Источник 2005 года пишет о регистрации в Соединённом Королевстве, газета 2013 года называет её джерсийской"
+  },
+  {
+   "id": "kazakhgold_ipo_investors",
+   "name": "Инвесторы размещения KazakhGold 2005 года",
+   "type": "unknown_party",
+   "aliases": [],
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "покупатели расписок по именам не названы; заменяет «институциональные инвесторы»"
+  },
+  {
+   "id": "assaubayev_family",
+   "name": "Семья Асаубаевых",
+   "type": "family",
+   "aliases": [],
+   "country": null,
+   "sector": null,
+   "confidence": "established",
+   "basis": "Reuters в ноябре 2005 года назвало семью владельцами KazakhGold; К. Асаубаев записан отдельно"
+  },
+  {
+   "id": "polyus_gold",
+   "name": "«Полюс Золото»",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "RU",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "российская компания, материнская для Jenington"
+  },
+  {
+   "id": "institute_project_bv",
+   "name": "Institute Project B.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "NL",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "покупатель «Казахалтына», владельцы не раскрыты"
+  },
+  {
+   "id": "financial_services_bv",
+   "name": "Financial Services B.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "NL",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "акционер «Казахалтына»; владельцы показаны только на 2020 год"
+  },
+  {
+   "id": "vtb_bank_europe",
+   "name": "VTB Bank (Europe)",
+   "type": "bank",
+   "aliases": [],
+   "country": "DE",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "европейская дочерняя организация группы ВТБ; с «Валют-Транзит Банком» не путать"
+  },
+  {
+   "id": "central_asia_resources_holding",
+   "name": "Central Asia Resources Holding Ltd",
+   "type": "holding",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "создан в МФЦА в январе 2026 года; не путать с австралийской Central Asia Resources Limited"
+  },
+  {
+   "id": "m_abulgazin",
+   "name": "М. Абулгазин",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "Мади Абулгазин; с Д. Абулгазиным и узлом «Абулгазины» не объединять, родство источником не показано"
+  },
+  {
+   "id": "vega_holding_aifc",
+   "name": "Vega Holding Ltd",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Фирма в Международном финансовом центре «Астана»; с ТОО «Вега» не объединять"
+  },
+  {
+   "id": "central_mine_reserves",
+   "name": "Central Mine Reserves Ltd",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "фирма в МФЦА, акционер холдинга-покупателя"
+  },
+  {
+   "id": "apex_central_asia_investments",
+   "name": "Apex Central Asia Investments Pte. Ltd.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "SG",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "единственный участник Central Mine Reserves; с Apex из Оснабрюка не объединять"
+  },
+  {
+   "id": "carh_bondholders_2026",
+   "name": "Покупатели облигаций Central Asia Resources Holding 2026 года",
+   "type": "unknown_party",
+   "aliases": [],
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "покупатели не названы"
+  },
+  {
+   "id": "gouden_reserves_kazakhstan",
+   "name": "Gouden Reserves Kazakhstan Limited",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Покупатель «Майкаинзолота» по раскрытию на бирже; с Gouden Reserves B.V. не объединять"
+  },
+  {
+   "id": "abs_balkhash_syndicate_2000",
+   "name": "Синдикат банков, заём АБС-Балхаш 2000 года",
+   "type": "unknown_party",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "четыре названных банка, доли не раскрыты"
+  },
+  {
+   "id": "alel",
+   "name": "Алел",
+   "type": "company",
+   "aliases": [
+    "ФИК «Алел»"
+   ],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "Финансово-инвестиционная корпорация «Алел», Семипалатинск; с «Алель Агро» не объединять"
+  },
+  {
+   "id": "dabney_industries",
+   "name": "Dabney Industries",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "CA",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "прежняя управляющая Суздальского, поглощена Celtic в 2000 году"
+  },
+  {
+   "id": "danae_resources",
+   "name": "Danae Resources NL",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "AU",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "австралийский акционер «Алел»"
+  },
+  {
+   "id": "celtic_resources",
+   "name": "Celtic Resources",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "IE",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "Celtic Resources Holdings plc; в реестре была только в тексте записи о Нежданинском"
+  },
+  {
+   "id": "rab_capital",
+   "name": "RAB Capital",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "GB",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "управляющая фондами, покупавшими акции Celtic"
+  },
+  {
+   "id": "hambledon_mining_bvi",
+   "name": "Hambledon Mining (BVI)",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "VG",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "Hambledon Mining Company Limited, создана в 1997 году; дочерняя фирма лондонской компании"
+  },
+  {
+   "id": "hambledon_mining_plc",
+   "name": "Hambledon Mining",
+   "type": "foreign_company",
+   "aliases": [
+    "Hambledon Mining plc",
+    "Goldbridges",
+    "Altyn Plc"
+   ],
+   "country": "GB",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "Hambledon Mining plc, позднее Goldbridges и Altyn plc; с фирмой с Виргинских островов не сливать"
+  },
+  {
+   "id": "sekisovskoe",
+   "name": "Секисовское",
+   "type": "asset",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "месторождение и фирма, которой принадлежат права"
+  },
+  {
+   "id": "n_bridgen",
+   "name": "Н. Бриджен",
+   "type": "person",
+   "aliases": [],
+   "country": null,
+   "sector": null,
+   "confidence": "established",
+   "basis": "Основатель Hambledon, бывший финансовый директор Bakyrchik; гражданство не проверено"
+  },
+  {
+   "id": "a_shomaev",
+   "name": "А. Шомаев",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "назван гражданином Казахстана, директор Hambledon"
+  },
+  {
+   "id": "salix_ltd",
+   "name": "Salix",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "VG",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Salix Limited, полностью принадлежала Н. Бриджену"
+  },
+  {
+   "id": "african_resources",
+   "name": "African Resources",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "KY",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "African Resources Limited, создана для покупки Hambledon; зарегистрирована на Каймановых островах"
+  },
+  {
+   "id": "blackwill_trade",
+   "name": "Blackwill Trade",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "действовала вместе с African Resources, владельцы не раскрыты"
+  },
+  {
+   "id": "orion_minerals",
+   "name": "Orion Minerals",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "ТОО, владелец прав на Комаровское"
+  },
+  {
+   "id": "terra_minerals_exploration",
+   "name": "Terra Minerals Exploration",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "акционер AltynEx в 2015 году; с Terra Holding и «Терра менеджмент» не объединять"
+  },
+  {
+   "id": "linkorn_limited",
+   "name": "Linkorn",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "акционер AltynEx в 2015 году, владельцы не раскрыты"
+  },
+  {
+   "id": "alhambra_resources",
+   "name": "Alhambra Resources",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "CA",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "истец в международном арбитраже"
+  },
+  {
+   "id": "saga_creek_gold",
+   "name": "Сага Крик Голд",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "совместное предприятие, дочерняя фирма Alhambra"
+  },
+  {
+   "id": "us_ca_enterprise_fund",
+   "name": "Американский фонд поддержки предпринимательства в Центральной Азии",
+   "type": "fund",
+   "aliases": [],
+   "country": "US",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Кредитор RG Brands в 1999 году. С казахстанским государственным Фондом поддержки предпринимательства не сливать."
+  },
+  {
+   "id": "premier_insurance",
+   "name": "Premier страхование",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "страхование и пенсии",
+   "confidence": "established",
+   "basis": "Страховщик группы Resmi, уже упомянут в тексте реестра. С Premier Asset Management и Premier Development Company не сливать."
+  },
+  {
+   "id": "gk_resmi",
+   "name": "Группа компаний RESMI",
+   "type": "holding",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Вероятно, прежняя Resmi Group: у обеих дочерней компанией был один финансовый дом RESMI. Документ о переименовании не прочитан, поэтому пока не сливать."
+  },
+  {
+   "id": "successful_investment_trust",
+   "name": "Successful Investment Trust",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Товарищество, акционер по выписке 2012 года; владельцы неизвестны."
+  },
+  {
+   "id": "future_capital_partners_fund",
+   "name": "Future Capital Partners",
+   "type": "fund",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Закрытый паевой фонд рискового инвестирования, акционер по выписке 2012 года. С Capital Partners не сливать."
+  },
+  {
+   "id": "b_oymen",
+   "name": "Б. Оймен",
+   "type": "person",
+   "aliases": [],
+   "country": null,
+   "sector": null,
+   "confidence": "established",
+   "basis": "Партнёр по Capital Partners, второго упоминания в реестре нет."
+  },
+  {
+   "id": "samsung_center_moscow",
+   "name": "Samsung-центр в Москве",
+   "type": "asset",
+   "aliases": [],
+   "country": "RU",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Офисное здание в Большом Гнездниковском переулке. С торговым предприятием «Казахстан — Самсунг» не сливать."
+  },
+  {
+   "id": "aareal_merrill_club_2007",
+   "name": "Aareal Bank и Merrill Lynch",
+   "type": "group",
+   "aliases": [],
+   "country": null,
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "Группа кредиторов гостиницы; доли банков неизвестны."
+  },
+  {
+   "id": "eurohypo",
+   "name": "Eurohypo",
+   "type": "bank",
+   "aliases": [],
+   "country": "DE",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "Немецкий банк, кредитор «Метрополиса»."
+  },
+  {
+   "id": "migros_ticaret",
+   "name": "Migros Ticaret",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "TR",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "Вероятно, новое название Migros Turk: тот же «Рамстор» и та же страна. Документ о смене названия не прочитан, преемство не показывать как установленное."
+  },
+  {
+   "id": "evrazia_almaty",
+   "name": "TOO Evrazia Almaty",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Покупатель «Рамстора»; владельцы неизвестны. С торговым центром «Евразия» в Астане и страховой группой «Евразия» не сливать."
+  },
+  {
+   "id": "add_invest_properties",
+   "name": "ADD Invest Properties",
+   "type": "company",
+   "aliases": [
+    "Karoc"
+   ],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Прежде называлась Karoc. Узел ADD Invest уже есть, но полное название другое; без реестровой записи не сливать."
+  },
+  {
+   "id": "adem_market",
+   "name": "торговый комплекс «Адем»",
+   "type": "asset",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "Крытый рынок в Алматы, открыт в ноябре 2002 года."
+  },
+  {
+   "id": "altyn_orda_former_owners",
+   "name": "прежние совладельцы рынка «Алтын Орда»",
+   "type": "unknown_party",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "Частных лиц по именам не называем."
+  },
+  {
+   "id": "altyn_orda_new_owners",
+   "name": "новые владельцы рынка «Алтын Орда»",
+   "type": "unknown_party",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "Среди них издание называет ТОО «Компания номер один»; частных лиц не называем."
+  },
+  {
+   "id": "a_karapetyan",
+   "name": "А. Карапетян",
+   "type": "person",
+   "aliases": [],
+   "country": null,
+   "sector": null,
+   "confidence": "established",
+   "basis": "Руководил «Бахусом» 23 года по другой статье того же журнала."
+  },
+  {
+   "id": "a_kiselev_bakhus",
+   "name": "А. Киселёв",
+   "type": "person",
+   "aliases": [],
+   "country": null,
+   "sector": null,
+   "confidence": "established",
+   "basis": "Главный бухгалтер и генеральный директор «Бахуса»; с однофамильцами не сливать."
+  },
+  {
+   "id": "tashkulak_i_k",
+   "name": "Ташкулак и К",
+   "type": "company",
+   "aliases": [
+    "AsiaDistillery"
+   ],
+   "country": "KZ",
+   "sector": "пищевая",
+   "confidence": "established",
+   "basis": "С 2019 года AsiaDistillery — то же юридическое лицо."
+  },
+  {
+   "id": "tealand",
+   "name": "Tealand",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "неизвестно",
+   "confidence": "established",
+   "basis": "Товарищество, переданное RG Brands в 2002 году; чем занималось, источник не говорит."
+  },
+  {
+   "id": "deutsche_aig_logistics_2007",
+   "name": "Deutsche Bank и AIG",
+   "type": "group",
+   "aliases": [],
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Консорциум покупателей складов; доли неизвестны."
+  },
+  {
+   "id": "vatt_corp",
+   "name": "корпорация «ВАТТ»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "Собственник рынка «Адем» по газете 2002 года. С «БАТТ» не объединять без документа."
+  },
+  {
+   "id": "d_personnel",
+   "name": "D-Personnel",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Покупатель фонда в 2021 году."
+  },
+  {
+   "id": "pls_investstroi",
+   "name": "PLS инвестиционно-строительная компания",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Не сливать с PLS-ТМ: владельцы в 2007–2009 годах спорны."
+  },
+  {
+   "id": "pls_tm",
+   "name": "PLS-ТМ",
+   "type": "company",
+   "aliases": [
+    "PLS-TM"
+   ],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Держатель акций АЗТМ с 2009 года."
+  },
+  {
+   "id": "aztm_land_309",
+   "name": "Имущество АЗТМ (3,09 га)",
+   "type": "asset",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Участок и здания, проданные в мае 2007 года."
+  },
+  {
+   "id": "a_duoba",
+   "name": "А. Дуоба",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": null,
+   "confidence": "established",
+   "basis": "Участник «Премиумвагонкомплекта», назван двумя изданиями."
+  },
+  {
+   "id": "biznes_invest_uk",
+   "name": "Бизнес-Инвест",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Управляющая компания паевого фонда."
+  },
+  {
+   "id": "vostokmashzavod",
+   "name": "Востокмашзавод",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Усть-Каменогорск."
+  },
+  {
+   "id": "ziksto",
+   "name": "ЗИКСТО",
+   "type": "company",
+   "aliases": [
+    "АО «ЗИКСТО»"
+   ],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Петропавловский вагонный завод."
+  },
+  {
+   "id": "kazakhstan_engineering",
+   "name": "Казахстан инжиниринг",
+   "type": "holding",
+   "aliases": [
+    "НК «Казахстан инжиниринг»",
+    "Kazakhstan Engineering"
+   ],
+   "country": "KZ",
+   "sector": "государство",
+   "confidence": "established",
+   "basis": "Национальная компания, создана в 2003 году."
+  },
+  {
+   "id": "kazruno",
+   "name": "КазРуно",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Прежнее имя — «Семтекс», Семипалатинск."
+  },
+  {
+   "id": "l_berdus",
+   "name": "Л. Бердус",
+   "type": "person",
+   "aliases": [],
+   "country": null,
+   "sector": null,
+   "confidence": "established",
+   "basis": "Акционер 2010 года и президент того же завода в 1999 году."
+  },
+  {
+   "id": "munaimash",
+   "name": "Мунаймаш",
+   "type": "company",
+   "aliases": [
+    "АО «Мунаймаш»"
+   ],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Петропавловск; прежнее имя — Завод исполнительных механизмов."
+  },
+  {
+   "id": "nak_korgau",
+   "name": "НАК «Коргау»",
+   "type": "holding",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "государство",
+   "confidence": "established",
+   "basis": "Не путать с пенсионным фондом «Коргау» и «Коргау Инвест»."
+  },
+  {
+   "id": "novtekh_mash_ogneupor",
+   "name": "Новые технологии в машиностроении и огнеупорах",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Главный акционер Востокмашзавода в 2010 году."
+  },
+  {
+   "id": "nurbol_nazarbayev",
+   "name": "Нурбол Назарбаев",
+   "type": "person",
+   "aliases": [],
+   "country": null,
+   "sector": null,
+   "confidence": "established",
+   "basis": "Отдельный человек; инициал «Н.» в тексте не использовать, чтобы не спутать с Нурсултаном Назарбаевым."
+  },
+  {
+   "id": "premiumvagonkomplekt",
+   "name": "Премиумвагонкомплект",
+   "type": "company",
+   "aliases": [
+    "ПремиумВагонКомплект"
+   ],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "ТОО, акционер ЗИКСТО."
+  },
+  {
+   "id": "semei_teri",
+   "name": "Семей Терi",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Управляющий комбинатом с мая 2000 года."
+  },
+  {
+   "id": "semipalatinsk_kozhmeh",
+   "name": "Семипалатинский кожевенно-меховой комбинат",
+   "type": "company",
+   "aliases": [
+    "Кожмех"
+   ],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Позже АО «Кожмех»."
+  },
+  {
+   "id": "semipalatinsk_mashzavod",
+   "name": "Семипалатинский машиностроительный завод",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Входил в «Казахстан инжиниринг»."
+  },
+  {
+   "id": "zenit_uralsk",
+   "name": "Уральский завод «Зенит»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Входил в «Казахстан инжиниринг»."
+  },
+  {
+   "id": "transremmash_ru",
+   "name": "ТрансРемМаш",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "RU",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "В отчёте 2014 года указана Россия."
+  },
+  {
+   "id": "elkam_perm",
+   "name": "Элкам (Пермь)",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "RU",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Производитель насосного оборудования."
+  },
+  {
+   "id": "elkam_munaimash",
+   "name": "Элкам Мунаймаш",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "ТОО, не сливать с пермским «Элкамом» и самим заводом."
+  },
+  {
+   "id": "e_salduzi",
+   "name": "Э. Салдузи",
+   "type": "person",
+   "aliases": [],
+   "country": null,
+   "sector": null,
+   "confidence": "established",
+   "basis": "Владелец половины «PLS-ТМ» с 2020 года, по прессе."
+  },
+  {
+   "id": "yutex",
+   "name": "Ютекс",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Шымкент; не путать с «Южтексом»."
+  },
+  {
+   "id": "buyer_munaimash_2021",
+   "name": "Покупатель 30% «Мунаймаша» (не назван)",
+   "type": "unknown_party",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "неизвестно",
+   "confidence": "established",
+   "basis": "Источник не называет покупателя."
+  },
+  {
+   "id": "buyer_ukaz_2004",
+   "name": "Покупатель 49,42% арматурного завода (не назван)",
+   "type": "unknown_party",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "неизвестно",
+   "confidence": "established",
+   "basis": "Источник не называет покупателя."
+  },
+  {
+   "id": "unicorn_ventures_iom",
+   "name": "Unicorn Ventures Limited",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "IM",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Фирма с острова Мэн; владельцы не названы."
+  },
+  {
+   "id": "michael_wilson_partners",
+   "name": "Michael Wilson & Partners",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Юридическая фирма, акционер Steppe Cement."
+  },
+  {
+   "id": "crichton_watt_family",
+   "name": "семья Д. Крайтон-Уотта",
+   "type": "family",
+   "aliases": [],
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Так держатель назван в документах Steppe Cement. Страна не указана."
+  },
+  {
+   "id": "javier_del_ser",
+   "name": "Х. Дель Сер",
+   "type": "person",
+   "aliases": [],
+   "country": "ES",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Гражданин Испании, исполнительный директор Steppe Cement в 2005 году, по документу для биржи."
+  },
+  {
+   "id": "cement_engineering_consultancy",
+   "name": "Cement Engineering Consultancy Ltd (CEC)",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": null,
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "Держатель 51% завода с 1998 года. Дочерняя фирма малайзийской компании; её собственная страна регистрации не названа."
+  },
+  {
+   "id": "g_kachshapov",
+   "name": "Г. Качшапов",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Владелец Samek по отчётности Max Petroleum."
+  },
+  {
+   "id": "horizon_services_nv",
+   "name": "Horizon Services N.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": null,
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Доля в фирмах Samek; страна регистрации в прочитанных отчётах не названа, по форме N.V. её не выводить."
+  },
+  {
+   "id": "madiran_investment",
+   "name": "Madiran Investment B.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "NL",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Отчёт называет её то нидерландской, то фирмой Нидерландских Антил. Держала Samek International с блоками A и E."
+  },
+  {
+   "id": "sherpico_investments",
+   "name": "Sherpico Investments Limited",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "GB",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Британская фирма."
+  },
+  {
+   "id": "oriental_limited_kachshapov",
+   "name": "Oriental Limited",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": null,
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Фирма Г. Качшапова по отчёту Max Petroleum за 2007/08 год. Название распространённое, с другими Oriental не объединять."
+  },
+  {
+   "id": "navona_communications",
+   "name": "Navona Communications Corporation",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "BM",
+   "sector": "связь",
+   "confidence": "established",
+   "basis": "Бермудская фирма, по документу SEC."
+  },
+  {
+   "id": "cable_wireless",
+   "name": "Cable & Wireless",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "GB",
+   "sector": "связь",
+   "confidence": "established",
+   "basis": "Публичная британская компания."
+  },
+  {
+   "id": "eurasian_industrial_company",
+   "name": "Евразийская промышленная компания",
+   "type": "holding",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Продавец 75% «Шубаркуль Комир» в 2012 году. По отчёту ENRC, принадлежала её акционерам-основателям."
+  },
+  {
+   "id": "interport_development",
+   "name": "Interport Development Pte. Ltd.",
+   "type": "foreign_company",
+   "aliases": [
+    "Inter Port Development Pte Ltd (Сингапур)"
+   ],
+   "country": "SG",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Владельцы не названы. С PSA International не связывать."
+  },
+  {
+   "id": "aktau_north_terminal",
+   "name": "Актауский Морской Северный Терминал",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Терминал для зерна, металла и контейнеров, создан в 2014 году. Не «Ак Бидай-Терминал»."
+  },
+  {
+   "id": "ktz_express",
+   "name": "KTZ Express",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Дочерняя фирма железнодорожной компании."
+  },
+  {
+   "id": "aktau_sea_port",
+   "name": "Актауский международный морской торговый порт",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "Государственный торговый порт. Не аэропорт Актау и не нефтебаза «Артис Оверсис»."
+  },
+  {
+   "id": "bd_associates_ghana",
+   "name": "BD Associates (Ghana) Ltd",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "GH",
+   "sector": "пищевая",
+   "confidence": "established",
+   "basis": "Ганская дочерняя фирма, 100%, производство какао."
+  },
+  {
+   "id": "steppe_placing_2006",
+   "name": "институциональные инвесторы размещения Steppe Cement, 2006 (не названы)",
+   "type": "unknown_party",
+   "aliases": [],
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Собирательный покупатель; в объявлении не назван."
+  },
+  {
+   "id": "alga_caspiygas",
+   "name": "Алга КаспийГаз",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "Держатель прав на Астраханский блок."
+  },
+  {
+   "id": "bd_associates_uk_registry",
+   "name": "BD Associates (UK) Limited (британский реестр)",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "GB",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "Фирма из британского реестра, создана в апреле 2003 года. С акционером «Рахата» не слита: тождество — гипотеза."
+  },
+  {
+   "id": "napco_invest_trust_sc",
+   "name": "Napco Invest Trust (Сейшелы)",
+   "type": "fund",
+   "aliases": [],
+   "country": "SC",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Держатель 549 тысяч акций британской BD Associates в 2006–2015 годах. Участники не названы."
+  },
+  {
+   "id": "napco_trust_mu",
+   "name": "Napco Trust (Маврикий)",
+   "type": "fund",
+   "aliases": [],
+   "country": "MU",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Траст по праву Маврикия, в отчётах BD Associates с 2016 года. Участники и доли известны только на 2018 год."
+  },
+  {
+   "id": "interros",
+   "name": "Интеррос",
+   "type": "foreign_company",
+   "aliases": [
+    "Интерросс"
+   ],
+   "country": "RU",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Российская фирма, в 1995 году управляла холдингом «Ульба». В акте имя написано «Интерросс»."
+  },
+  {
+   "id": "ulba_holding",
+   "name": "ГХК «Ульба»",
+   "type": "holding",
+   "aliases": [
+    "Государственная холдинговая компания «Ульба»"
+   ],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "Государственная холдинговая компания «Ульба», 1995 год. С Ульбинским заводом не сливать: это разные юридические лица."
+  },
+  {
+   "id": "ulba_metallurgical",
+   "name": "Ульбинский металлургический завод",
+   "type": "company",
+   "aliases": [
+    "АО «Ульбинский металлургический завод»"
+   ],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "Акционерное общество «Ульбинский металлургический завод» в Усть-Каменогорске."
+  },
+  {
+   "id": "cogema",
+   "name": "COGEMA",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "FR",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "Французская ядерная компания, учредитель «Катко»."
+  },
+  {
+   "id": "katco",
+   "name": "Катко",
+   "type": "company",
+   "aliases": [
+    "СП «Катко»"
+   ],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "урановое СП"
+  },
+  {
+   "id": "zarechnoye",
+   "name": "Заречное",
+   "type": "company",
+   "aliases": [
+    "СП «Заречное»"
+   ],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "урановое СП"
+  },
+  {
+   "id": "tvel",
+   "name": "ТВЭЛ",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "RU",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "участник «Заречного»"
+  },
+  {
+   "id": "tenex",
+   "name": "Техснабэкспорт",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "RU",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "участник «Заречного»"
+  },
+  {
+   "id": "armz",
+   "name": "Атомредметзолото",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "RU",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "участник «Заречного», покупатель и продавец «Каратау»"
+  },
+  {
+   "id": "kara_balta",
+   "name": "Кара-Балтинский горнорудный комбинат",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "KG",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "участник «Заречного»"
+  },
+  {
+   "id": "appak",
+   "name": "АППАК",
+   "type": "company",
+   "aliases": [
+    "ТОО «АППАК»"
+   ],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "СП на Западном Мынкудуке"
+  },
+  {
+   "id": "kansai_electric",
+   "name": "Kansai Electric Power",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "JP",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "участник «АППАК»"
+  },
+  {
+   "id": "power_system_international",
+   "name": "Power System International Limited",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "VG",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Фирма с Британских Виргинских островов. С 2017 года принадлежит «Казатомпрому», держала 9,95% Energy Asia."
+  },
+  {
+   "id": "energy_asia_bvi",
+   "name": "Energy Asia (BVI) Limited",
+   "type": "foreign_company",
+   "aliases": [
+    "Energy Asia Limited"
+   ],
+   "country": "VG",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Фирма с Британских Виргинских островов, держала доли в «Байкен-U» и «Кызылкуме»."
+  },
+  {
+   "id": "energy_asia_holdings_bvi",
+   "name": "Energy Asia Holdings (BVI) Limited",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "VG",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "продавец 2018 года; отдельное лицо от Energy Asia (BVI) Limited"
+  },
+  {
+   "id": "baiken_u",
+   "name": "Байкен-U",
+   "type": "company",
+   "aliases": [
+    "ТОО «Байкен-U»"
+   ],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "урановое ТОО"
+  },
+  {
+   "id": "kyzylkum_uranium",
+   "name": "СП «Кызылкум»",
+   "type": "company",
+   "aliases": [
+    "ТОО «Кызылкум»"
+   ],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "Урановая фирма на участке Северный Хорасан, создана в 2005 году."
+  },
+  {
+   "id": "effective_energy_nv",
+   "name": "Effective Energy N.V.",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": null,
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "Страна не показана: форма N.V. есть и в Нидерландах, и на Кюрасао. Владельца источники называют по-разному."
+  },
+  {
+   "id": "uranium_one",
+   "name": "Uranium One",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "CA",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "Канадская урановая компания. До слияния с ней UrAsia Energy была отдельной компанией."
+  },
+  {
+   "id": "sino_kaz_uranium",
+   "name": "Beijing Sino-Kaz Uranium Resources Investment",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "CN",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "дочерняя фирма гуандунской атомной корпорации"
+  },
+  {
+   "id": "eureka_mining",
+   "name": "Eureka Mining",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "GB",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "сторона СП «Моликен»"
+  },
+  {
+   "id": "irtysh_chemmet",
+   "name": "Иртышский химико-металлургический завод",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "Завод делал ниобий и тантал; в 1997 году признан банкротом, по прессе."
+  },
+  {
+   "id": "dinatron",
+   "name": "Динатрон",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "RU",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "покупатель завода по статье"
+  },
+  {
+   "id": "toshiba",
+   "name": "Toshiba",
+   "type": "foreign_company",
+   "aliases": [
+    "Toshiba Corporation"
+   ],
+   "country": "JP",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "Японская компания. В 2007 году дала «Казатомпрому» право вернуть ей акции холдингов, владевших Westinghouse."
+  },
+  {
+   "id": "tokyo_electric_power",
+   "name": "Tokyo Electric Power",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "JP",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "косвенный участник Energy Asia по проспекту 2010 года"
+  },
+  {
+   "id": "chubu_electric_power",
+   "name": "Chubu Electric Power",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "JP",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "косвенный участник Energy Asia по проспекту 2010 года"
+  },
+  {
+   "id": "tohoku_electric_power",
+   "name": "Tohoku Electric Power",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "JP",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "косвенный участник Energy Asia по проспекту 2010 года"
+  },
+  {
+   "id": "kyushu_electric_power",
+   "name": "Kyushu Electric Power",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "JP",
+   "sector": "энергетика",
+   "confidence": "established",
+   "basis": "косвенный участник Energy Asia по проспекту 2010 года"
+  },
+  {
+   "id": "budenovskoye_jv",
+   "name": "СП «Буденовское»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "СП 2016 года"
+  },
+  {
+   "id": "sumitomo_corporation",
+   "name": "Sumitomo Corporation",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "JP",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "Японский торговый дом, участник «АППАК». Консорциум Sumitomo и Fujikura — другое лицо."
+  },
+  {
+   "id": "karatau_uranium",
+   "name": "Каратау (уран)",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "металлы и добыча",
+   "confidence": "established",
+   "basis": "Урановое ТОО «Каратау», создано в 2005 году, участок 2 месторождения Буденовское. Фосфорный комбинат «Каратау» — другое предприятие."
+  },
+  {
+   "id": "kazkoopvneshtorg",
+   "name": "Казкоопвнешторг",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "республиканское объединение Казпотребсоюза, акты 1991 и 1993 годов"
+  },
+  {
+   "id": "kazinterkoop",
+   "name": "Казинтеркооп",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "совместная внешнеэкономическая фирма, акт 1992 года"
+  },
+  {
+   "id": "gossnab_kz",
+   "name": "Госснаб РК",
+   "type": "state",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "государство",
+   "confidence": "established",
+   "basis": "государственный комитет по материально-техническому снабжению"
+  },
+  {
+   "id": "soyuzkoopvneshtorg",
+   "name": "Союзкоопвнешторг",
+   "type": "association",
+   "aliases": [],
+   "country": "RU",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "всесоюзное внешнеторговое объединение потребкооперации; в акте только имя"
+  },
+  {
+   "id": "nevada_semei",
+   "name": "Невада-Семей",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "акционерное общество по акту 1992 года; тождество с коммерческим центром движения не показано, не сливать"
+  },
+  {
+   "id": "kramds_snabsbyt",
+   "name": "КРАМДС-Снабсбыт",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "акционерная компания из акта 1993 года в редакции 1994 года; отдельна от НАК «КРАМДС»"
+  },
+  {
+   "id": "kazakhgaz",
+   "name": "Казахгаз",
+   "type": "company",
+   "aliases": [
+    "Казакгаз"
+   ],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "государственная холдинговая компания; в акте 1993 года — «Казакгаз»"
+  },
+  {
+   "id": "munai_onimderi",
+   "name": "Мунай онимдери",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "государственная акционерная компания по нефтепродуктам; «Атыраумунайонимдери» — другая фирма"
+  },
+  {
+   "id": "gilla_kondensat",
+   "name": "Гилла",
+   "type": "unknown_party",
+   "aliases": [],
+   "country": null,
+   "sector": "неизвестно",
+   "confidence": "established",
+   "basis": "фирма — участник «Конденсата» по акту 1993 года; страна и полное имя не указаны, с одноимёнными людьми и фирмами не связывать"
+  },
+  {
+   "id": "oman_oil_company",
+   "name": "Oman Oil Company",
+   "type": "foreign_company",
+   "aliases": [
+    "Оман Ойл"
+   ],
+   "country": "OM",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "созданная в 1992 году компания; о владельце источники спорят"
+  },
+  {
+   "id": "john_deuss",
+   "name": "Джон Дойс",
+   "type": "person",
+   "aliases": [
+    "John Deuss"
+   ],
+   "country": "NL",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "John Deuss, нефтеторговец, президент Oman Oil Company до января 1996 года"
+  },
+  {
+   "id": "oman_state",
+   "name": "Оман (государство)",
+   "type": "foreign_state",
+   "aliases": [],
+   "country": "OM",
+   "sector": "государство",
+   "confidence": "established",
+   "basis": "участник консорциума по агентскому сообщению 1995 года"
+  },
+  {
+   "id": "russia_state",
+   "name": "Российская Федерация (государство)",
+   "type": "foreign_state",
+   "aliases": [],
+   "country": "RU",
+   "sector": "государство",
+   "confidence": "established",
+   "basis": "участник консорциума по агентскому сообщению 1995 года"
+  },
+  {
+   "id": "partex_kazakhstan",
+   "name": "Partex (Kazakhstan) Corporation",
+   "type": "foreign_company",
+   "aliases": [
+    "Партекс (Казахстан) Корпорейшн"
+   ],
+   "country": null,
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "в газете — «Партекс (Казахстан) Корпорейшн»; страна регистрации не названа"
+  },
+  {
+   "id": "mestorozhdenie_dunga",
+   "name": "месторождение Дунга",
+   "type": "asset",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "нефть и газ",
+   "confidence": "established",
+   "basis": "месторождение в Мангистауской области"
+  },
+  {
+   "id": "intel_kaznpisvyaz",
+   "name": "Интел (Казахстан)",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "связь",
+   "confidence": "established",
+   "basis": "АООТ «Интел», бывший институт КазНПИсвязь; не путать с американской Intel"
+  },
+  {
+   "id": "kazlegprom",
+   "name": "Казлегпром",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "прочее",
+   "confidence": "established",
+   "basis": "акционерная компания «Казлегпром» из статьи 1997 года; пока отдельный узел"
+  },
+  {
+   "id": "kazkoopinvest",
+   "name": "Казкоопинвест",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "инвестиции",
+   "confidence": "established",
+   "basis": "инвестиционно-финансовая компания Казпотребсоюза, объединяла его пять фондов"
+  },
+  {
+   "id": "igilik_bank",
+   "name": "Игиликбанк",
+   "type": "bank",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "банк, созданный Казпотребсоюзом; лицензии лишён в январе 1998 года по записи реестра. С «Игиликом» из списка должников не сливать без второго признака"
+  },
+  {
+   "id": "mabko",
+   "name": "ТОО «Мабко»",
+   "type": "company",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "строительство",
+   "confidence": "established",
+   "basis": "сторона соглашения 1997 года; владельцы не названы, с «Мабетекс» не сливать"
+  },
+  {
+   "id": "deutsche_morgan_grenfell",
+   "name": "Deutsche Morgan Grenfell & Co. Limited",
+   "type": "foreign_company",
+   "aliases": [],
+   "country": "GB",
+   "sector": "банк",
+   "confidence": "established",
+   "basis": "кредитор по соглашению 1997 года; входила в группу Deutsche Bank, но узлы держать отдельно"
+  },
+  {
+   "id": "raznoimport_kz",
+   "name": "Разноимпорт (Казахстан)",
+   "type": "holding",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "государственная акционерная компания 1994 года; не путать с советским объединением «Разноимпорт»"
+  },
+  {
+   "id": "nabiev_zh",
+   "name": "Ж. Набиев",
+   "type": "person",
+   "aliases": [],
+   "country": "KZ",
+   "sector": "торговля",
+   "confidence": "established",
+   "basis": "Глава ассоциации «Казахстан Коммерция», председатель совета директоров Казкоммерцбанка и первый вице-президент «Казатомпрома» по интервью 2001 года"
   }
  ],
  "collisions": [
@@ -32976,9 +35142,9 @@
   {
    "a": "otrar_vneshnetorgovaya_kompaniya",
    "b": "otyrar",
-   "status": "открыто",
+   "status": "объединены",
    "kind": "транслитерация",
-   "reason": "«Отрар» создан при министерстве 27.09.1993; «Отырар» получает бюджетные платежи с 1994 года. Вероятно, одно лицо",
+   "reason": "Обе — государственная внешнеторговая компания при одном министерстве осенью 1993 года; долги обеих платил бюджет",
    "evidence": [
     "H3794",
     "H2888",
@@ -33632,6 +35798,801 @@
     "H5634"
    ],
    "what_would_resolve": "Отчёт фондов за 1990-е годы"
+  },
+  {
+   "a": "fosfor",
+   "b": "shymkentfosfor_zao",
+   "status": "не объединены",
+   "kind": "группа и фирма",
+   "reason": "АО «Фосфор» учредило ЗАО «Шымкентфосфор» в начале 1998 года и передало ему лучшую часть завода. «Фосфор» стал банкротом, новое общество работало дальше. Газета мая 2000 года пишет просто «Шымкентский фосфорный завод»: какое из двух обществ она имела в виду, неясно.",
+   "evidence": [
+    "H3412",
+    "H5660",
+    "H5661",
+    "H4696"
+   ],
+   "what_would_resolve": "Регистрационное дело ЗАО и реестр его акционеров за 1998–2002 годы"
+  },
+  {
+   "a": "texuna_chemicals",
+   "b": "texuna_international",
+   "status": "не объединены",
+   "kind": "группа и фирма",
+   "reason": "Вторая фирма владела акциями первой и продала их в 1999 году.",
+   "evidence": [
+    "H5662"
+   ],
+   "what_would_resolve": "Регистрационные данные обеих фирм"
+  },
+  {
+   "a": "kasex_sa",
+   "b": "kazsabton",
+   "status": "не объединены",
+   "kind": "группа и фирма",
+   "reason": "«КазСабтон» сам назвал KASEX S.A. связанной фирмой, но доли не раскрыл.",
+   "evidence": [
+    "H5662"
+   ],
+   "what_would_resolve": "Меморандум 1999 года и реестр акционеров KASEX S.A."
+  },
+  {
+   "a": "kazazot",
+   "b": "kazazot_bv",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Нидерландская фирма владела казахстанским заводом до августа 2014 года.",
+   "evidence": [
+    "H5663"
+   ],
+   "what_would_resolve": "Не требуется"
+  },
+  {
+   "a": "kazazot",
+   "b": "kazazot_prime",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Завод даёт этой фирме займы и называет её связанной стороной.",
+   "evidence": [
+    "H5670"
+   ],
+   "what_would_resolve": "Регистрационное дело ТОО «KazAzot Prime»"
+  },
+  {
+   "a": "kz_petrochem",
+   "b": "petrochemicalcompany_too",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Первая фирма купила завод в 2021 году, вторая владела им пять недель в 2014 году. Общих владельцев документы не показывают.",
+   "evidence": [
+    "H5663",
+    "H5668"
+   ],
+   "what_would_resolve": "Регистрационные дела обеих фирм"
+  },
+  {
+   "a": "petrochemicalcompany_too",
+   "b": "sbpetrochemical_too",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Вторая получила от первой 50% завода в сентябре 2014 года. Это две стороны одной сделки.",
+   "evidence": [
+    "H5663"
+   ],
+   "what_would_resolve": "Регистрационные дела обеих фирм"
+  },
+  {
+   "a": "joint_resources",
+   "b": "t_kulibayev",
+   "status": "не объединены",
+   "kind": "объект и владелец",
+   "reason": "Фирма и её владелец — разные узлы. Продавцом «КазАзота» была фирма.",
+   "evidence": [
+    "H5665",
+    "H5668",
+    "H4258"
+   ],
+   "what_would_resolve": "Не требуется"
+  },
+  {
+   "a": "yutek_lukoil",
+   "b": "lukoil",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Совпадает часть названия. Владельцев «ЮТЭК-ЛУКойл» постановление не называет.",
+   "evidence": [
+    "H5654",
+    "H5655"
+   ],
+   "what_would_resolve": "Контракт № 25/95 и регистрационное дело фирмы"
+  },
+  {
+   "a": "pavlodarskii_khimzavod",
+   "b": "kaustik_pavlodar",
+   "status": "открыто",
+   "kind": "реорганизация",
+   "reason": "Газета 2002 года пишет о заводе АО «Каустик» и о том же отменённом тендере. Акт о переходе имущества не прочитан.",
+   "evidence": [
+    "H4480",
+    "H5673"
+   ],
+   "what_would_resolve": "Документы о создании АО «Каустик» в 2002 году"
+  },
+  {
+   "a": "zhambyl_phosphorus_plants",
+   "b": "kazfosfor",
+   "status": "не объединены",
+   "kind": "группа и фирма",
+   "reason": "Первый узел собирательный: предприятия области до создания «Казфосфора» и после. «Казфосфор» — отдельное государственное общество 1997 года.",
+   "evidence": [
+    "H5654",
+    "H5656",
+    "H4023"
+   ],
+   "what_would_resolve": "Не требуется"
+  },
+  {
+   "a": "kulibaev_aa_transstroymost",
+   "b": "a_kulibaev",
+   "status": "открыто",
+   "kind": "однофамильцы",
+   "reason": "Совпадают фамилия и первая буква имени. Полного имени акционера в выписке нет, второго признака не найдено",
+   "evidence": [
+    "H2299",
+    "H5706"
+   ],
+   "what_would_resolve": "Документ «Трансстроймоста» за 2006 год с полным именем акционера"
+  },
+  {
+   "a": "express_dtj_shareholder",
+   "b": "vostochny_express_kz",
+   "status": "открыто",
+   "kind": "похожее имя",
+   "reason": "У обоих в разное время было 80 акций концессионера. Но одно — акционерное общество, другое — товарищество, и названия разные",
+   "evidence": [
+    "H5698",
+    "H5701"
+   ],
+   "what_would_resolve": "Выписка реестродержателя за 2006 и 2007 годы или документ о смене названия"
+  },
+  {
+   "a": "dtj_bond_buyers",
+   "b": "dtzh_bondholders",
+   "status": "не объединены",
+   "kind": "группа и часть",
+   "reason": "Среди держателей облигаций были не только пенсионные фонды. Покупатели первого аукциона не названы",
+   "evidence": [
+    "H5700",
+    "H4799"
+   ],
+   "what_would_resolve": "Реестр держателей облигаций за 2005–2008 годы"
+  },
+  {
+   "a": "k_dorstroy",
+   "b": "kazakhdorstroy",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Акционерное общество и товарищество с разными названиями. Общего номера или владельца не найдено",
+   "evidence": [
+    "H5693",
+    "H5695"
+   ],
+   "what_would_resolve": "Регистрационные дела обеих фирм"
+  },
+  {
+   "a": "upravlenie_delami_prezidenta",
+   "b": "president_admin",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Два разных государственных органа",
+   "evidence": [
+    "H5687"
+   ],
+   "what_would_resolve": "Не требуется"
+  },
+  {
+   "a": "Казахстанский интернациональный банк (интервью января 2000 года)",
+   "b": "kazakhstanskii_mezhdunarodnyi_bank",
+   "status": "открыто",
+   "kind": "одноимённость",
+   "reason": "Названия близки по смыслу, годы пересекаются. Адреса, учредителей и дат создания ни один источник не даёт",
+   "evidence": [
+    "H5721",
+    "H3747"
+   ],
+   "what_would_resolve": "Реестр банков Нацбанка за 1997–2000 годы: оба названия, номера лицензий, учредители"
+  },
+  {
+   "a": "Майнкаинзолото",
+   "b": "maikainzoloto",
+   "status": "объединены",
+   "kind": "ошибка написания",
+   "reason": "Три признака: прежний владелец Rense Enterprises, апрель 2025 года и 100% акций совпадают в обзоре Forbes и в сообщении о покупке",
+   "evidence": [
+    "таблица сделок рейтингов, T079",
+    "BES.media, 3 апреля 2025 года"
+   ],
+   "what_would_resolve": "Не требуется"
+  },
+  {
+   "a": "gouden",
+   "b": "gouden_reserves_kazakhstan",
+   "status": "открыто",
+   "kind": "группа и фирма",
+   "reason": "Покупателя «Майкаинзолота» источники называют по-разному. Общая только часть имени",
+   "evidence": [
+    "H518",
+    "BES.media, 18 июня 2026 года; Forbes Kazakhstan, 29 июля 2026 года"
+   ],
+   "what_would_resolve": "Само раскрытие на бирже AIX от 18 июня 2026 года или торговый реестр"
+  },
+  {
+   "a": "hambledon_mining_bvi",
+   "b": "hambledon_mining_plc",
+   "status": "не объединены",
+   "kind": "группа и фирма",
+   "reason": "Фирма с Виргинских островов 1997 года и лондонская биржевая компания — разные юридические лица",
+   "evidence": [
+    "H5738"
+   ],
+   "what_would_resolve": "Не требуется"
+  },
+  {
+   "a": "k_asaubaev",
+   "b": "assaubayev_family",
+   "status": "не объединены",
+   "kind": "группа и фирма",
+   "reason": "Человек и семья. Доли членов семьи не раскрыты",
+   "evidence": [
+    "H4738",
+    "H5723"
+   ],
+   "what_would_resolve": "Раскрытие долей по людям"
+  },
+  {
+   "a": "kazakhgold",
+   "b": "polyus_gold",
+   "status": "не объединены",
+   "kind": "группа и фирма",
+   "reason": "Лондонская компания и российское общество. В 2011 году первая стала владельцем второго и взяла имя Polyus Gold International",
+   "evidence": [
+    "H4629",
+    "сообщение биржи KASE № 1142412"
+   ],
+   "what_would_resolve": "Не требуется"
+  },
+  {
+   "a": "AltynGroup Kazakhstan (в связях узла нет)",
+   "b": "altynex",
+   "status": "не объединены",
+   "kind": "одноимённость",
+   "reason": "Первая подконтрольна членам семьи Асаубаевых, у второй другие акционеры",
+   "evidence": [
+    "H5728",
+    "H5742"
+   ],
+   "what_would_resolve": "Не требуется"
+  },
+  {
+   "a": "m_abulgazin",
+   "b": "d_abulgazin",
+   "status": "не объединены",
+   "kind": "однофамильцы",
+   "reason": "Совпадает только фамилия; родство источники не называют",
+   "evidence": [
+    "H5731"
+   ],
+   "what_would_resolve": "Не нужно без нового документа"
+  },
+  {
+   "a": "m_abulgazin",
+   "b": "abulgazin_family",
+   "status": "не объединены",
+   "kind": "однофамильцы",
+   "reason": "Связи узла семьи относятся к другому человеку; родство источники не называют",
+   "evidence": [
+    "H5731"
+   ],
+   "what_would_resolve": "Не нужно без нового документа"
+  },
+  {
+   "a": "vega_holding_aifc",
+   "b": "vega",
+   "status": "не объединены",
+   "kind": "одноимённость",
+   "reason": "Фирма международного финансового центра 2026 года и товарищество из другой истории. Общее только слово",
+   "evidence": [
+    "H5731",
+    "H532"
+   ],
+   "what_would_resolve": "Регистрационные номера"
+  },
+  {
+   "a": "alel",
+   "b": "alel_agro",
+   "status": "не объединены",
+   "kind": "одноимённость",
+   "reason": "Золотая корпорация из Семипалатинска и пищевая фирма. Второго признака нет",
+   "evidence": [
+    "H5732"
+   ],
+   "what_would_resolve": "Учредители обеих фирм"
+  },
+  {
+   "a": "central_asia_resources_holding",
+   "b": "Central Asia Resources Limited (Австралия)",
+   "status": "не объединены",
+   "kind": "одноимённость",
+   "reason": "Первую создали в Астане в 2026 году, вторая работала в 2008 году. Связь не показана",
+   "evidence": [
+    "H5731"
+   ],
+   "what_would_resolve": "Не требуется"
+  },
+  {
+   "a": "batt",
+   "b": "vatt_corp",
+   "status": "открыто",
+   "kind": "похожее имя",
+   "reason": "Совпадают фамилия руководителя, город и почти всё название. Тождество — наш вывод, документа нет",
+   "evidence": [
+    "H2869",
+    "H5773"
+   ],
+   "what_would_resolve": "Регистрационное дело корпорации, которой принадлежал рынок «Адем»"
+  },
+  {
+   "a": "migros_turk",
+   "b": "migros_ticaret",
+   "status": "открыто",
+   "kind": "похожее имя",
+   "reason": "Тот же «Рамстор» и та же страна. Вероятно, это одна компания после смены имени, но документ о ней не прочитан",
+   "evidence": [
+    "H1648",
+    "H5770"
+   ],
+   "what_would_resolve": "Отчёт Migros Ticaret с историей названия"
+  },
+  {
+   "a": "resmi_group",
+   "b": "gk_resmi",
+   "status": "открыто",
+   "kind": "группа и фирма",
+   "reason": "У обеих дочерней компанией был один финансовый дом. Документ о смене имени не прочитан",
+   "evidence": [
+    "H5756",
+    "H5760",
+    "H5761"
+   ],
+   "what_would_resolve": "Проспект «Группы компаний RESMI», раздел об истории"
+  },
+  {
+   "a": "add_invest",
+   "b": "add_invest_properties",
+   "status": "открыто",
+   "kind": "похожее имя",
+   "reason": "Полное имя другое, общего номера нет",
+   "evidence": [
+    "S123L_FORBMEGA2"
+   ],
+   "what_would_resolve": "Регистрационная запись фирмы, прежде Karoc"
+  },
+  {
+   "a": "capital_partners",
+   "b": "future_capital_partners_fund",
+   "status": "не объединены",
+   "kind": "одноимённость",
+   "reason": "Совпадает только часть имени: застройщик и паевой фонд",
+   "evidence": [
+    "H5761",
+    "H5765"
+   ],
+   "what_would_resolve": "Не требуется"
+  },
+  {
+   "a": "d_idrisov",
+   "b": "a_t_idrisov",
+   "status": "не объединены",
+   "kind": "одноимённость",
+   "reason": "Разные инициалы и занятия: предприниматель и руководитель банка 1998 года.",
+   "evidence": [
+    "H5799",
+    "H3109"
+   ],
+   "what_would_resolve": "Не требуется"
+  },
+  {
+   "a": "kazruno",
+   "b": "semteks",
+   "status": "не объединены",
+   "kind": "одноимённость",
+   "reason": "«КазРуно» раньше называлась «Семтекс», но в гарантии банка 2003 года нет ни города, ни рода занятий.",
+   "evidence": [
+    "H5806",
+    "H1744"
+   ],
+   "what_would_resolve": "Договор гарантии Народного банка 2003 года"
+  },
+  {
+   "a": "pavlodarskii_traktornyi_zavod",
+   "b": "kazakhstantraktor",
+   "status": "не объединены",
+   "kind": "реорганизация",
+   "reason": "После продажи имущества в декабре 1998 года работает новое общество. Акта о преемстве нет.",
+   "evidence": [
+    "H5788",
+    "H5102"
+   ],
+   "what_would_resolve": "Устав «Казахстантрактора» 1999 года"
+  },
+  {
+   "a": "ordabasy_corp",
+   "b": "ordabasy_too",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Корпорация взяла кредит у Наурыз Банка, а ТОО с тем же именем было среди покупателей этого банка в 2001 году. Одна ли это группа, документ не говорит.",
+   "evidence": [
+    "H5797",
+    "H4219"
+   ],
+   "what_would_resolve": "Проспект корпорации 2002 года с перечнем дочерних фирм"
+  },
+  {
+   "a": "ordabasy_corp",
+   "b": "ordabasy",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Совпало только название; вторая фирма известна как акционер пивоварни.",
+   "evidence": [
+    "H5797",
+    "H2777"
+   ],
+   "what_would_resolve": "Реестр участников пивоварни на 2002 год"
+  },
+  {
+   "a": "nak_korgau",
+   "b": "npf_korgau",
+   "status": "не объединены",
+   "kind": "одноимённость",
+   "reason": "Национальная компания с оборонными пакетами и пенсионный фонд. Общих участников не показано.",
+   "evidence": [
+    "H5790",
+    "H4719"
+   ],
+   "what_would_resolve": "Не требуется"
+  },
+  {
+   "a": "nak_korgau",
+   "b": "korgau_invest",
+   "status": "не объединены",
+   "kind": "одноимённость",
+   "reason": "Национальная компания 1990-х годов и частный акционер АТФБанка. Общее только слово в названии.",
+   "evidence": [
+    "H5790",
+    "H1308"
+   ],
+   "what_would_resolve": "Реестр участников «Коргау Инвест»"
+  },
+  {
+   "a": "yutex",
+   "b": "adal",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "«Ютекс» и «Южтекс» — разные шымкентские фабрики. Пресса их путает.",
+   "evidence": [
+    "H5803",
+    "H3425"
+   ],
+   "what_would_resolve": "Регистрационные номера двух фирм"
+  },
+  {
+   "a": "pls_tm",
+   "b": "pls_investstroi",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Одна фирма держала акции завода, другая — его землю.",
+   "evidence": [
+    "H5800",
+    "H5801"
+   ],
+   "what_would_resolve": "Регистрационные дела двух фирм"
+  },
+  {
+   "a": "elkam_munaimash",
+   "b": "elkam_perm",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Казахстанское ТОО и российская фирма, один из учредителей этого ТОО.",
+   "evidence": [
+    "H5796"
+   ],
+   "what_would_resolve": "Не требуется"
+  },
+  {
+   "a": "nurbol_nazarbayev",
+   "b": "n_nazarbayev",
+   "status": "не объединены",
+   "kind": "одноимённость",
+   "reason": "Разные люди. Инициал «Н.» совпадает, поэтому имя пишется полностью.",
+   "evidence": [
+    "H5801"
+   ],
+   "what_would_resolve": "Не требуется"
+  },
+  {
+   "a": "bd_associates_uk",
+   "b": "bd_associates_uk_registry",
+   "status": "открыто",
+   "kind": "одноимённость",
+   "reason": "Совпали полное название и два имени акционеров. Прямого документа, что держатель 29% «Рахата» и фирма из британского реестра — одно лицо, нет",
+   "evidence": [
+    "H5820",
+    "H5821",
+    "H5824",
+    "H5463",
+    "H5465"
+   ],
+   "what_would_resolve": "Регистрационный номер держателя в реестре акционеров «Рахата» или в договоре 2013 года"
+  },
+  {
+   "a": "napco_invest_trust_sc",
+   "b": "napco_trust_mu",
+   "status": "открыто",
+   "kind": "похожее имя",
+   "reason": "Первый назван сейшельским, второй — маврикийским. Фирма называла их держателями одного и того же пакета в разные годы, но связи не объяснила",
+   "evidence": [
+    "H5823",
+    "H5825"
+   ],
+   "what_would_resolve": "Учредительные бумаги обоих трастов"
+  },
+  {
+   "a": "eurasian_industrial_company",
+   "b": "efpk",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Обе связаны с основателями ENRC, но названия разные, преемство не показано",
+   "evidence": [
+    "H5836",
+    "H4783",
+    "H4864"
+   ],
+   "what_would_resolve": "Реестр акционеров «Шубаркуль Комир» за 2009–2012 годы"
+  },
+  {
+   "a": "asian_investment_mgmt_services",
+   "b": "crichton_watt_family",
+   "status": "открыто",
+   "kind": "объект и владелец",
+   "reason": "Доля 34,4% совпадает, и другого такого пакета среди владельцев нет. Фирма в перечне не названа",
+   "evidence": [
+    "H5828",
+    "H5593"
+   ],
+   "what_would_resolve": "Реестр акционеров Steppe Cement на сентябрь 2005 года"
+  },
+  {
+   "a": "aktau_north_terminal",
+   "b": "ak_biday_terminal",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Оба терминала в порту Актау принимают зерно, но это разные предприятия. Одно создано в 2014 году, другое было у Продкорпорации уже в 2005 году",
+   "evidence": [
+    "H5841",
+    "H4752"
+   ],
+   "what_would_resolve": "Не требуется"
+  },
+  {
+   "a": "ktz_express",
+   "b": "ktz",
+   "status": "не объединены",
+   "kind": "группа и фирма",
+   "reason": "Дочерняя фирма и железнодорожная компания — разные юридические лица",
+   "evidence": [
+    "H5841"
+   ],
+   "what_would_resolve": "Не требуется"
+  },
+  {
+   "a": "sobrio_limited",
+   "b": "Sobrio Limited, британская фирма 2003 года с малыми активами",
+   "status": "открыто",
+   "kind": "одноимённость",
+   "reason": "Совпало только название. В отчётах этой фирмы за 2016–2018 годы вложений в акции не видно",
+   "evidence": [
+    "H5621"
+   ],
+   "what_would_resolve": "Регистрационный номер покупателя акций «Казахтелекома»"
+  },
+  {
+   "a": "tenir_group",
+   "b": "Корпорация Tenir (сайт tenir.kz)",
+   "status": "открыто",
+   "kind": "похожее имя",
+   "reason": "Общий признак один — брокер Greenwich Capital Management. Учредительных бумаг нет",
+   "evidence": [
+    "H5837",
+    "H5595"
+   ],
+   "what_would_resolve": "Регистрационные дела обеих"
+  },
+  {
+   "a": "ulba_holding",
+   "b": "ulba_metallurgical",
+   "status": "не объединены",
+   "kind": "реорганизация",
+   "reason": "Разные юридические лица: государственный холдинг 1995 года и акционерное общество. Акт февраля 1996 года пишет о холдинге «ныне» завод. Порядок преобразования не прочитан.",
+   "evidence": [
+    "H5850",
+    "H5851"
+   ],
+   "what_would_resolve": "Решение о преобразовании холдинга и регистрационное дело завода"
+  },
+  {
+   "a": "karatau_uranium",
+   "b": "Фосфорный комбинат «Каратау» (Жамбылская область)",
+   "status": "не объединены",
+   "kind": "одноимённость",
+   "reason": "Урановое ТОО создано в 2005 году на Буденовском. Фосфорный комбинат продавали в 1998 году вместе с другими заводами отрасли. Совпадает только имя.",
+   "evidence": [
+    "H5864",
+    "H4025",
+    "H4028"
+   ],
+   "what_would_resolve": "Уже ясно: разные годы создания, места и продукция"
+  },
+  {
+   "a": "energy_asia_bvi",
+   "b": "energy_asia_holdings_bvi",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Первая держала доли в рудниках. Вторая в 2018 году продала «Казатомпрому» 40,05% первой.",
+   "evidence": [
+    "H5863"
+   ],
+   "what_would_resolve": "Реестр Британских Виргинских островов"
+  },
+  {
+   "a": "power_system_international",
+   "b": "new_power_systems_ltd",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Названия похожи, но страны и роли разные. Одна держала долю в Energy Asia, другая — Степногорский комбинат.",
+   "evidence": [
+    "H5862",
+    "H4475"
+   ],
+   "what_would_resolve": "Списки участников обеих фирм"
+  },
+  {
+   "a": "sumitomo_corporation",
+   "b": "sumitomo_fujikura_consortium",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Торговый дом и консорциум двух фирм. Документ о составе консорциума здесь не читали.",
+   "evidence": [
+    "H5860",
+    "H2362"
+   ],
+   "what_would_resolve": "Договор консорциума 2001 года"
+  },
+  {
+   "a": "uranium_one",
+   "b": "urasia_energy",
+   "status": "не объединены",
+   "kind": "реорганизация",
+   "reason": "UrAsia Energy купила урановые доли в 2005 году и позже вошла в Uranium One. До слияния это отдельная компания.",
+   "evidence": [
+    "H5866",
+    "H4875"
+   ],
+   "what_would_resolve": "Документы о слиянии двух компаний"
+  },
+  {
+   "a": "ulba_metallurgical",
+   "b": "uk_shulba_hpp",
+   "status": "не объединены",
+   "kind": "похожее имя",
+   "reason": "Завод и гидростанция названы по местным рекам. Общего владельца источники не показывают.",
+   "evidence": [
+    "H5859",
+    "H4851"
+   ],
+   "what_would_resolve": "Не нужно без нового документа"
+  },
+  {
+   "a": "vea_kz",
+   "b": "«Алем-Контракт»",
+   "status": "открыто",
+   "kind": "переименование",
+   "reason": "Газета 1997 года называет «Алем-Контракт» новым именем ассоциации. В списке должников ноября 1995 года обе фирмы стоят порознь. Акта нет",
+   "evidence": [
+    "H5897",
+    "H3804"
+   ],
+   "what_would_resolve": "Акт о преобразовании ассоциации или запись в реестре"
+  },
+  {
+   "a": "nevada_semei",
+   "b": "nevada_semipalatinsk_centre",
+   "status": "открыто",
+   "kind": "одноимённость",
+   "reason": "Общество и коммерческий центр одного движения; о связи источники прямо не говорят",
+   "evidence": [
+    "H5891",
+    "H4081",
+    "H2819"
+   ],
+   "what_would_resolve": "Устав общества 1992 года"
+  },
+  {
+   "a": "kazlegprom",
+   "b": "legprom",
+   "status": "открыто",
+   "kind": "переименование",
+   "reason": "Одна отрасль и долги по гарантиям в те же годы; прямого подтверждения нет",
+   "evidence": [
+    "S105R1_PAN9710",
+    "H2895"
+   ],
+   "what_would_resolve": "Устав компании «Казлегпром»"
+  },
+  {
+   "a": "igilik_bank",
+   "b": "igilik",
+   "status": "открыто",
+   "kind": "одноимённость",
+   "reason": "Должник по гарантиям назван без слова «банк»",
+   "evidence": [
+    "S123GV_FBIS950613",
+    "H3316",
+    "H2894"
+   ],
+   "what_would_resolve": "Полный список должников Минфина"
+  },
+  {
+   "a": "mabko",
+   "b": "mabetex",
+   "status": "не объединены",
+   "kind": "одноимённость",
+   "reason": "Похожи только имена. Обе стоят в одном соглашении 1997 года как разные стороны",
+   "evidence": [
+    "S123GV_P980945"
+   ],
+   "what_would_resolve": "Регистрационное дело ТОО «Мабко»"
+  },
+  {
+   "a": "deutsche_morgan_grenfell",
+   "b": "deutsche_bank",
+   "status": "не объединены",
+   "kind": "группа и фирма",
+   "reason": "Банк группы Deutsche Bank, кредитором назван отдельно",
+   "evidence": [
+    "S123GV_P980945"
+   ],
+   "what_would_resolve": "Кредитное соглашение от 20 февраля 1997 года"
+  },
+  {
+   "a": "kramds_snabsbyt",
+   "b": "kramds_nak",
+   "status": "не объединены",
+   "kind": "группа и фирма",
+   "reason": "Акт называет отдельную акционерную компанию для предприятий «КРАМДС»; владельцы не указаны",
+   "evidence": [
+    "H5895"
+   ],
+   "what_would_resolve": "Устав «КРАМДС-Снабсбыта»"
+  },
+  {
+   "a": "munai_onimderi",
+   "b": "atyraumunaionimderi",
+   "status": "не объединены",
+   "kind": "одноимённость",
+   "reason": "Республиканская и областная компании с общим словом в имени",
+   "evidence": [
+    "S123GV_P930962"
+   ],
+   "what_would_resolve": "Не требуется"
   }
  ],
  "successions": [

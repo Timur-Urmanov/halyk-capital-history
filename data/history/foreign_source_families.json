@@ -90,6 +90,8 @@
     "S121O_IFC19118",
     "S122K_LIMAN10",
     "S122S_EBRDSHY",
+    "S123D_ADBPCR",
+    "S123L_EBRD17",
     "TRACECA99",
     "USAMC05",
     "WB02",
@@ -283,6 +285,8 @@
     "S122T_PLD10K98",
     "S122T_SONERA20F00",
     "S122Z_NCHADV",
+    "S123Q_ARCO2Q97",
+    "S123Q_PLDS4",
     "SEC10K23",
     "TMEX10Q01",
     "TMEXLOAN01",
@@ -360,7 +364,22 @@
     "S121Q_APROAR",
     "S122GR_BAE03",
     "S122R_BAE02",
-    "S122R_BAE12"
+    "S122R_BAE12",
+    "S123Q_APFIN",
+    "S123Q_APSOL",
+    "S123Q_BD88_03",
+    "S123Q_BD88_06",
+    "S123Q_BDAR06",
+    "S123Q_BDFS05",
+    "S123Q_BDFS07",
+    "S123Q_BDFS13",
+    "S123Q_BDFS13O",
+    "S123Q_BDFS18",
+    "S123Q_BDPSC18",
+    "S123Q_ENRC08",
+    "S123Q_ENRC12",
+    "S123Q_MXFY06",
+    "S123Q_MXFY08"
    ]
   },
   {
@@ -545,8 +564,8 @@
    ]
   }
  ],
- "domestic_sources": 3232,
- "foreign_sources": 490,
+ "domestic_sources": 3425,
+ "foreign_sources": 509,
  "rules": [
   "Утечка — указатель, а не доказательство: по ней ищут документ, но выводов о владении на ней не строят.",
   "Совпадение названия и юрисдикции не доказывает, что это та же компания, пока нет совпадения адреса, номера или документа, связывающего обе записи.",

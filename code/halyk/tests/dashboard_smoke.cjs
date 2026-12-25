@@ -36,7 +36,7 @@ assert.equal(ids.ledgerRows.children.length,34);
 // один список гипотез вместо трёх: полнота по реестру и по выводам
 const total=page('D.history.hypotheses.length');
 assert.equal(page('HYP.length'),total);assert.equal(page('new Set(HYP.map(h=>h.id)).size'),total);
-assert.equal(page('HYP.filter(h=>h.module==="origins").length'),245); // шаги 114 и 116–122 добавили гипотезы о других группах капитала
+assert.equal(page('HYP.filter(h=>h.module==="origins").length'),252); // шаги 114 и 116–123 добавили гипотезы о других группах капитала
 assert.equal(page('HYP.filter(h=>h.module==="dormant").length'),40);
 assert.equal(ids.hypotheses.children.length,10);
 for(const [k,n] of Object.entries(page('D.overview.counts'))){ids.hypVerdict.value=k;ids.hypVerdict.onchange();assert.equal(ids.hypCount.textContent.split(' ')[0],String(n));}

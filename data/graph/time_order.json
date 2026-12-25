@@ -1,34 +1,34 @@
 {
  "windows": {
   "12": [
-   77,
-   105
+   89,
+   114
   ],
   "24": [
-   170,
-   190
+   187,
+   210
   ],
   "36": [
-   245,
-   269
+   263,
+   293
   ],
   "60": [
-   370,
-   430
+   394,
+   464
   ]
  },
- "money_edges": 913,
- "possible_pairs": 1423,
- "observed": 292,
- "same_month": 47,
- "forward": 245,
- "reverse": 269,
- "expected": 178.8,
- "null_min": 139,
- "null_max": 250,
+ "money_edges": 1017,
+ "possible_pairs": 1538,
+ "observed": 318,
+ "same_month": 55,
+ "forward": 263,
+ "reverse": 293,
+ "expected": 185.7,
+ "null_min": 127,
+ "null_max": 246,
  "p_value": 0.002,
- "subjects": 48,
- "both_amounts_known": 79,
+ "subjects": 62,
+ "both_amounts_known": 84,
  "rows": [
   {
    "subject": "abt_ltd_llp",
@@ -166,6 +166,33 @@
    "enough": null
   },
   {
+   "subject": "altynalmas",
+   "inflow": "G79b3d82838",
+   "purchase": "G75fd75e538",
+   "gap_months": 2,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "altynalmas",
+   "inflow": "G79b3d82838",
+   "purchase": "Gfa145220ac",
+   "gap_months": 2,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "armz",
+   "inflow": "G49f997410c",
+   "purchase": "G9d38bc440c",
+   "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
    "subject": "artykbaev",
    "inflow": "Gaf04345c90",
    "purchase": "G75f4ecafac",
@@ -292,6 +319,15 @@
    "enough": null
   },
   {
+   "subject": "bd_associates_uk_registry",
+   "inflow": "Gf21f379631",
+   "purchase": "G786a56897b",
+   "gap_months": 14,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
    "subject": "bmb_munai",
    "inflow": "G106f617784",
    "purchase": "G8148586106",
@@ -400,6 +436,51 @@
    "enough": true
   },
   {
+   "subject": "celtic_resources",
+   "inflow": "G2bad5d563b",
+   "purchase": "G0f84b6b238",
+   "gap_months": 6,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "central_asia_cement",
+   "inflow": "G11954e4104",
+   "purchase": "Gefb0f2b2c9",
+   "gap_months": 4,
+   "inflow_usd": 12.0,
+   "purchase_usd": 0.7,
+   "enough": true
+  },
+  {
+   "subject": "central_asia_cement",
+   "inflow": "G9377115945",
+   "purchase": "Gefb0f2b2c9",
+   "gap_months": 9,
+   "inflow_usd": 12.01,
+   "purchase_usd": 0.7,
+   "enough": true
+  },
+  {
+   "subject": "central_asia_resources_holding",
+   "inflow": "Gda8f4c38fa",
+   "purchase": "Gc56bbe7c6f",
+   "gap_months": 0,
+   "inflow_usd": 1530.0,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "central_asia_resources_holding",
+   "inflow": "Gda8f4c38fa",
+   "purchase": "Gf0280174aa",
+   "gap_months": 0,
+   "inflow_usd": 1530.0,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
    "subject": "chaparral",
    "inflow": "G0e715cc2cf",
    "purchase": "G34d5297ae9",
@@ -433,6 +514,15 @@
    "gap_months": 12,
    "inflow_usd": null,
    "purchase_usd": 2735.0,
+   "enough": null
+  },
+  {
+   "subject": "d_idrisov",
+   "inflow": "Gaef3ed2bb4",
+   "purchase": "Gae53c1c0f0",
+   "gap_months": 22,
+   "inflow_usd": null,
+   "purchase_usd": null,
    "enough": null
   },
   {
@@ -1103,6 +1193,24 @@
   },
   {
    "subject": "halyk",
+   "inflow": "Gee3bb9a666",
+   "purchase": "G1d52128165",
+   "gap_months": 15,
+   "inflow_usd": 54.518,
+   "purchase_usd": 87.769,
+   "enough": false
+  },
+  {
+   "subject": "halyk",
+   "inflow": "Gee3bb9a666",
+   "purchase": "G5c7479286e",
+   "gap_months": 31,
+   "inflow_usd": 54.518,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "halyk",
    "inflow": "Gf6809149c3",
    "purchase": "G3481f917f3",
    "gap_months": 19,
@@ -1404,6 +1512,33 @@
    "purchase": "G69b3d95dd8",
    "gap_months": 10,
    "inflow_usd": 684.0,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "kazatomprom",
+   "inflow": "G3df41c00f7",
+   "purchase": "Gac2f2fca25",
+   "gap_months": 5,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "kazatomprom",
+   "inflow": "Gd894bf6cc2",
+   "purchase": "Gac2f2fca25",
+   "gap_months": 12,
+   "inflow_usd": 522.18,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "kazatomprom",
+   "inflow": "Gd894bf6cc2",
+   "purchase": "Ge694702724",
+   "gap_months": 1,
+   "inflow_usd": 522.18,
    "purchase_usd": null,
    "enough": null
   },
@@ -2137,6 +2272,33 @@
    "enough": null
   },
   {
+   "subject": "kz_petrochem",
+   "inflow": "Gb1ec643efd",
+   "purchase": "G0d6490f361",
+   "gap_months": 0,
+   "inflow_usd": 144.5,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "kz_petrochem",
+   "inflow": "Gb1ec643efd",
+   "purchase": "G4d235c0409",
+   "gap_months": 0,
+   "inflow_usd": 144.5,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "kz_petrochem",
+   "inflow": "Gb1ec643efd",
+   "purchase": "Geea9489126",
+   "gap_months": 0,
+   "inflow_usd": 144.5,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
    "subject": "mangistau_investments_bv",
    "inflow": "G3672ccf94e",
    "purchase": "G87a75acff1",
@@ -2146,11 +2308,47 @@
    "enough": true
   },
   {
+   "subject": "max_petroleum",
+   "inflow": "Gd6f6d178ed",
+   "purchase": "Gb288a82bec",
+   "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
    "subject": "merix",
    "inflow": "G6e9c8fc25b",
    "purchase": "Gcc2b51f87d",
    "gap_months": 0,
    "inflow_usd": 283.0,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "navona_communications",
+   "inflow": "G557bed6592",
+   "purchase": "G8a4f63e454",
+   "gap_months": 4,
+   "inflow_usd": null,
+   "purchase_usd": 23.006,
+   "enough": null
+  },
+  {
+   "subject": "ogay",
+   "inflow": "G75fd75e538",
+   "purchase": "Ga0e462163b",
+   "gap_months": 8,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "ogay",
+   "inflow": "Gf0d1eb4ada",
+   "purchase": "Ga0e462163b",
+   "gap_months": 20,
+   "inflow_usd": null,
    "purchase_usd": null,
    "enough": null
   },
@@ -2171,6 +2369,24 @@
    "inflow_usd": null,
    "purchase_usd": null,
    "enough": null
+  },
+  {
+   "subject": "polymetal_international",
+   "inflow": "G8f3e3b785f",
+   "purchase": "Ga00a259ae1",
+   "gap_months": 23,
+   "inflow_usd": 300.0,
+   "purchase_usd": 100.0,
+   "enough": true
+  },
+  {
+   "subject": "polymetal_international",
+   "inflow": "Gc7e0d418fc",
+   "purchase": "Ga00a259ae1",
+   "gap_months": 11,
+   "inflow_usd": 232.0,
+   "purchase_usd": 100.0,
+   "enough": true
   },
   {
    "subject": "precious_oil_products",
@@ -2267,6 +2483,15 @@
    "inflow": "Gd89f932508",
    "purchase": "Gb10d2852d6",
    "gap_months": 22,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "rg_brands_ao_2004",
+   "inflow": "G178baf7768",
+   "purchase": "G68fc8212c2",
+   "gap_months": 4,
    "inflow_usd": null,
    "purchase_usd": null,
    "enough": null
@@ -2644,6 +2869,15 @@
    "subject": "uc_rusal",
    "inflow": "G948d6604d4",
    "purchase": "G61647a3853",
+   "gap_months": 0,
+   "inflow_usd": null,
+   "purchase_usd": null,
+   "enough": null
+  },
+  {
+   "subject": "uranium_one",
+   "inflow": "G9d38bc440c",
+   "purchase": "G49f997410c",
    "gap_months": 0,
    "inflow_usd": null,
    "purchase_usd": null,

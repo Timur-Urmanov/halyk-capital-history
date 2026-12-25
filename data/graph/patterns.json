@@ -1,19 +1,19 @@
 {
  "all": {
-  "sales": 433,
-  "sales_price_known": 161,
-  "sales_money_shown": 76,
-  "local_sales": 152,
-  "local_sales_owner_shown": 58,
+  "sales": 461,
+  "sales_price_known": 168,
+  "sales_money_shown": 85,
+  "local_sales": 164,
+  "local_sales_owner_shown": 66,
   "local_sales_list": [],
-  "deals": 485,
-  "price_known": 163,
-  "money_shown": 76,
-  "legal_buyers": 343,
-  "owner_shown": 105,
-  "person_or_state_shown": 58,
-  "local_buyers": 178,
-  "local_owner_shown": 60
+  "deals": 515,
+  "price_known": 170,
+  "money_shown": 85,
+  "legal_buyers": 369,
+  "owner_shown": 117,
+  "person_or_state_shown": 68,
+  "local_buyers": 190,
+  "local_owner_shown": 68
  },
  "state": {
   "sales": 39,
@@ -112,9 +112,9 @@
  },
  "by_period": {
   "1991–1995": {
-   "sales": 14,
-   "sales_price_known": 5,
-   "sales_money_shown": 2,
+   "sales": 15,
+   "sales_price_known": 6,
+   "sales_money_shown": 3,
    "local_sales": 2,
    "local_sales_owner_shown": 0,
    "local_sales_list": [
@@ -136,20 +136,20 @@
      "owner_shown": false
     }
    ],
-   "deals": 16,
-   "price_known": 5,
-   "money_shown": 2,
-   "legal_buyers": 14,
-   "owner_shown": 2,
+   "deals": 17,
+   "price_known": 6,
+   "money_shown": 3,
+   "legal_buyers": 15,
+   "owner_shown": 3,
    "person_or_state_shown": 0,
    "local_buyers": 3,
    "local_owner_shown": 0
   },
   "1996–1998": {
-   "sales": 80,
-   "sales_price_known": 22,
+   "sales": 81,
+   "sales_price_known": 23,
    "sales_money_shown": 12,
-   "local_sales": 27,
+   "local_sales": 28,
    "local_sales_owner_shown": 5,
    "local_sales_list": [
     {
@@ -290,6 +290,14 @@
      "owner_shown": false
     },
     {
+     "object": "pavlodarskii_traktornyi_zavod",
+     "year": 1998,
+     "buyers": [
+      "almatinskii_zavod_porshen"
+     ],
+     "owner_shown": false
+    },
+    {
      "object": "turanalem",
      "year": 1998,
      "buyers": [
@@ -370,254 +378,53 @@
      "owner_shown": false
     }
    ],
-   "deals": 84,
-   "price_known": 22,
+   "deals": 85,
+   "price_known": 23,
    "money_shown": 12,
-   "legal_buyers": 75,
+   "legal_buyers": 76,
    "owner_shown": 10,
    "person_or_state_shown": 4,
-   "local_buyers": 28,
+   "local_buyers": 29,
    "local_owner_shown": 5
   },
   "1999–2011": {
-   "sales": 219,
-   "sales_price_known": 84,
-   "sales_money_shown": 41,
-   "local_sales": 96,
-   "local_sales_owner_shown": 45,
+   "sales": 232,
+   "sales_price_known": 89,
+   "sales_money_shown": 45,
+   "local_sales": 100,
+   "local_sales_owner_shown": 48,
    "local_sales_list": [],
-   "deals": 255,
-   "price_known": 87,
-   "money_shown": 41,
-   "legal_buyers": 209,
-   "owner_shown": 84,
-   "person_or_state_shown": 45,
-   "local_buyers": 120,
-   "local_owner_shown": 47
+   "deals": 268,
+   "price_known": 92,
+   "money_shown": 45,
+   "legal_buyers": 221,
+   "owner_shown": 88,
+   "person_or_state_shown": 49,
+   "local_buyers": 124,
+   "local_owner_shown": 50
   },
   "2012–2025": {
-   "sales": 112,
+   "sales": 123,
    "sales_price_known": 44,
-   "sales_money_shown": 20,
-   "local_sales": 25,
-   "local_sales_owner_shown": 7,
-   "local_sales_list": [
-    {
-     "object": "akmola_rek",
-     "year": 2012,
-     "buyers": [
-      "catec"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "kazpetrodrilling",
-     "year": 2012,
-     "buyers": [
-      "dostar_oil_service"
-     ],
-     "owner_shown": true
-    },
-    {
-     "object": "shubarkul_komir",
-     "year": 2012,
-     "buyers": [
-      "enrc"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "karachaganak_project",
-     "year": 2012,
-     "buyers": [
-      "kmg"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "seven_rivers_capital",
-     "year": 2013,
-     "buyers": [
-      "ik_fridom_finans"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "kazzinc",
-     "year": 2013,
-     "buyers": [
-      "samruk"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "kamkor_lokomotiv",
-     "year": 2014,
-     "buyers": [
-      "mcm_consulting"
-     ],
-     "owner_shown": true
-    },
-    {
-     "object": "turanalem",
-     "year": 2014,
-     "buyers": [
-      "kkb"
-     ],
-     "owner_shown": true
-    },
-    {
-     "object": "masalsky_gok",
-     "year": 2014,
-     "buyers": [
-      "tau_ken_samruk"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "ffin_bank",
-     "year": 2015,
-     "buyers": [
-      "ik_fridom_finans"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "kozhan",
-     "year": 2015,
-     "buyers": [
-      "matin"
-     ],
-     "owner_shown": true
-    },
-    {
-     "object": "ffin_bank",
-     "year": 2016,
-     "buyers": [
-      "ik_fridom_finans"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "achisaiskii_kombinat",
-     "year": 2017,
-     "buyers": [
-      "gmk_achisai"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "kkb",
-     "year": 2017,
-     "buyers": [
-      "halyk"
-     ],
-     "owner_shown": true
-    },
-    {
-     "object": "tsesnabank",
-     "year": 2018,
-     "buyers": [
-      "jusan"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "kbtu",
-     "year": 2018,
-     "buyers": [
-      "kmg"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "ivolga",
-     "year": 2018,
-     "buyers": [
-      "olzha_agro"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "balkhash_tes",
-     "year": 2019,
-     "buyers": [
-      "samruk_energo"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "turgai_petroleum",
-     "year": 2020,
-     "buyers": [
-      "kvk_petroleum"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "kazazot",
-     "year": 2021,
-     "buyers": [
-      "kz_petrochem"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "petrosun",
-     "year": 2022,
-     "buyers": [
-      "kmg"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "allur",
-     "year": 2023,
-     "buyers": [
-      "space_leader_corporation"
-     ],
-     "owner_shown": true
-    },
-    {
-     "object": "aktobe_oil_equipment",
-     "year": 2024,
-     "buyers": [
-      "kazmetalinvest"
-     ],
-     "owner_shown": false
-    },
-    {
-     "object": "abr_plus",
-     "year": 2025,
-     "buyers": [
-      "bank_rbk"
-     ],
-     "owner_shown": true
-    },
-    {
-     "object": "sky_mobile",
-     "year": 2025,
-     "buyers": [
-      "eldik_bank"
-     ],
-     "owner_shown": false
-    }
-   ],
-   "deals": 122,
+   "sales_money_shown": 23,
+   "local_sales": 31,
+   "local_sales_owner_shown": 11,
+   "local_sales_list": [],
+   "deals": 135,
    "price_known": 43,
-   "money_shown": 20,
-   "legal_buyers": 42,
-   "owner_shown": 8,
-   "person_or_state_shown": 8,
-   "local_buyers": 25,
-   "local_owner_shown": 7
+   "money_shown": 23,
+   "legal_buyers": 52,
+   "owner_shown": 14,
+   "person_or_state_shown": 13,
+   "local_buyers": 31,
+   "local_owner_shown": 11
   }
  },
  "foreign_buyers": {
-  "1991–1995": 11,
+  "1991–1995": 12,
   "1996–1998": 47,
-  "1999–2011": 92,
-  "2012–2025": 17
+  "1999–2011": 100,
+  "2012–2025": 21
  },
  "foreign_exits": {
   "1991–1995": 0,
@@ -626,9 +433,9 @@
   "2012–2025": 7
  },
  "holding": {
-  "cases": 35,
+  "cases": 37,
   "median_years": 4,
-  "up_to_2": 14,
+  "up_to_2": 15,
   "rows": [
    {
     "object": "altynalmas",
@@ -799,6 +606,26 @@
     "next": "samruk",
     "usd_in": 82.25,
     "usd_out": 87.76
+   },
+   {
+    "object": "kazazot",
+    "holder": "dostybaev",
+    "bought": 2016,
+    "sold": 2021,
+    "years": 5,
+    "next": "kz_petrochem",
+    "usd_in": null,
+    "usd_out": null
+   },
+   {
+    "object": "kazazot",
+    "holder": "joint_resources",
+    "bought": 2020,
+    "sold": 2021,
+    "years": 1,
+    "next": "kz_petrochem",
+    "usd_in": null,
+    "usd_out": null
    },
    {
     "object": "kbtu",
@@ -1045,6 +872,26 @@
    "money_shown": false
   },
   {
+   "buyer": "cable_wireless",
+   "object": "pld_telekom",
+   "year": 1994,
+   "sellers": [],
+   "edges": [
+    "Gc064cbbd1a"
+   ],
+   "usd": 39.9,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5835",
+    "text:H5835"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
    "buyer": "chaparral",
    "object": "cap_guernsey",
    "year": 1994,
@@ -1136,7 +983,7 @@
    "year": 1994,
    "sellers": [],
    "edges": [
-    "Ga85dc312f1"
+    "G9056025a36"
    ],
    "usd": 30.0,
    "state": false,
@@ -1146,9 +993,9 @@
     "text:H5599"
    ],
    "legal": true,
-   "owner_shown": false,
+   "owner_shown": true,
    "person_shown": false,
-   "money_shown": false
+   "money_shown": true
   },
   {
    "buyer": "rjr_nabisco",
@@ -2696,6 +2543,26 @@
    "money_shown": false
   },
   {
+   "buyer": "almatinskii_zavod_porshen",
+   "object": "pavlodarskii_traktornyi_zavod",
+   "year": 1998,
+   "sellers": [],
+   "edges": [
+    "G0e55bd04f9"
+   ],
+   "usd": 2.766,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5788",
+    "text:H5788"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
    "buyer": "astana_holding",
    "object": "turanalem",
    "year": 1998,
@@ -3381,6 +3248,26 @@
    "money_shown": false
   },
   {
+   "buyer": "hambledon_mining_bvi",
+   "object": "sekisovskoe",
+   "year": 1999,
+   "sellers": [],
+   "edges": [
+    "Gcb3c8e6d4b"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5738",
+    "text:H5738"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
    "buyer": "hanwha_corporation",
    "object": "hanwha_dostar",
    "year": 1999,
@@ -3394,6 +3281,26 @@
    "keys": [
     "H1447",
     "text:H1447"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
+   "buyer": "kasex_sa",
+   "object": "texuna_chemicals",
+   "year": 1999,
+   "sellers": [],
+   "edges": [
+    "G13d426cf2d"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5662",
+    "text:H5662"
    ],
    "legal": true,
    "owner_shown": false,
@@ -4374,6 +4281,26 @@
    "money_shown": false
   },
   {
+   "buyer": "capital_partners",
+   "object": "samsung_center_moscow",
+   "year": 2001,
+   "sellers": [],
+   "edges": [
+    "G7538842788"
+   ],
+   "usd": 22.5,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5765",
+    "text:H5765"
+   ],
+   "legal": true,
+   "owner_shown": true,
+   "person_shown": true,
+   "money_shown": true
+  },
+  {
    "buyer": "cuprum",
    "object": "kazakhmys_corp",
    "year": 2001,
@@ -5069,6 +4996,26 @@
    "money_shown": false
   },
   {
+   "buyer": "celtic_resources",
+   "object": "alel",
+   "year": 2002,
+   "sellers": [],
+   "edges": [
+    "G5f51a55fd5"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5734",
+    "text:H5734"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": true
+  },
+  {
    "buyer": "d_nazarbayeva",
    "object": "nurbank",
    "year": 2002,
@@ -5279,6 +5226,26 @@
    "owner_shown": false,
    "person_shown": false,
    "money_shown": false
+  },
+  {
+   "buyer": "ordabasy_corp",
+   "object": "ukaz_armatura",
+   "year": 2002,
+   "sellers": [],
+   "edges": [
+    "G1e1a58a1ae"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5797",
+    "text:H5797"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": true
   },
   {
    "buyer": "reno_holding",
@@ -6214,6 +6181,26 @@
    "money_shown": true
   },
   {
+   "buyer": "kazakhstan_asset_management",
+   "object": "central_asia_cement",
+   "year": 2004,
+   "sellers": [],
+   "edges": [
+    "G30d4fa7698"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5845",
+    "text:H5845"
+   ],
+   "legal": true,
+   "owner_shown": true,
+   "person_shown": true,
+   "money_shown": false
+  },
+  {
    "buyer": "kertean_llp",
    "object": "kartel",
    "year": 2004,
@@ -6316,12 +6303,32 @@
    "money_shown": true
   },
   {
+   "buyer": "prg_bottlers",
+   "object": "npf_korgau",
+   "year": 2004,
+   "sellers": [],
+   "edges": [
+    "G525cdc1f5e"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5755",
+    "text:H5755"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
    "buyer": "resmi_group",
    "object": "bta_asset_mgmt",
    "year": 2004,
    "sellers": [],
    "edges": [
-    "G808af1ed35"
+    "G469c37bac6"
    ],
    "usd": null,
    "state": false,
@@ -6331,8 +6338,8 @@
     "text:H4756"
    ],
    "legal": true,
-   "owner_shown": false,
-   "person_shown": false,
+   "owner_shown": true,
+   "person_shown": true,
    "money_shown": false
   },
   {
@@ -6353,7 +6360,7 @@
    "legal": true,
    "owner_shown": true,
    "person_shown": false,
-   "money_shown": false
+   "money_shown": true
   },
   {
    "buyer": "savola",
@@ -6803,6 +6810,26 @@
    "money_shown": false
   },
   {
+   "buyer": "kazakhtelecom",
+   "object": "aktyubinskii_khromovyi_zavod",
+   "year": 2005,
+   "sellers": [],
+   "edges": [
+    "Gddd2bfc591"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5671",
+    "text:H5671"
+   ],
+   "legal": true,
+   "owner_shown": true,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
    "buyer": "lukoil",
    "object": "nelson",
    "year": 2005,
@@ -6837,6 +6864,46 @@
    "keys": [
     "H1798",
     "text:H1798"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
+   "buyer": "max_petroleum",
+   "object": "madiran_investment",
+   "year": 2005,
+   "sellers": [],
+   "edges": [
+    "G380002b651"
+   ],
+   "usd": 49.833,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5832",
+    "text:H5832"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
+   "buyer": "max_petroleum",
+   "object": "sherpico_investments",
+   "year": 2005,
+   "sellers": [],
+   "edges": [
+    "Gc3e3f6d935"
+   ],
+   "usd": 34.11,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5832",
+    "text:H5832"
    ],
    "legal": true,
    "owner_shown": false,
@@ -6985,7 +7052,7 @@
    ],
    "legal": true,
    "owner_shown": true,
-   "person_shown": false,
+   "person_shown": true,
    "money_shown": false
   },
   {
@@ -7252,6 +7319,26 @@
    "keys": [
     "H4847",
     "text:H4847"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
+   "buyer": "max_petroleum",
+   "object": "alga_caspiygas",
+   "year": 2006,
+   "sellers": [],
+   "edges": [
+    "Gcf97c61e1d"
+   ],
+   "usd": 79.219,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5849",
+    "text:H5849"
    ],
    "legal": true,
    "owner_shown": false,
@@ -7531,7 +7618,7 @@
    "year": 2007,
    "sellers": [],
    "edges": [
-    "Ge4c48a99a2"
+    "G810ed8ffb8"
    ],
    "usd": null,
    "state": false,
@@ -7539,6 +7626,26 @@
    "keys": [
     "H3401",
     "text:H3401"
+   ],
+   "legal": false,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
+   "buyer": "b_nazarbayev",
+   "object": "aztm_land_309",
+   "year": 2007,
+   "sellers": [],
+   "edges": [
+    "G7ac5668d23"
+   ],
+   "usd": 0.497,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5800",
+    "text:H5800"
    ],
    "legal": false,
    "owner_shown": false,
@@ -8678,6 +8785,26 @@
    "money_shown": false
   },
   {
+   "buyer": "kazakhgold",
+   "object": "polyus_gold",
+   "year": 2011,
+   "sellers": [],
+   "edges": [
+    "G6fae2ec126"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5748",
+    "text:H5748"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
    "buyer": "kazakhstan_bluesky",
    "object": "kaspiy_neft",
    "year": 2011,
@@ -8800,6 +8927,26 @@
    "money_shown": false
   },
   {
+   "buyer": "african_resources",
+   "object": "hambledon_mining_plc",
+   "year": 2012,
+   "sellers": [],
+   "edges": [
+    "Gcfe3c2cbc0"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5739",
+    "text:H5739"
+   ],
+   "legal": true,
+   "owner_shown": true,
+   "person_shown": true,
+   "money_shown": false
+  },
+  {
    "buyer": "catec",
    "object": "akmola_rek",
    "year": 2012,
@@ -8847,7 +8994,7 @@
    "year": 2012,
    "sellers": [],
    "edges": [
-    "G70ce66a473"
+    "G8d7f180066"
    ],
    "usd": 600.0,
    "state": false,
@@ -9011,6 +9158,46 @@
    "money_shown": false
   },
   {
+   "buyer": "institute_project_bv",
+   "object": "kazakhaltyn",
+   "year": 2013,
+   "sellers": [],
+   "edges": [
+    "Gf946866178"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5729",
+    "text:H5729"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
+   "buyer": "kazatomprom",
+   "object": "kaustik_pavlodar",
+   "year": 2013,
+   "sellers": [],
+   "edges": [
+    "G80b105c563"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5673",
+    "text:H5673"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
    "buyer": "lotte_confectionery",
    "object": "rakhat",
    "year": 2013,
@@ -9055,6 +9242,46 @@
    "owner_shown": false,
    "person_shown": false,
    "money_shown": true
+  },
+  {
+   "buyer": "ablazimov",
+   "object": "kazazot",
+   "year": 2014,
+   "sellers": [],
+   "edges": [
+    "G6d642b4319"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5663",
+    "text:H5663"
+   ],
+   "legal": false,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
+   "buyer": "b_dzholshiev",
+   "object": "kazazot",
+   "year": 2014,
+   "sellers": [],
+   "edges": [
+    "G457fd88e10"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5663",
+    "text:H5663"
+   ],
+   "legal": false,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
   },
   {
    "buyer": "b_utemuratov",
@@ -9186,6 +9413,26 @@
    "money_shown": false
   },
   {
+   "buyer": "sbpetrochemical_too",
+   "object": "kazazot",
+   "year": 2014,
+   "sellers": [],
+   "edges": [
+    "G1a0798f3d5"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5663",
+    "text:H5663"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
    "buyer": "tau_ken_samruk",
    "object": "masalsky_gok",
    "year": 2014,
@@ -9310,6 +9557,26 @@
    "money_shown": false
   },
   {
+   "buyer": "dostybaev",
+   "object": "kazazot",
+   "year": 2016,
+   "sellers": [],
+   "edges": [
+    "Gef60bc6606"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5664",
+    "text:H5664"
+   ],
+   "legal": false,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
    "buyer": "ik_fridom_finans",
    "object": "ffin_bank",
    "year": 2016,
@@ -9370,6 +9637,26 @@
    "owner_shown": false,
    "person_shown": false,
    "money_shown": false
+  },
+  {
+   "buyer": "polymetal_international",
+   "object": "orion_minerals",
+   "year": 2016,
+   "sellers": [],
+   "edges": [
+    "Gc45c884592"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5741",
+    "text:H5741"
+   ],
+   "legal": true,
+   "owner_shown": true,
+   "person_shown": false,
+   "money_shown": true
   },
   {
    "buyer": "sarsenov_family",
@@ -9630,6 +9917,26 @@
     "elite:E178"
    ],
    "legal": false,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
+  },
+  {
+   "buyer": "dinatron",
+   "object": "irtysh_chemmet",
+   "year": 2018,
+   "sellers": [],
+   "edges": [
+    "Gf0f088f9a3"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5872",
+    "text:H5872"
+   ],
+   "legal": true,
    "owner_shown": false,
    "person_shown": false,
    "money_shown": false
@@ -9908,6 +10215,26 @@
    "money_shown": true
   },
   {
+   "buyer": "joint_resources",
+   "object": "kazazot",
+   "year": 2020,
+   "sellers": [],
+   "edges": [
+    "G89fca9c226"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5665",
+    "text:H5665"
+   ],
+   "legal": true,
+   "owner_shown": true,
+   "person_shown": true,
+   "money_shown": false
+  },
+  {
    "buyer": "kvk_petroleum",
    "object": "turgai_petroleum",
    "year": 2020,
@@ -9994,6 +10321,26 @@
    "money_shown": false
   },
   {
+   "buyer": "altynalmas",
+   "object": "kazakhaltyn",
+   "year": 2021,
+   "sellers": [],
+   "edges": [
+    "G6edfc78b8a"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5730",
+    "text:H5730"
+   ],
+   "legal": true,
+   "owner_shown": true,
+   "person_shown": true,
+   "money_shown": true
+  },
+  {
    "buyer": "amros",
    "object": "benkala",
    "year": 2021,
@@ -10047,24 +10394,26 @@
    "sellers": [
     "d_idrisov",
     "dostybaev",
-    "t_kulibayev"
+    "joint_resources"
    ],
    "edges": [
-    "G785576459d",
-    "G453cbc7bbd",
-    "Gf48c2032a3",
-    "Gf45e615bb1"
+    "Geea9489126",
+    "G4d235c0409",
+    "G0d6490f361",
+    "Gf48c2032a3"
    ],
    "usd": null,
    "state": false,
    "group_usd": null,
    "keys": [
-    "elite_deal:T035"
+    "H5668",
+    "elite_deal:T035",
+    "text:H5668"
    ],
    "legal": true,
    "owner_shown": false,
    "person_shown": false,
-   "money_shown": false
+   "money_shown": true
   },
   {
    "buyer": "ogay",
@@ -10296,6 +10645,26 @@
    "legal": false,
    "owner_shown": false,
    "person_shown": false,
+   "money_shown": false
+  },
+  {
+   "buyer": "premiumvagonkomplekt",
+   "object": "ziksto",
+   "year": 2022,
+   "sellers": [],
+   "edges": [
+    "Gfdef34ba2c"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5795",
+    "text:H5795"
+   ],
+   "legal": true,
+   "owner_shown": true,
+   "person_shown": true,
    "money_shown": false
   },
   {
@@ -10952,6 +11321,26 @@
    "money_shown": false
   },
   {
+   "buyer": "altynalmas",
+   "object": "maikainzoloto",
+   "year": 2025,
+   "sellers": [],
+   "edges": [
+    "G7377b5cf13"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5745",
+    "text:H5745"
+   ],
+   "legal": true,
+   "owner_shown": true,
+   "person_shown": true,
+   "money_shown": false
+  },
+  {
    "buyer": "artykbaev",
    "object": "kazakhmys_corp",
    "year": 2025,
@@ -11306,14 +11695,14 @@
   },
   {
    "buyer": "v_dzhumanbaev",
-   "object": "mainkain",
+   "object": "maikainzoloto",
    "year": 2025,
    "sellers": [
     "rense"
    ],
    "edges": [
     "G7713ad365a",
-    "G1af72c1356"
+    "G864d0cb949"
    ],
    "usd": null,
    "state": false,
@@ -11437,6 +11826,26 @@
    "money_shown": false
   },
   {
+   "buyer": "central_asia_resources_holding",
+   "object": "altynalmas",
+   "year": 2026,
+   "sellers": [],
+   "edges": [
+    "Gdb6d49588b"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5731",
+    "text:H5731"
+   ],
+   "legal": true,
+   "owner_shown": true,
+   "person_shown": true,
+   "money_shown": true
+  },
+  {
    "buyer": "freedom_holding",
    "object": "freedom_bank_tr",
    "year": 2026,
@@ -11455,6 +11864,26 @@
    "owner_shown": false,
    "person_shown": false,
    "money_shown": true
+  },
+  {
+   "buyer": "gouden_reserves_kazakhstan",
+   "object": "maikainzoloto",
+   "year": 2026,
+   "sellers": [],
+   "edges": [
+    "Gf79656f9ed"
+   ],
+   "usd": null,
+   "state": false,
+   "group_usd": null,
+   "keys": [
+    "H5745",
+    "text:H5745"
+   ],
+   "legal": true,
+   "owner_shown": false,
+   "person_shown": false,
+   "money_shown": false
   },
   {
    "buyer": "mutalip",
