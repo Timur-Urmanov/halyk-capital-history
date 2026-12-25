@@ -17,3 +17,10 @@ def test_verdict_rule():
 def test_new_parts_are_not_glued_to_the_bank():
     s = C.separate([dict(source_id=a, target_id=b, claim_ids=[h], relation_type="own", tier="A", event_ids=[]) for a, b, h in (("a", "b", "H1"), ("b", "c", "H1"), ("x", "y", "H2"))], {"новая": {"H2"}}); assert s["new_subjects"] == 2 and s["new_independent_parts"] == 1
 def test_report_warns_against_overreading(): t = (R / "reports/graph/18_CENTER.md").read_text(encoding="utf-8"); assert "а не размер, не влияние и не контроль" in t and P["step"] == 120
+def test_later_rounds_use_the_same_rule():
+    """Следующие круги: то же правило, условия записаны отдельно, отчёт показывает исходные места."""
+    for k, x in D.get("later", {}).items():
+        q = L(f"code/graph/input/center_prereg_{k}.json"); assert C.verdict(x["runs"]) == x["verdict"] and set(x["sectors"]) == set(L(f"code/graph/input/center_sectors_{k}.json"))
+        assert f"Круг шага {k}" in (R / "reports/graph/18_CENTER.md").read_text(encoding="utf-8") and q["baseline"]["step"] == int(k) - 1
+    pre = L("code/graph/input/center_prereg_122.json"); name = {e["id"]: e["label"] for e in L("data/graph/entities.json")["entities"]}
+    assert "До круга, шаг 121" in C.text(D, name, P, [(122, D, pre)])

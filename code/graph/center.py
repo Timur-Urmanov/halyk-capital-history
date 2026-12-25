@@ -3,7 +3,7 @@
 Отрасль круга — связи, которые держатся только на записях этого круга. Убираем её и считаем места заново.
 Место на путях зависит от того, что изучено: это не размер, не влияние и не контроль.
 """
-import json, pathlib, sys
+import json, multiprocessing, os, pathlib, sys
 import networkx as nx
 H = pathlib.Path(__file__).parent; R = H.parents[1]; sys.path.insert(0, str(H))
 import analyze as Z, metrics as T, model as M, schema as S
@@ -41,17 +41,27 @@ def verdict(runs, who="halyk"):
     if pos(main) <= 3 and all(pos(x) <= 3 for x in less): return "место банка устойчиво к составу отраслей"
     return "место банка зависит от состава изученных отраслей"
 
+_JOB = []
+def _one(i):
+    es, p = _JOB[i]; t = table(es, p); return dict(focus=focus(t), top=top(t), subjects=len(t))
+def spread(jobs):
+    """Независимые расчёты — на нескольких ядрах; порядок и числа те же, что подряд."""
+    global _JOB
+    _JOB = jobs
+    if len(jobs) < 8 or "fork" not in multiprocessing.get_all_start_methods(): return [_one(i) for i in range(len(jobs))]
+    with multiprocessing.get_context("fork").Pool(min(4, os.cpu_count() or 1)) as pool: return pool.map(_one, range(len(jobs)), chunksize=1)
+
 def compute(edges, nodes, sectors):
-    state = {n["id"] for n in nodes if n["type"] in Z.STATE}
-    runs = {k: {p: (lambda t: dict(focus=focus(t), top=top(t), subjects=len(t)))(table(es, p)) for p in PROJ} for k, es in variants(edges, state, sectors).items()}
+    state = {n["id"] for n in nodes if n["type"] in Z.STATE}; V = variants(edges, state, sectors)
+    res = iter(spread([(es, p) for es in V.values() for p in PROJ])); runs = {k: {p: next(res) for p in PROJ} for k in V}
     return dict(runs=runs, separate=separate(edges, sectors), verdict=verdict(runs), sectors={k: len(v) for k, v in sectors.items()})
 
 def main():
     L = lambda n: json.loads((R / "data/graph" / n).read_text(encoding="utf-8")); p = H / "input/center_sectors.json"
     return compute(L("multigraph.json")["edges"], L("entities.json")["entities"], json.loads(p.read_text(encoding="utf-8")) if p.exists() else {})
 
-def text(d, name, pre):
-    """Отчёт reports/graph/18_CENTER.md; числа только из расчёта."""
+def text(d, name, pre, later=()):
+    """Отчёт reports/graph/18_CENTER.md; числа только из расчёта. later — следующие круги: (номер шага, расчёт, условия)."""
     p = lambda x: "нет в расчёте" if not x else f"{x[0]}-е, {100*x[1]:.1f}%".replace(".", ",")
     tab = lambda h, rows: "\n".join(["| " + " | ".join(h) + " |", "|" + "---|" * len(h), *("| " + " | ".join(r) + " |" for r in rows)])
     title = {"economic": "Все экономические связи", "money": "Только деньги", "ownership": "Только собственность"}
@@ -65,4 +75,9 @@ def text(d, name, pre):
     out += ["## Первые двенадцать по всем экономическим связям", tab(["Место", "Всё вместе", "Доля", "Без государства", "Доля"], [[str(i + 1), name[a[0]], f"{100*a[2]:.1f}%".replace(".", ","), name[b[0]], f"{100*b[2]:.1f}%".replace(".", ",")] for i, (a, b) in enumerate(zip(m, w))])]
     s = d["separate"]; out += ["## Самостоятельные части", f"Новых субъектов, известных только по этому кругу: {s['new_subjects']}. Не соединены с самой большой частью сети: {s['new_outside_core']}. Полностью новых отдельных частей: {s['new_independent_parts']}. Мы не искали связи, чтобы присоединить их к банку; отсутствие связи в графе не доказывает, что её не было.",
         "## Как читать", "- Расчёт «до конца 2012 года» не включает связи без даты, поэтому его доли сравнивают только между собой.\n- «Без отрасли» убирает связи, которые держатся только на записях этой отрасли в этом круге. Прежние записи о ней остаются.\n- Проверка убирает только записи этого круга. Сбор начинался с Народного банка, и о банках собрано больше документов, чем о заводах. Поэтому устойчивость к отраслям не исключает перекоса самого собрания.\n- Условия: [center_prereg_120.json](../../code/graph/input/center_prereg_120.json)."]
+    for step, x, pr in later:   # следующий круг: другие отрасли, то же правило
+        b = pr["baseline"]; out += [f"## Круг шага {step}: другие отрасли", f"Правило прежнее, записано до сбора. **Вывод: {x['verdict']}.**"]
+        for q in PROJ:
+            out += [f"### {title[q]}", tab(["Расчёт", *who[1:]], [[f"До круга, шаг {b['step']}", *(p(b[q].get(v)) for v in FOCUS[1:])]] + [[k, *(p(r[q]["focus"][v]) for v in FOCUS[1:])] for k, r in x["runs"].items() if not k.startswith("только связи")])]
+        s = x["separate"]; out += [f"Новых субъектов, известных только по этому кругу: {s['new_subjects']}. Не соединены с самой большой частью сети: {s['new_outside_core']}. Полностью новых отдельных частей: {s['new_independent_parts']}.", f"Условия: [center_prereg_{step}.json](../../code/graph/input/center_prereg_{step}.json)."]
     return "\n\n".join(out) + "\n"

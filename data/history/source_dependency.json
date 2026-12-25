@@ -9069,8 +9069,17 @@
    "doc_class": "первичный документ",
    "read_as": "автоматическая выписка",
    "url": "https://static.kcell.kz/files/new_investors/Kcell_JSC_Prospectus_en.pdf",
-   "locator": "раздел «Investment in Rodnik Inc LLP by Sonera and Lovou B.V.» (печатная с. 57–58)",
-   "depends_on": []
+   "locator": "раздел «Investment in Rodnik Inc LLP by Sonera and Lovou B.V.» (печатная с. 57–58); раздел «WIMAX Business Acquisition by Sonera»; сведения о лицензии и дивидендах",
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 122,
+     "field": "locator",
+     "old": "раздел «Investment in Rodnik Inc LLP by Sonera and Lovou B.V.» (печатная с. 57–58)",
+     "new": "раздел «Investment in Rodnik Inc LLP by Sonera and Lovou B.V.» (печатная с. 57–58); раздел «WIMAX Business Acquisition by Sonera»; сведения о лицензии и дивидендах",
+     "why": "Из того же проспекта взяты новые сведения."
+    }
+   ]
   },
   {
    "id": "KASECOMPASS07",
@@ -20012,8 +20021,17 @@
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/1998/36.htm",
-   "locator": "текст номера, статья",
-   "depends_on": []
+   "locator": "текст номера, статья; статья о соглашениях 14 сентября по Каспийскому шельфу",
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 122,
+     "field": "locator",
+     "old": "текст номера, статья",
+     "new": "текст номера, статья; статья о соглашениях 14 сентября по Каспийскому шельфу",
+     "why": "Из того же номера взяты новые сведения."
+    }
+   ]
   },
   {
    "id": "PANOR98_30",
@@ -23163,8 +23181,17 @@
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/2003/32.htm",
-   "locator": "статья о следствии",
-   "depends_on": []
+   "locator": "статья о следствии; рубрика «Коммуникации»",
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 122,
+     "field": "locator",
+     "old": "статья о следствии",
+     "new": "статья о следствии; рубрика «Коммуникации»",
+     "why": "Из того же номера или сообщения взяты новые сведения."
+    }
+   ]
   },
   {
    "id": "PANOR01_40",
@@ -27071,8 +27098,17 @@
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/1998/49.htm",
-   "locator": "статья о собрании 14 декабря 1998 года",
-   "depends_on": []
+   "locator": "статья о собрании 14 декабря 1998 года; статья о бюджете: поступление денег за долю в шельфе",
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 122,
+     "field": "locator",
+     "old": "статья о собрании 14 декабря 1998 года",
+     "new": "статья о собрании 14 декабря 1998 года; статья о бюджете: поступление денег за долю в шельфе",
+     "why": "Из того же номера взяты новые сведения."
+    }
+   ]
   },
   {
    "id": "S102R3_KASE85991",
@@ -27560,7 +27596,7 @@
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/1997/10.htm",
-   "locator": "абзацы о ГАК «Береке» и о Балхашском комбинате",
+   "locator": "абзацы о ГАК «Береке» и о Балхашском комбинате; заметка о соглашении с Amoco 12 марта 1997 года",
    "depends_on": [],
    "corrections": [
     {
@@ -27569,6 +27605,13 @@
      "old": "абзац о ГАК «Береке»",
      "new": "абзацы о ГАК «Береке» и о Балхашском комбинате",
      "why": "Из той же статьи взят кредит «Кам Финанс»."
+    },
+    {
+     "step": 122,
+     "field": "locator",
+     "old": "абзацы о ГАК «Береке» и о Балхашском комбинате",
+     "new": "абзацы о ГАК «Береке» и о Балхашском комбинате; заметка о соглашении с Amoco 12 марта 1997 года",
+     "why": "Из того же номера взяты новые сведения."
     }
    ]
   },
@@ -27712,8 +27755,17 @@
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/1998/30.htm",
-   "locator": "слова министра финансов о доходах на заседании правительства 4 августа 1998 года",
-   "depends_on": []
+   "locator": "слова министра финансов о доходах на заседании правительства 4 августа 1998 года; заметка об итогах конкурса на лицензии GSM 31 июля 1998 года",
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 122,
+     "field": "locator",
+     "old": "слова министра финансов о доходах на заседании правительства 4 августа 1998 года",
+     "new": "слова министра финансов о доходах на заседании правительства 4 августа 1998 года; заметка об итогах конкурса на лицензии GSM 31 июля 1998 года",
+     "why": "Из того же номера взято новое сведение."
+    }
+   ]
   },
   {
    "id": "S107R1_TR98",
@@ -30184,8 +30236,17 @@
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/2002/06.htm",
-   "locator": "ПРИВАТИЗАЦИЯ, «Зангар»",
-   "depends_on": []
+   "locator": "ПРИВАТИЗАЦИЯ, «Зангар»; заметка о запросе депутатов о Коммерческом телевизионном канале",
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 122,
+     "field": "locator",
+     "old": "ПРИВАТИЗАЦИЯ, «Зангар»",
+     "new": "ПРИВАТИЗАЦИЯ, «Зангар»; заметка о запросе депутатов о Коммерческом телевизионном канале",
+     "why": "Из того же номера взяты новые сведения."
+    }
+   ]
   },
   {
    "id": "S114J_PAN0207",
@@ -30526,8 +30587,17 @@
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/2005/27.htm",
-   "locator": "раздел «Банки»",
-   "depends_on": []
+   "locator": "раздел «Банки»; раздел «Бизнес»",
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 122,
+     "field": "locator",
+     "old": "раздел «Банки»",
+     "new": "раздел «Банки»; раздел «Бизнес»",
+     "why": "Из того же номера или сообщения взяты новые сведения."
+    }
+   ]
   },
   {
    "id": "S115_PAN0550",
@@ -32288,8 +32358,17 @@
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/1996/37.htm",
-   "locator": "статья К. Еженовой",
-   "depends_on": []
+   "locator": "статья К. Еженовой; заметка о покупке Коммерческого телевизионного канала акционерным обществом «Караван»",
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 122,
+     "field": "locator",
+     "old": "статья К. Еженовой",
+     "new": "статья К. Еженовой; заметка о покупке Коммерческого телевизионного канала акционерным обществом «Караван»",
+     "why": "Из того же номера взято новое сведение."
+    }
+   ]
   },
   {
    "id": "S117R_PAN9702",
@@ -33358,8 +33437,17 @@
    "doc_class": "свидетельство участника",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/2001/39.htm",
-   "locator": "слова участника",
-   "depends_on": []
+   "locator": "слова участника; заметка о заявлении руководства Коммерческого телевизионного канала от 11 октября 2001 года",
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 122,
+     "field": "locator",
+     "old": "слова участника",
+     "new": "слова участника; заметка о заявлении руководства Коммерческого телевизионного канала от 11 октября 2001 года",
+     "why": "Из того же номера взято новое сведение."
+    }
+   ]
   },
   {
    "id": "S117U_PAN0136",
@@ -33444,7 +33532,7 @@
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/2000/21.htm",
-   "locator": "текст номера; статья об уходе Tractebel и расчётах с «КазТрансГазом»",
+   "locator": "текст номера; статья об уходе Tractebel и расчётах с «КазТрансГазом»; справка о «Казахойле»",
    "depends_on": [],
    "corrections": [
     {
@@ -33453,6 +33541,13 @@
      "old": "текст номера",
      "new": "текст номера; статья об уходе Tractebel и расчётах с «КазТрансГазом»",
      "why": "Из того же документа взяты новые сведения."
+    },
+    {
+     "step": 122,
+     "field": "locator",
+     "old": "текст номера; статья об уходе Tractebel и расчётах с «КазТрансГазом»",
+     "new": "текст номера; статья об уходе Tractebel и расчётах с «КазТрансГазом»; справка о «Казахойле»",
+     "why": "Из того же номера взяты новые сведения."
     }
    ]
   },
@@ -34507,8 +34602,17 @@
    "doc_class": "пресса",
    "read_as": "текст оригинала",
    "url": "https://panoramakz.com/archiv/2002/17.htm",
-   "locator": "заметка о торговой марке Ducat",
-   "depends_on": []
+   "locator": "заметка о торговой марке Ducat; раздел «Банки», заметка о вкладчиках Нефтехимбанка",
+   "depends_on": [],
+   "corrections": [
+    {
+     "step": 122,
+     "field": "locator",
+     "old": "заметка о торговой марке Ducat",
+     "new": "заметка о торговой марке Ducat; раздел «Банки», заметка о вкладчиках Нефтехимбанка",
+     "why": "Из того же номера взяты новые сведения."
+    }
+   ]
   },
   {
    "id": "S119A_KASE161107",
@@ -40430,6 +40534,1656 @@
    "read_as": "текст оригинала",
    "url": "https://kase.kz/ru/news/show/97250/",
    "locator": "лента новостей KASE, полный текст сообщения",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_BSUL_MEMO10",
+   "title": "Инвестиционный меморандум АО «Баян Сулу»",
+   "publisher": "АО «Баян Сулу»; Казахстанская фондовая биржа",
+   "published": "2010",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/BSUL/bsulf7_2010.pdf",
+   "locator": "с. 12–18, 35–36, 82–85",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_KASE100126",
+   "title": "«Баян-Сулу»: реестр акционеров на 1 января 2002 года",
+   "publisher": "Казахстанская фондовая биржа",
+   "published": "2002-02-06",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/news/show/100126/",
+   "locator": "сообщение целиком",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_KASE171851",
+   "title": "«Баян-Сулу»: реестр акционеров на 31 декабря 2004 года",
+   "publisher": "Казахстанская фондовая биржа",
+   "published": "2005-04-13",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/news/show/171851/",
+   "locator": "сообщение целиком",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_KASE156019",
+   "title": "«Баян-Сулу»: новый совет директоров и цена размещения",
+   "publisher": "Казахстанская фондовая биржа",
+   "published": "2004-06-08",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/news/show/156019/",
+   "locator": "сообщение целиком",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_KASE178407",
+   "title": "«Баян-Сулу»: акционеры утвердили крупную сделку",
+   "publisher": "Казахстанская фондовая биржа",
+   "published": "2005-08-11",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/news/show/178407/",
+   "locator": "сообщение целиком",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_AAF21",
+   "title": "Инвестиционный меморандум АО «АзияАгроФуд»",
+   "publisher": "АО «АзияАгроФуд»; Казахстанская фондовая биржа",
+   "published": "2021-09-03",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/AAFD/aafdf7_2021.pdf",
+   "locator": "с. 7, история эмитента",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_RAHT06",
+   "title": "Консолидированная отчётность АО «Рахат» за 2006 год",
+   "publisher": "АО «Рахат»; Казахстанская фондовая биржа",
+   "published": "2007",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/RAHT/rahtf6_2006.pdf",
+   "locator": "примечания 1, 19 и 31",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_KASE172982",
+   "title": "«Рахат»: реестр держателей акций на 31 марта 2005 года",
+   "publisher": "Казахстанская фондовая биржа",
+   "published": "2005-05-04",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/news/show/172982/",
+   "locator": "сообщение целиком",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_KASE1183555",
+   "title": "«Рахат»: реестр держателей акций на 1 января 2013 года",
+   "publisher": "Казахстанская фондовая биржа",
+   "published": "2013-01-21",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/news/show/1183555/",
+   "locator": "сообщение целиком",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_TN14",
+   "title": "Lotte Confectionery of South Korea buys the rest of the shares in Rakhat",
+   "publisher": "Tengrinews",
+   "published": "2014-01-21",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://en.tengrinews.kz/companies/lotte-confectionery-of-south-korea-buys-the-rest-of-the-25431",
+   "locator": "статья целиком",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_KASE187866",
+   "title": "АО «АЗИЯ САХАР»: реестр акционеров на 13 февраля 2006 года",
+   "publisher": "Казахстанская фондовая биржа",
+   "published": "2006-02-13",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/news/show/187866/",
+   "locator": "сообщение целиком",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_KASE1003881",
+   "title": "АО «VITA»: ввод Ак-Сууйского комбината в Кыргызстане",
+   "publisher": "Казахстанская фондовая биржа",
+   "published": "2006-07-11",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/news/show/1003881/",
+   "locator": "сообщение целиком",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_FORB13",
+   "title": "Статья Forbes Kazakhstan о споре вокруг компании VITA",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2013-03-11",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://forbes.kz/articles/vitalnyiy_ishod",
+   "locator": "письмо учредителей",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_PAN00_47",
+   "title": "«Панорама», № 47 за 2000 год, рассказ об АТФБ",
+   "publisher": "«Панорама»",
+   "published": "2000-12-01",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2000/47.htm",
+   "locator": "слова главы банка об акционерах",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_KASE1039567",
+   "title": "Концерн «Цесна-Астык»: новые займы АТФБанка и залог",
+   "publisher": "Казахстанская фондовая биржа",
+   "published": "2008-01-11",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/news/show/1039567/",
+   "locator": "сообщение целиком",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_INB19",
+   "title": "Работа, которую мы проводим по реабилитации «Иволги», беспрецедентна",
+   "publisher": "Inbusiness.kz",
+   "published": "2019-06-06",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://inbusiness.kz/ru/news/rabota-kotoruyu-my-provodim-po-reabilitacii-ivolgi-besprecedentna",
+   "locator": "интервью руководителя «Олжа Агро»",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_P309",
+   "title": "Постановление Кабинета Министров РК от 21 марта 1995 года № 309 о закупке зерна в государственные ресурсы",
+   "publisher": "Кабинет Министров РК",
+   "published": "1995-03-21",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://continent-online.com/Document/?doc_id=1003520",
+   "locator": "пункты 1, 2 и начало пункта 3; страница показывает акт в сокращённом виде",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_ORKLA03",
+   "title": "BBH acquires yet another brewery in Kazakhstan",
+   "publisher": "Orkla",
+   "published": "2003-05-27",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://www.orkla.com/media/press-releases/2003/bbh-acquires-yet-another-brewery-in-kazakhstan/",
+   "locator": "сообщение целиком",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_BSUL_P07",
+   "title": "Ежегодный отчёт АО «Баян Сулу» за 2007 год",
+   "publisher": "АО «Баян Сулу»; Казахстанская фондовая биржа",
+   "published": "2008",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/BSUL/bsulp_2007.pdf",
+   "locator": "разделы 2 и 3",
+   "depends_on": []
+  },
+  {
+   "id": "S122GF_KASE1032915",
+   "title": "Концерн «Цесна-Астык»: дополнительные соглашения с АТФБанком и залог",
+   "publisher": "Казахстанская фондовая биржа",
+   "published": "2007-10-04",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/news/show/1032915/",
+   "locator": "сообщение целиком",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_KO_IVOLGA",
+   "title": "Засохшая империя",
+   "publisher": "Журнал «Компания»",
+   "published": "2015-10-12",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://ko.ru/articles/zasokhshaya-imperiya-131205/",
+   "locator": "разделы о покупках в кредит и исках",
+   "depends_on": []
+  },
+  {
+   "id": "S122GF_VSRF19",
+   "title": "Определение Верховного суда РФ от 23 сентября 2019 года по делу А76-10954/2015",
+   "publisher": "Верховный суд РФ; база «СудАкт»",
+   "published": "2019-09-23",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://sudact.ru/vsrf/doc/0cr5jsVBlJHA/",
+   "locator": "определение целиком",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_KSNF11",
+   "title": "АО «Каспий нефть»: инвестиционный меморандум по простым акциям",
+   "publisher": "АО «Каспий нефть» / KASE",
+   "published": "2011",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/KSNF/ksnff7_2011.pdf",
+   "locator": "краткая история общества; сведения об акционерах; займы и авансы; движение денежных средств; таблица связанных сторон",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_KT12",
+   "title": "АО «Каспий нефть» выплатит дивиденды в сумме 9,4 млрд тенге",
+   "publisher": "Kazakhstan Today",
+   "published": "2012-05-31",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.kt.kz/rus/ekonomika/ao_kaspij_neftj_viplatit_dividendi_v_summe_9_4_mlrd_tenge_1153555384.html",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_KSNF13",
+   "title": "АО «Каспий нефть»: годовой отчёт и аудированная отчётность за 2013 год",
+   "publisher": "АО «Каспий нефть» / KASE",
+   "published": "2014",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/KSNF/ksnfp_2013_rus.pdf",
+   "locator": "примечания 1, 14, 24 и 25",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_KSNF14",
+   "title": "АО «Каспий нефть»: годовой отчёт и аудированная отчётность за 2014 год",
+   "publisher": "АО «Каспий нефть» / KASE",
+   "published": "2015",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/KSNF/ksnfp_2014_rus.pdf",
+   "locator": "примечания 1, 15, 26 и 27",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_KSNF17",
+   "title": "АО «Каспий нефть»: годовой отчёт и аудированная отчётность за 2017 год",
+   "publisher": "АО «Каспий нефть» / KASE",
+   "published": "2018",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/KSNF/ksnfp_2017_rus.pdf",
+   "locator": "примечания 1 и 27; сведения о дивидендах",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_EI04",
+   "title": "China's Sinopec Gains Kazakh Foothold, But Still Lags Rival",
+   "publisher": "International Oil Daily (Energy Intelligence)",
+   "published": "2004-09-29",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.energyintel.com/0000017b-a7a5-de4c-a17b-e7e78fee0000",
+   "locator": "весь открытый текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_ERI16",
+   "title": "China-Kazakhstan Relations in the Oil and Gas Sector",
+   "publisher": "Eurasian Research Institute",
+   "published": "2016-06-27",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://eurasian-research.org/publications/china-kazakhstan-relations-in-the-oil-and-gas-sector",
+   "locator": "абзац о покупках 2004 года",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_EI05",
+   "title": "Статья о Федоровском блоке (MOL и партнёры) [описание, не заголовок]",
+   "publisher": "International Oil Daily (Energy Intelligence)",
+   "published": "2005-09-21",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.energyintel.com/0000017b-a7a9-de4c-a17b-e7eb284d0000",
+   "locator": "абзац о долях",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_TPL07",
+   "title": "Проспект Tethys Petroleum Limited (русский перевод)",
+   "publisher": "Tethys Petroleum / KASE",
+   "published": "2007-06",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/GG_TPL_/gg_tpl_f9_2008.pdf",
+   "locator": "раздел «ТОО BN Munai и ТОО Kul-Bas»; обзор событий 2007 года",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_CNR05",
+   "title": "CanArgo Energy Corp., форма 10-K за 2005 год",
+   "publisher": "SEC EDGAR",
+   "published": "2006-03",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000310316/000095012306003286/u17673e10vk.htm",
+   "locator": "пункт 1 (история долей 45 и 10%); примечание 3; прочитано программной выпиской",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_EM06",
+   "title": "Max Petroleum: to infinity and beyond",
+   "publisher": "Euromoney",
+   "published": "2006-09-04",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.euromoney.com/article/27bjsstsqxhkmh1h5ne33/max-petroleum-to-infinity-and-beyond/",
+   "locator": "рассказ об основании фирмы",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_LIMAN10",
+   "title": "Liman Caspian Oil BV и NCL Dutch Investment BV против Казахстана, ICSID ARB/07/14, выдержки решения",
+   "publisher": "ICSID",
+   "published": "2010-06-22",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://icsid.worldbank.org/sites/default/files/parties_publications/C8394/Claimants%27%20documents/CL%20-%20Exhibits/CL-0304.pdf",
+   "locator": "вводная справка о блоке; §§ 364, 432–434, 438, 464; раздел K",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_K1246816",
+   "title": "Решение единственного акционера АО «КоЖаН» об увеличении кредитной линии",
+   "publisher": "KASE",
+   "published": "2015-02-27",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/news/show/1246816/",
+   "locator": "текст сообщения в местной копии ленты",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_K1259949",
+   "title": "Решение единственного акционера АО «КоЖаН» о кредитной линии Евразийского банка",
+   "publisher": "KASE",
+   "published": "2015-06-23",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/news/show/1259949/",
+   "locator": "текст сообщения в местной копии ленты",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_K170710",
+   "title": "Razvedka Dobychya KazMunayGas JSC to sell 50% stake in JV Matin",
+   "publisher": "«Панорама», лента KASE",
+   "published": "2005-03-19",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/en/information/news/show/170710/",
+   "locator": "весь текст; сверено с русским вариантом",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_CSI11",
+   "title": "Loan Consolidation and Restructuring Agreement, приложение к Schedule 13D/A",
+   "publisher": "SEC EDGAR",
+   "published": "2011-10-17",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/1093430/000103883811000356/ex1sch13dano2.htm",
+   "locator": "преамбула, статьи 2, 5 и 7; договор позднее изменён",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_CSI12",
+   "title": "Caspian Services Inc., форма 10-K за год по 30.09.2012",
+   "publisher": "SEC EDGAR",
+   "published": "2013-01-15",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/1093430/000103883813000013/k093012.htm",
+   "locator": "пункты 1, 7 и 12; прочитано программной выпиской",
+   "depends_on": []
+  },
+  {
+   "id": "S122K_TMY09",
+   "title": "Transmeridian Exploration, форма 8-K от 20 марта 2009 года",
+   "publisher": "SEC EDGAR",
+   "published": "2009-03-23",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/1132645/000129993309001325/htm_31935.htm",
+   "locator": "сообщение о банкротстве",
+   "depends_on": []
+  },
+  {
+   "id": "S122GK_MEES03",
+   "title": "Aurado Says Acquisition In Kazakstan's Liman Block Completed",
+   "publisher": "MEES",
+   "published": "2003-03-10",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://archives.mees.com/issues/422/articles/17706",
+   "locator": "открытое начало статьи",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_LUKARCO97",
+   "title": "LUKARCO Acquires 5% Interest in Tengiz Oil Field from Chevron (сообщение от имени покупателей, перепечатка 2012 года)",
+   "publisher": "составитель прямо не назван; перепечатано на сайте killajoules",
+   "published": "1997-04-24",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://killajoules.wikidot.com/archive:lukarco-acquires-5-interest-in-tengiz-oil-field-from",
+   "locator": "весь текст; сообщение от 24 апреля 1997 года, перепечатка от 7 августа 2012 года; подлинник не найден",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_PAN00_40",
+   "title": "«Казахойл» представил бирже аудиторское заключение Ernst & Young за 1999 год — «Панорама» № 40 за 2000 год",
+   "publisher": "«Панорама»",
+   "published": "2000-10-13",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2000/40.htm",
+   "locator": "раздел «Деньги», информация о компаниях",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_PAN99_09",
+   "title": "Соглашение с Японской национальной нефтяной корпорацией о геологических работах — «Панорама» № 9 за 1999 год",
+   "publisher": "«Панорама»",
+   "published": "1999-03-05",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/1999/09.htm",
+   "locator": "слова президента «Казахойла»",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_PHIL10K98",
+   "title": "Phillips Petroleum: форма 10-K405 за 1998 год",
+   "publisher": "Phillips Petroleum / SEC EDGAR",
+   "published": "1999",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/78214/000007821499000002/0000078214-99-000002.txt",
+   "locator": "таблица затрат на приобретение участков, с. 129; прочитано через посредника",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_P1490",
+   "title": "Постановление Правительства РК от 5 декабря 1996 года № 1490 «Вопросы долевого участия в Каспийском трубопроводном консорциуме»",
+   "publisher": "Правительство РК / «Әділет»",
+   "published": "1996-12-05",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P960001490_",
+   "locator": "пп. 1–4",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_P371",
+   "title": "Постановление Правительства РК от 20 марта 1997 года № 371 «Вопросы Каспийского Трубопроводного Консорциума»",
+   "publisher": "Правительство РК / «Әділет»",
+   "published": "1997-03-20",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P970000371_",
+   "locator": "пп. 1–3, 7",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_P452",
+   "title": "Постановление Правительства РК от 19 мая 1998 года № 452",
+   "publisher": "Правительство РК / «Әділет»",
+   "published": "1998-05-19",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P980000452_",
+   "locator": "п. 1: перечень долей «Казахойла»",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_BP20F07",
+   "title": "BP: форма 20-F за 2007 год",
+   "publisher": "BP p.l.c. / SEC EDGAR",
+   "published": "2008-03",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/313807/000115697308000263/u54999_20f.htm",
+   "locator": "раздел о трубопроводах; прочитано через посредника",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_KMG10",
+   "title": "«КазМунайГаз»: базовый проспект облигаций 2010 года, версия kmgzf4e1-4",
+   "publisher": "НК «КазМунайГаз» / KASE",
+   "published": "2010",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/KMGZ/kmgzf4e1-4_%202010_e.pdf",
+   "locator": "с. 69, 73–74, 112, 139",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_PAN03_04",
+   "title": "Соглашение о расширении «Тенгизшевройла» — «Панорама» № 4 за 2003 год",
+   "publisher": "«Панорама»",
+   "published": "2003-01",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2003/04.htm",
+   "locator": "раздел «Нефть»",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_OGJTEX97",
+   "title": "BG/Agip to sell Texaco stake in Karachaganak",
+   "publisher": "Oil & Gas Journal",
+   "published": "1997-08-25",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.ogj.com/home/article/17241969/bg-agip-to-sell-texaco-stake-in-karachaganak",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_OGJMEGA97",
+   "title": "FSU megadeal action suddenly heating up",
+   "publisher": "Oil & Gas Journal",
+   "published": "1997-11-24",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.ogj.com/home/article/17241804/fsu-megadeal-action-suddenly-heating-up",
+   "locator": "раздел Karachaganak",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_KMG14",
+   "title": "«КазМунайГаз»: базовый проспект облигаций 2014 года с отчётностью за 2013 год и I полугодие 2014 года",
+   "publisher": "НК «КазМунайГаз» / KASE",
+   "published": "2014",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/KMGZ/kmgzf4e8-9_2014_e.pdf",
+   "locator": "с. 113, 143–144; отчётность 2013: прим. 5, 19, 20 (F-81, F-101, F-102); I полугодие 2014: прим. 16",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_K152043",
+   "title": "Казахстан получит от инвесторов Кашагана $150 млн до 10 апреля",
+   "publisher": "Reuters / лента KASE",
+   "published": "2004-03-23",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/152043",
+   "locator": "слова министра финансов",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_K173007",
+   "title": "«Казмунайгаз» планирует вложить $1 млрд в проект Кашаган до 2008 года (исправленная версия)",
+   "publisher": "Reuters / лента KASE",
+   "published": "2005-05-04",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/173007",
+   "locator": "пресс-конференция после подписания",
+   "depends_on": []
+  },
+  {
+   "id": "S122GP_KMG20",
+   "title": "«КазМунайГаз»: базовый проспект облигаций от 28 сентября 2020 года",
+   "publisher": "НК «КазМунайГаз» / KASE",
+   "published": "2020-09-28",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/KMGZ/kmgzf9_kmgze16_2020_eng.pdf",
+   "locator": "с. 117–118 (Кашаган: рассрочка, продажа 50%, предоплата за нефть); раздел о связанных сторонах («Kazakhstan Note»)",
+   "depends_on": []
+  },
+  {
+   "id": "S122GP_KMG18",
+   "title": "«КазМунайГаз»: производственные и финансовые результаты за 2018 год",
+   "publisher": "НК «КазМунайГаз»",
+   "published": "2019",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://www.kmg.kz/upload/iblock/6a3/%D0%9F%D1%80%D0%B5%D0%B7%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F_12%D0%9C_2018.pdf",
+   "locator": "перечень событий года, финансовая часть, 6 августа 2018 года",
+   "depends_on": []
+  },
+  {
+   "id": "S122GP_K165785",
+   "title": "Fitch присвоило евробондам «Тенгизшевройла» рейтинг «ВВВ-»",
+   "publisher": "Reuters, Fitch Ratings / лента KASE",
+   "published": "2004-12-08",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/165785",
+   "locator": "русский текст и английский текст Fitch",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_P960000533",
+   "title": "Постановление Правительства РК № 533 о реорганизации НААК «Казахстан ауе жолы»",
+   "publisher": "Правительство РК",
+   "published": "1996-04-30",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P960000533_",
+   "locator": "пункты 2–8",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_P960001030",
+   "title": "Постановление Правительства РК № 1030 о создании АОЗТ «Эйр Казахстан»",
+   "publisher": "Правительство РК",
+   "published": "1996-08-20",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P960001030_",
+   "locator": "преамбула и пункт 9",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_FORB17",
+   "title": "Высокие отношения",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2017-01-26",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://forbes.kz/articles/vyisokie_otnosheniya",
+   "locator": "справка в тексте",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_PAN02_03",
+   "title": "Панорама 2002 № 3, статья о терминале аэропорта Алматы",
+   "publisher": "Панорама",
+   "published": "2002-01-25",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2002/03.htm",
+   "locator": "абзац о кредите Казкоммерцбанка",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_KURS19",
+   "title": "Алматинский аэропорт может быть выставлен на продажу",
+   "publisher": "Курсив",
+   "published": "2019-08-07",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kz.kursiv.media/2019-08-07/almatinskiy-aeroport-mozhet-byt-vystavlen-na-prodazhu/",
+   "locator": "историческая справка о владельцах",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_FORB13",
+   "title": "Минюст не знает, кому принадлежит аэропорт Алматы",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2013-03-07",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://forbes.kz/articles/minyust_ne_znaet_komu_prinadlejit_aeroport_almatyi",
+   "locator": "абзац о сделке апреля 2011 года",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_P000001714",
+   "title": "Постановление Правительства РК № 1714 о меморандуме с BAE Systems",
+   "publisher": "Правительство РК",
+   "published": "2000-11-14",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P000001714_",
+   "locator": "статьи 5–6 меморандума",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_BAE02",
+   "title": "Годовой отчёт BAE Systems (Kazakhstan) Limited за 2002 год",
+   "publisher": "Companies House",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/03550759/filing-history/MTM2NjkwODM2YWRpcXprY3g/document?format=pdf&download=0",
+   "locator": "отчёт директоров и примечание 4",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_BAE12",
+   "title": "Годовой отчёт BAE Systems (Kazakhstan) Limited за 2012 год",
+   "publisher": "Companies House",
+   "published": "2013",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/03550759/filing-history/MzA4MTc5ODA4NGFkaXF6a2N4/document?format=pdf&download=0",
+   "locator": "отчёт директоров и примечание 3",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_KURS23",
+   "title": "Как распределили прибыль аэропорта Актау в 2022 году",
+   "publisher": "Курсив",
+   "published": "2023-08-24",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kz.kursiv.media/2023-08-24/print999-nklv-aktau/",
+   "locator": "абзацы о договоре 2007 года",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_FORBSCAT",
+   "title": "Как Денисов и Сытник развивали SCAT и стали миллионерами из списка Forbes",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2026-08-04",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://forbes.kz/articles/kak-denisov-i-sytnik-razvivali-scat-i-stali-millionerami-iz-spiska-forbes-509005",
+   "locator": "раздел об истории компании",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_P970000129",
+   "title": "Постановление Правительства РК № 129 о реорганизации железных дорог",
+   "publisher": "Правительство РК",
+   "published": "1997-01-31",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P970000129_",
+   "locator": "пункты 1 и 6",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_ECT13",
+   "title": "Годовой отчёт Eastcomtrans за 2013 год",
+   "publisher": "Eastcomtrans, раскрытие на Лондонской бирже",
+   "published": "2014-06-18",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://www.rns-pdf.londonstockexchange.com/rns/8964J_-2014-6-18.pdf",
+   "locator": "обзор компании и примечание об уставном капитале",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_TRANSCOM",
+   "title": "История компании",
+   "publisher": "ТрансКом",
+   "published": "2026-12-24",
+   "doc_class": "свидетельство участника",
+   "read_as": "текст оригинала",
+   "url": "https://transcom.kz/en/about-us/history",
+   "locator": "хронология 1991–2020; страница прочитана 24 декабря 2026 года",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_HOST15",
+   "title": "Talgo compra el 51% de Tulpar-Talgo de Kazajistán por 33 M €",
+   "publisher": "Hosteltur",
+   "published": "2015-06-03",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.hosteltur.com/111360_talgo-compra-51-tulpar-talgo-kazajistan-33-m.html",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_PAN06_36",
+   "title": "Панорама 2006 № 36, статья о «Казмортрансфлоте»",
+   "publisher": "Панорама",
+   "published": "2006-09",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2006/36.htm",
+   "locator": "абзацы о причалах № 4 и № 5",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_P010000714",
+   "title": "Постановление Правительства РК № 714 о совете директоров «Казмортрансфлота»",
+   "publisher": "Правительство РК",
+   "published": "2001-05-25",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://old.adilet.zan.kz/rus/docs/P010000714_",
+   "locator": "пункт 1 и приложение",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_KASE97179",
+   "title": "Сообщение о структуре «КазТрансОйла», лента KASE № 97179",
+   "publisher": "KASE",
+   "published": "2001-08-27",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/information/news/show/97179",
+   "locator": "перечень долей в дочерних компаниях",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_DERAINS17",
+   "title": "Статья Global Arbitration Review о решении по делу ARB/15/8 в перепечатке фирмы Derains & Gharavi",
+   "publisher": "Derains & Gharavi",
+   "published": "2017-11-17",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.derainsgharavi.com/2017/11/hamid-gharavi-and-melanie-van-leeuwen-secure-a-third-consecutive-victory-against-kazakhstan-for-a-us-30-million-award/",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122GR_VLAST24",
+   "title": "Принадлежавший компании А. Кулибаева нефтяной терминал в Актау возвращён государству",
+   "publisher": "Власть",
+   "published": "2024-06-04",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://vlast.kz/novosti/60437-prinadlezavsij-kompanii-timura-kulibaeva-neftanoj-terminal-v-aktau-vozvrasen-gosudarstvu.html",
+   "locator": "весь текст, изложение судебных актов 2011–2024 годов. В адресе страницы по ошибке издания стоит другое имя: заголовок и текст говорят об А. Кулибаеве",
+   "depends_on": []
+  },
+  {
+   "id": "S122GR_LADA23",
+   "title": "СМИ о решении апелляции по нефтехранилищу в Актау",
+   "publisher": "Lada.kz по сообщению 5media",
+   "published": "2023-10-26",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.lada.kz/aktau_news/society/115877-smi-otca-timura-kulibaeva-lishili-stareyshego-neftehranilischa-v-aktau.html",
+   "locator": "изложение решения первой инстанции с датами 2011–2012 годов",
+   "depends_on": []
+  },
+  {
+   "id": "S122GR_KASE89880",
+   "title": "Казкоммерцбанк подал в суд на банкротство «Эйр Казахстана» и аэропорта, лента KASE № 89880",
+   "publisher": "Reuters, перепечатка KASE",
+   "published": "2000-07-27",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://kase.kz/ru/information/news/show/89880",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122GR_TREND21",
+   "title": "TAV Airports completes buy-out of Kazakhstan's Almaty Airport",
+   "publisher": "Trend",
+   "published": "2021-04-30",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.trend.az/business/transport/3417254.html",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122GR_TULP19",
+   "title": "«Тулпар-Тальго» сошёл с рельсов приватизации",
+   "publisher": "Inbusiness.kz",
+   "published": "2019-05-27",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://inbusiness.kz/ru/news/tulpar-talgo-soshel-s-relsov-privatizacii",
+   "locator": "абзацы об отчётности железной дороги за 2018 год",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_KOMM10",
+   "title": "Основатель «Эльдорадо» перекочевал в Казахстан",
+   "publisher": "Коммерсантъ",
+   "published": "2010-10-11",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.kommersant.ru/doc/1520038",
+   "locator": "текст заметки; пересказ в ленте KASE 1118308 от 12.10.2010 — та же статья",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_KURSIV10",
+   "title": "«Сулпак» продали, долги остались",
+   "publisher": "Курсивъ / перепечатка Profit.kz",
+   "published": "2010-11-18",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://profit.kz/articles/1437/Sulpak-prodali-dolgi-ostalis/",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_K160393",
+   "title": "Акционеры ОАО «Бухтарминская цементная компания» утвердили залог имущественного комплекса",
+   "publisher": "KASE",
+   "published": "2004-09-01",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/160393",
+   "locator": "решения собрания 20.08.2004",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_K174116",
+   "title": "Единственный акционер ОАО «Бухтарминская цементная компания» утвердил новую редакцию устава",
+   "publisher": "KASE",
+   "published": "2005-05-25",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/174116",
+   "locator": "протокол от 26.04.2005",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_K1005606",
+   "title": "АО «Бухтарминская цементная компания»: выписка из реестра акционеров на 14.07.2006",
+   "publisher": "KASE",
+   "published": "2006-08-09",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/1005606",
+   "locator": "весь текст; уточнение в сообщении 1005684",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_EXPERT06",
+   "title": "«Глобальный» цемент. Компания HeidelbergCement Group приобрела в Казахстане крупный цементный завод",
+   "publisher": "Эксперт Казахстан / Параграф",
+   "published": "2006-01-31",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://prg.kz/document/?doc_id=30043292",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_DIAP10",
+   "title": "HeidelbergCement добивается возврата 20% акций казахстанской цементной компании",
+   "publisher": "Диапазон, по пресс-релизу HeidelbergCement",
+   "published": "2010-06-15",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://diapazon.kz/news/12648-heidelbergcement-dobivaetsja-vozvrata-20-akcijj",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_STCINT05",
+   "title": "Steppe Cement Ltd: Interim Results",
+   "publisher": "Steppe Cement Ltd / Investegate",
+   "published": "2005-09-15",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://www.investegate.co.uk/announcement/rns/steppe-cement-ltd--stcm/interim-results/1095951",
+   "locator": "общие сведения, пункты a–d; примечания 1, 5 и 7",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_EBRDSHY",
+   "title": "EBRD supports efficient cement plant in Shymkent, Kazakhstan",
+   "publisher": "ЕБРР",
+   "published": "2014-12-03",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://www.ebrd.com/home/news-and-events/news/2014/ebrd-supports-efficient-cement-plant-in-shymkent-kazakhstan.html",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_FORB19STD",
+   "title": "Как Сейтжановы зарабатывают на цементном бизнесе после схлопывания строительного пузыря",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2019-01-30",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://forbes.kz/articles/standart_seytjanovyih_1548759526",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_PAN09_18",
+   "title": "Сообщение о работе Фонда недвижимости «Самрук-Казына»",
+   "publisher": "Панорама",
+   "published": "2009-05-15",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2009/18.htm",
+   "locator": "слова К. Келимбетова",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_K1176459",
+   "title": "АО «Имсталькон»: выписка из реестра акционеров на 01.10.2012",
+   "publisher": "KASE",
+   "published": "2012-10-16",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/1176459",
+   "locator": "таблица держателей",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_K1085356",
+   "title": "Совет директоров АО «Имсталькон» решил заключить крупную сделку с Народным банком",
+   "publisher": "KASE",
+   "published": "2009-10-09",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/1085356",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_K1304474",
+   "title": "Imstalcon delays payment of principal and 14th coupon on bonds",
+   "publisher": "KASE",
+   "published": "2016-08-05",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/1304474",
+   "locator": "письмо общества",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_K105961",
+   "title": "Казахстан начнёт выпуск автомобилей ВАЗ, хочет собрать 10.000 в 2003 году",
+   "publisher": "Reuters / KASE",
+   "published": "2002-12-06",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/105961",
+   "locator": "слова регионального директора Казкоммерцбанка",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_K176187",
+   "title": "Казкоммерцбанк профинансировал производство автомобилей Skoda в Казахстане",
+   "publisher": "Казкоммерцбанк / KASE",
+   "published": "2005-06-30",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/176187",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122GS_K114701",
+   "title": "Из торговых списков KASE исключены облигации Восточно-Казахстанской области третьей эмиссии",
+   "publisher": "Казахстанская фондовая биржа",
+   "published": "2003-12-19",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/114701",
+   "locator": "сообщение целиком",
+   "depends_on": []
+  },
+  {
+   "id": "S122GS_PAN08_37",
+   "title": "Статья о соглашении АвтоВАЗа, «Азия Авто» и Евразийского банка развития",
+   "publisher": "Панорама",
+   "published": "2008-09-26",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2008/37.htm",
+   "locator": "абзацы о подписании соглашения",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_P960756",
+   "title": "Вопросы строительства пятизвёздочного гостиничного комплекса «Анкара», № 756",
+   "publisher": "Правительство РК / Әділет",
+   "published": "1996-06-20",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P960000756_",
+   "locator": "пункты 1–5",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_P001906",
+   "title": "Об обслуживании негосударственного внешнего займа ЗАО «Казахско-Австрийское СП „Рахат“», № 1906",
+   "publisher": "Правительство РК / Әділет",
+   "published": "2000-12-27",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://adilet.zan.kz/rus/docs/P000001906_",
+   "locator": "пункт 1",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_K161413",
+   "title": "Казкоммерцбанк предоставляет 40 млн долларов на строительство двух отелей Renaissance",
+   "publisher": "Интерфакс-Казахстан, по сообщению банка / KASE",
+   "published": "2004-09-21",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/161413",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122GS_KUR2605",
+   "title": "Об истории изменений в капитале Sulpak",
+   "publisher": "Курсив",
+   "published": "2026-05-16",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://kz.kursiv.media/2026-05-16/zhnb-doch-soosnovatelya-sulpak-raskryla-istoriyu-izmenenii-v-kapitale-kompanii/",
+   "locator": "строки о долях по датам; выписка через программу чтения страниц",
+   "depends_on": []
+  },
+  {
+   "id": "S122GS_PAN09_14",
+   "title": "Сообщение о стройках «Куата» и дольщиках",
+   "publisher": "Панорама",
+   "published": "2009-04-17",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2009/14.htm",
+   "locator": "абзацы о «Куате»",
+   "depends_on": []
+  },
+  {
+   "id": "S122GS_FORB13AVT",
+   "title": "АвтоВАЗ приобретет 25% плюс 1 акцию АО «Азия Авто Казахстан»",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2013-08-30",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://forbes.kz/articles/avtovaz_priobretet_25_plyus_1_aktsiyu_ao_aziya_avto_kazahstan",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_PLD10K96",
+   "title": "Годовой отчёт PLD Telekom (форма 10-K) за 1996 год",
+   "publisher": "PLD Telekom / SEC",
+   "published": "1997",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000890568/000089322097000678/0000893220-97-000678.txt",
+   "locator": "примечания 3(b) и 5(b), разделы о BECET; читался через web-fetch",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_PAN02_08",
+   "title": "Группа депутатов мажилиса обвинила министра… в некомпетентности",
+   "publisher": "«Панорама», № 8",
+   "published": "2002-03-01",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2002/08.htm",
+   "locator": "раздел о типографии «Дауир»",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_MMG10Q02",
+   "title": "Отчёт Metromedia International Group (форма 10-Q) за третий квартал 2002 года",
+   "publisher": "Metromedia International Group / SEC",
+   "published": "2003",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000039547/000104746903000304/a2094259z10-q.htm",
+   "locator": "примечание 16, продажа Wireless Technology Corporations; читался через web-fetch",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_KZTKF07",
+   "title": "Консолидированная отчётность АО «Казахтелеком» за 2007 год",
+   "publisher": "АО «Казахтелеком» / KASE",
+   "published": "2008-03-20",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/KZTK/kztkf6_2007_e.pdf",
+   "locator": "с. 7 и 23–25, 39: примечания 1, 6, 7, 28",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_KZTKF10",
+   "title": "Консолидированная отчётность АО «Казахтелеком» за 2010 год",
+   "publisher": "АО «Казахтелеком» / KASE",
+   "published": "2011",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/KZTK/kztkf6_2010_cons_e.pdf",
+   "locator": "с. 44–45: примечание 34",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_TELE2WP",
+   "title": "White paper: Tele2 in Kazakhstan",
+   "publisher": "Tele2 AB",
+   "published": "2014-12-17",
+   "doc_class": "свидетельство участника",
+   "read_as": "текст оригинала",
+   "url": "https://www.tele2.com/files/globalassets/global/tele2_whitepaper_kazakhstan.pdf",
+   "locator": "разделы 1, 4.2, 5.1, 5.2",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_CTC31PA",
+   "title": "Договор купли-продажи доли в ТОО «Телерадиокомпания „31 канал“», приложение 2.1",
+   "publisher": "CTC Media / SEC",
+   "published": "2008-01-25",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/1354513/000110465908006106/a08-4082_1ex2d1.htm",
+   "locator": "вводная часть, §1.2, §2.2, §5.1, подписи; читался через web-fetch",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_PAN08_08",
+   "title": "«31 канал» и «СТС Медиа» начали совместную работу",
+   "publisher": "«Панорама», № 8",
+   "published": "2008-03-07",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2008/08.htm",
+   "locator": "рубрика «Пресса»",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_PAN07_21",
+   "title": "Заметка о смене руководства телеканала и заявлении учредителей «Алма-Медиа»",
+   "publisher": "«Панорама», № 21",
+   "published": "2007-06-08",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2007/21.htm",
+   "locator": "раздел о прессе",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_VIP20F13",
+   "title": "Годовой отчёт VimpelCom Ltd. (форма 20-F) за 2013 год",
+   "publisher": "VimpelCom Ltd.",
+   "published": "2014",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://www.veon.com/fileadmin/user_upload/investors/reports/2014/vip20f2013.pdf",
+   "locator": "с. F-63",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_KZTKF12",
+   "title": "Консолидированная отчётность АО «Казахтелеком» за 2012 год",
+   "publisher": "АО «Казахтелеком» / KASE",
+   "published": "2013",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/KZTK/kztkf6_2012_cons_eng.pdf",
+   "locator": "с. 5 (движение денег), 7 (акционеры), 22, 32 (дивиденды, примечание 18), 40 (примечание 34)",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_TELIAWX12",
+   "title": "TeliaSonera completes transactions for mobile data growth in Kazakhstan",
+   "publisher": "TeliaSonera / Cision",
+   "published": "2012-12-28",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://news.cision.com/telia-company/r/teliasonera-completes-transactions-for-mobile-data-growth-in-kazakhstan,c9353101",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_TELIA14",
+   "title": "TeliaSonera's Year-end Report 2013 to include one-time related items",
+   "publisher": "TeliaSonera / GlobeNewswire",
+   "published": "2014-01-16",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "выдержка в поиске",
+   "url": "https://www.globenewswire.com/news-release/2014/01/16/602767/0/en/TeliaSonera-s-Year-end-Report-2013-to-include-one-time-related-items.html",
+   "locator": "поисковая выдержка; сама страница ответила 403",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_TREND16",
+   "title": "Change of shareholders at largest Kazakh telecom company",
+   "publisher": "Trend",
+   "published": "2016-07-05",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://en.trend.az/business/economy/2554206.html",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_TELE2JV15",
+   "title": "Tele2 and Kazakhtelecom to combine mobile operations in Kazakhstan",
+   "publisher": "Tele2 AB",
+   "published": "2015-11-04",
+   "doc_class": "обзор госоргана или международной организации",
+   "read_as": "текст оригинала",
+   "url": "https://www.tele2.com/media/news/2015/tele2-and-kazakhtelecom-to-combine-mobile-operations-in-kazakhstan/",
+   "locator": "основной текст и раздел об условиях",
+   "depends_on": []
+  },
+  {
+   "id": "S122Z_AVMIN03",
+   "title": "Sale and final write-off of Chambishi Metals assets",
+   "publisher": "Anglovaal Mining Limited (Avmin), лента PR Newswire на Investegate",
+   "published": "2003-06",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://www.investegate.co.uk/announcement/prn/argo-blockchain--arb/statement-re-sale-of-chambishi-metals-/506393",
+   "locator": "пункт 1 «Chambishi sale»; в адресе страницы по ошибке сайта стоит имя другой фирмы, текст принадлежит Avmin",
+   "depends_on": []
+  },
+  {
+   "id": "S122Z_KASE108835",
+   "title": "Corica купила 32% Алюминия Казахстана, построит завод за $850 млн",
+   "publisher": "Reuters в ленте KASE",
+   "published": "2003-04-16",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/108835/",
+   "locator": "весь текст; прочитано в сохранённой ленте биржи",
+   "depends_on": []
+  },
+  {
+   "id": "S122Z_KASE100762",
+   "title": "Победителя в тендере по приватизации АО «Алюминий Казахстана» может не оказаться",
+   "publisher": "Kazakhstan Today в ленте KASE",
+   "published": "2002-03-12",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/100762/",
+   "locator": "третий абзац; прочитано в сохранённой ленте биржи",
+   "depends_on": []
+  },
+  {
+   "id": "S122Z_LYNCH",
+   "title": "ICIJ Offshore Leaks Database: карточка «Lynchburg Enterprises Limited»",
+   "publisher": "International Consortium of Investigative Journalists (ICIJ)",
+   "published": "2026-12-24",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://offshoreleaks.icij.org/nodes/20090541",
+   "locator": "строки регистрации и исключения; данные Bahamas Leaks на начало 2016 года",
+   "depends_on": []
+  },
+  {
+   "id": "S122Z_CUPMT",
+   "title": "ICIJ Offshore Leaks Database: карточка «Cuprum Holding Limited, Мальта»",
+   "publisher": "International Consortium of Investigative Journalists (ICIJ)",
+   "published": "2026-12-24",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://offshoreleaks.icij.org/nodes/55020737",
+   "locator": "строки регистрации, акционеров и директоров; данные реестра Мальты по 2016 год",
+   "depends_on": []
+  },
+  {
+   "id": "S122Z_DAYTON",
+   "title": "ICIJ Offshore Leaks Database: карточка «Dayton Associates Ltd.»",
+   "publisher": "International Consortium of Investigative Journalists (ICIJ)",
+   "published": "2026-12-24",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://offshoreleaks.icij.org/nodes/10070023",
+   "locator": "строки регистрации, акционеров и посредника; данные Panama Papers по 2015 год",
+   "depends_on": []
+  },
+  {
+   "id": "S122Z_THAMES",
+   "title": "ICIJ Offshore Leaks Database: карточка «Thames Trading Corporation»",
+   "publisher": "International Consortium of Investigative Journalists (ICIJ)",
+   "published": "2026-12-24",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://offshoreleaks.icij.org/nodes/10076822",
+   "locator": "строки регистрации, исключения и посредника; данные Panama Papers по 2015 год",
+   "depends_on": []
+  },
+  {
+   "id": "S122Z_NCHADV",
+   "title": "NCH Capital Inc.: Form ADV Part 2A",
+   "publisher": "NCH Capital Inc., система раскрытия инвестиционных советников США",
+   "published": "2024-03-29",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://files.adviserinfo.sec.gov/IAPD/Content/Common/crd_iapd_Brochure.aspx?BRCHR_VRSN_ID=905368",
+   "locator": "пункты 4, 5, 8 и 10",
+   "depends_on": []
+  },
+  {
+   "id": "S122GZ_KASE101224",
+   "title": "Правительство РК пересмотрит условия продажи госпакета акций ОАО «Алюминий Казахстана»",
+   "publisher": "Kazakhstan Today в ленте KASE",
+   "published": "2002-04-04",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/101224/",
+   "locator": "последний абзац",
+   "depends_on": []
+  },
+  {
+   "id": "S122GZ_KASE106993",
+   "title": "Тендер по продаже госпакета ОАО «Алюминий Казахстана» не состоялся",
+   "publisher": "Reuters в ленте KASE",
+   "published": "2003-01-29",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/106993/",
+   "locator": "первые три абзаца",
+   "depends_on": []
+  },
+  {
+   "id": "S122GZ_KASE106368",
+   "title": "Казахстан продаст 31,76% «Алюминия Казахстана» 28 января",
+   "publisher": "Reuters в ленте KASE",
+   "published": "2002-12-27",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/106368/",
+   "locator": "условия тендера и абзац об участниках марта 2002 года",
+   "depends_on": []
+  },
+  {
+   "id": "S122F_IF13",
+   "title": "Lotte completes acquisition of 76% of Kazakh confectionery co Rakhat",
+   "publisher": "Interfax",
+   "published": "2013-11-28",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://interfax.com/newsroom/top-stories/46588/",
+   "locator": "статья целиком",
+   "depends_on": []
+  },
+  {
+   "id": "S122EK_TPLLIST",
+   "title": "Заключение Листинговой комиссии биржи по простым акциям Tethys Petroleum Limited",
+   "publisher": "KASE",
+   "published": "2008-03-27",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/files/emitters/GG_TPL_/gg_tpl_list.pdf",
+   "locator": "общие сведения о компании; структура капитала",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_PHIL10Q98",
+   "title": "Phillips Petroleum: форма 10-Q за III квартал 1998 года",
+   "publisher": "Phillips Petroleum / SEC EDGAR",
+   "published": "1998-11",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000078214/000007821498000029/0000078214-98-000029.txt",
+   "locator": "раздел о капитальных вложениях; прочитано через посредника",
+   "depends_on": []
+  },
+  {
+   "id": "S122P_K95495",
+   "title": "«Казахойл» просил вывести 20% «Тенгизшевройла» из своего капитала",
+   "publisher": "лента KASE",
+   "published": "2001-05-30",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/95495",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_TAREP07",
+   "title": "Генеральный план и технико-экономическое обоснование для порта Актау",
+   "publisher": "Проект ЕС TRACECA",
+   "published": "2007-08",
+   "doc_class": "аналитический пересказ",
+   "read_as": "текст оригинала",
+   "url": "https://traceca-org.org/fileadmin/fm-dam/TAREP/55km/ps_lib/55_72_WP5_RUS_68.pdf",
+   "locator": "раздел «Хранение» и раздел об управлении портом",
+   "depends_on": []
+  },
+  {
+   "id": "S122GR_BAE03",
+   "title": "Годовой отчёт BAE Systems (Kazakhstan) Limited за 2003 год",
+   "publisher": "Companies House",
+   "published": "2004-11-02",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/03550759/filing-history/MTI5NDgxMjc2YWRpcXprY3g/document?format=pdf&download=0",
+   "locator": "примечание о вложениях",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_FORB20",
+   "title": "Точка приземления. Как Тимур Кулибаев продал аэропорт Алматы",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2020-11-27",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://forbes.kz/articles/tochka_prizemleniya_1606444454",
+   "locator": "абзацы о дивидендах и прежних владельцах",
+   "depends_on": []
+  },
+  {
+   "id": "S122R_ZAKON24",
+   "title": "Нефтяной терминал, принадлежащий Аскару Кулибаеву, вернули государству",
+   "publisher": "Zakon.kz по сообщению Генеральной прокуратуры",
+   "published": "2024-06-04",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://www.zakon.kz/sobytiia/6436798-neftyanoy-terminal-prinadlezhashchiy-askaru-kulibaevu-vernuli-gosudarstvu.html",
+   "locator": "весь текст, в том числе слова «судебный акт вступил в законную силу»",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_PAN07_28",
+   "title": "Статья о сетях бытовой техники и скидках",
+   "publisher": "Панорама",
+   "published": "2007-07-27",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2007/28.htm",
+   "locator": "абзац о Sulpak и «Эльдорадо»",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_ARENAS10",
+   "title": "У компании «Sulpak» нет обязательств перед «Казкоммерцбанком»: заявление пресс-службы «Арена S»",
+   "publisher": "ТОО «Arena S» / Параграф",
+   "published": "2010-11-25",
+   "doc_class": "свидетельство участника",
+   "read_as": "автоматическая выписка",
+   "url": "https://online.zakon.kz/Document/?doc_id=30853035",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_TIME10",
+   "title": "Представитель сенатора Касымова о споре вокруг Бухтарминского завода",
+   "publisher": "Время (Time.kz)",
+   "published": "2010-06-15",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://time.kz/news/archive/2010/06/16/16493",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122S_BV10",
+   "title": "Казахстанский сенатор и немецкие инвесторы спорят из-за завода",
+   "publisher": "Бизнес и власть / Параграф",
+   "published": "2010-06-21",
+   "doc_class": "пресса",
+   "read_as": "автоматическая выписка",
+   "url": "https://prg.kz/Document/?doc_id=30766221",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122GS_K1311894",
+   "title": "«Имсталькон» сообщил о невыплате долга и купона по второму выпуску облигаций",
+   "publisher": "Казахстанская фондовая биржа",
+   "published": "2016-10-14",
+   "doc_class": "первичный документ",
+   "read_as": "текст оригинала",
+   "url": "https://kase.kz/ru/information/news/show/1311894",
+   "locator": "письмо общества",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_FORBES16",
+   "title": "Кому Айгуль Нуриева продает свои акции АО «Казахтелеком»?",
+   "publisher": "Forbes Kazakhstan",
+   "published": "2016-07-01",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://forbes.kz/articles/komu_aygul_nurieva_prodaet_svoi_aktsii_ao_kazahtelekom",
+   "locator": "весь текст",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_PAN03_47",
+   "title": "Обзор об ограничении доли иностранцев в связи; запуск сети CDMA2000",
+   "publisher": "«Панорама», № 47",
+   "published": "2003-12-05",
+   "doc_class": "пресса",
+   "read_as": "текст оригинала",
+   "url": "https://panoramakz.com/archiv/2003/47.htm",
+   "locator": "рубрика «Коммуникации»",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_PLD10K98",
+   "title": "Годовой отчёт PLD Telekom (форма 10-K) за 1998 год",
+   "publisher": "PLD Telekom / SEC",
+   "published": "1999",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000890568/000089322099000411/0000893220-99-000411.txt",
+   "locator": "разделы об «Алтеле» и Monogram, примечание 3(b); читался через web-fetch",
+   "depends_on": []
+  },
+  {
+   "id": "S122T_SONERA20F00",
+   "title": "Отчётность Turkcell в составе годового отчёта Sonera (форма 20-F) за 2000 год",
+   "publisher": "Sonera Corporation / SEC",
+   "published": "2001",
+   "doc_class": "первичный документ",
+   "read_as": "автоматическая выписка",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001095749/000095012301504069/x44199e20-f.txt",
+   "locator": "отчётность Turkcell, примечания 1 и 10; читалось через web-fetch",
    "depends_on": []
   }
  ],

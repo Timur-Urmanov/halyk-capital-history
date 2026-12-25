@@ -2,7 +2,7 @@
  {
   "rule": "broker",
   "key": "broker:alliance_bank",
-  "what": "Альянс Банк, прежде Иртышбизнесбанк: место 9 по посредничеству при 38 записях (медиана первых 50 — 49.5)",
+  "what": "Альянс Банк, прежде Иртышбизнесбанк: место 11 по посредничеству при 38 записях (медиана первых 50 — 49.5)",
   "edges": [
    "G0da9d7554b",
    "G10f0f3d9ff",
@@ -76,6 +76,18 @@
  },
  {
   "rule": "short_lived",
+  "key": "short_lived:arena_s",
+  "what": "Arena S (сеть «Сулпак» с 2010 года): участвует в сделке не позже чем через два года после учреждения",
+  "edges": [
+   "G209f00ba73",
+   "Gefe3e2a6ab"
+  ],
+  "subjects": [
+   "arena_s"
+  ]
+ },
+ {
+  "rule": "short_lived",
   "key": "short_lived:astana_finance",
   "what": "Астана-Финанс: участвует в сделке не позже чем через два года после учреждения",
   "edges": [
@@ -125,7 +137,8 @@
   "key": "short_lived:gsm_kazakhstan",
   "what": "GSM Казахстан: участвует в сделке не позже чем через два года после учреждения",
   "edges": [
-   "Gb455f94997"
+   "Gafb5f5ed1c",
+   "Gd3595f39ba"
   ],
   "subjects": [
    "gsm_kazakhstan"
@@ -375,10 +388,10 @@
  },
  {
   "rule": "funding_gap",
-  "key": "funding_gap:cnpc:2013-09-07:5000",
-  "what": "CNPC: покупка 5000 млн долларов, 2013-09-07; в графе за три года найдено поступлений 0 млн",
+  "key": "funding_gap:cnpc:2013-10-31:5000",
+  "what": "CNPC: покупка 5000 млн долларов, 2013-10-31; в графе за три года найдено поступлений 0 млн",
   "edges": [
-   "G825b570ea9"
+   "Gdcaec218ce"
   ],
   "subjects": [
    "cnpc"
@@ -445,16 +458,29 @@
  {
   "rule": "funding_gap",
   "key": "funding_gap:ncoc_partners_2005:2005-04:1800",
-  "what": "Партнёры по Северо-Каспийскому проекту: покупка 1800 млн долларов, 2005-04; в графе за три года найдено поступлений 630 млн",
+  "what": "Партнёры по Северо-Каспийскому проекту: покупка 1800 млн долларов, 2005-04; в графе за три года найдено поступлений 0 млн",
   "edges": [
-   "G4e79ced6a1",
-   "Gfd0bdc5e91"
+   "G4e79ced6a1"
   ],
   "subjects": [
    "ncoc_partners_2005"
   ],
   "price_usd_m": 1800.0,
-  "found_usd_m": 630.0
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:sonera_holding_b_v:2012-02-01:1519",
+  "what": "Sonera Holding B.V.: покупка 1519 млн долларов, 2012-02-01; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G2ad57e9d4c"
+  ],
+  "subjects": [
+   "sonera_holding_b_v"
+  ],
+  "price_usd_m": 1519.0,
+  "found_usd_m": 0,
+  "dismissed": "крупная компания, которой хватает своих денег и займов; в наших таблицах их просто нет"
  },
  {
   "rule": "funding_gap",
@@ -1054,6 +1080,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:lukarco:1997-04:200",
+  "what": "LUKARCO: покупка 200 млн долларов, 1997-04; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Ge3f2f1a9b9"
+  ],
+  "subjects": [
+   "lukarco"
+  ],
+  "price_usd_m": 200.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:dostar_oil_service:2012:198",
   "what": "Dostar Oil Service: покупка 198 млн долларов, 2012; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -1172,10 +1211,10 @@
  },
  {
   "rule": "funding_gap",
-  "key": "funding_gap:sinopec:2004-10:160",
-  "what": "Sinopec: покупка 160 млн долларов, 2004-10; в графе за три года найдено поступлений 0 млн",
+  "key": "funding_gap:sinopec:2004-08:160",
+  "what": "Sinopec: покупка 160 млн долларов, 2004-08; в графе за три года найдено поступлений 0 млн",
   "edges": [
-   "G3d1f1576a8"
+   "G568bf1b505"
   ],
   "subjects": [
    "sinopec"
@@ -1560,6 +1599,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:tele2:2010-03-17:76",
+  "what": "Tele2: покупка 76 млн долларов, 2010-03-17; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G7409f5539b"
+  ],
+  "subjects": [
+   "tele2"
+  ],
+  "price_usd_m": 76.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:urasia_energy:2005:75",
   "what": "UrAsia Energy: покупка 75 млн долларов, 2005; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -1939,6 +1991,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:pld_telekom:1994-03:30",
+  "what": "PLD Telekom: покупка 30 млн долларов, 1994-03; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Ga85dc312f1"
+  ],
+  "subjects": [
+   "pld_telekom"
+  ],
+  "price_usd_m": 30.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:mcm_consulting:2014:28",
   "what": "MCM Consulting: покупка 28 млн долларов, 2014; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -2028,6 +2093,19 @@
   ],
   "price_usd_m": 25.761,
   "found_usd_m": 0.7
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:turkcell:1998-09-29:25",
+  "what": "Turkcell: покупка 25 млн долларов, 1998-09-29; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G69b531a727"
+  ],
+  "subjects": [
+   "turkcell"
+  ],
+  "price_usd_m": 25.0,
+  "found_usd_m": 0
  },
  {
   "rule": "funding_gap",
@@ -2217,6 +2295,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:baiseitov:2011-06-20:13",
+  "what": "Байсеитов: покупка 13 млн долларов, 2011-06-20; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Ge7d3ca7cd8"
+  ],
+  "subjects": [
+   "baiseitov"
+  ],
+  "price_usd_m": 12.862,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:atf:2004:12",
   "what": "АТФБанк: покупка 12 млн долларов, 2004; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -2288,6 +2379,47 @@
   ],
   "price_usd_m": 10.0,
   "found_usd_m": 0
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:aeroport_almaty:2000-2004",
+  "what": "Аэропорт Алматы: между 2000 и 2004 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G4026010665",
+   "G63bbd48460"
+  ],
+  "subjects": [
+   "aeroport_almaty"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:aeroport_almaty:2004-2008",
+  "what": "Аэропорт Алматы: между 2004 и 2008 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G4026010665",
+   "Gd509843229",
+   "Gf206198838"
+  ],
+  "subjects": [
+   "aeroport_almaty"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:aeroport_almaty:2011-2021",
+  "what": "Аэропорт Алматы: между 2011 и 2021 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G6a7606b055",
+   "G7cef643845",
+   "G91174a3529",
+   "G96d800bdfc",
+   "Gd509843229",
+   "Gf206198838"
+  ],
+  "subjects": [
+   "aeroport_almaty"
+  ]
  },
  {
   "rule": "history_gap",
@@ -2401,10 +2533,22 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:altel:1994-2001",
+  "what": "Алтел: между 1994 и 2001 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G395177bcde",
+   "G8aa01c7f81"
+  ],
+  "subjects": [
+   "altel"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:altel:2001-2006",
   "what": "Алтел: между 2001 и 2006 годом владельцы не показаны ни одной записью",
   "edges": [
-   "G2c44dac539",
+   "G2b4d4d1f2e",
    "G395177bcde",
    "Gea9e10221d"
   ],
@@ -2713,6 +2857,18 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:aziya_avto:2002-2013",
+  "what": "Азия Авто: между 2002 и 2013 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G4c0d1859bd",
+   "G836c0e18e1"
+  ],
+  "subjects": [
+   "aziya_avto"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:aziya_avto:2013-2017",
   "what": "Азия Авто: между 2013 и 2017 годом владельцы не показаны ни одной записью",
   "edges": [
@@ -2770,12 +2926,41 @@
  },
  {
   "rule": "history_gap",
-  "key": "history_gap:bayan_sulu:1998-2020",
-  "what": "Баян Сулу: между 1998 и 2020 годом владельцы не показаны ни одной записью",
+  "key": "history_gap:bayan_sulu:1994-1998",
+  "what": "Баян Сулу: между 1994 и 1998 годом владельцы не показаны ни одной записью",
   "edges": [
    "G1267406562",
    "G51b13ba333",
-   "Gbd83773d83",
+   "G90967758e6",
+   "G9557b82b44",
+   "Gbd83773d83"
+  ],
+  "subjects": [
+   "bayan_sulu"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:bayan_sulu:1998-2002",
+  "what": "Баян Сулу: между 1998 и 2002 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G1267406562",
+   "G4b992fd689",
+   "G51b13ba333",
+   "G51ba57f136",
+   "G72ab72d5ee",
+   "Gbd83773d83"
+  ],
+  "subjects": [
+   "bayan_sulu"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:bayan_sulu:2010-2020",
+  "what": "Баян Сулу: между 2010 и 2020 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G7bed07ab16",
    "Ge53d78634c"
   ],
   "subjects": [
@@ -2942,6 +3127,18 @@
   ],
   "subjects": [
    "bogatyr_akses_komir"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:bukhtarma_cement:2006-2010",
+  "what": "Бухтарминская цементная компания: между 2006 и 2010 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G434fc21932",
+   "Gb0edd0c210"
+  ],
+  "subjects": [
+   "bukhtarma_cement"
   ]
  },
  {
@@ -3748,6 +3945,8 @@
   "key": "history_gap:kazakhtelecom:2002-2006",
   "what": "Казахтелеком: между 2002 и 2006 годом владельцы не показаны ни одной записью",
   "edges": [
+   "G0eaa9d1f2b",
+   "G1fdc7a512c",
    "G348cc9cc59",
    "G86500c0535",
    "Gfa15f82753"
@@ -3761,7 +3960,11 @@
   "key": "history_gap:kazakhtelecom:2006-2012",
   "what": "Казахтелеком: между 2006 и 2012 годом владельцы не показаны ни одной записью",
   "edges": [
+   "G0eaa9d1f2b",
+   "G1fdc7a512c",
    "G348cc9cc59",
+   "G418b628aee",
+   "G6e0496fc8c",
    "G6facc5cfa8",
    "Gfa15f82753"
   ],
@@ -3775,6 +3978,8 @@
   "what": "Казахтелеком: между 2012 и 2016 годом владельцы не показаны ни одной записью",
   "edges": [
    "G118036a83c",
+   "G418b628aee",
+   "G6e0496fc8c",
    "G6facc5cfa8",
    "Gb384b675fe"
   ],
@@ -3977,9 +4182,9 @@
   "key": "history_gap:kozhan:2005-2015",
   "what": "КоЖаН: между 2005 и 2015 годом владельцы не показаны ни одной записью",
   "edges": [
-   "G48bdc4a40a",
    "G7e4a51847d",
-   "G9b343d749c"
+   "G9b343d749c",
+   "Gfee87ccbb8"
   ],
   "subjects": [
    "kozhan"
@@ -3987,14 +4192,27 @@
  },
  {
   "rule": "history_gap",
-  "key": "history_gap:ktk:1998-2007",
-  "what": "Телеканал КТК: между 1998 и 2007 годом владельцы не показаны ни одной записью",
+  "key": "history_gap:ktk:1998-2002",
+  "what": "Телеканал КТК: между 1998 и 2002 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G3ca94c47cd",
+   "G96aab14647"
+  ],
+  "subjects": [
+   "ktk"
+  ],
+  "dismissed": "данные известны из других записей или легко находятся; в таблицы не внесены"
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:ktk:2002-2007",
+  "what": "Телеканал КТК: между 2002 и 2007 годом владельцы не показаны ни одной записью",
   "edges": [
    "G029e103e8c",
+   "G3ca94c47cd",
    "G425b94d308",
    "G542de1baae",
-   "G79fb3bb73f",
-   "G96aab14647"
+   "G79fb3bb73f"
   ],
   "subjects": [
    "ktk"
@@ -4128,6 +4346,18 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:mobile_telecom_service:2007-2010",
+  "what": "Mobile Telecom Service: между 2007 и 2010 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G4f39c9ce34",
+   "Ge69f944623"
+  ],
+  "subjects": [
+   "mobile_telecom_service"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:munai_impeks:1997-2000",
   "what": "Мунай-Импэкс: между 1997 и 2000 годом владельцы не показаны ни одной записью",
   "edges": [
@@ -4190,6 +4420,20 @@
   ],
   "subjects": [
    "nelson"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:north_caspian_project:1998-2001",
+  "what": "Северо-Каспийский проект: между 1998 и 2001 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G1df12c7643",
+   "G6b38d0ab1a",
+   "G89ff03e335",
+   "G94b2391a05"
+  ],
+  "subjects": [
+   "north_caspian_project"
   ]
  },
  {
@@ -4298,13 +4542,34 @@
  },
  {
   "rule": "history_gap",
-  "key": "history_gap:rakhat:2003-2013",
-  "what": "Рахат: между 2003 и 2013 годом владельцы не показаны ни одной записью",
+  "key": "history_gap:rakhat:2006-2011",
+  "what": "Рахат: между 2006 и 2011 годом владельцы не показаны ни одной записью",
   "edges": [
-   "G2a5ee2aa09",
+   "G0a79e45cee",
+   "G11cc64b5f3",
+   "G171943251e",
+   "G186dfbbfe6",
+   "G27f0f8a5db",
+   "G57b6b75e12",
+   "G8e4a7d5dda",
+   "Gf17b021fc3"
+  ],
+  "subjects": [
+   "rakhat"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:rakhat:2013-2018",
+  "what": "Рахат: между 2013 и 2018 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G11cc64b5f3",
+   "G186dfbbfe6",
+   "G57b6b75e12",
+   "G86808e13fd",
    "Ga288fbea6e",
-   "Gacb54db553",
-   "Ge87c2ca350"
+   "Gc039f34eae",
+   "Gf6e2dbc4b9"
   ],
   "subjects": [
    "rakhat"
@@ -4800,14 +5065,16 @@
  {
   "rule": "shared_head",
   "key": "shared_head:abdrakhmanov",
-  "what": "М. Абдрахманов: 2002–2002, одновременно Интергаз Центральная Азия, НК «Транспорт нефти и газа»",
+  "what": "М. Абдрахманов: 2002–2003, одновременно Интергаз Центральная Азия, НК «КазМунайГаз», НК «Транспорт нефти и газа»",
   "edges": [
+   "G2d3f918606",
    "G407db625b1",
    "G4d6848b76a"
   ],
   "subjects": [
    "abdrakhmanov",
    "intergaz_tsentralnaya_aziya",
+   "kmg",
    "tng"
   ]
  },
@@ -4915,6 +5182,20 @@
    "cha_yk",
    "apro_limited",
    "kazakhmys_plc"
+  ]
+ },
+ {
+  "rule": "shared_head",
+  "key": "shared_head:e_baimuratov",
+  "what": "Е. Баймуратов: 2005–2005, одновременно Баян Сулу, ТОО «КапиталИнвест»",
+  "edges": [
+   "G7caf69adc6",
+   "G84b3e79fd2"
+  ],
+  "subjects": [
+   "e_baimuratov",
+   "bayan_sulu",
+   "kapitalinvest_too"
   ]
  },
  {
@@ -5348,7 +5629,7 @@
  {
   "rule": "shared_head",
   "key": "shared_head:t_kulibayev",
-  "what": "Т. Кулибаев: 1992–2014, одновременно Investel, KazStroyService Global B.V., Nelson Resources, Telecom Invest, АТФБанк, КазТрансОйл, Концерн «Алтын-Алма», Мангистаумунайгаз и ещё 8",
+  "what": "Т. Кулибаев: 1992–2017, одновременно Investel, KazStroyService Global B.V., Nelson Resources, Steppe Capital, Telecom Invest, АТФБанк, КазТрансОйл, Казмортрансфлот и ещё 10",
   "edges": [
    "G0680637fd9",
    "G08b2c00526",
@@ -5363,12 +5644,15 @@
    "G3e5a567b3b",
    "G4158623083",
    "G5061f9bf85",
+   "G520d45552b",
    "G5fa9c7f7e6",
+   "G653da78c30",
    "G681ae2bfee",
    "G69926d6751",
    "G69aa630ccf",
    "G74c763f285",
    "G88863a2071",
+   "G8ca4832e2b",
    "G8f78c57c6e",
    "G90428e0396",
    "G95fca3c62f",
@@ -5393,15 +5677,15 @@
    "investel",
    "kss_global",
    "nelson",
+   "steppe_capital",
    "telecom_invest",
    "atf",
    "kaztransoil",
+   "kazmortransflot",
    "altyn_alma",
    "mmg",
    "mezhdunarodnyi_fond_razvitiya_kazakhstana",
-   "kmg",
-   "tng",
-   "kazakhoil"
+   "kmg"
   ]
  },
  {

@@ -34,9 +34,13 @@ def test_parallel_repeats_equal_plain():
 def test_report_shows_unstable_conclusion():
     v = {k: "частично зависит от сбора" for k in C.FOCUS[1:]}; pl = {k: dict(A=1, B=5, C=1, D=9) for k in C.FOCUS}; one = {k: [1, .1] for k in C.FOCUS}; run = {p: one for p in C.PROJ}
     d = dict(full=run, runs={x: run for x in "ABCD"}, edges=dict(full=1, A=1, B=1, C=1, D=1), cap=1, repeats=1, verdict=v, places=pl, falls={k: [] for k in v}); was = dict(step=120, places=pl, verdict={**v, "t_kulibayev": "место — следствие выбора темы"}); name = {k: k for k in C.FOCUS}
-    assert "Вывод сменился: t_kulibayev" in C.text(d, name, PRE, was) and "Выводы не изменились" in C.text(d, name, PRE, dict(was, verdict=v))
+    assert "Вывод менялся: t_kulibayev" in C.text(d, name, PRE, was) and "Выводы не менялись" in C.text(d, name, PRE, dict(was, verdict=v))
 def test_saved_result_and_report_agree():
     R = H.parents[1]; d = json.loads((R / "data/graph/collection.json").read_text(encoding="utf-8")); c = json.loads((R / "data/graph/center.json").read_text(encoding="utf-8"))["runs"]["всё вместе"]
     for p in C.PROJ: assert d["full"][p] == c[p]["focus"]
     assert d["seed"] == C.SEED and d["repeats"] == C.RUNS and all(C.rule(d["places"][v]) == x for v, x in d["verdict"].items())
     t = (R / "reports/graph/19_COLLECTION.md").read_text(encoding="utf-8"); assert all(x in t for x in d["verdict"].values()) and all(x in t for x in PRE["caveats"])
+def test_one_old_disagreement_is_enough():
+    """Вывод, который хоть раз был другим, остаётся ненадёжным, даже если два последних расчёта совпали."""
+    v = {k: "частично зависит от сбора" for k in C.FOCUS[1:]}; d = dict(verdict=v); other = dict(verdict={**v, "almex": "место — следствие выбора темы"})
+    assert C.unstable(d, [other, dict(verdict=v)]) == ["almex"] and C.unstable(d, [dict(verdict=v)]) == []

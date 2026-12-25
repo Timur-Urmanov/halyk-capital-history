@@ -9,6 +9,7 @@
 | KASE, отчёты и проспекты эмитентов | доли, должности, даты | Факты со ссылкой; файлы не скопированы |
 | Решения английских судов (Национальный архив Великобритании) | факты, короткие цитаты | Открытая лицензия Open Justice Licence v2.0. Contains information licensed under the Open Justice - Licence v2.0. Решения читались по одному; для массовой обработки нужна отдельная лицензия архива |
 | Пресса, биографии, Википедия | факты, отдельные цитаты | Цитаты короче 15 слов, не больше одной на источник. Тексты статей не скопированы. Википедия: CC BY-SA, её текст не воспроизводится |
+| ICIJ Offshore Leaks Database, © International Consortium of Investigative Journalists | отдельные факты о регистрации фирм | База — Open Database License, содержание — CC BY-SA; ссылка на карточку обязательна. База не скопирована. Запись в базе не означает незаконных действий |
 | CompaniesMarketCap, Statistics of the World | отдельные показатели Freedom Holding (ветка `research/turlov`) | Факты со ссылкой |
 | Onest | шрифт страницы | SIL OFL 1.1; загружается с Google Fonts, в репозиторий не вложен |
 | networkx, numpy, scipy, pytest | библиотеки Python | BSD-3, BSD-3, BSD-3, MIT; в репозиторий не вложены |
