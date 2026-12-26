@@ -6,7 +6,10 @@ G63ac3f248b,a_begalinov,altynalmas,manage,1995-01-23,1995-01-23,,,,,S123G_FBIS95
 G44596998df,a_begalinov,orient_gold,manage,2000-01-07,2000-01-07,,,,,S119A_PAN00_01,C,party,низкая,C,1,H5721,
 Gc9d70a69f7,a_bektasov,kramds_corp,manage,1992,1993,,,,,KR1_BEKT,D,reported,низкая,C,1,H3187,H-KRAMDS-MANAGERIAL-CONTINUITY;H-REGULATORY-ASYMMETRY
 G392ba5575d,a_bektasov,nbk,manage,1996-01,1997-10,,,,,KR1_BEKT,D,reported,низкая,C,1,H3187,H-KRAMDS-MANAGERIAL-CONTINUITY;H-REGULATORY-ASYMMETRY
+G5fb11279f5,a_belovich,mp_bazis_1991,found,1991,1991,1991,,,,S124H_BAZFORB15,C,party,низкая,C,1,H6042,
 G53effe6abf,a_dautov,zangar_invest_group,own,2006-01-01,2006-10-01,,,,44.5,S120C_K188943,B,fact,средняя,B,1,H5074,
+G6d4f6cbc35,a_dementev,kfk_holding,own,2017-11-28,2017-11-28,,,,25.0,S124P_FORB1711,C,reported,средняя,B,1,H6118,
+G05849c9d00,a_dementev,neotekfarm,own,2017-11-28,2017-11-28,,,,,S124P_FORB1711,C,reported,средняя,B,1,H6118,
 Gc75f81b685,a_duoba,premiumvagonkomplekt,own,2021-12-31,2021-12-31,,,,100.0,S123M_KE17,A,reported,средняя,B,1,H5795,
 G352fec8cc4,a_erzhanov,arna_sprint,found,1993-03,1993-03,1993-03,,,,FORBAST16,C,reported,средняя,B,1,H2307,
 G2d084d1d63,a_erzhanov,avs,manage,1997-04,2003-06,,,,,KTCMEM04,A,fact,высокая,A,1,H2324,
@@ -68,6 +71,8 @@ G283fe9620b,a_rakhilkin,seven_rivers_capital,manage,2006-11,2008-04,,,,,SECK16,A
 G28e8790d70,a_rakhilkin,seven_rivers_capital,manage,2007-06-04,2007-06-04,,,,,SRC07PR,A,fact,высокая,A,1,H1347,H-DOSTAR-SEVEN-RIVERS
 Gc5f5bf4184,a_rakhilkin,seven_rivers_capital,manage,2008-04,,,,,,SECK16,A,fact,высокая,A,1,H5210,
 G53cb5ef0ea,a_rasulov,kaspi_bank,manage,2002-02-14,,,,,,CSBN02SD,A,fact,высокая,A,1,H1331,H-TSKHAI-CASPIAN
+Gc8d7215e4f,a_reus,kfk_holding,own,2017-11-28,2017-11-28,,,,25.0,S124P_FORB1711,C,reported,средняя,B,1,H6118,
+Gf87c9c0d1f,a_reus,neotekfarm,own,2017-11-28,2017-11-28,,,,,S124P_FORB1711,C,reported,средняя,B,1,H6118,
 G960768e5ea,a_saddeki,cap,manage,1998-01,1998-01,,,,,KR7_PAN9802,C,reported,средняя,B,1,H3668,H-CAP-CONTROL
 Gd395d3871d,a_saddeki,cap,manage,1999-08-29,1999-08-29,,,,,KASE99MMG,A,fact,высокая,A,1,H3669,H-CAP-CONTROL;H-CONSORTIUM-NET
 G61008e86d3,a_saddeki,cap,manage,2002-05-31,2005,,,,,R4_CITYVIEW02;R5_MEIOC03,A,fact,высокая,A,2,H3670;H3686,H-CAP-CONTROL
@@ -200,6 +205,8 @@ G78a58a02cc,ablyazov,urasia_energy,sale,2005-11-07,2005-11-07,2005-11-07,3500000
 G8e8f198c23,ablyazov,widley_worldwide,beneficial,2005-08-16,2005-08-16,,,,,S119F_EWHC237,A,reported,средняя,B,1,H4874,
 G648eaa2418,ablyazov,yerkin_tatishev,coincidence,2008,2008,,,,,elite:KBTA07;elite:VED10,A,calc,не свидетельство отношения,D,2,,
 Gb4d3d3132d,ablyazov_cos,turanalem,control,2008,2008,,,,,EWHC13,B,fact,средняя,B,1,,
+Gd9e8c16953,abn_amro,altel,loan,2003-12,2003-12,2003-12,16000000.0,USD,,S119C_PAN03_48,C,party,низкая,C,1,H6140,
+G1d0717cebf,abn_amro,first_kazakh_securitization,loan,2006-02-22,2006-02-22,2006-02-22,,,,S124H_BTAI06,A,party,низкая,C,1,H6023,
 G4c0e47a9b1,abn_amro,ispat_karmet,loan,1998,1998,1998,,,,S120GI_WB98,B,reported,средняя,B,1,H5105,
 G4b0f4261c0,abn_amro,kkb,sale,2005-07-28,2005-07-28,2005-07-28,,,100.0,S119C_PAN05_31,C,party,низкая,C,1,H4763,
 Gb50e7a5836,abn_amro,kkb,sale,2005-07-28,2005-12,2005-07-28,,,80.01,S119C_PAN05_31,C,party,низкая,C,1,H4763,
@@ -210,6 +217,7 @@ Gfa849660f5,abn_kz,kazakhmys_corp,nominee,2003-07-08,2003-07-08,,,,19.51,KASE154
 Gdfa49ad92c,abn_kz,kazstroyservice,loan,,2006-04-19,,30000000.0,USD,,KASE1004923,A,fact,высокая,A,1,H1673,
 G69ae8224ab,abn_kz,munaitas,loan,2003-12-12,2007-12,2003-12-12,23.0,USD млн,,S120C_K173965,B,fact,средняя,B,1,H5059,
 G76a9b130e1,abn_kz,npf_abn_kmg,found,1999,1999,1999,,,,S119C_PAN05_31,C,reported,средняя,B,1,H4763,
+G3452d89d1c,abn_kz,npf_philip_morris_kz,acquire,2004-10-04,2004-10-04,2004-10-04,,,100.0,S124T_KASE162120,B,fact,средняя,B,1,H6145,
 Gfb2f04bbc7,abs,astel,professional,2003,2003,,57351000.0,KZT,,KTCMEM04,A,fact,высокая,A,1,H2324,
 Gde031b70de,abs_balkhash,odak,sale,2005-11-28,2005-11-28,2005-11-28,718000000.0,KZT,,S119C_PAN05_46,C,reported,средняя,B,1,H4762,
 Gbf84feed4d,abs_balkhash_syndicate_2000,abs_balkhash,loan,2000-09-05,2000-09-05,2000-09-05,,,,S123GG_KASE90571,C,party,низкая,C,1,H5747,
@@ -383,6 +391,7 @@ Gefff6bfda6,aig,kazakhoil,professional,2001-04-10,2001-04-10,,,,,PANOR01_14,C,re
 Gb12199b332,aikas_pkf,kapoligraf,acquire,1996-06,1996-06,1996-06,,,,S114J_PAN9646,C,reported,средняя,B,1,H4356,
 G65886cee08,aikhal,temirbank,own,2001-07-01,2001-07-01,,,,7.75,TEB01CAPR,A,fact,высокая,A,1,H1339,H-TEMIR-ASTANA-BLOCK;H-TEMIR-DOSTAR-NOMINEE
 G668c9517ba,aikhal,temirbank,own,2002-01-01,2002-01-01,,,,7.75,TEB02JAN,A,fact,высокая,A,1,H1340,H-TEMIR-ASTANA-BLOCK
+G65b836bd4d,ail_alpha_corporation,atyraumunaigazgeologia,own,2002-01-01,2003-01-01,,,,86.07,S124GF_KASE107689,B,fact,средняя,B,1,H6014,
 Gcc26dc467a,ail_alpha_corporation,denmar_assets,sale,2002-12-12,2002-12-12,2002-12-12,,,100.0,S122K_KSNF11,A,fact,высокая,A,1,H5484,
 Gb8f64fc444,ail_alpha_corporation,kaspiy_neft,own,2010-06-17,2011-04-15,,,,100.0,S122K_KSNF11,A,fact,высокая,A,1,H5484,
 Gdc6413410b,ail_alpha_corporation,kazakhstan_bluesky,own,2012-03-31,2012-03-31,,,,100.0,S122K_KT12,C,reported,средняя,B,1,H5486,
@@ -425,6 +434,7 @@ Gd8039ed4d4,akimat_almaty,halyk,pledge,2005-06-24,2005-06-24,2005-06-24,,,,S117U
 G6fc6e99ec8,akimat_almaty,power_holdings_invest,acquire,2001,2001,2001,,,84.0,HAL01EXP,A,fact,высокая,A,1,H1437,H-ALMEX-KKB-35;H-OIL-NOTES
 G1e758df255,akimat_mangistau,atm_grup,permit,2007,2007,2007,,,,S122R_KURS23,C,reported,средняя,B,1,H5550,
 G4ae36624c1,akishev,nbk,manage,2015,2019,,,,,elite:WNB,B,fact,средняя,B,1,,
+G731ec977d8,akmola_bank,valut_tranzit_bank,succession,1999-10,1999-10,1999-10,,,,S124B_KASE97917,C,party,низкая,C,1,H5970,
 Gb0b949a93c,akpo,extraplast_td,sale,2001-03-28,2001-03-28,2001-03-28,85849000.0,KZT,,S119C_PAN04_27,C,reported,средняя,B,1,H4751,
 Gfdcb1978f8,aksu_too_trademark,bayan_sulu,sale,2008,2008,2008,1194690000.0,KZT,,S122F_BSUL_MEMO10,A,party,низкая,C,1,H5461,
 Gea006d8207,aktal_ltd,aspekt_ru,sale,2005-10-19,2005-10-19,2005-10-19,2247000000.0,KZT,,S119C_PAN05_47,C,reported,средняя,B,1,H4750,
@@ -683,6 +693,10 @@ Geb44d49114,alshinbaev,nelson,manage,2004-05,2004-05,,,,,NELSEC04,A,fact,выс�
 Ge420157bd3,alshinbaev,zhusupova,coincidence,2004,2004,,,,,elite:IFRAK;elite:KCAIC11;elite:KKKB06,A,calc,не свидетельство отношения,D,3,,
 Ge557dabb7a,altaienergo,kkb,pledge,1996-09,1996-09,1996-09,,,,S120A_PAN96_35,C,reported,средняя,B,1,H5033,
 G8dd4fb379d,altair_uae,sary_arka_airport_ao,manage,2001-02,2001-02,,,,83.5,S114C_PAN01_07,C,reported,средняя,B,1,H4865,
+G28e311cc36,altel,ericsson,joint,2003-08,2003-08,,30000000.0,USD,,S119C_PAN03_48,C,party,низкая,C,1,H6140,
+Gd28c3683b2,altel,kazakhtelecom,joint,1996-02-28,1996-02-28,,,,,S124T_BECETIC96,A,fact,высокая,A,1,H6135,
+Gb8b33f5988,altel,kazakhtelecom,payment,1998-12-31,1998-12-31,1998-12-31,3000000.0,USD,,S124T_WTC20F98,A,calc,низкая,C,1,H6147,
+Gf1910d168e,altel,motorola,joint,1994-05-04,1994-05-04,,33000000.0,USD,,S124T_TECHMON94,C,reported,средняя,B,1,H6136,
 Ga96a7a784a,alternativ_einlage_investment_anstalt,atyrau_npz,own,1999-02-09,1999-02-09,,,,10.799,KRL5_PAN9906,D,reported,низкая,C,1,H3744,H-OIL
 G932f5fb0e8,alternativ_einlage_investment_anstalt,fixoil_establishment,joint,1999-02-09,1999-02-09,,,,,KRL5_PAN9906,D,reported,низкая,C,1,H3744,H-OIL
 Gc20338c4ae,alternativ_einlage_investment_anstalt,telf_ag,joint,1999-02-09,1999-02-09,,,,,KRL5_PAN9906,D,reported,низкая,C,1,H3744,H-OIL
@@ -741,6 +755,7 @@ Gc060fec314,ambuliek_trading,samsung,affiliate,1998-12-01,1998-12-01,,,,,S114H_K
 Gdeafa04ab4,amega,kazakhmys_corp,address,2014-02-19,2014-02-19,,,,,S119A_ALJ14,C,reported,не свидетельство отношения,D,1,H4705,
 G77e423ff7f,amega,shymkent_lead,manage,2010-07,2010-10-14,,,,,S121N_TENGRI1010,C,reported,средняя,B,1,H5392,
 G443fb2ec0f,amega,vertex_almaty,address,2014-02-19,2014-02-19,,,,,S119A_ALJ14,C,reported,не свидетельство отношения,D,1,H4705,
+G2eae235585,amerada_hess,first_international_oil,jv,1997-12,1997-12,,,,,S124O_HESS97,A,reported,средняя,B,1,H6085,
 G86e3a89117,american_international_petroleum,med_shipping_and_trading_s_a,payment,1997,1997,1997,100000.0,USD,,S116N_AIPC10K97,A,fact,высокая,A,1,H4327,
 Gdee126bb3d,american_international_petroleum,med_shipping_usturt_petroleum,acquire,1997-05-12,1997-05-12,1997-05-12,,,70.0,AIPC10K99,A,fact,высокая,A,1,H1812,H-1990
 Gfb4638596d,amg_management_too,kazazot,manage,2021-03-16,2021-03-16,,,,50.0,S123C_KZAZ2020,A,fact,высокая,A,1,H5665,
@@ -776,6 +791,7 @@ Gf01d2799cd,apro_limited,harper_finance,payment,2002,2002,2002,,,,S121Q_APRO02,A
 Gcf82e76ee9,apro_limited,kazakhmys_corp,professional,2004-01-01,2004-12-31,,1014932000.0,USD,,S120S_KZMACC05,A,fact,высокая,A,1,H5194,
 G88afcedd87,apro_limited,samsung_ct,payment,2002,2002,2002,,,,S121Q_APRO02,A,fact,высокая,A,1,H5427,
 G36887831b1,apro_limited,shevlin_holdings,payment,2010-06-11,2010-06-11,2010-06-11,83928.31,GBP,,S123Q_APFIN,A,fact,высокая,A,1,H5839,
+G08f7675280,aqniet,meloman,acquire,2025,2025,2025,,,,elite:F26,C,fact,средняя,B,1,,
 Gc192538c3a,aquila,altynalmas,acquire,2011-08,2011-08,2011-08,,,,ALMS24,A,fact,низкая,C,1,H518,H-ALM
 G54639d03bb,aquila,altynalmas,own,,2017-06,,,,,FORBESALM,C,reported,низкая,C,1,H484,
 Ge472ec7a34,aquila,gouden,sale,2017-06,2017-06,2017-06,,,,ALMS24;FORBESALM,A,fact,низкая,C,2,H484;H518,H-ALM
@@ -786,6 +802,8 @@ Gf6d8808432,arcelormittal,qic,sale,2023-12-08,2023-12-08,2023-12-08,286000000.0,
 G1ca69ce7f8,arco,lukarco,found,1997,1997,1997,,,46.0,S120L_ARCO10K97,A,fact,высокая,A,1,H5122,
 G226a7f1fd2,arco,lukarco,invest,1997,1997,1997,227000000.0,USD,,S120L_ARCO10K97,A,fact,высокая,A,1,H5123,
 G3d9b3a35cb,arco,lukarco,invest,1997-06-30,1997-06-30,1997-06-30,201000000.0,USD,,S123Q_ARCO2Q97,A,fact,высокая,A,1,H5840,
+G7d72de1612,arco,lukarco,invest,1998,1998,1998,59000000.0,USD,,S124O_ARCO99,A,fact,высокая,A,1,H6091,
+G7c20cc4dbd,arco,lukarco,invest,1999,1999,1999,144000000.0,USD,,S124O_ARCO99,A,fact,высокая,A,1,H6091,
 G065f320870,arco,lukoil,own,1997-12-31,1997-12-31,,,,8.0,S120L_ARCO10K97,A,fact,высокая,A,1,H5122,
 Gd7e4cbcd36,arco,tco,own,1997,1997,,,,,USGS97,B,fact,средняя,B,1,,
 G99a3322568,arlau,alliance_bank,own,2002-10-01,2002-10-01,,,,6.55,ASB02M,A,fact,высокая,A,1,,
@@ -894,6 +912,7 @@ G7277c9feba,astana_holding,turanalem,control,2000-10-01,2000-10-01,,,,30.73,KASE
 G9ffcdfabe5,astana_holding,turanalem,joint,1998-05,1998-08-14,,,,,PANOR98_31,C,reported,средняя,B,1,H3099,H-EARLY-NETWORK
 G86993bc276,astana_holding,turanalem,own,2000-10-01,2001,,,,,elite:KBTA01,A,fact,высокая,A,1,,
 G20a283801c,astana_holding,zhilstroybank,payment,1996-09-18,1996-09-18,1996-09-18,68000000.0,KZT,,P961134,A,fact,высокая,A,1,H2906,H-1990
+Gcd64e4991d,astana_holding_cos,shymkent_makaron_oao,suspected,2001-09-21,2001-09-21,,,,,S117U_PAN0136,C,party,низкая,C,1,H6007,
 G4a50cd95ec,astana_holding_cos,temirbank,control,2000,2000,,,,86,TEB02L,C,fact,средняя,B,1,,
 G0f069204e0,astana_holding_cos,temirbank_new_holders_2002,sale,2002-06,2002-06,2002-06,2600000.0,USD,58.57,S119B_PAN02_23,C,reported,средняя,B,1,H4724,
 G5c32c504ba,astana_holding_cos,turanalem,own,2000-10,2000-10,,,,30.73,BTAK,A,fact,высокая,A,1,,
@@ -917,6 +936,8 @@ G81a13b0bad,astel,kaztranscom,professional,2005-01,2005-10,,990400000.0,KZT,,AST
 Gc9ab18716a,astel,kaztransoil,professional,2003,2003,,50400000.0,KZT,,ASTLPROS04,A,fact,высокая,A,1,H2336,
 Gfcfb752f71,astel,mercury,affiliate,2007-12-31,2007-12-31,,,,,ASTLFIN07,A,fact,высокая,A,1,H2339,
 Gf360a3fc5f,astel,new_tech_distribution,professional,2003,2003,,,,,ASTLPROS04,A,fact,высокая,A,1,H2319,
+Gf5188184d7,astra_capital_aifc,shubarkol_premium,acquire,2025-11-28,2025-11-28,2025-11-28,,,50.0,elite:FAM26;elite:FSHP;elite:K1560121;elite:P26,C,fact,средняя,B,4,,
+G5765475391,astra_capital_aifc,shubarkol_premium,own,2026-01-01,2026-01-01,,,,100.0,S124GA_FORB251128,C,reported,средняя,B,1,H5958,
 Gd15d9ca039,asturiana,kazzinc,acquire,1997-01,1997-01,1997-01,,,,LUND;USGS97,B,fact,средняя,B,1,H036;H037,
 Ge76034c159,asturiana,kazzinc,invest,1997,1997,,,,,LUND,D,fact,низкая,C,1,,
 G4f6d5e9d1b,asturiana,kazzinc,own,1997-01,1997-01,,,,,USGS97,B,fact,средняя,B,1,,
@@ -937,6 +958,7 @@ Gda58abae4d,atameken_fpg,bcc,own,2002-01-01,2002-01-01,,,,5.81,KASE99946,A,fact,
 Gcac9de6c39,atamkulov_b,erg,own,2020,2020,,,,,beyond:K300,C,fact,средняя,B,1,,
 Gbce44daf23,atf,aktsept_agro,loan,2003,2003,2003,,,,ATFFS03,A,reported,низкая,C,1,H3651,H-ATF-HALYK-CROSS
 G2234f67504,atf,ali_co_ltd,loan,2003,2003,2003,,,,ATFFS03,A,reported,низкая,C,1,H3651,H-ATF-HALYK-CROSS
+G8d2a9a1db7,atf,alyansstroyinvest,loan,2009-06-26,2009-06-26,2009-06-26,,,,S124H_PAN09_25,C,party,низкая,C,1,H6039,
 Gcb8fec00ae,atf,apogey_bank,acquire,2002-01,2002-03,2002-01,522700000.0,KZT,92.9,S118Y_KURSATF20,C,reported,средняя,B,1,H4624,
 G76bf36e1fc,atf,apogey_bank,acquire,2002-05-17,2002-05-17,2002-05-17,,,88.15,KAZB,D,reported,низкая,C,1,H174,
 G4975f8dbb3,atf,baikonur_engineering,loan,2003,2003,2003,,,,ATFFS03,A,reported,низкая,C,1,H3651,H-ATF-HALYK-CROSS
@@ -992,6 +1014,7 @@ G62c3d56a75,atyrau_npz,telf_ag,professional,1994,1996,,,,,S102R2_PAN9722,C,party
 G889e7aca02,atyrauenergo,atyrauskaya_tets,succession,1997-12-11,1997-12-11,1997-12-11,,,,PANOR97_24,C,reported,средняя,B,1,H4323,
 G75e9e71034,atyrauenergo,telf_ag,sale,1996,1997-04,1996,,,,PANOR97_22,C,reported,средняя,B,1,H4131,
 G708226253e,atyraumunaigazgeologia,kaspiy_neft,joint,2000-09-11,2000-09-11,,1000000.0,USD,,S117T_PAN0127,C,reported,средняя,B,1,H4516,
+Gdf4f7c4d83,atyraumunaigazgeologia,sazankurak,own,2000,2000,,,,,S124O_IFCESRS,A,fact,высокая,A,1,H6084,
 Gcd65571972,aver_international,central_asia_mining_corp,acquire,2016-01-26,2016-01-26,2016-01-26,,,50.0,S114B_CHAR16,A,fact,высокая,A,1,H3977,
 Gc52535ba82,aver_international,central_asia_mining_corp,loan,2008-12-31,2011-12-31,2008-12-31,10020000.0,USD,,S114B_CHAC09,A,fact,высокая,A,1,H3967,
 Gc54017c095,aver_international,central_asia_mining_corp,own,2016-01-26,2020-06-29,,,,50.0,S114B_CHAR16,A,fact,высокая,A,1,H3977,
@@ -1009,6 +1032,7 @@ G939e036b30,ayaks,kaspi_bank,own,2002-12-28,2002-12-28,,,,6.16,CSBN02DECR,A,fact
 Gd8ff539dd5,ayaks,kaspi_bank,own,2003-03-01,2003-03-01,,,,6.16,KASE108224,A,fact,высокая,A,1,H1746,H-CASPIAN-FLOODGATE;H-HALYK-CASPIAN-REGISTER
 G148fc65b01,ayaks,kaspi_bank,own,2003-07-01,2003-07-01,,,,6.16,CSBN03DEC,A,fact,высокая,A,1,H1343,H-CASPIAN-FLOODGATE;H-HALYK-CASPIAN-REGISTER;H-TSKHAI-CASPIAN
 G1e867fcfdb,ayaks,kaspi_bank,own,2003-10-01,2003-10-01,,,,5.08,CSBN03OCTR,A,fact,высокая,A,1,H1336,H-CASPIAN-FLOODGATE;H-HALYK-CASPIAN-REGISTER
+G000fc6b12a,azamat_oao_atmgg_holder,atyraumunaigazgeologia,own,2002-04-25,2002-04-25,,,,,S124F_KASE103974,B,fact,средняя,B,1,H6003,
 G056e7351b1,aziya_petroleum,kazneftekhim,own,2006-01-17,2006-01-17,,,,60.0,S119GD_KASE186719,B,fact,средняя,B,1,H4804,
 G117780ea4b,aziya_petroleum,petroinvest_corp,sale,2006-01,2006-01-18,2006-01,,,40.0,S119GD_KASE186719,B,reported,средняя,B,1,H4804,
 Gee235319a9,azmi_wan_hamzah,kazakhstan_asset_management,own,2004-04-16,2004-04-16,,,,,PANOR04_15,C,party,низкая,C,1,H5594,
@@ -1123,6 +1147,7 @@ Gddf90e5011,baiseitov,zhilstroybank_ussr,manage,,,,,,,PANOR98_25,C,party,низ�
 G30dde50574,baiterek,allur,aid,2016,2018,,,,,elite:FLAV;elite:KAPAL,B,fact,средняя,B,2,,
 G64d1cd8385,baiterek,d_personnel,sale,2021-08-27,2021-08-27,2021-08-27,10602471182.85,KZT,100.0,S123M_ORDA_IFK,C,reported,средняя,B,1,H5804,
 G91a338487e,baiterek,qazaqstan_investment_corporation,own,,,,,,,S120GT_KOKZH26,C,reported,средняя,B,1,H5231,
+G164e0e7b57,baiterek_development,kazakhstan_mortgage_company,succession,2020-10,2020-10,2020-10,,,,S124H_BTRK21,A,fact,высокая,A,1,H6046,
 G03a7853761,baiterek_vf,tolukpaev,sale,2025-02,2025-02,2025-02,,,,elite:P25,C,fact,средняя,B,1,,
 G3227cfe86b,baker_hughes,ft_corp,payment,1998-07,1999-04,1998-07,1050000.0,USD,,N1_SECBH07,B,party,низкая,C,1,H3430,H-OIL
 G5e3a8fa3f0,baker_hughes,kaztransoil,professional,1998,1999,,3280000.0,USD,,N1_SECBH07,B,party,низкая,C,1,H3430,H-OIL
@@ -1154,6 +1179,7 @@ Gecf887db9a,bank_kitaya,asian_gas_pipeline,loan,2008-10-22,2023-03,2008-10-22,37
 G3f897b6bc3,bank_kitaya,beineu_shymkent_pipeline,loan,2012-12-11,2012-12-11,2012-12-11,,,,S120C_AID39562,D,reported,низкая,C,1,H5079,
 G5d1fe2e50d,bank_kreiss,gsm_kazakhstan,loan,1999,1999,1999,,,,S119E_MIGAGSM,B,fact,средняя,B,1,H4841,
 Gc9869c8028,bank_rbk,abr_plus,acquire,2025,2025,2025,,,5.0,elite:P25,C,fact,средняя,B,1,,
+G1f01121d89,bank_rbk,bi_development_ltd,loan,2025-06-30,2025-06-30,2025-06-30,2108999000.0,KZT,,S124H_BIMEMO,A,fact,высокая,A,1,H6040,
 G6f93854944,bank_rbk,kazazot,loan,2021-12-06,2021-12-06,2021-12-06,144500000.0,USD,,S123C_KZAZ2021,A,fact,высокая,A,1,H5667,
 Gfdb33beef4,bank_rossiyskiy_kredit,nakosta,sale,1998-08-06,1998-08-06,1998-08-06,,,46.63,KOMM98LEB,B,reported,средняя,B,1,H573,
 G2ab0a0e961,banque_commerce_placements,gsm_kazakhstan,loan,1999,1999,1999,,,,S119E_MIGAGSM,B,fact,средняя,B,1,H4841,
@@ -1182,6 +1208,10 @@ G62fac356b9,bcc,halyk,suspected,2001-11-20,2001-11-20,,,,,MOF01,B,fact,низк�
 Gfa47238d88,bcc,kazakhstanskii_investor,joint,2001-06-21,2001-06-21,,,,,CAR01CONS,C,party,низкая,C,1,H2219,H-CONSORTIUM-NET;H-TEMIR-ASTANA-BLOCK
 Gaf2afbc55c,bcc,kazakhstanskii_investor,joint,2001-11-20,2001-11-20,,,,,KZT01AUC,C,reported,средняя,B,1,H2164,H-CONSORTIUM-NET;H-MMG-CASH;H-TEMIR-ASTANA-BLOCK
 G5e6c359c49,bcc,kazakhstanskii_investor,professional,2001-06,2001-06,,,,,KASE95914,D,reported,низкая,C,1,H1916,H-ISSUE5-BLOCK-2002
+Ga49ac0bc2b,bcc,kazinvestbank,own,2000-12-18,2000-12-18,,,,10.0,S124B_KASE92512,C,reported,средняя,B,1,H5984,
+G31f23a7985,bcc,kazinvestbank,own,2002-01,2002-01,,,,12.8,S122R_PAN02_03,C,reported,средняя,B,1,H5969,
+Gbd64c9b2b7,bcc,kazinvestbank,own,2003-10-10,2003-10-10,,,,12.56,S124B_KASE113537,C,reported,средняя,B,1,H5987,
+G34f9a03e09,bcc,kulsartov,professional,1988,1988,,,,,PANOR98_36,C,party,низкая,C,1,H5974,
 Gcaea227351,bcc,romat,loan,2016-11-08,2016-11-08,2016-11-08,3700000000.0,KZT,,S123C_INF161108,C,reported,средняя,B,1,H5675,
 G0eee7c9800,bcc,rotor_bank_chelyabinsk,joint,1990-04-30,1990-04-30,,,,,S121B_KOMM266175,C,reported,средняя,B,1,H5292,
 G02d17f59d2,bcc,state_kz,payment,1998-03,1998-03-30,1998-03,4700000000.0,KZT,,KRL4_NOM1214,C,party,низкая,C,1,H3394,H-KRAMDS-CAPITAL-REDISTRIBUTION;H-KRAMDS-PRIVATIZATION-FINANCING
@@ -1196,6 +1226,8 @@ G11cc64b5f3,bd_associates_uk,rakhat,own,2011-12-31,2013-01-01,,,,29.0,S122F_KASE
 G786a56897b,bd_associates_uk_registry,bd_associates_ghana,invest,2007-12-31,2007-12-31,2007-12-31,1332479.0,GBP,100.0,S123Q_BDFS07,A,fact,высокая,A,1,H5844,
 Gf21f379631,bd_associates_uk_registry,napco_invest_trust_sc,issue,2006-10-20,2006-10-20,2006-10-20,549000.0,GBP,99.8,S123Q_BD88_06,A,fact,высокая,A,1,H5823,
 Gdfb0a7177b,beatrice_alliance,kant,own,2008-04-01,2008-10-01,,,,55.4,S114A_KASEKANT08,A,fact,высокая,A,1,H3943,
+Ge806fa8928,becet_partnership,altel,found,1994-01-14,1994-01-14,1994-01-14,,,50.0,S124T_WTC20F98,A,calc,низкая,C,1,H6146,
+G38639be811,becet_partnership,wtc,jv,1993-12-13,1993-12-13,,,,,S124T_BECETJV93,A,fact,высокая,A,1,H6131,
 G688aade13e,beineu_shymkent_pipeline,cnpc,jv,2011-01-18,,,,,50.0,S120C_AID39562,D,reported,низкая,C,1,H5079,
 G61680ec0e6,beineu_shymkent_pipeline,kaztransgas,jv,2011-01-18,,,,,50.0,S120C_AID39562,D,reported,низкая,C,1,H5079,
 G52b57feadf,bekem_metals,condesa_pacific,acquire,2005-01-28,2005-01-28,2005-01-28,,,,S117W_BEKEM04,A,fact,высокая,A,1,H4597,
@@ -1208,6 +1240,8 @@ G49f61c6245,bg_group,karachaganak_project,invest,1997-11,1997-11,1997-11,1600000
 G4e79ced6a1,bg_group,ncoc_partners_2005,sale,2005-04,2005-04,2005-04,1800.0,USD млн,16.67,S120C_K171556,C,reported,средняя,B,1,H5069,
 G2347048470,bhakti_investama,rekasaran,loan,2000-11,2000-11,2000-11,116500000.0,USD,40.0,R4_SGHC81,A,party,низкая,C,1,H3683,H-CAP-CONTROL
 G39b15e1b7f,bhakti_investama,rekasaran,loan,2001-06-04,2001-06-04,2001-06-04,,,46.0,R4_SGHC197,A,fact,высокая,A,1,H3689,H-CAP-CONTROL
+G45e9f6f8ba,bi_capital,bi_development_ltd,own,2025-08-01,2025-08-01,,,,1.0,S124H_BIMEMO,A,fact,высокая,A,1,H6040,
+Gbb87800d5f,bi_group,bi_development_ltd,own,2025-08-01,2025-08-01,,,,99.0,S124H_BIMEMO,A,fact,высокая,A,1,H6040,
 Gf9dd5b07eb,big_sky_energy,abt_ltd_llp,issue,2006-03,2006-03,2006-03,34050000.0,USD,,S117T_BSKY06,A,fact,высокая,A,1,H4508,
 G59fff024af,big_sky_energy,abt_ltd_llp,payment,2006-03-10,2006-03-10,2006-03-10,1520218282.0,KZT,,S117T_BSKY06,A,fact,высокая,A,1,H4508,
 Gfba0cc4e72,big_sky_energy,big_sky_energy_atyrau,own,2004-05-11,2004-05-11,,,,75.0,S117W_VECTOR04,A,fact,высокая,A,1,H4596,
@@ -1264,6 +1298,8 @@ G1f1b831f4f,boranbaev,altyn_alma_boranbaev,manage,1997,1999,,,,,BORANFIN,D,repor
 Gdc96ea0107,boranbaev,deka,manage,1993,1996,,,,,BORANFIN,D,reported,низкая,C,1,H1319,H-1990;H-ALTYN-ALMA-SURVIVAL
 G73e205013a,boranbaev,kazgu,coincidence,1992,2026,,,,,elite:EXBO,B,fact,не свидетельство отношения,D,1,,
 G861ab3f88b,boranbaev,minfin,sale,2023-10,2023-10,2023-10,,,100.0,elite:EXNG,C,fact,средняя,B,1,,
+G956de60d57,boranbaev,neotekfarm,own,2017-11-28,2017-11-28,,,,,S124P_FORB1711,C,reported,средняя,B,1,H6118,
+Gd793e1da5a,boranbaev,nur_mai_farmatsiya,own,2017-09,2017-09,,,,100.0,S124P_FORB1711,C,reported,средняя,B,1,H6119,
 Gbfa900dea1,boranbaev,sistema,manage,1999,2000,,,,,BORANFIN,D,reported,низкая,C,1,H1319,H-1990;H-ALTYN-ALMA-SURVIVAL
 G356f20ee93,boranbaev,sp_rakhat_otel,own,2016,2016,,,,50.0,FORB19RAH,C,reported,средняя,B,1,H2898,H-GUARANTEED-CREDIT-1990S
 G9492ebba3e,boranbaev,sp_rakhat_otel,own,2017,2017,,,,100.0,FORB19RAH,C,reported,средняя,B,1,H2898,H-GUARANTEED-CREDIT-1990S
@@ -1275,6 +1311,9 @@ Gea2489464e,bramex_management,caspi_neft_tme,invest,2004-02-04,2004-02-04,2004-0
 G72d2ddff75,brisa_equities,bekem_metals,own,2005-04-11,2005-04-11,,,,54.8,S117W_BEKEM04,A,fact,высокая,A,1,H4609,
 Gf25e5335c1,brk,allur,aid,2016,2018,,,,,elite:FLAV;elite:KAPAL,B,fact,средняя,B,2,,
 G307db6a9e8,brk,batys_transit,loan,2008-02-05,2008-02-05,2008-02-05,,,,S123GD_K1041246,B,fact,средняя,B,1,H5718,
+G9966b85987,brk,bi_development_ltd,loan,2025-06-30,2025-06-30,2025-06-30,8460587000.0,KZT,,S124H_BIMEMO,A,fact,высокая,A,1,H6040,
+G398236e03e,brk,chimbulak_development,loan,,,,100000000.0,USD,,S124H_SHYM20,C,reported,средняя,B,1,H6035,
+G24fec9e10c,brk,enrc,loan,2010-04-15,2010-04-15,2010-04-15,400000000.0,USD,,S124K_ENRC10,A,fact,высокая,A,1,H6075,
 G88be39018b,brk,investfond_kz,succession,2014,2014,2014,,,,S123M_INB_MEL,C,reported,средняя,B,1,H5803,
 Gd356b27732,brk,kazakhstan_kagazy,loan,2002-03,2002-03,2002-03,,,,S116M_KASE100912,B,party,низкая,C,1,H4291,
 G440ee60fa4,brk,kazruno,loan,2002,2004-07,2002,7400000.0,USD,,S123GM_PAN04_28,C,reported,средняя,B,1,H5814,
@@ -1285,6 +1324,7 @@ Gf422b1249d,brk,yutex,loan,2004,2004,2004,13100000.0,USD,,S123M_INB_MEL,C,report
 G18424d4361,brk,yuzhpolimetall,loan,2003,2005-03,2003,10100000.0,USD,,S114I_PAN05_11,C,reported,средняя,B,1,H4139,
 G59fbac70b8,bsb,altynex,own,2019-12-31,2019-12-31,,,,29.0,S123G_FORBES240523,C,reported,средняя,B,1,H5742,
 G95eb0f107b,bsb,maikainzoloto,manage,1996-03,1997-06,,,,,PANOR00_07,C,reported,средняя,B,1,H4198,
+G75619615b7,bta_ipoteka,first_kazakh_securitization,sale,2006-02-22,2006-02-22,2006-02-22,,,,S124H_BTAI06,A,party,низкая,C,1,H6023,
 G5e4d8bd07c,bta_leasing,vita_oil,loan,2002-04-01,2002-04-01,2002-04-01,145500000.0,KZT,,S119B_PAN02_23,C,calc,низкая,C,1,H4732,
 G7b2ef77e93,bukit_merah_ltd,serene,manage,2006-09,,,,,,N5_ICIJ_SER,B,fact,средняя,B,1,H3518,H-KSS-HALYK
 G79bbedf2e1,bumtrans,alliance_bank,own,2002-10-01,2002-10-01,,,,9.7,ASB02M,A,fact,высокая,A,1,,
@@ -1429,6 +1469,7 @@ Gef49225c5b,cap_guernsey,kkb,pledge,2002-05-06,2002-05-06,2002-05-06,,,,CHAP10K0
 G7b000bc248,cap_tech,cap,manage,1999,2005,,,,,MMGP05,A,fact,высокая,A,1,,
 Gb5947cc5a9,cap_tech,mmg,manage,1999,2005,,,,,MMGP05,A,fact,высокая,A,1,,
 G5f1f53c387,capella_invest,aktyubinskii_khromovyi_zavod,own,2024-12-31,2024-12-31,,,,20.0,S123C_KURS260422,C,reported,средняя,B,1,H5672,
+G975ee927f3,capital_partners,chimbulak_development,own,2010-11,2010-11,,,,,S124H_SHYM20,C,reported,средняя,B,1,H6035,
 Ge83cc10366,capital_partners,deutsche_aig_logistics_2007,sale,2007-09,2007-09,2007-09,390000000.0,USD,,S123L_FORBCAP,C,party,низкая,C,1,H5782,
 Ga79f233368,capital_partners,morgan_stanley_re_fund,sale,2013-02-22,2013-02-22,2013-02-22,1150000000.0,USD,,S123L_FORBCAP,C,reported,средняя,B,1,H5768,
 G7538842788,capital_partners,samsung_center_moscow,acquire,2001,2001,2001,22500000.0,USD,,S123L_FORBCAP,C,party,низкая,C,1,H5765,
@@ -1470,6 +1511,7 @@ Gff36920515,catec,eximbank_kz,own,2005,2005,,,,72.77,KUR23,D,fact,низкая,C
 G219c0d3222,catec,kaustik_pavlodar,own,2013-12,2013-12,,,,10.0,S123C_FORB131203,C,reported,средняя,B,1,H5673,
 G085cceebcf,catec,kaustik_pavlodar,own,2023-04-18,2023-04-18,,,,60.0,S123C_FORB230418,C,reported,средняя,B,1,H5674,
 G936bcebc48,catec,pavlodar_rek,acquire,2002-07,2002-07,2002-07,,,99.35,S117Q_CAPEC,C,party,низкая,C,1,H4404,
+Ga526164a98,ccc_mining_construction,kazakhmys_plc,sale,2014-06-16,2014-06-16,2014-06-16,260000000.0,USD,100.0,S124K_CIRC14,A,fact,высокая,A,1,H6071,
 Ga1c3086687,ccl_oil,catec,succession,2000-06,2000-06,2000-06,,,,S117Q_PAN01_22,C,party,низкая,C,1,H4403,
 Gf18fefb929,ccl_oil,pnhz,manage,1997-05-07,2000-07-18,,,,,S118Y_SCC122,A,reported,средняя,B,1,H4623,
 G302a320ecf,cee_retail,arena_s,own,2010-07-08,2010-07-08,,,,24.9,S122GS_KUR2605,C,party,низкая,C,1,H5591,
@@ -1488,6 +1530,7 @@ G7c69971b4e,central_asia_mining_corp,gornoe_buro,acquire,2007-04-24,2007-04-24,2
 Gecec34e421,central_asia_mining_corp,gornoe_buro,loan,2007-12-31,2007-12-31,2007-12-31,15815000.0,USD,,S114B_CHAC07,A,fact,высокая,A,1,H3966,
 Gd834098731,central_asia_mining_corp,gornoe_buro,own,2007-04-24,2017-12-31,,,,100.0,S114B_CHAC07,A,fact,высокая,A,1,H3965,
 Gbf47540fbd,central_asia_mining_corp,selvart,loan,2007-12-31,2007-12-31,2007-12-31,2500000.0,USD,,S114B_CHAC07,A,fact,высокая,A,1,H3966,
+Ge658d5d74f,central_asia_pharma_holding,khimfarm,own,2017-08-01,2017-08-01,,,,98.84,S124P_K1356579,B,fact,средняя,B,1,H6117,
 Gdb6d49588b,central_asia_resources_holding,altynalmas,acquire,2026-11-25,2026-11-25,2026-11-25,,,100.0,S123G_FORBES2612,C,party,низкая,C,1,H5731,
 Gda8f4c38fa,central_asia_resources_holding,carh_bondholders_2026,issue,2026-11-23,2026-11-23,2026-11-23,1530000000.0,USD,,S123GG_REU261127,C,reported,средняя,B,1,H5744,
 Gf7b410d415,central_asian_metals,asia_invest_nickel,own,2007,2007,,,,50.0,BEKEM10K09,A,fact,высокая,A,1,H3141,H-AI-ABUOV-1999;H-ASIA-INVEST-UBO;H-DELTA
@@ -1520,14 +1563,17 @@ Ga19d3e63a5,centraldep,tsesnabank,nominee,2003-10-01,2003-10-01,,,,22.71,S117R_K
 G8b42e0d887,centralnoaziatskaya_neft,first_international_oil,jv,1996,,,,,50.0,S120C_K163194,C,reported,средняя,B,1,H5060,
 Gbe400d3c0a,centralnoaziatskaya_neft,geotex,jv,1996,,,,,50.0,S120C_K163194,C,reported,средняя,B,1,H5060,
 Gca5efd4208,centras_group,centras_ins,acquire,2005-04,2005-04,2005-04,,,,S119C_PAN05_38,C,reported,средняя,B,1,H4766,
+G9180e2c71e,cerida_global,enrc,sale,2012-12-28,2012-12-28,2012-12-28,550000000.0,USD,49.5,S123Q_ENRC12,A,fact,высокая,A,1,H6068,
 G0abfb4ea59,cha_yk,apro_limited,control,2004-12-31,2005-12-31,,,,,S120S_KZMACC05,A,fact,высокая,A,1,H5194,
 G73eefca241,cha_yk,kazakhmys_corp,acquire,,,,,,,KZMH,D,fact,низкая,C,1,H008,
 G4c3bfdd3d2,cha_yk,kazakhmys_corp,manage,1999-06-27,2001-08,,,,,S114H_PAN9931,C,reported,средняя,B,1,H4104,
+G15551bc597,cha_yk,kazakhmys_placing_investors_2007,sale,2007-04,2007-04,2007-04,,,4.5,S124K_K1021236,B,fact,средняя,B,1,H6050,
 G59c0b58e6b,cha_yk,kazakhmys_plc,manage,2005-11-17,2005-11-17,,,,,KZMACC04,A,fact,высокая,A,1,H2007,H-HALYK-FUTURECAPITAL-KZMS
+G0a61a767af,cha_yk,mellow_fields,beneficial,2006-12-14,2006-12-14,,,,100.0,KZM06,A,fact,высокая,A,1,H6049,
 G60b2e25136,cha_yk,perry,own,2005-11-17,2005-11-17,,,,100.0,KZMACC04,A,fact,высокая,A,1,H2007,H-HALYK-FUTURECAPITAL-KZMS
-Gf212a64a76,cha_yk,perry,sale,2006-12,2006-12,2006-12,,,,KZM06,A,fact,низкая,C,1,H310,
+Gd9b253f9f6,cha_yk,perry,sale,2006-12-14,2006-12-14,2006-12-14,,,,KZM06,A,fact,высокая,A,1,H310,
 Geb86bd72bc,cha_yk,shevlin_holdings,own,2003-12-31,2003-12-31,,,,100.0,S121Q_APROAR,A,fact,высокая,A,1,H5430,
-G8605cb92a3,cha_yk,vl_kim,sale,2006-12,2006-12,2006-12,,,,KZM06,A,fact,низкая,C,1,H310,
+Gc21013574a,cha_yk,vl_kim,sale,2006-12-14,2006-12-14,2006-12-14,,,,KZM06,A,fact,высокая,A,1,H310,
 Gbbd597cc49,chaparral,cap_guernsey,acquire,1994-09,1994-09,1994-09,150000.0,USD,25.0,S116N_CHAP10K95,A,fact,высокая,A,1,H4313,
 Gbb1d92453a,chaparral,cap_guernsey,acquire,1997-12,1997-12,1997-12,1625000.0,USD,10.0,CHAP98,A,fact,низкая,C,1,H4312,
 G837c57d451,chaparral,cap_guernsey,own,1996-01,1996-01,,,,45.0,S116N_CHAP10K95,A,fact,высокая,A,1,H4310,
@@ -1540,6 +1586,8 @@ G65e0fb0885,chaparral,mangistau_terra_international,own,2002-05,2002-12-31,,,,10
 Gb974d109a8,chaparral,nk_cayman,issue,2002-05,2002-05,2002-05,2700000.0,USD,,CHAP10K02,A,fact,высокая,A,1,H4196,
 G48037c43e1,charaltyn,tka_corporation,issue,2003-11-26,2003-11-26,2003-11-26,1493539484.0,KZT,50.2,S116P_K114635,B,fact,средняя,B,1,H4378,
 G696d2d1f0e,chase_manhattan,caih,loan,1998-02,1998-02,1998-02,,,,KRL2_PAN9823,C,reported,средняя,B,1,H4840,
+Gf667293ce6,chase_manhattan,kazinvestbank,found,1993,1993,1993,,,,S122R_PAN02_03,C,reported,средняя,B,1,H5969,
+Gdecfe68c79,chase_manhattan,state_kz,jv,1993-09-23,1993-09-23,,,,,S124B_P931083,A,fact,высокая,A,1,H5968,
 G182e0b88b4,cheldon_ltd,neftekhimbank_shymkent,acquire,1998-09,1998-10,1998-09,,,,S103R1_PAN9839,C,party,низкая,C,1,H4358,
 Gb9d3d5449a,chelyabenergo,interugol,found,1994-09-10,1994-09-10,1994-09-10,,,,S116L_FBIS94_177,C,reported,средняя,B,1,H4242,
 Ge3f2f1a9b9,chevron,lukarco,sale,1997-04,1997-04,1997-04,200000000.0,USD,5.0,S121O_CVXQ297;S122P_LUKARCO97,A,fact,высокая,A,2,H5414;H5509,
@@ -1567,6 +1615,7 @@ G6d607eb6f5,chukin,uk_compass,manage,2007-07-06,2007-07-06,,,,,KASECOMPASS07,C,r
 G11497a6ad3,chukin,visor,manage,2023,2023,,,,,elite:FCHU,B,party,низкая,C,1,,
 G1b54aec2ba,cidem,tka_corporation,sale,2004-07,2004-07,2004-07,3500000.0,USD,57.7,S116P_PAN0504,C,reported,средняя,B,1,H4381,
 G8e07752cd0,cim_global_investment,enrc,loan,2006-12,2007-06,2006-12,47000000.0,USD,,ENRC07,A,fact,высокая,A,1,H5334,
+Gb34fee89d7,cim_global_investment,enrc,sale,2009-06-30,2009-06-30,2009-06-30,12000000.0,USD,100.0,S124K_ENRC09,A,fact,высокая,A,1,H6064,
 G0b88d1019c,cim_global_investment,imr_bv,own,2009,2009,,,,100.0,S121E_FRASER10,D,reported,низкая,C,1,H5328,
 G3c1bd10b0f,ciments_francais,shymkentcement,invest,1998,2004-11,1998,20000000.0,USD,,S119C_PAN04_45,C,reported,средняя,B,1,H4767,
 G7674a643c7,ciments_francais,shymkentcement,own,1998,2004-11,,,,,S119C_PAN04_45,C,reported,средняя,B,1,H4767,
@@ -1658,6 +1707,7 @@ Gb4719aaec8,cuprum,kazakhmys_corp,own,2004-01-01,2004-01-01,,,,25.75,KASE156272,
 G82b875d148,cuprum,kazakhmys_corp,suspected,2003-02-26,2003-02-26,,,,,KASE108642,D,reported,низкая,C,1,H1995,H-HALYK-FUTURECAPITAL-KZMS
 G074e28e7d6,cuprum,kazakhmys_plc,own,2004-12-31,2004-12-31,,,,34.0,S114H_GW10,D,reported,низкая,C,1,H4101,
 G56c99a2aec,cuprum,kazakhmys_plc,own,2005-11-17,2005-11-17,,,,29.1,KZMACC04,A,fact,высокая,A,1,H2007,H-HALYK-FUTURECAPITAL-KZMS
+Gc9de67c495,cuprum,kazakhmys_plc,own,2006-12-14,2006-12-14,,,,29.08,KZM06,A,fact,высокая,A,1,H6049,
 G4d2d6ea822,cuprum,kazakhmys_plc,own,2011-06,2011-06,,,,,KZM11,A,fact,высокая,A,1,,
 G00aa9bea83,cvci,kazinvestbank,acquire,2007-06-16,2007-06-16,2007-06-16,20000000.0,USD,,S119D_PAN07_23,C,reported,средняя,B,1,H4807,
 G2ae5738e0c,d_abenov,kazakhstanskii_tsentr_podderzhki_i_razvitiya_predprinimatelstva,manage,1995-06-20,1995-06-20,,,,,KM95N849,A,fact,высокая,A,1,H2930,H-1990
@@ -1679,6 +1729,7 @@ G36ae83915a,d_idrisov,ordabasy_corp,control,2014-10-13,2014-10-13,,,,,S123M_FORB
 Gaef3ed2bb4,d_idrisov,sino_science_nl,sale,2014-06-25,2014-06-25,2014-06-25,,,,S117T_PANMAT,C,reported,средняя,B,1,H4511,
 G3c6008b56f,d_idrisov,vl_kim,sale,2017-11,2017-11,2017-11,,,,elite:FRBK,C,fact,средняя,B,1,,
 G3b27cd2051,d_idzal,first_international_oil,found,,,,,,,S122K_EI04,C,reported,средняя,B,1,H5491,
+Ge35d67f995,d_khaybullin,bta_ipoteka,own,2016-01-01,2016-01-01,,,,100.0,S124H_BTAI16,A,fact,высокая,A,1,H6024,
 G997a10106b,d_kulibayeva,almex,own,,,,,,,ICSID08R;IDB26,A,fact,высокая,A,2,H550;H1130;H3433,H-CAREER-NET;H-KARTEL;H-KTC-VISOR
 G4d7cdf9a7c,d_kulibayeva,almex,own,2000-11,2000-11,,,,20.0,ICSID08R;LENTAKUL,C,reported,низкая,C,2,H478;H2272,H-ALTYN-ALMA-SURVIVAL;H-ATF
 G7785ca7e0f,d_kulibayeva,almex,own,2004-03-01,2004-03-01,,,,20.0,HAL04B,A,fact,высокая,A,1,H2435,H-DELTA;H-NELSON-EII-TRACE
@@ -1825,6 +1876,8 @@ G5996a013ef,delta,t_kulibayev,affiliate,2004-09-27,2004-10-31,,,,,HAL04E,A,fact,
 Gfb9c663749,delta_trade,bcc,own,2000-10,2000-10,,,,8.7,BCC00,A,fact,высокая,A,1,,
 G8224f76788,delta_trade,bcc,own,2002-01-01,2002-01-01,,,,5.68,KASE99946,A,fact,высокая,A,1,H4360,
 G0defaf2295,delta_vko,ukpf,own,2003-02-14,2003-02-14,,,,10.0,KASE107721,D,reported,низкая,C,1,H1935,H-DELTA
+Ge5777305fc,demex_llc,karazhyra,own,2016-12-31,2016-12-31,,,,80.0,S124A_KZHR16,A,fact,высокая,A,1,H5945,
+Gab59b9d3af,demex_llc,karazhyra,own,2017-04-01,2017-04-01,,,,49.9,S124A_KZHR16,A,fact,высокая,A,1,H5946,
 G0c23bf7534,denisov,scat,found,1997-07-02,1997-07-02,1997-07-02,,,,S122R_FORBSCAT,C,reported,средняя,B,1,H5551,
 G98ef6207e6,denisov,scat,own,2026,2026,,,,,elite:F26,B,fact,средняя,B,1,,
 Gbc96a4cef9,dent_lux,kaztranscom,affiliate,2009-05-01,2009-05-01,,,,,KTCMEM09,A,fact,высокая,A,1,H2341,
@@ -1832,17 +1885,20 @@ G1fdc7a512c,deran_services,kazakhtelecom,own,2006-12-31,2006-12-31,,,,9.6,S122T_
 G6e0496fc8c,deran_services,kazakhtelecom,own,2012-12-31,2012-12-31,,,,9.6,S122T_KZTKF12,A,fact,высокая,A,1,H5618,
 G021e18495c,deran_services,sobrio_limited,sale,2016-07-05,2016-07-05,2016-07-05,,,7.6,S122T_TREND16,C,reported,средняя,B,1,H5621,
 Gfd59e54cd3,derbisov,minfin,manage,1992-11,1994,,,,,elite:WMF,B,fact,средняя,B,1,,
-G1bf09909b1,deriglazov,itemgenov,sale,2025,2025,2025,,,,elite:F26,C,fact,средняя,B,1,,
+Gc1463f0852,deriglazov,aqniet,sale,2025,2025,2025,,,,elite:F26,C,fact,средняя,B,1,,
 G80a0151452,deriglazov,meloman,joint,2025,2025,,,,,elite:F26,B,fact,средняя,B,1,,
 Gbf0f068e08,deu_motors,alemsystem,loan,,1996-02-19,,,,,P960210,A,fact,высокая,A,1,H2904,H-GUARANTEED-CREDIT-1990S
 G08c7230dd9,deutsche_bank,standard_cement,loan,2009,2009,2009,,,,S122S_FORB19STD,C,party,низкая,C,1,H5577,
 Gaba22937db,deutsche_morgan_grenfell,eximbank_kz,loan,1997-02-20,1997-02-20,1997-02-20,,,,S123GV_P980945,A,fact,высокая,A,1,H5910,
 G42d779fa10,dexia,rekasaran,loan,2002-01-10,2003-07-30,2002-01-10,,,,R4_SGCA41,A,fact,высокая,A,1,H3724,H-CAP-CONTROL
+G8629b9958c,diaverum,id_senim,acquire,2015-09-01,2015-09-01,2015-09-01,,,,S124P_DIAV1509,A,party,низкая,C,1,H6120,
+Gf60e95c052,diaverum,nefros_asia,acquire,2015-01-01,2015-01-01,2015-01-01,,,,S124P_DIAV1509,A,party,низкая,C,1,H6120,
 G8806abc603,dilon_enterprises,kazakhmys_corp,own,2002-12-31,2002-12-31,,,,1.6,S114H_GW10,D,reported,низкая,C,1,H4101,
 Gaa5081aa07,dilon_enterprises,kazakhmys_corp,own,2004-01-01,2004-01-01,,,,5.08,KASE156272,A,fact,высокая,A,1,H2009,H-HALYK-FUTURECAPITAL-KZMS
 G33d7dedbfa,dilon_enterprises,kazakhmys_corp,suspected,2003-02-26,2003-02-26,,,,,KASE108642,D,reported,низкая,C,1,H1995,H-HALYK-FUTURECAPITAL-KZMS
 Gf0f088f9a3,dinatron,irtysh_chemmet,acquire,2018,2018,2018,400000000.0,KZT,,S123U_IHMZ,C,reported,средняя,B,1,H5872,
 Ge8332f182e,disport_international,kazphosphate_limited_uk,loan,2015-01,2019-12-31,2015-01,108867000.0,USD,,S114D_KP_ACC16,A,fact,высокая,A,1,H4044,
+G0b00a1e4b8,donnadale,khimfarm,manage,1996,1996,,,,,S124P_PAN03_24,C,reported,средняя,B,1,H6101,
 Gd0ad46d8c5,donnex_enterprises,fosfor,manage,1995-09-08,1997-07-22,,,,,S114D_PP1149,B,reported,средняя,B,1,H4023,
 G4b5204d9b1,donskoi_gok,akturbo,found,,,,,,,KR5_PAN9719,C,reported,средняя,B,1,H3257,H-KRAMDS-ASSET-LIABILITY-SEPARATION;H-KRAMDS-DEBT-REDISTRIBUTION;H-KRAMDS-PUBLIC-LOSS
 Gf5b095be12,donskoi_gok,akturbo,guarantee,,1997-05,,,,,KR5_PAN9719,C,reported,средняя,B,1,H3257,H-KRAMDS-ASSET-LIABILITY-SEPARATION;H-KRAMDS-DEBT-REDISTRIBUTION;H-KRAMDS-PUBLIC-LOSS
@@ -1899,6 +1955,7 @@ G19569f1efc,dzhaksybekov_family,president_admin,manage,2017,2017,,,,,elite:P17B,
 G39652bbac4,dzhaksybekov_family,tsesnabank,own,2013,2013,,,,,elite:F13,B,fact,средняя,B,1,,
 Gd5768a867a,dzhaksybekov_family,v_lee,sale,2018,2018,2018,,,41.38,elite:CZTS;elite:F17C,C,fact,средняя,B,2,,
 Gba4f8cc538,dzhetysai_invest,maktashi,acquire,1997,1997,1997,,,,S117R_PAN9732,C,party,низкая,C,1,H4429,
+G9a37ba2930,dzhetysai_invest,ptfg_zhetisai,succession,2012-04-01,2012-04-01,2012-04-01,,,,S119A_INFB12,C,reported,средняя,B,1,H6002,
 G0f1881500a,dzhundubaeva_s_o,intertich,own,2026,2026,,,,,beyond:ARI,C,fact,средняя,B,1,,
 G75de1cbf2d,e_a_ramazanov,kazeksportastyk_aozt,own,1999-11-29,1999-11-29,,,,,S117R_TIME13,C,party,низкая,C,1,H4438,
 Gcd37fa3e86,e_abenov,elrovo,beneficial,2001-03,2001-03,,,,100.0,S119B_PAN01_11,C,party,низкая,C,1,H4717,
@@ -1939,6 +1996,9 @@ G7613922e5a,e_sultankulov,turanalem,manage,2003,2004,,,,,BTAP03,A,fact,высо�
 G89b7417b0e,e_upushev,kaztransoil,manage,1998-05-25,1998-05-25,,,,,PANOR98_22,A,fact,высокая,A,1,H3115,H-EARLY-NETWORK
 G426fb08209,e_utepov,gki,manage,2001-06-27,2001-06-27,,,,,CAR01A,C,reported,средняя,B,1,H2222,H-CONSORTIUM-NET;H-HALYK-KKB-MERGER-TRACK
 G02c22f5534,e_zhanisov,gki,manage,2000-12,2000-12,,,,,PANOR01_01,C,reported,средняя,B,1,H2750,H-ANSDELL-30;H-MMG-1999-HALYK-CREDIT
+G00ae0952d6,eabr,bogatyr_akses_komir,loan,2011-12,2011-12,2011-12,50000000.0,USD,,S124A_EDB18,C,reported,средняя,B,1,H5956,
+G9ce1510aad,eabr,bogatyr_akses_komir,loan,2013-11,2013-11,2013-11,25000000.0,USD,,S124A_EDB18,C,reported,средняя,B,1,H5956,
+G2e707bda9b,eabr,bogatyr_akses_komir,loan,2018-02,2018-02,2018-02,,,,S124A_EDB18,C,reported,средняя,B,1,H5956,
 G0c8e04f5a8,eabr,gres2_ekibastuz,loan,2006-07,2008-07,2006-07,93.5,USD млн,,S121G_KASE1051829,C,reported,средняя,B,1,H5367,
 G6dc5fe2b9d,eabr,ivolga,loan,2011-07,2014-08-20,2011-07,80000000.0,USD,,S117R_INB,C,reported,средняя,B,1,H4443,
 G9ade9faa22,eagle_kazakhstan_fund,ak_nar_brewery,invest,2003-01,2003-01,2003-01,4000000.0,USD,,S118Z_FIN03,B,reported,средняя,B,1,H4657,
@@ -2060,24 +2120,42 @@ Gac2f2fca25,energy_asia_holdings_bvi,kazatomprom,sale,2018-12-13,2018-12-13,2018
 G813b2a3bed,energy_investments_international,handoxx,invest,,,,,,,PE_TIKU_REPLY,A,party,низкая,C,1,H1122,H-XENA-SPARTI
 G34ab118745,energy_investments_international,lukoil,sale,2005-10-14,2005-10-14,2005-10-14,375500000.0,USD,19.9,GLOBE05A,C,reported,средняя,B,1,H1148,H-KORINTH-2000;H-NELSON-EII-TRACE
 Gadba52c1e8,energy_investments_international,lukoil,sale,2005-10-14,2005-10-14,2005-10-14,525700000.0,USD,28.5,GIF5529087,C,party,низкая,C,1,H2459,H-NELSON-EII-TRACE;H-NELSON-HSBK
+Gf3eb65c49b,enrc,brk,pledge,2010-12-31,2010-12-31,2010-12-31,,,,S124K_ENRC10,A,fact,высокая,A,1,H6075,
+Gf92e3ffa76,enrc,camec,acquire,2009-12-31,2009-12-31,2009-12-31,931000000.0,USD,96.05,S124K_ENRC09,A,fact,высокая,A,1,H6066,
+Ga334133764,enrc,camrose_resources,acquire,2010-08,2010-08,2010-08,,,50.5,S124K_ENRC10,A,fact,высокая,A,1,H6067,
+G56a6ef3a57,enrc,camrose_resources,loan,2012-12-31,2012-12-31,2012-12-31,436000000.0,USD,,S123Q_ENRC12,A,fact,высокая,A,1,H6068,
+Gb613440255,enrc,cerida_global,guarantee,2010-08,2010-08,2010-08,155000000.0,USD,,S124K_ENRC10,A,fact,высокая,A,1,H6067,
 G97e8f1ba70,enrc,cim_global_investment,payment,2007-06,2007-06,2007-06,191000000.0,USD,,ENRC07,A,calc,низкая,C,1,H5334,
 G39810ec019,enrc,corica,own,2006-12-31,2007-12-31,,,,100.0,ENRC07,A,fact,высокая,A,1,H5325,
+Gd52a7b2c42,enrc,emerald_star_enterprises,acquire,2010-06,2010-06,2010-06,,,100.0,S124K_ENRC10,A,fact,высокая,A,1,H6077,
 G85ea8f3a22,enrc,enrc_founders,payment,2007-12-19,2007-12-19,2007-12-19,282000000.0,USD,,ENRC07;S118Y_EWHC1201,A,fact,высокая,A,2,H4615;H5333,
 Gc006dad88e,enrc,enrc_ipo_investors,issue,2007-12-12,2007-12-12,2007-12-12,3055000000.0,USD,,ENRC07,A,fact,высокая,A,1,H5336,
 G8ac7f89406,enrc,enrc_kz_holding,payment,2007,2007,2007,751345000.0,USD,,ENRC07;ENRCP,A,fact,высокая,A,2,H5336,
+G714a4a0d60,enrc,enya_holdings_bv,acquire,2010-04-06,2010-04-06,2010-04-06,,,100.0,S124K_ENRC10,A,fact,высокая,A,1,H6065,
 G8661460da3,enrc,erg,succession,2013-11,2013-11,2013-11,,,,,D,reported,низкая,C,1,,
 G1b32f9d281,enrc,eurasian_bank,deposit,2004,2004,,183,USD млн,,ENRCP,A,fact,высокая,A,1,,
 Gf41af8a7a6,enrc,eurasian_bank,deposit,2005,2005,,69,USD млн,,ENRCP,A,fact,высокая,A,1,,
 G106748fe94,enrc,eurasian_bank,deposit,2006,2006,,91,USD млн,,ENRCP,A,fact,высокая,A,1,,
 G07f8f8498b,enrc,eurasian_bank,deposit,2007-06-30,2007-06-30,,279,USD млн,,ENRCP,A,fact,высокая,A,1,,
+Gbb4ad317e5,enrc,eurasian_bank,deposit,2012-12-31,2012-12-31,2012-12-31,153000000.0,USD,,S124K_ENRC13,A,fact,высокая,A,1,H6061,
+G3743bc47c2,enrc,eurasian_bank,deposit,2013-12-31,2013-12-31,2013-12-31,114000000.0,USD,,S124K_ENRC13,A,fact,высокая,A,1,H6061,
 Ga45796c54b,enrc,gki,payment,2007,2007,,,,,ENRCP,A,fact,высокая,A,1,,
+G84c14d18f2,enrc,kazakhmys_plc,payment,2008,2008,2008,38000000.0,USD,,S123Q_ENRC12,A,fact,высокая,A,1,H6073,
+G9b8640c565,enrc,kazakhmys_plc,payment,2009,2009,2009,84000000.0,USD,,S123Q_ENRC12,A,fact,высокая,A,1,H6073,
+G9d599dee9f,enrc,kazakhmys_plc,payment,2010,2010,2010,62000000.0,USD,,S123Q_ENRC12,A,fact,высокая,A,1,H6073,
+G11c1af595c,enrc,kazakhmys_plc,payment,2011,2011,2011,113000000.0,USD,,S123Q_ENRC12,A,fact,высокая,A,1,H6073,
+G4e12cc56c0,enrc,kazakhmys_plc,payment,2012,2012,2012,59000000.0,USD,,S123Q_ENRC12,A,fact,высокая,A,1,H6073,
+Gb6f8988423,enrc,pavlodar_mashzavod,acquire,2009-01-08,2009-01-08,2009-01-08,,,100.0,S124K_ENRC09,A,fact,высокая,A,1,H6064,
+G96839d813a,enrc,sberbank_russia,guarantee,2014-05,2014-05,2014-05,,,,S124K_ENRC13,A,fact,высокая,A,1,H6058,
 Gd17e58be89,enrc,serov_ferroalloy,acquire,2008-04-03,2008-04-03,2008-04-03,,,,ENRC07,A,fact,высокая,A,1,H5335,
 G12277ceaab,enrc,shubarkul_komir,acquire,2009-02-16,2009-02-16,2009-02-16,200000000.0,USD,25.0,S119D_PAN09_06,C,reported,средняя,B,1,H4783,
 G8d7f180066,enrc,shubarkul_komir,acquire,2012-04-16,2012-04-16,2012-04-16,600000000.0,USD,75.0,S121GE_JD12,C,reported,средняя,B,1,H5345,
 G7188fe1cf2,enrc,state_kz,payment,2007,2007,2007,248655000.0,USD,,ENRC07,A,fact,высокая,A,1,H5336,
+G337eafb8c7,enrc,vtb_capital_plc,guarantee,2014-05,2014-05,2014-05,,,,S124K_ENRC13,A,fact,высокая,A,1,H6058,
 Gaa57430a7f,enrc,zhairem,acquire,2004-07-08,2004-07-08,2004-07-08,,,,S114I_ENRC08,D,reported,низкая,C,1,H4127,
 G10e4cbea86,enrc_founders,efpk,beneficial,2009-02-16,2009-02-16,,,,100.0,S119D_PAN09_06,C,reported,средняя,B,1,H4783,
 G5436ea030f,enrc_founders,emery_bahamas,beneficial,1997,,,,,,S121O_LIBRE02,D,party,низкая,C,1,H5417,
+G675cb4551c,enrc_founders,enrc,sale,2009-01-08,2009-01-08,2009-01-08,20000000.0,USD,100.0,S124K_ENRC09,A,fact,высокая,A,1,H6064,
 G1cd98cc267,enrc_founders,eurasia_ins,own,2006,2006,,,,,ENRCP,A,fact,высокая,A,1,H231,
 G73dc9f1dc3,enrc_founders,eurasian_bank,own,2006,2006,,,,,ENRCP,A,fact,высокая,A,1,H231,
 Gdeb4f2335b,enrc_founders,eurasian_bank,own,2007-06-30,2007-06-30,,,,,ENRCP,A,fact,высокая,A,1,,
@@ -2099,10 +2177,13 @@ G2aeb816932,enrc_nv,zhairem,own,2007-01-01,2007-10-01,,,,99.8,S114I_PRG07,B,fact
 Gb3d34280bf,enrc_nv,zhairem,own,2012-01-01,2012-01-01,,,,99.84,S114I_K1161674,B,fact,средняя,B,1,H4143,
 G9c42eeee17,enrc_nv,zhairem,own,2014-10-01,2014-12-11,,,,99.91,S114I_K1240212,B,fact,средняя,B,1,H4129,
 G0b134de2a0,enya_holdings_bv,chambishi_metals,acquire,2003-06,2003-06,2003-06,6500000.0,USD,90.0,S121E_USGS03ZM,D,reported,низкая,C,1,H5327,
+Ge786b10886,enya_holdings_bv,chambishi_metals,own,2010-04-06,2010-04-06,,,,90.0,S124K_ENRC10,A,fact,высокая,A,1,H6065,
 G141f536cd7,enya_holdings_bv,cnmc,sale,2009-06-23,2009-06-23,2009-06-23,50000000.0,USD,85.0,S121GE_CNMC12,A,fact,высокая,A,1,H5341,
 G58d37731a2,equity_trust_curacao_n_v,caih,manage,2002-05-20,2002-05-20,,,,,CAIH13D02,A,fact,высокая,A,1,H1137,H-KORINTH-2000;H-NELSON-CAII-STAGE;H-NELSON-HSBK
 G2c48ccebed,erenchinov,rfmsh,coincidence,1999,2026,,,,,elite:FKAN,B,party,не свидетельство отношения,D,1,,
 Gd21dc28676,erenchinov,rfmsh_alumni,coincidence,1999,1999,,,,,elite:BBKN;elite:FKAN,B,party,не свидетельство отношения,D,2,,
+G74b717cdae,erg,enrc,acquire,2013-06-18,2013-06-18,2013-06-18,,,53.9,S124K_KZM13,A,fact,высокая,A,1,H6056,
+G503c416f1a,erg,eurasian_resources_group_bv,own,2013-12-31,2013-12-31,,,,100.0,S124K_KZM13,A,fact,высокая,A,1,H6056,
 Gf6ea207545,erg,transkom_wagons,control,2026,2026,,,,,S122R_TRANSCOM,C,party,низкая,C,1,H5555,
 Gcf60571b4d,ermakovskii_zavod,kazchrome,succession,1995-11-01,1995-11-01,1995-11-01,,,,KR5_P951420,A,fact,высокая,A,1,H3248,H-KRAMDS-ASSET-LIABILITY-SEPARATION
 G098196ee25,ermakovskii_zavod,millennium_investment_trader,professional,1998-09,1998-09,,,,,S121E_PAN98_34,C,party,низкая,C,1,H5322,
@@ -2150,6 +2231,7 @@ Gcbd14eb293,eurasian_bank,ssgpo,loan,2004,2004,2004,347000000.0,KZT,,SSGP04,A,fa
 Ga66f1c484b,eurasian_bank,ssgpo,own,2000-06-23,2000-06-23,,,,,KASE124385,C,party,низкая,C,1,H261,
 Ge7c19406b7,eurasian_bank,ssgpo,own,2002,2002,,,,50.5,WB02,B,fact,средняя,B,1,,
 Gaee1a10ebc,eurasian_industrial_company,enrc,sale,2012-04-16,2012-04-16,2012-04-16,,,75.0,S123Q_ENRC12,A,fact,высокая,A,1,H5836,
+G0e913753ac,eurasian_resources_group_bv,enrc,acquire,2013-11-08,2013-11-08,2013-11-08,1194.0,USD млн,26,elite:KKZ13;elite:KZMAR13,A,fact,высокая,A,2,,
 Gf4fe403c84,eureka_mining,kazatomprom,jv,2006-09-14,2006-09-14,,,,50.0,S123U_K177330,C,reported,средняя,B,1,H5870,
 G7db74f969b,euro_asian_oil_company_inc,naftex,own,2001-03-13,2002-07-01,,,,,ICIJNAFTEX,D,reported,низкая,C,1,H2649,H-OIL;H-OIL-TRADERS-2001
 Gcbe766e066,euroasia_construction,kazpetrodrilling,own,2014-11-27,2014-11-27,,,,15.0,S114C_KASE1238938,B,fact,средняя,B,1,H4004,
@@ -2184,17 +2266,23 @@ G1edb5e6aed,extraplast_td,sat_company,sale,2004-05,2004-05,2004-05,,,,S117GW_PAN
 G622a51d643,exxon,tco,loan,2004-11,2004-11,2004-11,1100000000.0,USD,,S122GP_K165785,C,reported,средняя,B,1,H5535,
 Gf89559fc48,f_makhmudov,orbis,own,2026,2026,,,,,elite:F26,B,fact,средняя,B,1,,
 G2e3e06ac4d,f_makhmudov,s_makhmudov,kin,1991,2026,,,,,elite:F26,B,fact,средняя,B,1,,
+G7063f6ff58,falcon_energy_overseas,first_international_oil,jv,2001-04-30,2001-04-30,,,,50.0,S124O_OGJ01,C,reported,средняя,B,1,H6086,
 Gf56c381e11,falcon_oil,cityview,own,2002-03-31,2002-03-31,,,,18.53,R4_CITYVIEW02,A,fact,высокая,A,1,H3671,H-CAP-CONTROL
 G96e7f026e1,fantaziya,kaspi_bank,own,2003-07-01,2003-07-01,,,,9.48,CSBN03DEC,A,fact,высокая,A,1,H1343,H-CASPIAN-FLOODGATE;H-HALYK-CASPIAN-REGISTER;H-TSKHAI-CASPIAN
 Ga9c4440d16,fantaziya,kaspi_bank,own,2003-10-01,2003-10-01,,,,7.82,CSBN03OCTR,A,fact,высокая,A,1,H1336,H-CASPIAN-FLOODGATE;H-HALYK-CASPIAN-REGISTER
 Gd719fad26b,fantaziya,kaspi_bank,own,2004-10-01,2004-10-01,,,,6.06,KASE162400,A,fact,высокая,A,1,H2135,H-CASPIAN-SELFHELD;H-KUAT-CASPIAN-RE
 G59825fe3bb,fantaziya,kaspi_bank,own,2005-05-01,2005-05-01,,,,5.1,KASE173075,A,fact,высокая,A,1,H2136,H-CASPIAN-SELFHELD;H-KUAT-CASPIAN-RE
+Gb271955dd8,fci_management,ibragimov_shukhrat,sale,2024-09-13,2024-09-13,2024-09-13,,,,elite:P25;elite:SHPR;elite:SHUP925,C,fact,средняя,B,3,,
+Gee799ecea5,fci_management,rakishev,sale,2024-09-13,2024-09-13,2024-09-13,,,,elite:P25;elite:SHPR;elite:SHUP925,C,fact,средняя,B,3,,
+Ga62f9ea12e,fci_management,shubarkol_premium,own,2018-07-01,2018-07-01,,,,16.5,S124A_K1376236,B,fact,средняя,B,1,H5949,
+Gb9a661bf7d,fci_management,shubarkol_premium,own,2024-06-30,2024-06-30,,,,16.5,S124A_SHUP925,A,fact,высокая,A,1,H5950,
 G229e50779c,feld,caih,manage,2002-05-20,2002-05-20,,,,,CAIH13D02,A,fact,высокая,A,1,H1137,H-KORINTH-2000;H-NELSON-CAII-STAGE;H-NELSON-HSBK
 Gb87aede66b,feld,kazfosfor,manage,1997-12-26,,,,,,PANOR97_50,C,reported,средняя,B,1,H3100,H-EARLY-NETWORK
 Ge605197542,feld,kkb,manage,,1997-12,,,,,PANOR97_50,C,reported,средняя,B,1,H3100,H-EARLY-NETWORK
 G68e677e356,feld,meridian,own,2002,2013,,,,,elite:F13;elite:OCC,B,fact,средняя,B,2,,
 Gdc438ede13,feld,ttg_group,manage,2001,2001,,,,,S117V_OC_TTG,C,reported,средняя,B,1,H4575,
 Gdf0c47c014,feld_ridder_invest,ridder_invest,manage,1996-05-29,1996-05-29,,,,,S121N_KOM960529,C,reported,средняя,B,1,H5379,
+G83e1df843d,feniksbank,akmola_bank,succession,,,,,,,S124B_KASE97917,C,party,низкая,C,1,H5970,
 G65136d5f9d,ferrokhrom,akturbo,acquire,2000-05,2000-05,2000-05,27700000.0,USD,,KR5_PAN9719,C,reported,средняя,B,1,H3257,H-KRAMDS-ASSET-LIABILITY-SEPARATION;H-KRAMDS-DEBT-REDISTRIBUTION;H-KRAMDS-PUBLIC-LOSS
 Ge9267a21cf,ferrokhrom,akturbo,found,,,,,,,KR5_PAN9719,C,reported,средняя,B,1,H3257,H-KRAMDS-ASSET-LIABILITY-SEPARATION;H-KRAMDS-DEBT-REDISTRIBUTION;H-KRAMDS-PUBLIC-LOSS
 G35efd87c79,ferrokhrom,akturbo,guarantee,,1997-05,,,,,KR5_PAN9719,C,reported,средняя,B,1,H3257,H-KRAMDS-ASSET-LIABILITY-SEPARATION;H-KRAMDS-DEBT-REDISTRIBUTION;H-KRAMDS-PUBLIC-LOSS
@@ -2215,8 +2303,11 @@ Ga76902aef4,firma_almeks_aeroport,sat_infosystems,sale,2005-08,2005-08,2005-08,,
 Gc07461eda1,firma_paks,birzha_paks_alisa,found,1992-03-02,1992-03-02,1992-03-02,50000.0,RUB,,S121B_KOMM3298,C,reported,средняя,B,1,H5298,
 G74a7dcf289,first_international_oil,rosneft,jv,2001,2006,,,,50.0,S120L_PAN04_04,C,reported,средняя,B,1,H5136,
 G7d51ed3df7,first_international_oil,sazankurak,own,1997-12,,,,,85.0,S120C_K163194,C,reported,средняя,B,1,H5060,
+G8058ab0e40,first_international_oil,sazankurak,own,2000,2000,,,,,S124O_IFCESRS,A,fact,высокая,A,1,H6084,
+G7b8fc50b4d,first_international_oil,sazankurak,own,2001-04-30,2001-04-30,,,,97.5,S124O_OGJ01,C,reported,средняя,B,1,H6086,
 G4513256831,first_international_oil,ural_oil_gas,own,2005-02-23,2005-09-09,,,,22.5,S117W_PAN05_07,C,reported,средняя,B,1,H4598,
 Gb80975abc9,first_international_oil,yukos,sale,2002-01-22,2002-01-22,2002-01-22,,,77.5,S121O_PAN02_04,C,reported,средняя,B,1,H5420,
+G7c86056569,first_quantum_minerals,enrc,sale,2012-03-02,2012-03-02,2012-03-02,1250000000.0,USD,,S123Q_ENRC12,A,fact,высокая,A,1,H6076,
 G39adf2d5a0,fixoil_establishment,atyrau_npz,acquire,1998-09,1998-09,1998-09,,,29.5,S102R2_PAN9849,C,party,низкая,C,1,H3740,H-OIL
 G57897a13e4,fixoil_establishment,atyrau_npz,own,1999-02-09,1999-02-09,,,,29.496,KRL5_PAN9906,D,reported,низкая,C,1,H3744,H-OIL
 Gc308815160,fixoil_establishment,telf_ag,joint,1999-02-09,1999-02-09,,,,,KRL5_PAN9906,D,reported,низкая,C,1,H3744,H-OIL
@@ -2254,6 +2345,7 @@ Ge9c9541ce6,fondovyi_servis,halyk,professional,,2002-11,,,,,KASE95615,B,fact,с�
 Gb04032f028,foodmaster,coca_cola_cis_services,sale,2003-04,2003-04,2003-04,,,,S119C_PAN03_48,C,party,низкая,C,1,H4757,
 G534cbb6890,forest_holding,maklakovo_ldk,own,2008-06,2008-06,,,,51.0,S119D_PAN08_22,C,reported,средняя,B,1,H4791,
 G09a74ee5bd,fortebank,kazazot,loan,2023-10-10,2023-10-10,2023-10-10,128878378.0,USD,,S123C_KZAZF2023,A,fact,высокая,A,1,H5669,
+G899aaa7da8,forum_muider,primet_llc,issue,2025-09-24,2025-09-24,2025-09-24,,,30.0,S124A_SE2Q26,A,fact,высокая,A,1,H5953,
 G246a5f9352,fosfor,shymkentfosfor_zao,own,1999-07-02,1999-07-02,,,,,S123C_P990920,B,fact,средняя,B,1,H5660,
 G3e2311959c,fpg_sibir,kramds_novinvest,joint,1994-08-23,1996-07,,,,,KR3_WBFIG,D,reported,низкая,C,1,H3225,H-KRAMDS-CAPITAL-CONVERSION;H-KRAMDS-MANAGERIAL-CONTINUITY
 G7ad0004b96,fraseli_investments,kss_global,acquire,2011-03-02,2011-03-02,2011-03-02,379000000.0,USD,33.34,SEBIPET11,A,fact,высокая,A,1,H1868,H-KSS-HALYK
@@ -2294,6 +2386,7 @@ G73d0d15c15,g_shtoik,ministerstvo_promyshlennosti_i_torgovli,manage,1995-03-18,1
 Gad9f16ad97,g_shtoik,vostochno_kazakhstanskii_medno_khimicheskii_kombinat,manage,1986,1990,,,,,KR6_W_SHT,D,reported,низкая,C,1,H3274,H-KRAMDS-MANAGERIAL-CONTINUITY;H-REGULATORY-ASYMMETRY
 G74cb11892f,g_studer,texakabank,own,2006-01-01,2006-01-01,,,,90.3,S119GD_KASE1014384,B,fact,средняя,B,1,H4806,
 G1147946e8f,g_yusupov,altyn_alma_juice,manage,1993-11-17,1993-11-17,,,,,R1_DAZ931120,C,reported,средняя,B,1,H3634,H-1990;H-ALTYN-ALMA-SURVIVAL
+Gd722562c63,gahk_farmatsiya,khimfarm,succession,1995-04-10,1995-04-10,1995-04-10,,,,S124P_P449,A,fact,высокая,A,1,H6100,
 G33387e475a,gallaher,reemtsma,jv,1998-02-05,1998-02-05,,,,33.3,S120M_UC_GAL,C,reported,средняя,B,1,H5152,
 G54b91f079b,gamma_capital_canada,sovig_ko,found,1992-02-26,1992-02-26,1992-02-26,,,,S121B_IZV920229,C,party,низкая,C,1,H5299,
 G3fc93e78cd,gapparov_camc,central_asia_mining_corp,own,2020-06-29,2023-11-07,,,,50.0,S114B_CHCS20,A,fact,высокая,A,1,H3978,
@@ -2307,9 +2400,14 @@ Gb5cbd87f69,gaydamak,state_uranium_unnamed,invest,1999,2004,,,,,WL07TA3087,D,par
 G184e7a83eb,gazprom,karachaganak_project,own,1995,1995,,,,15.0,S120GL_KOM97,C,reported,средняя,B,1,H5138,
 G684fa5277f,gazprom,kazrosgaz,found,2002,2002,2002,,,50.0,S120L_PAN02_49,C,reported,средняя,B,1,H5135,
 G008add4514,gazprom,lukoil,succession,1997,1997-11-18,1997,,,15.0,S120L_PAN97_20,C,reported,средняя,B,1,H5126,
+G1c226aa551,gedeon_richter,medservis_1999,jv,1999-09-21,1999-09-21,,,,,S119B_PAN99_37,C,reported,средняя,B,1,H6109,
+G37d064dabd,gedeon_richter,medservis_rikhter,own,2009-12-31,2009-12-31,,,,49.0,S124P_RICHTER09,A,fact,высокая,A,1,H6110,
 Gea19680183,gelios,aksai,own,2001-12-31,2001-12-31,,,,100.0,KASE104906,A,fact,высокая,A,1,H1456,H-HANWHA-DOSTAR-GELIOS
 G9d10d40ed9,gelios,verteks_dostar,own,2001-12-31,2001-12-31,,,,100.0,KASE104906,A,fact,высокая,A,1,H1456,H-HANWHA-DOSTAR-GELIOS
 G93097dce2a,geotex,azimut_energy_services,succession,1999,1999,1999,,,,S117Q_PAN01_22,C,reported,средняя,B,1,H4748,
+G7e274375fd,gertler_family_trust,cerida_global,beneficial,2012-12-28,2012-12-28,,,,100.0,S123Q_ENRC12,A,fact,высокая,A,1,H6068,
+G8dd8003e6e,gertler_family_trust,enrc,sale,2010-06,2010-06,2010-06,75000000.0,USD,100.0,S124K_ENRC10,A,fact,высокая,A,1,H6077,
+G4af93da3ed,gertler_family_trust,enrc,sale,2010-08,2010-08,2010-08,175000000.0,USD,50.5,S124K_ENRC10,A,fact,высокая,A,1,H6067,
 Gf652c35aa7,ggg_agroexport,bayan_sulu,own,2004-12-31,2006-01-01,,,,18.92,S122F_KASE171851,A,fact,высокая,A,1,H5455,
 Gb3010d3ab3,gic,baring,invest,2006-05-16,2006-05-16,2006-05-16,,,,KASE1000265,A,party,низкая,C,1,H1770,H-TSKHAI-CASPIAN
 Gb594c528dc,gidromashservis,kaspi_bank,acquire,,2002-01-22,,,,,CSBN02KZM,A,reported,средняя,B,1,H1329,H-CASPIAN-FLOODGATE;H-TSKHAI-CASPIAN
@@ -2352,6 +2450,9 @@ Gf6838ddec6,glencore_plc,karison_ag,beneficial,2026-03,2026-03,,,,100.0,S121N_GL
 G7ef1456ecc,glencore_plc,kazastur_tsink_a_g,beneficial,2026-03,2026-03,,,,100.0,S121N_GLENENT26,A,fact,высокая,A,1,H5382,
 G0e81662779,glenville_asset_management,sumeru_gold_bv,manage,2014-09-04,2015-09-24,,,,,S121Q_TR1_14,A,fact,высокая,A,1,H5438,
 G578450cc3e,global_investment_group,atf,own,2007-10-01,2007-10-01,,,,5.49,KASE1033467,A,fact,высокая,A,1,H1766,H-ATF-HALYK-CROSS
+G6e6cf33bdb,global_mineral_reserves,shubarkol_razrez,invest,1996,1996,1996,2038000.0,USD,,PANOR98_08,C,party,низкая,C,1,H5939,
+Gb59fad017a,global_mineral_reserves,shubarkol_razrez,manage,1996-01-22,1998-02-16,,,,,S117R_PAN9811,C,reported,средняя,B,1,H5938,
+G99969e26ab,global_mineral_reserves,shubarkol_razrez,own,1998-03,1998-03,,,,13.2,S117R_PAN9811,C,reported,средняя,B,1,H5938,
 Gecc99c4dfc,global_securities_tr,kkb,jv,1998-01-23,1998-01-23,,,,,S119A_PAN98_03,C,reported,средняя,B,1,H4689,
 G1b7b2f957c,gmk_achisai,achisaiskii_kombinat,acquire,2017-05,2017-05,2017-05,60000000.0,KZT,,S116M_INBIZ17,C,reported,средняя,B,1,H4281,
 Ge263042e8d,gold_lion,jenington,sale,2009-08,2009-08,2009-08,254000000.0,USD,50.1,S118Y_EWHC821,A,party,низкая,C,1,H4629,
@@ -2363,6 +2464,8 @@ G7e2d61a7cd,golden_eagle_partners,halliburton,professional,1997-11,1997-11,,,,,N
 G81c8ae53c1,golden_eagle_partners,ramco,professional,1997-11,1997-11,,,,,N1_TENGE06,A,fact,высокая,A,1,H3429,H-NELSON-CAII-STAGE
 G3a9d3a62cc,goldman_sachs,kss_global,control,2014-05-20,2014-05-20,,,,,NOSTPROSP14,A,fact,высокая,A,1,H1666,H-XENA-SPARTI
 G6ee488de16,golubev,vitino,acquire,2022-01,2022-01,2022-01,,,90.0,elite:D22,C,fact,средняя,B,1,,
+G40e208fa3a,goncemi,karaganda_pharm_complex,own,2015,2015,,,,100.0,S124P_FORB1711,C,reported,средняя,B,1,H6118,
+Gf3cd06ee88,goncemi,kfk_holding,own,2017-11-28,2017-11-28,,,,50.0,S124P_FORB1711,C,reported,средняя,B,1,H6118,
 G78d99fa3e8,gornoe_buro,bapy_mining,sale,2009,2009,2009,6815000.0,USD,,S114B_CHAC09,A,fact,высокая,A,1,H3972,
 Gc2f5d28908,gornoe_buro,enrc_nv,sale,2014-08-13,2014-08-13,2014-08-13,226577.0,USD,7.0,S114B_CHAC14,A,fact,высокая,A,1,H3969,
 G231b746d03,gornoe_buro,kazzinc,jv,2006-11-17,2006-11-17,,,,,S114B_PAN0645,C,reported,средняя,B,1,H3984,
@@ -2424,6 +2527,7 @@ G4689fc628c,halyk,atf,own,1997-06,1997-06,,,,,P950957;PANOR97_25,C,reported,ср
 Gb1b83da284,halyk,atf,sale,2002-09,2002-09,2002-09,,,,HALAR02,A,fact,высокая,A,1,,
 G18420f035f,halyk,balykshi,loan,2007-01-11,2007-01-11,2007-01-11,2000000.0,USD,,CSIINV07,A,fact,высокая,A,1,H1786,H-TRADE-FUND
 G1a769b7a77,halyk,bcc,nominee,2002-01-01,2002-01-01,,,,9.99,KASE99946,A,fact,высокая,A,1,H4360,
+G74e89bff3f,halyk,bi_development_ltd,loan,2025-06-30,2025-06-30,2025-06-30,1108267000.0,KZT,,S124H_BIMEMO,A,fact,высокая,A,1,H6040,
 G4245eec9aa,halyk,bogatyr_akses_komir,guarantee,2003-04-01,2003-04-01,2003-04-01,,,,HSBKIM03,A,fact,высокая,A,1,H1744,H-RP-LATE-2001;H-RP-LOANS-2002
 G5624a742b8,halyk,contour_hong_kong,guarantee,2003-04-01,2003-04-01,2003-04-01,,,,HSBKIM03,A,fact,высокая,A,1,H1744,H-RP-LATE-2001;H-RP-LOANS-2002
 Gac5c788563,halyk,delta,issue,1998-07-17,1998-09-30,1998,600000000.0,KZT,10.0,CHHAL00R;KASEL00;KN81430;P559;P981247;S107R2_PAN9840,A,fact,высокая,A,6,H376;H537;H1091;H1388;H3834;H3859,H-DELTA;H-OIL
@@ -2462,6 +2566,7 @@ G8bc9385ad7,halyk,kazakhinstrakh,own,2003-09-19,2003-09-19,,,,33.19,KASE112979,A
 Ga97ff38720,halyk,kazakhinstrakh,own,2004-03-01,2004-03-01,,,,33.19,ALMXFS04;HSBK04M5,A,fact,высокая,A,2,H417;H418,
 Gf9b4f12a46,halyk,kazakhinstrakh,own,2005-12-31,2005-12-31,,,,33.09,HAL06,A,fact,высокая,A,1,H1513,H-KZIS-NPF-TRANSFER;H-NPF-BIRLIK
 Gf6aa3570a5,halyk,kazakhinstrakh,own,2006-03-31,2006-03-31,,,,33.09,HAL06,A,fact,высокая,A,1,H312,
+G23245acb0d,halyk,kazakhstan_mortgage_company,own,2009-04-01,2009-04-01,,,,5.37,S124H_KIK09,A,fact,высокая,A,1,H6021,
 Gd400e483a0,halyk,kazatomprom,guarantee,2003-04-01,2003-04-01,2003-04-01,,,,HSBKIM03,A,fact,высокая,A,1,H1744,H-RP-LATE-2001;H-RP-LOANS-2002
 Gddbcdecbad,halyk,kazatomprom,loan,2007,2007,2007,9840000000.0,KZT,,KZAPBIO10,A,fact,высокая,A,1,H5874,
 G615421c744,halyk,kazatomprom,loan,2008,2008,2008,9411556000.0,KZT,,KZAPBIO10,A,fact,высокая,A,1,H5874,
@@ -2531,6 +2636,7 @@ G1180eae350,halyk,samruk,sale,2009-03-27,2009-03-27,2009-03-27,,,20.9,HAL09F,A,f
 G7600f1b162,halyk,samruk,sale,2009-05-29,2009-05-29,2009-05-29,,,,HAL09F,A,fact,низкая,C,1,,
 G5fb242e316,halyk,samruk_holding,affiliate,2006-01,2007-08,,,,,HALPROSP08,A,fact,высокая,A,1,H1862,H-KSS-HALYK
 Gc438a3f097,halyk,semteks,guarantee,2003-04-01,2003-04-01,2003-04-01,,,,HSBKIM03,A,fact,высокая,A,1,H1744,H-RP-LATE-2001;H-RP-LOANS-2002
+Gb667e599d2,halyk,shubarkol_premium,loan,2024-12-31,2024-12-31,2024-12-31,4241594000.0,KZT,,S124A_SHUP925,A,fact,высокая,A,1,H5951,
 G2eef460642,halyk,state_kz,issue,1998-06-18,1998-06-18,1998-06-18,1010700000.0,KZT,,P559,B,fact,средняя,B,1,H1089,H-DELTA
 G3a8588de53,halyk,state_kz,issue,1998-07-17,1998-07-17,1998-07-17,,,,KN81430,A,fact,высокая,A,1,H1388,H-DELTA
 Gb5908b7fb8,halyk,state_kz,loan,1998-12-31,1998-12-31,1998-12-31,2060162000.0,KZT,,CHHAL00R,A,fact,высокая,A,1,H3862,H-DELTA
@@ -2583,6 +2689,8 @@ Gdf6aa6bad9,harper_finance,kazakhmys_corp,professional,2002,2004-12,,,,,S120S_KZ
 G97e3ad4001,harper_finance,kazakhmys_corp,suspected,2003-02-26,2003-02-26,,,,,KASE108642,D,reported,низкая,C,1,H1995,H-HALYK-FUTURECAPITAL-KZMS
 G080097a499,harper_finance,kazakhmys_plc,own,2004-12-31,2004-12-31,,,,25.5,S114H_GW10,D,reported,низкая,C,1,H4101,
 G85a02b08be,harper_finance,kazakhmys_plc,own,2005-11-17,2005-11-17,,,,21.7,KZMACC04,A,fact,высокая,A,1,H2007,H-HALYK-FUTURECAPITAL-KZMS
+G708707cd4e,harper_finance,kazakhmys_plc,own,2006-12-14,2006-12-14,,,,21.71,KZM06,A,fact,высокая,A,1,H6049,
+Gc6b28de830,harper_finance,kazakhmys_plc,own,2009-03-30,2010-03-29,,,,5.5,S124K_KZM08,A,fact,высокая,A,1,H6051,
 G44e24d1792,hatch,fest_alpine_kazakhstan,found,1995-05-19,1995-05-19,1995-05-19,,,,S114J_FB0529,C,reported,средняя,B,1,H4148,
 Gb0edd0c210,heidelberg_cement_central_asia,bukhtarma_cement,own,2006-07-14,2006-07-14,,,,100.0,S122S_K1005606,A,fact,высокая,A,1,H5571,
 G71c967d684,heidelbergcement,vostok_cement,acquire,2005-11,2005-11,2005-11,,,100.0,S122S_EXPERT06,C,reported,средняя,B,1,H5572,
@@ -2637,15 +2745,14 @@ G5b8186ba46,ibragimov_a,erg,own,2020,2020,,,,,beyond:K300,C,fact,средняя,
 G531bd733b0,ibragimov_a,eurasian_bank,manage,1998-09,2004-10-01,,,,,KZCR04,A,fact,высокая,A,1,H248,
 G88e343c126,ibragimov_a,kazchrome,manage,2004-10-01,2004-10-01,,,,,KZCR04,A,fact,высокая,A,1,H248,
 G8757a0f84a,ibragimov_a,nevada_semipalatinsk_centre,found,,,,,,,S114H_FORBES15,C,party,низкая,C,1,H4081,
-G84cae10fa4,ibragimov_family,erg,acquire,2013-11,2013-11,2013-11,1194.0,USD млн,26,elite:KKZ13;elite:KZMAR13,A,fact,высокая,A,2,,
 Ga646d7941a,ibragimov_family,erg,own,1994,2026,,,,,elite:FIBR;elite:WENRC,B,fact,средняя,B,2,,
 Gdc9bffa9a6,ibragimov_family,eurasian_bank,own,2013,2026,,,,,elite:F13;elite:FIBR;elite:KEUB15,A,fact,высокая,A,3,,
-Gd513927971,ibragimov_family,shubarkol_premium,acquire,2024-09-17,2024-09-17,2024-09-17,,,100.0,elite:P25;elite:SHPR,C,fact,средняя,B,2,,
-G20f28da279,ibragimov_family,shubarkol_premium,acquire,2025-11,2025-11,2025-11,,,50.0,elite:FAM26;elite:P26,C,fact,средняя,B,2,,
 G9fe6f45672,ibragimov_family,shubarkol_premium,own,2024,2026,,,,,elite:F26,B,fact,средняя,B,1,,
+G9e02d09d33,ibragimov_shukhrat,astra_capital_aifc,own,2025-11-28,2025-11-28,,,,100.0,S124GA_FORB251128,C,reported,средняя,B,1,H5958,
 G2e1e7b2475,ibragimov_shukhrat,eurasia_ins,own,2026,2026,,,,,beyond:ARB;beyond:ARI,C,fact,средняя,B,2,,
 Gded4cf33ec,ibragimov_shukhrat,eurasia_life,own,2026,2026,,,,,beyond:ARB;beyond:ARI,C,fact,средняя,B,2,,
 G39f0c7b9d1,ibragimov_shukhrat,eurasian_bank,own,2026,2026,,,,,beyond:ARB;beyond:ARI,C,fact,средняя,B,2,,
+G1ea8d4f86b,ibragimov_shukhrat,shubarkol_premium,acquire,2024-09-13,2024-09-13,2024-09-13,,,50.0,S124A_SHUP925;elite:P25;elite:SHPR;elite:SHUP925,A,fact,высокая,A,4,H5950,
 G05ad0cafce,ibragimova_mn,eurasia_ins,own,2026,2026,,,,,beyond:ARB;beyond:ARI,C,fact,средняя,B,2,,
 Ge593c44b8d,ibragimova_mn,eurasia_life,own,2026,2026,,,,,beyond:ARB;beyond:ARI,C,fact,средняя,B,2,,
 Gd3a3c49790,ibragimova_mn,eurasian_bank,own,2026,2026,,,,,beyond:ARB;beyond:ARI,C,fact,средняя,B,2,,
@@ -2659,6 +2766,7 @@ G5fb21416dd,ifc,bta_leasing,loan,2005-09,2005-09,2005-09,5000000.0,USD,,S119C_PA
 G8daf2ccb2d,ifc,bta_leasing,own,2005-03-31,2006-02-21,,,,10.0,S119C_PAN05_14,C,reported,средняя,B,1,H4765,
 Gcb8aae6913,ifc,eastcomtrans,invest,2013-07-11,2013-07-11,2013-07-11,3005.4,KZT млн,6.67,S122R_ECT13,A,fact,высокая,A,1,H5554,
 G0dd2ea38fe,ifc,eastcomtrans,loan,2013-12-31,2013-12-31,2013-12-31,4563.9,KZT млн,,S122R_ECT13,A,fact,высокая,A,1,H5554,
+Gaf994c79aa,ifc,first_international_oil,own,,,,,,,S124O_GULF,C,party,низкая,C,1,H6097,
 G158cd7f990,ifc,ispat_karmet,loan,1998,1998,1998,,,,S120GI_WB98;USGS98,B,fact,средняя,B,2,H5105,
 G88b840dd49,ifc,kazgermunai,invest,1997-07-15,1997-07-15,1997-07-15,,,,S121O_IFC19118,D,reported,низкая,C,1,H5404,
 Ga8e6174201,ifc,kazgermunai,own,2003-12-31,2003-12-31,,,,7.5,PKZ04,A,fact,высокая,A,1,H5403,
@@ -2667,6 +2775,7 @@ G78a4b2cdad,ifc,kkb,own,2002-12-31,2002-12-31,,,,0.8,KKBOC0305,A,fact,высок
 G97043c2775,ifc,kmg,sale,2006-07-11,2006-07-19,2006-07-11,,,7.5,S121O_PAN06_28,C,reported,средняя,B,1,H5409,
 G3e8777b23f,ifc,lukoil_overseas_karachaganak,loan,2002-10,2009-01,2002-10,150000000.0,USD,,S120GL_CAO9953,B,fact,средняя,B,1,H5139,
 G27ef5de58a,ifc,ramstor,loan,1999-07-30,1999-07-30,1999-07-30,11000000.0,USD,,IFC9271,A,fact,высокая,A,1,H1648,
+Geec6ccd832,ifc,sazankurak,loan,2001-06-22,2001-06-22,2001-06-22,,,,S124O_IFCESRS,A,reported,средняя,B,1,H6084,
 G19abf9560f,ifc,turanalem,invest,2001-11,2001-11,,,,,BTA02L,C,fact,средняя,B,1,,
 G16939c73d8,ifc,turanalem,loan,1999-09-17,1999-09-17,,15,USD млн,,BTAK,A,fact,высокая,A,1,,
 G14ef67c0e4,ifc,turanalem,loan,1999-10,1999-10,,15,USD млн,,IFC99P,B,fact,низкая,C,1,,
@@ -2695,10 +2804,12 @@ G07ca50a18f,imantau,atyrau_npz,own,1998-08-01,1998-08-01,,,,1.428,S102R2_PAN9832
 G07aed910ba,imr_ag,arduina,own,2006-09-11,2006-09-11,,,,100.0,S118Y_EWHC2553,A,reported,средняя,B,1,H4617,
 G451abf874c,imr_bv,cunico_resources,own,2009,2009,,,,50.0,S121E_FRASER10,D,reported,низкая,C,1,H5328,
 G6f047b47f2,imr_bv,enrc,sale,2007-12-04,2008-04-03,2007-12-04,210000000.0,USD,,ENRC07,A,fact,высокая,A,1,H5335,
+G29aedfe62b,imr_bv,enrc,sale,2010-04-06,2010-04-06,2010-04-06,300000000.0,USD,100.0,S124K_ENRC10,A,fact,высокая,A,1,H6065,
 Gd8713aeb33,imr_bv,enya_holdings_bv,own,2009-02-13,,,,,100.0,S121E_FRASER10,D,reported,низкая,C,1,H5328,
 Gfee87ccbb8,imr_ii_bv,kozhan,own,2015-01-01,2015-07-01,,,,100.0,S117T_MATN16,A,fact,высокая,A,1,H4509,
 G28e87cb560,imstalcon_ust_kamenogorsk,imstalcon,own,2012-10-01,2012-10-01,,,,36.0,S122S_K1176459,A,fact,высокая,A,1,H5580,
 G7804275b8b,imtrans,agroprombank,invest,2001-03,2001-03,2001-03,,,25.0,S115_PAN0112,C,reported,средняя,B,1,H4219,
+G5a00894ce5,inderbor_ipf_holders,inderbor_oao,own,1998-11-20,1998-11-20,,,,10.0,S124F_KASE82230,C,reported,средняя,B,1,H6006,
 G8175d3ad29,industriya_investstroi,kaspi_bank,own,2005-05-01,2005-05-01,,,,5.51,KASE173075,A,fact,высокая,A,1,H2136,H-CASPIAN-SELFHELD;H-KUAT-CASPIAN-RE
 G5fed1395b9,industriya_investstroi,kaspi_bank,own,2005-06-01,2005-06-01,,,,5.27,KASE175006,A,fact,высокая,A,1,H2137,H-KUAT-CASPIAN-RE;H-KUAT-CREDIT
 Gd9e74bfa5c,ineko,alliance_bank,own,2003-02-17,2003-02-17,,,,9.58,KASE107638,A,fact,высокая,A,1,H191,
@@ -2740,17 +2851,25 @@ G9495825dea,investfond_kz,doszhan_temir_zholy,own,2008-12-01,2008-12-01,,,,48.93
 G321229f06d,investfond_kz,doszhan_temir_zholy,own,2009-12-31,2009-12-31,,,,48.93,S123GD_DTJLF09,A,fact,высокая,A,1,H5710,
 G043ab6cead,investfond_kz,doszhan_temir_zholy,own,2012-07-01,2012-07-01,,,,48.94,S123D_DTJLINF12,A,fact,высокая,A,1,H5702,
 G6dd957fe54,investfond_kz,kazruno,invest,2004-08,2004-08,2004-08,,,49.0,PANOR05_28,C,reported,средняя,B,1,H5806,
+G5037a209a5,investment_management_group_too,neftebank,own,2002-07-01,2002-07-01,,,,7.55,S124GF_KASE103354,B,fact,средняя,B,1,H6013,
 G77602ada05,ipc_uk,karaganda_power,manage,2002-09,2003,,,,,S117Q_IPC2,C,party,низкая,C,1,H4401,
 G5000aa8713,ipc_uk,kazakh_power_partners,own,1997-02-28,1997-02-28,,,,50.0,S117Q_FR97,B,fact,средняя,B,1,H4397,
 G2ada9216f8,ipc_uk,samsung,sale,1998,1998,1998,,,,S117Q_IPC1,C,party,низкая,C,1,H4398,
+G01822a7743,ipf_ak_zhaik,fpk_akzhaik,succession,2012-04-01,2012-04-01,2012-04-01,,,,S119A_INFB12,C,reported,средняя,B,1,H6002,
+Gac1e0c32ad,ipf_aktobe_invest,bazis_ao_aktobe,succession,2012-04-01,2012-04-01,2012-04-01,,,,S119A_INFB12,C,reported,средняя,B,1,H6002,
 G5f049ed6ec,ipf_aktsept,altyn_den,own,1999,1999,,,,17.5,KASE99IPFH,A,fact,высокая,A,1,H1216,H-IPF-EXIT
 G55188efbb2,ipf_aktsept,orken_oao,succession,2012-04-01,2012-04-01,2012-04-01,,,,S119A_INFB12,C,reported,средняя,B,1,H4699,
 G9557b82b44,ipf_apogey_invest,bayan_sulu,acquire,1994,1995,1994,,,20.0,S122F_BSUL_MEMO10,A,fact,высокая,A,1,H5453,
+Gcab8c24d8f,ipf_apogey_invest,kemel_oao,succession,1998-05,1998-05,1998-05,,,,PANOR98_20,C,reported,средняя,B,1,H5990,
 G89aa860637,ipf_apogey_invest,kemel_oao,succession,2012-04-01,2012-04-01,2012-04-01,,,,S119A_INFB12,C,reported,средняя,B,1,H4699,
 G31defadf29,ipf_astana_invest,altyn_den,own,1999,1999,,,,10.0,KASE99IPFH,A,fact,высокая,A,1,H1216,H-IPF-EXIT
+Gb915be4ed1,ipf_batys_benzin_invest,fpk_akzhaik,succession,2012-04-01,2012-04-01,2012-04-01,,,,S119A_INFB12,C,reported,средняя,B,1,H6002,
 G25b551c0b8,ipf_kenes_invest,nord_holding,succession,2012-04-01,2012-04-01,2012-04-01,,,,S119A_INFB12,C,reported,средняя,B,1,H4699,
+G47445e475f,ipf_khazar_invest,azamat_oao_atyrau,succession,2012-04-01,2012-04-01,2012-04-01,,,,S119A_INFB12,C,reported,средняя,B,1,H6002,
 Ge57b9bf9b2,ipf_kuat_kapital,zavod_petrovskogo,own,1998-08-14,1998-08-14,,,,5.0,PANOR98_31,C,party,низкая,C,1,H4691,
 G97e6b2f37a,ipf_kyz_zhibek,ural_poliplast,own,1999,1999,,,,10.0,KASE99IPFH,A,fact,высокая,A,1,H1216,H-IPF-EXIT
+Ge3ff942918,ipf_legin_invest,kainar_oao_almaty,succession,2012-04-01,2012-04-01,2012-04-01,,,,S119A_INFB12,C,reported,средняя,B,1,H6002,
+G62dd88d3b3,ipf_munai_invest,mig_munai_investment_group,succession,2012-04-01,2012-04-01,2012-04-01,,,,S119A_INFB12,C,reported,средняя,B,1,H6002,
 G1c14488c40,ipf_rost_fond_kramds,ao_alma,own,1995,1995,,,,17.0,PROGVEK,D,reported,низкая,C,1,H3220,H-KRAMDS-PRIVATIZATION-FINANCING
 Gbaaf07fa6c,ipf_rost_fond_kramds,ipf_rost_fond,succession,,,,,,,KR3_CARAV_ROST,D,hypothesis,низкая,C,1,H3221,H-KRAMDS-MANAGERIAL-CONTINUITY;H-KRAMDS-PRIVATIZATION-FINANCING
 Gabedd3c043,ipf_turan_invest,adal,own,1997,1997,,,,100.0,S114H_PAN9805,C,reported,средняя,B,1,H4690,
@@ -2764,6 +2883,7 @@ G9a655f4ee3,iqanat,rakhimbaev,coincidence,2026,2026,,,,,elite:FRAH,B,fact,не �
 Gcfb5eededa,irwood_commercial,uktmp,own,2008-01-01,2008-01-01,,,,5.18,S114I_K1165147,B,fact,средняя,B,1,H4136,
 G372ebafb8f,isab,united_world_trade,professional,1992,1992,,,,,S104R2_UWT,A,party,низкая,C,1,H3799,H-1990;H-OIL
 G1270875da4,isabaev,bi_group,own,1995,2026,,,,,elite:F26;elite:FBI,B,fact,средняя,B,2,,
+G0b9c5d3998,isabaev,bi_group,own,2023-09-15,2023-09-15,,,,12.1,S124H_BITEASER,B,reported,средняя,B,1,H6041,
 Gf888a3d207,isabaev,omarov_bi,joint,1991,2017,,,,,elite:FBI,B,party,низкая,C,1,,
 G390dabf84c,isabaev,rakhimbaev,joint,1991,2017,,,,,elite:FBI,B,party,низкая,C,1,,
 Ga2a7a4f17f,isataev,atf,manage,2003,2021,,,,,elite:KATF07,A,fact,высокая,A,1,,
@@ -2794,7 +2914,7 @@ G96bf355d1d,it_invest_ltd,astel,own,2004-12-31,2004-12-31,,,,48.0,ASTLPROS04,A,f
 G1e75f211d9,it_invest_ltd,astel,own,2006-12-31,2007-12-31,,,,48.0,ASTLFIN07,A,fact,высокая,A,1,H2378,H-ASTEL-NEWTECH-SHIFT;H-RODNIK-ALMEX-CIRCLE
 Gb99fb77e8d,it_invest_ltd,astel,own,2008-10-01,2008-10-01,,,,48.0,ASTLHOLD,A,fact,высокая,A,1,H2320,
 Ga54f4a8d8e,it_invest_ltd,new_tech,own,1999,,,,,68.0,ASTLMEM06,A,fact,высокая,A,1,H2315,
-G88ef817ebc,itemgenov,meloman,acquire,2025,2025,2025,,,,elite:F26,C,fact,средняя,B,1,,
+Gfdc79c02d5,itemgenov,aqniet,own,2025-02,2025-02,,,,,S124P_ORDA2502,C,reported,средняя,B,1,H6123,
 G0a34b057b9,itemgenov,meloman,joint,2025,2025,,,,,elite:F26,B,fact,средняя,B,1,,
 G8ece9825e1,ivanhoe_mines,bakyrchik_gold_plc,own,1997-07-11,1997-07-11,,,,29.9,S117S_PAN9727,C,reported,средняя,B,1,H4461,
 Gffe7b24a1e,ivanhoe_mines,bakyrchik_mining_venture,own,2008-10-03,2008-10-03,,,,70.0,S117S_KURS08,C,reported,средняя,B,1,H4465,
@@ -2828,6 +2948,7 @@ G3d56631118,japan_chrome,vostochny,acquire,1996,1996,1996,,,,USGS97,B,fact,ср�
 G8cd11113db,japan_chrome,vostochny,acquire,1997-12,1997-12,1997-12,,,,PANOR97_50,C,reported,средняя,B,1,H3259,H-KRAMDS-ASSET-LIABILITY-SEPARATION;H-KRAMDS-PUBLIC-LOSS
 G736be660fb,japan_chrome,vostochny,own,1997-08,1997-08,,,,,S117R_PAN9732,C,reported,средняя,B,1,H5029,
 G84220f7a11,japan_kazakstan_petroleum,mobil,jv,1996,1996,,,,12.5,S119E_MOB96,A,fact,высокая,A,1,H4824,
+Gb766f6b26e,japan_kazakstan_petroleum,tulpar_munai,own,1997-12-31,1997-12-31,,,,12.5,S124O_MOB97,A,fact,высокая,A,1,H6090,
 G5486a15bbd,jasindo,cap,beneficial,2000,2000,,,,37.0,R4_SGHC81,A,party,низкая,C,1,H3666,H-CAP-CONTROL;H-MMG-1999-HALYK-CREDIT
 Gde9088112d,jasindo,pt_rekasaran_utama,affiliate,1997,1997,,,,,PANIGORO10,D,party,низкая,C,1,H1893,H-CAP-CONTROL
 G4d1309c7ab,jasindo,pt_rekasaran_utama,guarantee,,2001-01-25,,200.0,USD,,S117V_PM_JAS,C,party,низкая,C,1,H4571,
@@ -2844,10 +2965,16 @@ G681eb0e615,jn_gupta,t_kulibayev,professional,2008-10-23,2008-10-23,,,,,VITOLPE1
 G71fb6cc5bd,john_deuss,oman_oil_company,manage,1995-10-11,1995-10-11,,,,,S123V_WSJ95,C,reported,средняя,B,1,H5901,
 G936ad61d20,john_deuss,state_kz,professional,1991-11,1992-05,,,,,S123V_WSJ95,C,reported,средняя,B,1,H5901,
 G4647966280,john_laing,siemens,joint,2002-09-17,2002-09-17,,,,,S123D_PAN03_35,C,reported,средняя,B,1,H5716,
+Gfbd563d6ba,joint_resources,ibragimov_shukhrat,sale,2024-09-13,2024-09-13,2024-09-13,,,,elite:P25;elite:SHPR;elite:SHUP925,C,fact,средняя,B,3,,
 G89fca9c226,joint_resources,kazazot,acquire,2020-12-28,2020-12-28,2020-12-28,,,50.0,S123C_KZAZ2020,A,fact,высокая,A,1,H5665,
 Gce91dac302,joint_resources,kazazot,own,2020-12-31,2021-12-10,,,,50.0,S123C_KZAZ2020,A,fact,высокая,A,1,H5665,
 G0d6490f361,joint_resources,kz_petrochem,sale,2021-12-10,2021-12-10,2021-12-10,,,50.0,S123C_KZAZ2021;elite:RBKZ,A,fact,высокая,A,2,H5668,
 G5d79a3e5c5,joint_resources,premier_development_company,own,2020-12-31,2021-12-31,,,,50.0,S116L_MKBWF21,A,fact,высокая,A,1,H4258,
+G4e612b487b,joint_resources,rakishev,sale,2024-09-13,2024-09-13,2024-09-13,,,,elite:P25;elite:SHPR;elite:SHUP925,C,fact,средняя,B,3,,
+G5101cd8c97,joint_resources,shubarkol_premium,loan,2024-12-31,2024-12-31,2024-12-31,19092412000.0,KZT,,S124A_SHUP925,A,fact,высокая,A,1,H5951,
+G35fceec740,joint_resources,shubarkol_premium,own,2018-07-01,2018-07-01,,,,67.0,S124A_K1376236,B,fact,средняя,B,1,H5949,
+G9b18943819,joint_resources,shubarkol_premium,own,2023-12-31,2023-12-31,,,,67.0,S124A_SHUP924,A,fact,высокая,A,1,H5959,
+G0a7ab9b201,joint_resources,shubarkol_premium,own,2024-06-30,2024-06-30,,,,67.0,S124A_SHUP925,A,fact,высокая,A,1,H5950,
 G1945c4c039,joint_technologies,temirzhol_zhondeu,own,2016-12,2016-12,,,,,S114C_FORB914,C,reported,средняя,B,1,H4008,
 G6e7eb489c6,jonquil,eu_guardline_llp,manage,2013-02-07,2015-07-23,,,,,CHEUGOFF,B,fact,средняя,B,1,H1160,H-XENA-SPARTI
 G039e596815,jonquil,eu_guardline_llp,own,2014,2015-04-10,,,,50.0,R2_EUG_FIN,A,fact,высокая,A,1,H3648,H-GUARDLINE-COMPASS;H-XENA-SPARTI
@@ -2861,6 +2988,7 @@ G01047e5283,jw_holding,enya_holdings_bv,own,2003-06,2003-06,,,,,S122Z_AVMIN03,A,
 Ge253724230,k_arstanbekova,halyk,manage,2004-01-01,2004-01-01,,,,,HALAR03,A,fact,высокая,A,1,H3784,H-MANAGERIAL-NETWORK
 Gff036439f4,k_arstanbekova,halyk_npf,manage,2004-01-01,2004-01-01,,,,,HALAR03,A,fact,высокая,A,1,H3784,H-MANAGERIAL-NETWORK
 G106a935cca,k_asaubaev,kazakhaltyn,manage,2000-06,2000-06,,,,,S119B_PAN00_23,C,reported,средняя,B,1,H4738,
+G08287a1e47,k_bulegenov,katren,sale,2009-06,2009-06,2009-06,,,51.0,S124P_VED0906,C,reported,средняя,B,1,H6113,
 G041ea5403f,k_k_esenberlin,alemsystem,manage,,1994-06,,,,,FBIS_940614;FBIS_940616;P960308,C,reported,средняя,B,3,H2810;H2893;H2910,H-1990;H-GUARANTEED-CREDIT-1990S;H-IPF-EXIT
 G79346be7d7,k_k_esenberlin,alemsystem,manage,1993-06,1993-06,,,,,FBIS_930621,C,reported,средняя,B,1,H2811,H-1990
 G30b7dad2ec,k_k_esenberlin,aziya_lizing,manage,1995-02-22,1995-02-22,,,,,FBIS_940614;FBIS_950316,C,reported,средняя,B,2,H2810;H2911,H-1990;H-IPF-EXIT
@@ -2905,6 +3033,7 @@ G6e8d1fd9b1,k_satylganov,halyk,manage,2002-05-17,2002-05-17,,,,,KASE103258,A,fac
 G6b6f51ae84,k_satylganov,halyk,manage,2003-10-07,2004-01,,,,,KASE113885,A,fact,высокая,A,1,H3038,H-MANAGERIAL-NETWORK
 Gf8c8744ad9,k_satylganov,halyk,manage,2004-01-01,2004-01-01,,,,,HALAR03,A,fact,высокая,A,1,H3784,H-MANAGERIAL-NETWORK
 G5f8581e8cb,k_satylganov,halyk,manage,2011,2011,,,,,HALAR11R,A,fact,высокая,A,1,H288,
+G31cd8ba107,k_shamiev,central_trade_management,own,2026-09-07,2026-09-07,,,,100.0,S124H_BAISAT,C,reported,средняя,B,1,H6044,
 Gbf94ce9ad9,kablan_too,ak_nar_brewery,own,2003,2003,,,,,S120M_BEER05,C,reported,средняя,B,1,H5162,
 G75f81ba39b,kalverton,traktebel,jv,2000-05,2000-05,,,,,KRL6_PAN0018,C,reported,средняя,B,1,H5423,
 G706c1ab6b9,kanashev,altynalmas,acquire,2021-02,2021-02,2021-02,,,,elite:D22,C,fact,средняя,B,1,,
@@ -2960,6 +3089,9 @@ Gac973730b6,karazhanbas,central_asian_energy_company,acquire,2001-09-21,2001-09-
 Ge608ac63d0,karazhanbas,karazhanbass_oil_company,found,1992-09,1992-09,1992-09,,,,S114K_FBIS95167,C,reported,средняя,B,1,H4175,
 G7a96ce9cc5,karazhanbas,nations_petroleum_dev,own,,,,,,,S117V_ICIJ_NPD,D,reported,низкая,C,1,H4574,
 Gef1331cb76,karazhanbas,state_kz,payment,2004,2004,2004,880000000.0,KZT,,S119P_K172606,C,reported,средняя,B,1,H4968,
+Ga0305f8ff9,karazhyra,karazhyra_holdings,loan,2019,2019,2019,1521740000.0,KZT,,S124A_KZHR19,A,fact,высокая,A,1,H5947,
+G9cfb975779,karazhyra,vertex_gold_company,loan,2018,2018,2018,6000000.0,USD,,S124A_KZHR19,A,fact,высокая,A,1,H5947,
+G86b5f17ddc,karazhyra_holdings,karazhyra,own,2017-06-30,2017-06-30,,,,49.9,S124A_KZHR16,A,fact,высокая,A,1,H5946,
 Gfd6d160a1a,karibzhanov,global_kazkommerts,manage,,,,,,,Q3_BTAIM10,A,fact,высокая,A,1,H3593,H-KTC-VISOR;H-MANAGERIAL-NETWORK
 G7d28f4eb22,karibzhanov,halyk,manage,2002-01-29,2004-01-14,,,,,KASE99952;S103A3_KASE115295,B,fact,средняя,B,2,H2958;H3782,H-HALYK-STRATEGIC-TARGET;H-MANAGERIAL-NETWORK
 G19e06c1acd,karibzhanov,halyk,manage,2004-01-01,2004-01-01,,,,,HALAR03,A,fact,высокая,A,1,H3784,H-MANAGERIAL-NETWORK
@@ -3025,6 +3157,7 @@ Gbaa0bd3f53,katep,kazatomprom,succession,1998-03-05,1998-03-05,1998-03-05,,,33.3
 G13785e82ed,katgor_ventures,charaltyn,own,2003-11-25,2003-11-25,,,,100.0,S116P_K114126,B,fact,средняя,B,1,H4379,
 G15062153ae,katgor_ventures,charaltyn,own,2004-04-01,2004-04-01,,,,49.79,S116P_K153497,B,fact,средняя,B,1,H4380,
 G58cd64523d,katgor_ventures,charaltyn,own,2005-04-01,2005-04-01,,,,49.36,S116P_K176608,B,fact,средняя,B,1,H4382,
+G2d87e643b1,katren,amity_international,acquire,2009-06,2009-06,2009-06,,,51.0,S124P_VED0906,C,reported,средняя,B,1,H6113,
 Gc558916b94,kavimpeks,atyraubalyk,acquire,1997-03-11,1997-03-11,1997-03-11,,,,KASE80324,A,fact,высокая,A,1,H2270,H-ACC
 G9769ae078b,kazagrokapital_center,bayan_sulu,own,2004-12-31,2004-12-31,,,,15.78,S122F_KASE171851,A,fact,высокая,A,1,H5455,
 G008159d8c0,kazagroprombank,npf_korgau,found,,2000-05,,,,32.7,S119A_PAN00_22,C,reported,средняя,B,1,H4719,
@@ -3043,6 +3176,7 @@ G4af8c8bcc8,kazakhinstrakh,kazakhoil,professional,2001-04-10,2001-04-10,,,,,PANO
 Gbe0d22b002,kazakhinstrakh,kaztransoil,professional,2003-05,2003-05,,,,,KZIS03PF,A,fact,высокая,A,1,H535,
 G54854b5435,kazakhintorg,respublikanskii_torgovyi_dom_yntymak,found,1992-06,1992-06,1992-06,,,,FBIS_920609,C,reported,средняя,B,1,H2824,H-1990;H-GUARANTEED-CREDIT-1990S
 G5d879d3117,kazakhmys_corp,amega,suspected,2014-03-12,2014-03-12,,,,,S116M_GW14,D,reported,низкая,C,1,H4280,
+G0e4e9e9647,kazakhmys_corp,borly,manage,1998-04,1998-04,,,,,KRL5_PAN9815,C,party,низкая,C,1,H5941,
 G91a1212f10,kazakhmys_corp,borly,manage,1999-12-23,1999-12-23,,,,,S120S_KASE86527,B,reported,средняя,B,1,H5184,
 Ge4d9d661de,kazakhmys_corp,fyucher_kepital,guarantee,2001-11,2001-11,2001-11,64500000.0,USD,,KASE99730,D,reported,низкая,C,1,H1984,H-HALYK-FUTURECAPITAL-KZMS
 G8df0b1efc1,kazakhmys_corp,halyk,deposit,,2003,,,,,HAL03EXP,A,fact,высокая,A,1,H2019,H-HALYK-FUTURECAPITAL-KZMS
@@ -3060,6 +3194,7 @@ Ge698684c8f,kazakhmys_corp,kazzinc,professional,2001,2001,,,,,S120S_KASE97124,B,
 Gd7385cfa47,kazakhmys_corp,mkm,acquire,2004-12-15,2004-12-15,2004-12-15,3346000.0,USD,100.0,S120S_KASE162543,C,reported,средняя,B,1,H5195,
 G28eb28d0a5,kazakhmys_corp,nordex,professional,1993,1993,,,,,S104R2_NEUFAM16,C,party,низкая,C,1,H3798,H-1990
 Gfb21dcbbe1,kazakhmys_corp,nova_resources_ag,own,2001-03-07,2001-08-23,,,,100.0,S120S_KASE93991,C,reported,средняя,B,1,H5191,
+G0f9aa4c904,kazakhmys_corp,ogay,payment,2009,2009,2009,25000000.0,USD,,S124K_KZM09,A,fact,высокая,A,1,H6063,
 Gea3ef7c509,kazakhmys_corp,samsung,jv,1993-08-03,1993-08-03,,,,,R1_DAZ930807,C,reported,средняя,B,1,H3636,H-1990;H-FUND-PEOPLE-CAPITAL
 G8fb7f1b227,kazakhmys_corp,samsung,professional,1993-08-09,1993-08-09,,,,,KR2_PAN9644,C,party,низкая,C,1,H5178,
 G37fc8c832d,kazakhmys_corp,samsung_ct,issue,2003-05-15,2003-05-15,2003-05-15,9697000000.0,KRW,,P66SCT2003,A,fact,высокая,A,1,H1960,
@@ -3076,22 +3211,33 @@ G8f2357a486,kazakhmys_corp,zhezkent,own,1998,1998,,,,65.0,P66SCT1998,A,fact,вы
 G0125a83dfa,kazakhmys_plc,aes,payment,2008-05-29,2008-05-29,2008-05-29,1097000000.0,USD,,S119E_KZMHKACC,A,fact,высокая,A,1,H4816,
 Gea3a8ef8ff,kazakhmys_plc,aes,payment,2009-04,2009-04,2009-04,80000000.0,USD,,S119E_KZMHKACC,A,reported,средняя,B,1,H4817,
 G532031e9a4,kazakhmys_plc,aes,payment,2010-01,2010-01,2010-01,102000000.0,USD,,S119E_KZMHKACC,A,fact,высокая,A,1,H4817,
+G35b5883fe6,kazakhmys_plc,china_development_bank,guarantee,2010-03-01,2010-03-01,2010-03-01,1700000000.0,USD,,S124K_KZM11,A,fact,высокая,A,1,H6074,
 G388fff620b,kazakhmys_plc,cuprum,issue,2004-11-23,2004-11-23,2004-11-23,,,,KZMALLOT04,A,fact,высокая,A,1,H2010,H-HALYK-FUTURECAPITAL-KZMS
 G0e593434be,kazakhmys_plc,cuprum_netherlands_holding,payment,2014-10-31,2014-10-31,2014-10-31,158000000.0,USD,,S120GA_KMZ14,A,fact,высокая,A,1,H5198,
 G2618f4d2b0,kazakhmys_plc,cuprum_netherlands_holding,sale,2014-07-23,2014-10-31,2014-07-23,,,,S120GA_KMZ14,A,fact,высокая,A,1,H5198,
-G3536be3a60,kazakhmys_plc,enrc_kz_holding,acquire,2007-11,2007-11,2007-11,,,18.8,ENRCP,A,fact,высокая,A,1,H269,
+G70fe3d5947,kazakhmys_plc,dostan_temir,acquire,2007-04,2007-04,2007-04,450000000.0,USD,100.0,S124K_KZM07,A,fact,высокая,A,1,H6069,
+G802366e9b9,kazakhmys_plc,enrc,acquire,2008-07-31,2008-08-08,2008-07-31,800000000.0,USD,,S124K_KZM08,A,fact,высокая,A,1,H6055,
+G4ac95dd676,kazakhmys_plc,enrc,acquire,2008-10-02,2008-10-27,2008-10-02,108000000.0,USD,,S124K_KZM08,A,fact,высокая,A,1,H6055,
+G6821045126,kazakhmys_plc,enrc,own,2008-10-27,2013-11-08,,,,26.0,S124K_KZM08,A,fact,высокая,A,1,H6055,
+Gce07bce61c,kazakhmys_plc,enrc_kz_holding,acquire,2007-10-26,2007-10-26,2007-10-26,,,18.8,ENRCP,A,fact,высокая,A,1,H269,
 G68a9341ca6,kazakhmys_plc,erg,own,2008,2013,,,,,elite:EXKZ;elite:KKZ13;elite:WKAZ,B,fact,средняя,B,3,,
 G3400ac26b7,kazakhmys_plc,eurasia_gold,acquire,2007,2007,2007,260.0,USD млн,79.0,elite:F14T;elite:KZEG,C,fact,средняя,B,2,,
 G0974c15c58,kazakhmys_plc,eurasia_gold,acquire,2007-07-05,2007-09-12,2007-07-05,260000000.0,USD,100.0,S116P_K1027065,B,reported,средняя,B,1,H4385,
+G1069260c7d,kazakhmys_plc,eurasian_resources_group_bv,sale,2013-11-08,2013-11-08,2013-11-08,1194.0,USD млн,26,elite:KKZ13;elite:KZMAR13,A,fact,высокая,A,2,,
 G1a21a0710b,kazakhmys_plc,gres1,own,2010-02-26,2010-02-26,,,,50.0,S119E_KZMHKFIN,A,fact,высокая,A,1,H4819,
 G4ab5c01a31,kazakhmys_plc,harper_finance,issue,2004-11-23,2004-11-23,2004-11-23,,,,KZMALLOT04,A,fact,высокая,A,1,H2010,H-HALYK-FUTURECAPITAL-KZMS
-G110c9dbbbc,kazakhmys_plc,ibragimov_family,sale,2013-11,2013-11,2013-11,1194.0,USD млн,26,elite:KKZ13;elite:KZMAR13,A,fact,высокая,A,2,,
 Gd2fe3a495e,kazakhmys_plc,kazakhmys_corp,acquire,2004-11-23,2004-11-23,2004-11-23,,,,KZMALLOT04,A,fact,высокая,A,1,H2010,H-HALYK-FUTURECAPITAL-KZMS
+Gaaa2cdfa83,kazakhmys_plc,kazakhmys_petroleum_buyer,sale,2011-12-23,2011-12-23,2011-12-23,119000000.0,USD,100.0,S124K_KZM11,A,fact,высокая,A,1,H6070,
+G32508f6052,kazakhmys_plc,koksay,acquire,2014-06-16,2014-06-16,2014-06-16,,,100.0,S124K_CIRC14,A,fact,высокая,A,1,H6071,
 G74265c78ba,kazakhmys_plc,maikuben_buyer_2011,sale,2011-05-17,2011-05-17,2011-05-17,3000000.0,USD,,S116L_KMHY11,A,fact,высокая,A,1,H4256,
 G5c597f708c,kazakhmys_plc,maikuben_vest,acquire,2008-05-29,2008-05-29,2008-05-29,,,100.0,KZMHK11,A,fact,высокая,A,1,H4255,
 Gb3aa312fad,kazakhmys_plc,perry,issue,2004-11-23,2004-11-23,2004-11-23,,,,KZMALLOT04,A,fact,высокая,A,1,H2010,H-HALYK-FUTURECAPITAL-KZMS
 G0cfb1bbb6f,kazakhmys_plc,samruk,sale,2010-02-26,2010-02-26,2010-02-26,681000000.0,USD,50.0,S119E_KZMHKFIN,A,fact,высокая,A,1,H4819,
 Gdc75e344e5,kazakhmys_plc,samruk_energo,sale,2014-04-01,2014-04-01,2014-04-01,1249000000.0,USD,,S120GA_KMZ14,A,fact,высокая,A,1,H5022,
+Ge9ef7e6833,kazakhmys_plc,state_kz,issue,2008-07-24,2008-07-24,2008-07-24,,,15.0,S124K_KZM08,A,fact,высокая,A,1,H6054,
+G4cb6a3c692,kazakhmys_plc,state_kz,payment,2011,2011,2011,34000000.0,USD,,S124K_KZM12,A,fact,высокая,A,1,H6072,
+Gc8657c9b75,kazakhmys_plc,state_kz,payment,2012,2012,2012,32000000.0,USD,,S124K_KZM12,A,fact,высокая,A,1,H6072,
+G08b4939ba2,kazakhmys_plc,vertex_llp_kazakhmys_2009,affiliate,2009-12-31,2009-12-31,,,,,S124K_KZM09,A,fact,высокая,A,1,H6078,
 Gf4c71ce951,kazakhoil,arman,acquire,1997-12-11,1997-12-11,1997-12-11,,,50.0,PANOR04_47,C,reported,средняя,B,1,H4303,
 G4911caf296,kazakhoil,arman,own,1998-08-26,1998-08-26,,,,50.0,S116N_PAN9833,C,reported,средняя,B,1,H4307,
 G93898036c5,kazakhoil,atyrau_npz,acquire,1999-05-21,1999-05-21,1999-05,10,USD млн,45,CCG99;KRL5_PAN9906;PANOR99_21,B,fact,средняя,B,3,H076;H2948;H3744;H3760,H-ATF;H-HALYK-STRATEGIC-TARGET;H-OIL
@@ -3117,6 +3263,7 @@ G4d5ecb9324,kazakhoil,tco,loan,1999-12-31,1999-12-31,1999-12-31,684113000.0,USD,
 Gf1c77d202f,kazakhoil,tco,own,1997,1997,,,,25,USGS97,B,fact,средняя,B,1,,
 G7510d037f0,kazakhoil,tenge_sp,own,1999-12-31,1999-12-31,,,,50.0,PANOR01_34,C,reported,средняя,B,1,H3574,H-CAIH-KKB-FUNDS;H-NELSON-CAII-STAGE
 G93478df3e9,kazakhoil,tenge_sp,own,2000-12-31,2000-12-31,,,,69.0,N1_TENGE06;PANOR01_34,A,fact,высокая,A,2,H3428;H3574,H-CAIH-KKB-FUNDS;H-NELSON-CAII-STAGE
+Gfdec79c6f9,kazakhoil,tulpar_munai,own,1997-12-31,1997-12-31,,,,50.0,S124O_MOB97,A,fact,высокая,A,1,H6090,
 Gb2ae3382d8,kazakhoil,vitol,professional,1998,1999,,,,,S103R1_FORBES15,C,reported,средняя,B,1,H3767,H-OIL
 Gdfabcc6cb6,kazakhskaya_respublikanskaya_assotsiatsiya_sodeistviya_oon,zao_kaspiyskiy,own,1991,,,,,,P56EXCL18,C,reported,средняя,B,1,H1726,H-TSKHAI-CASPIAN
 G6d89619382,kazakhskii_torgovyi_dom_v_avstrii,bereke_firm,loan,,1997-03-15,,,,,S105R1_PAN9710,C,reported,средняя,B,1,H3814,H-1990;H-GUARANTEED-CREDIT-1990S
@@ -3250,6 +3397,7 @@ Ge8dffa073f,kazchrome,donskoi_gok,own,1995-11-01,1995-11-01,,,,90.0,KR5_P951420,
 Ge0d73831f9,kazchrome,enrc,guarantee,2006-12-20,2006-12-20,2006-12-20,1000000000.0,USD,,S118GY_K1013856,C,reported,средняя,B,1,H4631,
 G0521ebc0c9,kazchrome,ferrokhrom,own,1995-11-01,1995-11-01,,,,90.0,KR5_P951420,A,fact,высокая,A,1,H3248,H-KRAMDS-ASSET-LIABILITY-SEPARATION
 G4fc383231b,kazchrome,prentiss_ventures,sale,1999,1999-11-26,1999,,,7.0,S114H_KASE86134,B,fact,средняя,B,1,H4091,
+G8739e69a3b,kazchrome,samruk,guarantee,2013-12-31,2013-12-31,2013-12-31,,,,S123Q_ENRC12,A,fact,высокая,A,1,H6059,
 Ga9eba16a7c,kazco_construction,samal_properties,own,1999-07-13,2001-07,,,,62.0,S119B_PAN99_28,C,reported,средняя,B,1,H4729,
 Gb645c279f5,kazdorbank,kaspi_bank,succession,1997-12,1997-12,1997-12,,,,IFC25959;P56KASE96481;S116O_PAN9732,A,fact,высокая,A,3,H1725;H1759;H4341,H-TSKHAI-CASPIAN
 G050d9d8d61,kazeksportastyk_gosudarstvennoe_obshchestvo,kazeksportastyk_vneshnetorgovaya_kompaniya,succession,1994-06-09,1994-06-09,1994-06-09,,,,S102R1_P931153,A,fact,высокая,A,1,H3735,H-1990;H-TRADE-FUND
@@ -3399,9 +3547,11 @@ Gc7173842a1,kelimbetov,rfmsh,coincidence,1991,2026,,,,,elite:EH16;elite:YV15,B,f
 Gdbcced398f,kelimbetov,samruk,manage,2008,2011,,,,,elite:WSK,B,fact,средняя,B,1,,
 G42f6e4c90e,kelimbetov,t_kulibayev,coincidence,2008,2011,,,,,elite:FATF;elite:WSK,B,calc,не свидетельство отношения,D,2,,
 Gd64f800deb,kelimbetov,vyach_kim,coincidence,1991,2026,,,,,elite:DBVK;elite:EH16;elite:FSCH;elite:YV15,B,calc,не свидетельство отношения,D,4,,
+G5b47b32724,kelun,kelun_kazpharm,own,2024-12-31,2024-12-31,,,,51.12,S124P_KELUN24,A,fact,высокая,A,1,H6121,
 G8967021049,kennon_finance,kazphosphate_limited_uk,loan,2008,2013-12-31,2008,131582000.0,USD,,S114D_KP_AMD08,A,fact,высокая,A,1,H4032,
 G2d6a16f520,kerr_mcgee,shell,sale,2003-03-31,2003-03-31,2003-03-31,169000000.0,USD,,S116N_PAN0313,C,reported,средняя,B,1,H4308,
 Gbf08175bc2,kertean_llp,kartel,acquire,2004-01,2004-01,2004-01,,,60.0,ICSID08R;N5_COMN0804,C,reported,средняя,B,2,H3513;H3645,H-ALMEX-2004-RESALE-FUNDING;H-KARTEL
+G0dd531d949,kfk_holding,karaganda_pharm_complex,own,2017-01,2017-01,,,,,S124P_FORB1711,C,reported,средняя,B,1,H6118,
 G1507257656,kfw,atf,loan,2000,2000,2000,6055808.0,EUR,,P66KFWKMU,A,fact,высокая,A,1,H1968,H-TRADE-FUND
 Gb3daa5ca89,kfw,kazakhtelecom,loan,1998-12-31,1999-12-31,1998-12-31,,,,S119E_KASE122249,C,reported,средняя,B,1,H4839,
 G417d70e43f,kfw,kkb,loan,2000,2000,2000,4953646.0,EUR,,P66KFWKMU,A,fact,высокая,A,1,H1968,H-TRADE-FUND
@@ -3418,6 +3568,8 @@ Gebecd4eba6,khabar,atf,deposit,1995-12,1995-12,1995-12,,,,KIRIL010306,C,party,н
 Gaccaff1b07,khabar_seller_2008,samgau,sale,2008-03-21,2008-03-21,2008-03-21,12079714528.0,KZT,49.999,S114A_LIT08,C,reported,средняя,B,1,H3930,
 Gc5754f0124,kherson_holding,enrc,loan,,2007-06,,54000000.0,USD,,ENRC07,A,fact,высокая,A,1,H5334,
 Gbc80ca2589,khimfarm,halyk,pledge,2004-09-01,2007-09-01,2004-09-01,,,,KASE161485,A,fact,высокая,A,1,H2711,H-ALMEX-2004-RESALE-FUNDING
+G8f56c85883,khimfarm_lender_2016,khimfarm,loan,2016-09-14,2016-09-14,2016-09-14,2475532000.0,KZT,,S124P_K1308776,B,fact,средняя,B,1,H6116,
+Geab3851b39,khimfarm_owner_2011,khimfarm,own,2011-09-20,2011-09-20,,,,,S124P_K1147069,B,reported,средняя,B,1,H6115,
 Gb14ba13e80,khlebobaranochnyi_kombinat_aksai,mmg,affiliate,2008,2008,,,,,S104R1_MMGYR08,A,fact,высокая,A,1,H3787,H-CAP-CONTROL;H-CONSORTIUM-NET
 Gaa6d744a5b,khleborob,tsesnabank,own,2003-10-01,2003-10-01,,,,9.79,S117R_K113455,A,fact,высокая,A,1,H4445,
 G32a8b96900,khlizing_astana,kaspi_bank,own,2001-04-01,2001-04-01,,,,20.6,CSBN01CAP,A,fact,высокая,A,1,H1325,H-TSKHAI-CASPIAN
@@ -3472,6 +3624,7 @@ G752a94071f,kkb,atyrau_npz,own,1998-08-01,1998-08-01,,,,0.544,S102R2_PAN9832,C,r
 Gd11cd366f8,kkb,aziya_avto,loan,2005-06-30,2005-06-30,2005-06-30,8200000.0,USD,,S122S_K176187,B,reported,средняя,B,1,H5584,
 G69208036b4,kkb,balkhash,manage,1996-08,1997-01-19,,,,,PANOR97_02,C,reported,средняя,B,1,H5377,
 G4a01cfccca,kkb,bayan_sulu,loan,2005-08-01,2005-08-01,2005-08-01,1400000000.0,KZT,,S122F_KASE178407,A,fact,высокая,A,1,H5457,
+G13377dda2d,kkb,bi_group,loan,2008-02-01,2008-02-01,2008-02-01,,,,S124H_PAN08_06,C,party,низкая,C,1,H6038,
 G1668f70097,kkb,bipek_avto,loan,2002-12-06,2002-12-06,2002-12-06,40600000.0,USD,,S122S_K105961,C,reported,средняя,B,1,H5583,
 Gdc20facc0b,kkb,butya_kkb_ipf169,suspected,,,,,,,DIAP16,C,fact,низкая,C,1,H500,
 G7c6efb6bdf,kkb,caih,loan,,2002,,,,,R3_KASE104388,C,reported,средняя,B,1,H3663,H-AI-KKB-CREDIT-1999
@@ -3482,6 +3635,7 @@ G3f51d5911e,kkb,capital_partners,loan,2004-09-21,2004-09-21,2004-09-21,40000000.
 G11954e4104,kkb,central_asia_cement,loan,2004-11-02,2004-11-02,2004-11-02,12000000.0,USD,,S123Q_STCFY05,A,fact,высокая,A,1,H5826,
 G1921c6695a,kkb,central_asia_cement,loan,2005-06-30,2005-06-30,2005-06-30,10000000.0,USD,,S122S_STCINT05,A,fact,высокая,A,1,H5592,
 Gf18da0445f,kkb,central_asian_holding,loan,2001-12-31,2001-12-31,2001-12-31,5892066000.0,KZT,,KKBOC0305,A,fact,высокая,A,1,H1607;H3057,H-ALMEX-KKB-35;H-ISSUE5-BLOCK-2002;H-UNKNOWN-FIVE-2000
+G9e8aa1f345,kkb,chimbulak_development,loan,,,,100000000.0,USD,,S124H_SHYM20,C,reported,средняя,B,1,H6035,
 G92a9978f30,kkb,cnodc,sale,2005-03-31,2005-03-31,2005-03-31,,,,S120C_K173731,B,fact,средняя,B,1,H5040,
 G0cb636ce03,kkb,daewoo,payment,1998-02,1998-02,,,,,CCG99,B,fact,средняя,B,1,,
 Gc1042ad047,kkb,ebrd,sale,2003-06-06,2003-06-06,2003-06-06,30.6,USD млн,15,EBRD03,C,reported,низкая,C,1,H203,
@@ -3494,6 +3648,7 @@ Gc5cfd2cdca,kkb,eir_kazakhstan,own,2002-12-31,2002-12-31,,,,50.0,KKB02,A,fact,в
 Gfe87df10c1,kkb,energosber,loan,2001-12-31,2001-12-31,2001-12-31,23400000.0,USD,,HAL01EXP;KKBOC0305,A,fact,высокая,A,2,H1437;H3057,H-ALMEX-KKB-35;H-OIL-NOTES;H-UNKNOWN-FIVE-2000
 G7c158a7ca3,kkb,eurasian_bank,loan,2004-09-01,2004-09-01,,,,,EUB04,A,fact,высокая,A,1,,
 Gfcbfb32470,kkb,foodmaster,loan,1999-07,1999-07,1999-07,,,,S119B_PAN99_28,C,reported,средняя,B,1,H4730,
+G120babf497,kkb,global_building_contract,loan,2009-12-09,2009-12-09,2009-12-09,,,,S124H_KKB09,A,party,низкая,C,1,H6030,
 G3701021f61,kkb,global_pharm,loan,2000,2000,2000,,,,PANOR01_50,C,reported,средняя,B,1,H2781,H-TSKHAI-FUNDED-ALMEX
 G9cc2867d27,kkb,gornoe_buro,loan,2007-05-21,2017-12-31,2007-05-21,,,,S114B_CHAC14,A,fact,высокая,A,1,H3968,
 Gd9d0505d43,kkb,halyk,control,2001-04-19,2001-04-19,,,,32.0,MAR01,B,reported,средняя,B,1,H1240;H1280,H-AI;H-DELTA;H-ISSUE5-BLOCK-2002
@@ -3532,6 +3687,7 @@ G3fce72e746,kkb,kazzinc,suspected,1996-11-29,1996-11-29,,,,,P1453,A,fact,низ�
 Gaf0c8bbb61,kkb,kkb_borrowers,loan,2000-11,2002-01-10,,,,,KASE94774;MAR01,B,fact,средняя,B,2,H1357,H-TARA-ALMEX-2001
 G4b16c0e111,kkb,kuat,jv,2008-12-26,2008-12-26,,,,,S114I_PAN08_50,C,reported,средняя,B,1,H5578,
 G0a325a1f6c,kkb,kuat,loan,,,,10000000.0,USD,,B2_CMN_KUAT,C,reported,средняя,B,1,H1172,H-KUAT-CREDIT
+G32874464bf,kkb,kuat,loan,2008-02-01,2008-02-01,2008-02-01,,,,S124H_PAN08_06,C,party,низкая,C,1,H6038,
 Ge054c926c1,kkb,mma_holding,sale,2009-03-10,2009-03-10,2009-03-10,,,50.0,S119D_PAN09_09,C,reported,средняя,B,1,H4787,
 G6b4378d338,kkb,nelson_gold,joint,2000-06-15,2000-06-15,,,,,S98_PAN00_24,C,reported,средняя,B,1,H3528,H-NELSON-HSBK
 Gaf3f0fe9fe,kkb,npf_ularumit,invest,2008-11,2008-11,2008-11,2170000000.0,KZT,,S119D_PAN09_09,C,reported,средняя,B,1,H4787,
@@ -3585,6 +3741,7 @@ Gadfcda4ecd,kmg,halyk,deposit,2004-12-31,2004-12-31,2004-12-31,72368417000.0,KZT
 Gf6f645db8e,kmg,halyk,own,2004-09-27,2004-09-27,,,,,HALIPO06;HSBK04C,A,fact,высокая,A,2,H434;H444,
 G9b96b7670e,kmg,halyk,own,2004-10,2004-10,,,,,HAL06,A,fact,высокая,A,1,H2184,H-ALMEX-2002-TARA-ROLLUP;H-RP-LOANS-2002
 G1ea896a76c,kmg,halyk,suspected,2004-12-31,2004-12-31,,,,,HAL04F,A,fact,низкая,C,1,,
+Ge4feb6a6de,kmg,kalamkas_khazar_operating,own,2023-09-11,2023-09-11,,,,50.0,S124O_KMG23,A,fact,высокая,A,1,H6093,
 Ga45f17f85e,kmg,karachaganak_contractors,pledge,2012-06,2012-06,2012-06,,,5.0,S122P_KMG14,A,fact,высокая,A,1,H5524,
 G49f7e90b21,kmg,karachaganak_project,acquire,2012-06-28,2012-06-28,2012-06-28,,,10.0,S120L_CURTIS12,C,party,низкая,C,1,H5128,
 G5d0d129f64,kmg,karakudukmunai,own,2002-12-11,2002-12-11,,,,40.0,CHAP1058,A,fact,высокая,A,1,H1795,H-ANSDELL-30
@@ -3608,6 +3765,7 @@ G19b73ec78b,kmg,ktg_tbilisi,loan,2006,2009,2006,57000000.0,USD,,WL09TB529,C,repo
 Gea3224d695,kmg,lukoil,joint,2003-04-18,2003-04-18,,,,,S120L_K108924,C,reported,средняя,B,1,H5132,
 G2146bb4edb,kmg,lukoil,jv,2004-01,2004-01,,,,,S120L_K114927,C,reported,средняя,B,1,H5130,
 G169bb3b342,kmg,lukoil,jv,2005-03-14,2005-03-14,,,,50.0,S120L_K108924,C,reported,средняя,B,1,H5132,
+Ge97c3078bd,kmg,lukoil,sale,2023-09-11,2023-09-21,2023-09-11,200000000.0,USD,50.0,S124O_KMG23,A,fact,высокая,A,1,H6093,
 G80cf22f1da,kmg,mmg,acquire,2009-01-12,2009-01-12,2009-01-12,,,50.0,S120C_K1064777,B,party,низкая,C,1,H5070,
 G513da0487a,kmg,mmg,acquire,2009-04,2009-04,2009,2750.0,USD млн,100,HART09;elite:AZHMMG;elite:FSAR;elite:KURMMG;elite:ZKMMG,C,fact,средняя,B,5,H601,
 Gc074d9b5aa,kmg,munai_impex_holding_gesmbh,own,2004,2004,,,,100.0,KMGPRO04,A,fact,высокая,A,1,H2650,H-OIL;H-OIL-TRADERS-2001
@@ -3634,6 +3792,7 @@ Ga0716f9be1,kmg_ep,pki_finance_noteholders,payment,2012-07-05,2012-07-05,2012-07
 Gb692010521,kmg_ep,sp_matin,own,2005-03,2005-03,,,,50.0,S122K_K170710,C,reported,средняя,B,1,H5502,
 G65ef8f0dde,kmg_kashagan_bv,ncoc_partners_2005,payment,2018-08-06,2018-08-06,2018-08-06,844000000.0,USD,,S122GP_KMG18,A,fact,высокая,A,1,H5531,
 Gc11c955fc4,kmg_pki_finance,kmg_pki_noteholders,pledge,2006-07,2006-09-15,2006-07,,,,S119GE_KASE1007928,C,reported,средняя,B,1,H4844,
+Gd076a54271,kmg_service,armania_llp,sale,2014,2014,2014,4300000000.0,KZT,,S124GH_KURSDUMAN,C,reported,средняя,B,1,H6045,
 G036168dcfc,kmr_corporation_too,aluminium_kz,own,2000-01-01,2000-01-01,,,,28.2,S114H_KASE92340,B,reported,средняя,B,1,H4093,
 G447910f742,kmrc_bvi,eek,loan,,2006-12-31,,13000000.0,USD,,ENRC07,A,fact,высокая,A,1,H5337,
 G664a36dd98,kmrc_bvi,kazchrome,own,2001-07-30,2001-07-30,,,,,S118Z_VERN0730,C,party,низкая,C,1,H4652,
@@ -3667,8 +3826,10 @@ G65d2592fd7,kozhakhmetov_s,ark_petroleum,acquire,2025-04,2025-04,2025-04,,,,elit
 G7e47b251a1,kozhamzharov,rfmsh,coincidence,1991,2026,,,,,elite:AZT11;elite:YV15,B,fact,не свидетельство отношения,D,2,,
 G34c691cb26,kozhamzharov,t_kulibayev,coincidence,1991,2026,,,,,elite:AZT11;elite:FMU;elite:OLKUL;elite:YV15,B,calc,не свидетельство отношения,D,4,,
 G6417dd3d18,kps_funds,nakosta,sale,,,,,,,KARAV98ZH,B,fact,средняя,B,1,,
+Gd3b01dfddb,kps_funds,tutynudy_ao,succession,1998-05,1998-05,1998-05,,,,PANOR98_20,C,reported,средняя,B,1,H5989,
 G2f67da1584,kps_funds,zhairem,acquire,1994-05-17,1994-05-17,1994-05-17,,,46.2,KARAV98ZH;NEWEUR14ZH,B,reported,средняя,B,2,H560;H561,
 G910ed55b77,kps_funds,zhairem,affiliate,,,,,,,KARAV98ZH,B,fact,средняя,B,1,,
+Ga6bfca43e2,kpss,kompartbank_almaata,deposit,1991-09-17,1991-09-17,1991-09-17,100000000.0,RUB,,S124B_FBIS_KP91,C,reported,средняя,B,1,H5975,
 G065de8e728,kpss,kompartbank_almaata,found,1990-12,1990-12,1990-12,,,,S121B_KOMPR911003,C,reported,средняя,B,1,H5293,
 Ge8eed599f8,kramds_bank,yubiks,professional,1992,1992,,,,,KRL1_NOMAD22,D,reported,низкая,C,1,H3325,H-KRAMDS-CAPITAL-REDISTRIBUTION;H-KRAMDS-PREFERENTIAL-LENDING
 Gfca1a0c5e5,kramds_corp,kramds_nak,succession,1993-06-21,1993-06-21,1993-06-21,,,,U931257,B,fact,средняя,B,1,H3171,H-KRAMDS-CAPITAL-REDISTRIBUTION;H-KRAMDS-PUBLIC-LOSS
@@ -3714,6 +3875,10 @@ Gf181947a09,kss_plc,kazstroyservice,own,2007-06-22,2007-06-22,,,,100.0,SEBIPET07
 G8c54e6c8b6,kss_plc,kazstroyservice,own,2008-06-18,2008-06-18,,,,100.0,SEBIPET08C,A,fact,высокая,A,1,H1853,H-KSS-HALYK
 G6f4712fd90,kt_akb,bayan_sulu,loan,2008-01-01,2008-01-01,2008-01-01,280000000.0,KZT,,S122F_BSUL_P07,A,fact,высокая,A,1,H5477,
 G2ba60a643c,kt_akb,bayan_sulu,loan,2009-04-20,2009-12-31,2009-04-20,9000000000.0,KZT,,S122F_BSUL_MEMO10,A,fact,высокая,A,1,H5460,
+G4edc757614,kt_irina,valut_tranzit_bank,own,2000-01-21,2000-01-21,,,,19.8,S124B_KASE88689,C,reported,средняя,B,1,H5988,
+Gb3f891e21e,kt_liliya,valut_tranzit_bank,own,2000-01-21,2000-01-21,,,,19.2,S124B_KASE88689,C,reported,средняя,B,1,H5988,
+G9d07b42c4c,kt_olinda,valut_tranzit_bank,own,2000-01-21,2000-01-21,,,,18.6,S124B_KASE88689,C,reported,средняя,B,1,H5988,
+G082b174b49,kt_trade_elena,valut_tranzit_bank,own,2000-01-21,2000-01-21,,,,22.0,S124B_KASE88689,C,reported,средняя,B,1,H5988,
 G8c59425152,ktz,bogatyr_trans,sale,2003-02-28,2003-02-28,2003-02-28,,,100.0,S119C_PAN04_46;S119F_P040000145,A,fact,высокая,A,2,H4881;H4882,
 G2fbd0d53ab,ktz,doszhan_temir_zholy,own,2009-12-31,2009-12-31,,,,37.03,S123GD_DTJLF09,A,fact,высокая,A,1,H5710,
 G3dcb5a176f,ktz,doszhan_temir_zholy,own,2012-07-01,2012-07-01,,,,46.02,S123D_DTJLINF12,A,fact,высокая,A,1,H5702,
@@ -3758,6 +3923,7 @@ Gb81d7b69ca,l_blavatnik,access,manage,1996-11,1996-11,,,,,KR2_PAN9644,C,reported
 G9d3cafc2ee,l_blavatnik,sual_partners,beneficial,2009-12-31,2009-12-31,,,,30.56,S116L_RUSPR09,A,fact,высокая,A,1,H4263,
 G724073010b,l_danilova,akb_almaty,manage,2001-07-30,2001-07-30,,,,,KASE97784,A,fact,высокая,A,1,H3034,H-MANAGERIAL-NETWORK
 G0cbe9d0037,l_danilova,halyk,manage,2000-06-21,2003,,,,,KASE97784,A,fact,высокая,A,1,H3034,H-MANAGERIAL-NETWORK
+Gc87c2955d7,l_konobeev,katren,own,2008-12-31,2008-12-31,,,,61.2,S124P_VED0906,C,reported,средняя,B,1,H6113,
 Ga4015ac24f,l_mittal,enrc_founders,payment,1995,1995,1995,100000000.0,USD,,S120I_FORBES06,C,party,низкая,C,1,H5088,
 Gbfa99f25e6,l_mittal,ispat_karmet,manage,2003-12-31,2003-12-31,,,,,S120I_20F2003,A,fact,высокая,A,1,H5094,
 Geffa293017,l_mittal,kss_global,control,2014-05-20,2014-05-20,,,,,NOSTPROSP14,A,fact,высокая,A,1,H1666,H-XENA-SPARTI
@@ -3818,6 +3984,7 @@ G067ce94db7,lukarco,caspian_pipeline_consortium,own,1997-12-31,1997-12-31,,,,12.
 G23e8028215,lukarco,tco,acquire,1997-04,1997-04,1997-04,,,5.0,S120L_ARCO10K97,A,fact,высокая,A,1,H5122,
 Ga50ca01b6e,lukarco,tco,own,2009-12,2009-12,,,,5.0,S119E_LUKFS09,A,fact,высокая,A,1,H4836,
 Gd5ad65d606,lukoil,chaparral,own,2006-09-06,2006-09-06,,,,60.0,S119E_CHAPDEF06,A,fact,высокая,A,1,H4835,
+Ge74ed2e4f2,lukoil,kalamkas_khazar_operating,own,2023-09-11,2023-09-11,,,,50.0,S124O_KMG23,A,fact,высокая,A,1,H6093,
 Gb1e6058e1f,lukoil,karachaganak_project,own,1997-11-18,1997-11-18,,,,15.0,S120L_PAN97_20,C,reported,средняя,B,1,H5126,
 Gbe0b7ce300,lukoil,kaspi_bank,control,,2001-12,,,,70.0,CSBN02LUKR,A,fact,высокая,A,1,H1328,H-TSKHAI-CASPIAN
 G38b9aea193,lukoil,kvk_petroleum,sale,2020,2020,2020,,,50.0,S120L_WM,D,reported,низкая,C,1,H5120,
@@ -3826,6 +3993,7 @@ G2e288eeb8d,lukoil,lukarco,found,1997,1997,1997,,,54.0,S120L_ARCO10K97,A,fact,в
 G2e4a4f4707,lukoil,mittal_investments,sale,2007-04,2007-04,2007-04,980000000.0,USD,50.0,S119E_LUKFS08,A,fact,высокая,A,1,H4834,
 Ge79d27b31c,lukoil,nelson,acquire,2005-10-03,2005-10-03,2005-10-03,,,65.6,LUK051003,A,fact,высокая,A,1,H1146,H-NELSON-EII-TRACE
 Gfebdf08222,lukoil,nelson,own,2005-10-14,2005-10-14,,,,57.6,GLOBE05A,C,reported,средняя,B,1,H1148,H-KORINTH-2000;H-NELSON-EII-TRACE
+G0688f6b87f,lukoil,nelson,own,2013-03-22,2013-03-22,,,,50.0,S124O_SINO6K13,A,fact,высокая,A,1,H6082,
 Gb6bfcfcc18,lukoil,sibakadembank,sale,2001-12,2001-12,2001-12,,,,CSBN02LUKR,A,reported,средняя,B,1,H1328,H-TSKHAI-CASPIAN
 G97521543c2,lukoil,sinopec,sale,2015-08-20,2015-08-20,2015-08-20,1087000000.0,USD,50.0,S120L_LUK15,A,party,низкая,C,1,H5134,
 G64705e5881,lukoil,tco,acquire,1997-03,1997-03,1997-03,,,5,CCG99,B,fact,средняя,B,1,H073,
@@ -3924,6 +4092,8 @@ Gbbec5f1eae,maklakovo_ldk,investfond_kz,issue,2008-05,2008-05,2008-05,1995000000
 G6c5a411159,maktaaral,turanalem,own,2001-01-01,2001-01-01,,,,9,BTAK;KASE131506,A,fact,высокая,A,2,H317,
 G417be8922a,maktaaral,turanalem,own,2002-01-01,2002-01-01,,,,6.76,BTA02L,C,fact,средняя,B,1,,
 G6f10f00c1f,maktashi,neftekhimbank_shymkent,pledge,1998-02,1998-02,1998-02,,,,S119A_PAN02_17,C,reported,средняя,B,1,H5471,
+G9425acb5f0,mama_too_almaty,neftebank,own,2002-01-01,2002-01-01,,,,9.11,S124F_KASE100283,B,fact,средняя,B,1,H6004,
+G39a1cbbce1,mama_too_almaty,neftebank,own,2002-07-01,2002-07-01,,,,9.24,S124GF_KASE103354,B,fact,средняя,B,1,H6013,
 G6b3c34552b,mamin,pm_office,manage,2019-02-21,2022,,,,,elite:WPM,B,fact,средняя,B,1,,
 Ge2913f607d,mandiev_e_o,aziya_avto,own,2020,2020,,,,,beyond:K300,C,fact,средняя,B,1,,
 G6a5d356159,mangistau_investments_bv,eximbank_china,pledge,2009-04-15,2013-07,2009-04-15,,,,S119GE_KMG10,A,fact,высокая,A,1,H5057,
@@ -4037,6 +4207,7 @@ G681eaa10a7,melkombinat_oao,turanalem,own,2001-01,2001-01,,,,8.8,BTAK,A,fact,в�
 G8552a83676,melkombinat_oao,turanalem,own,2002-01-01,2002-01-01,,,,6.64,BTA02L,C,fact,средняя,B,1,,
 Gaec33e6d09,melkombinat_too,turanalem,manage,2001-01-01,2001-01-01,,,,8.8,BTAK;KASE131506,A,fact,высокая,A,2,,
 G998ec7b2ec,melkoservis,adal,manage,1997,1998-02-06,,,,,S114H_PAN9805,C,reported,средняя,B,1,H4690,
+G9a5ee4aa85,mellow_fields,kazakhmys_plc,own,2006-12-14,2006-12-14,,,,4.5,KZM06,A,fact,высокая,A,1,H6049,
 G434f73bee6,menacrest,sky_mobile,own,2008-02-11,2008-02-11,,,,,S114E_VIPFS09,A,fact,высокая,A,1,H4067,
 G1b8dfe8b95,mercury,halyk,acquire,2001-11-20,2001-11-20,2001-11,,,,HAL06;KASE133856,A,fact,высокая,A,2,H129;H284,
 Gf6862c2985,mercury,kazstroyservice,acquire,2005-01-14,2005-02,2005-01-14,,,100.0,N3_KSSMEM06;NEWEUR1711,C,reported,средняя,B,2,H2716;H3475,H-ALMEX-2004-RESALE-FUNDING;H-KSS-HALYK
@@ -4063,6 +4234,7 @@ G307f324ca9,metal_resource_technology,uktmp,own,2012-04-01,2020-12-31,,,,8.0,S11
 G5095d3bdbd,metalou_ltd,ust_kamenogorskii_svintsovo_tsinkovyi_kombinat,manage,1995,1995,,,,,BAIG12,C,reported,средняя,B,1,H545,
 G5298677bd9,metalou_ltd,zyryanovskii_svintsovyi_kombinat,manage,1995,1995,,,,,BAIG12,C,reported,средняя,B,1,H545,
 G79224dd745,metromedia_international,almatv_buyer_2002,sale,2002-05-24,2002-05-24,2002-05-24,9400000.0,USD,50.0,S114A_MMG10Q02,A,fact,высокая,A,1,H3933,
+G8289bdc9d0,metromedia_international,pld_telekom,acquire,1999-09-30,1999-09-30,1999-09-30,305800000.0,USD,100.0,S124T_MMG10K99,A,fact,высокая,A,1,H6138,
 Gc9f2cfaf26,metromedia_international,wtc_buyer_2002,sale,2002-10-02,2002-10-02,2002-10-02,5000000.0,USD,100.0,S122T_MMG10Q02,A,fact,высокая,A,1,H5606,
 Gf23bce577f,mgu,n_subkhanberdin,coincidence,1991,2026,,,,,elite:NURV,B,fact,не свидетельство отношения,D,1,,
 Ga67c4fb98e,mgu,t_kulibayev,coincidence,1992,2026,,,,,elite:NURV,B,fact,не свидетельство отношения,D,1,,
@@ -4077,6 +4249,7 @@ Gc8f2578865,migros_ticaret,ramstor,own,2017-10-30,2017-10-30,,,,100.0,S123L_EBRD
 G5927f1dd01,migros_turk,ramstor,own,1999-03-09,1999-03-09,,,,42.0,IFC9271,A,fact,высокая,A,1,H1648,
 G95dab3e134,minenergo,ipc_uk,permit,1997-04,1997-04,1997-04,,,,S121G_PAN97_15,C,reported,средняя,B,1,H5359,
 G1792150bec,minenergo,kmg,permit,2003-12-29,2003-12-29,2003-12-29,,,,S120L_K114927,C,reported,средняя,B,1,H5130,
+Gdbfb043c69,minenergo,primet_llc,permit,2026-01-13,2026-01-13,2026-01-13,,,,S124GA_FORB2609,C,reported,средняя,B,1,H5962,
 G80d9efb4b1,minenergo,samek,permit,2003,2003,2003,,,,S122K_EM06,C,reported,средняя,B,1,H5497,
 G841f483ff1,minerais,promsyreimport,professional,1991-12,1992-05,,,,,S104R2_USITC2616,A,fact,высокая,A,1,H3800,H-1990
 G4bbebf8161,minfin,asia_gas_chundzha,acquire,2023-10,2023-10,2023-10,,,,elite:EXNG,C,fact,средняя,B,1,,
@@ -4085,6 +4258,7 @@ G40b40bb858,minfin,batys_transit,guarantee,2006-10-19,2006-10-19,2006-10-19,1569
 Gbc4ae8e1dd,minfin,doszhan_temir_zholy,guarantee,2005-08-25,2005-08-25,2005-08-25,21427000000.0,KZT,,S123D_K1005174,A,fact,высокая,A,1,H5699,
 Gc12de21b1f,minfin,eximbank_us,payment,1996-03-13,1996-03-13,1996-03-13,6266314.0,USD,,NEWEUR7;P960308,A,fact,высокая,A,2,H506;H2893,H-GUARANTEED-CREDIT-1990S
 G22c0a2156f,minfin,kazakhinstrakh,found,1995,1995,1995,,,,KZISP20,A,fact,низкая,C,1,H534,
+G94894c6753,minfin,kazakhstan_mortgage_company,own,2005-03-17,2005-03-17,,,,100.0,S124H_KIK05,A,fact,высокая,A,1,H6020,
 G291261975a,minfin,kazzinc,acquire,1997-05-27,1997-05-27,1997-05-27,,,14.0,P890,A,fact,высокая,A,1,H642,
 G63540621a9,minfin,kmg,loan,2004,2004,2004,,,,KMGPRO04,A,calc,низкая,C,1,H2718,H-ALMEX-2004-JUNE-BLOCK;H-ALMEX-2004-RESALE-FUNDING
 G4d95a910b0,minfin,mmg,sale,2001-11-20,2001-11-20,2001-11-20,,,33.33,elite:KH01,C,fact,средняя,B,1,,
@@ -4092,10 +4266,13 @@ G8d6a155539,minfin,nbk,guarantee,1995-03-15,1995-03-15,1995-03-15,5477600000.0,K
 G08b97a8311,minfin,phystech2,acquire,2023-10,2023-10,2023-10,,,100.0,elite:EXNG,C,fact,средняя,B,1,,
 Ge1d241bbb0,minfin,sp_rakhat_otel,guarantee,2000-12-27,2000-12-27,2000-12-27,,,,S122S_P001906,A,fact,высокая,A,1,H5589,
 G9084a587df,ministerstvo_promyshlennosti_i_torgovli,mezhdunarodnaya_kazakhstanskaya_agropromyshlennaya_birzha,permit,1995-03,1995-03,1995-03,,,,R6_DAZ950318,C,reported,средняя,B,1,H3694,H-1990;H-TRADE-FUND
+Gf8c4b4f3b1,ministerstvo_svyazi,altel,permit,1994-02-04,1994-02-04,1994-02-04,,,,S124T_WTC20F98,A,fact,высокая,A,1,H6134,
 Ga19b0bc6ad,minproc_holdings,bakyrchik_gold_plc,found,,,,,,,S117S_NM40,C,reported,средняя,B,1,H4458,
+Gf220aea010,miradore_enterprises,forum_muider,own,2025-09-24,2025-09-24,,,,35.0,S124A_SE2Q26,A,fact,высокая,A,1,H5953,
+G28389a878e,miradore_enterprises,forum_muider,own,2026-11-09,2026-11-09,,,,50.0,S124A_SK3Q26,A,fact,высокая,A,1,H5955,
 G5c56a5acb5,mitsui,cap,own,1997,1997,,,,,IEACASP98;OGJ970721,C,reported,средняя,B,2,H1689;H1892,H-ANSDELL-30;H-CAP-CONTROL;H-CONSORTIUM-NET
 Gcf926ced37,mittal_investments,lukoil,payment,2007-04,2007-04,2007-04,175000000.0,USD,,S119E_LUKFS08,A,fact,высокая,A,1,H4834,
-Gddb152d333,mittal_investments,sinopec,sale,2010-09,2010-09,2010-09,,,50.0,S120L_IFX10,C,reported,средняя,B,1,H5133,
+Gf1a9f6dfea,mittal_investments,sinopec,sale,2010-08,2010-08,2010-08,,,50.0,S120L_IFX10,C,reported,средняя,B,1,H5133,
 Ge61870289a,mma_holding,ooiupa_zhetysu,invest,2008,2009-03-12,2008,7500000000.0,KZT,,S119GD_KASE1068783,B,party,низкая,C,1,H4814,
 G54e9c2e9e9,mma_holding,ooiupa_zhetysu,own,2009-03-12,2009-03-12,,,,100.0,S119D_PAN09_09,C,reported,средняя,B,1,H4787,
 G755dd8edec,mmg,arman,found,1994,1994,1994,,,,S114K_FBIS95055;S116N_OGJARMAN07,C,reported,средняя,B,2,H4190;H4304,
@@ -4153,9 +4330,11 @@ G5e90d1b81a,mmg_head_before,mmg,manage,1995,1997,,,,,MT97MMG,B,fact,средня
 Ge9bc63a085,mobil,mercator_corp,payment,1996-05-17,1996-05-17,1996-05-17,41.0,USD,,DOJW03,B,party,низкая,C,1,H4570,
 G011fa9f958,mobil,shell,jv,1996,1996,,,,12.5,S119E_MOB96,A,fact,высокая,A,1,H4824,
 G33109d29de,mobil,state_kz,payment,1996-05-03,1996-12-31,1996-05-03,546000000.0,USD,,S119E_MOB96,A,reported,средняя,B,1,H5415,
+G528d62c368,mobil,state_kz,payment,1997,1997,1997,200000000.0,USD,,S124O_MOB97,A,calc,низкая,C,1,H6089,
 Gac4b49ff48,mobil,tco,acquire,1996-05-03,1996-05-03,1996,1050,USD млн,25,CCG99;DOJW03,B,fact,средняя,B,2,H072;H299,
 Gdce5c6b814,mobil,tco,own,1997,1997,,,,25,USGS97,B,fact,средняя,B,1,,
 G9cd27139ea,mobil,tulpar_munai,found,1995-04,1995-04,1995-04,,,50.0,S119E_MOB96,A,fact,высокая,A,1,H4824,
+Gb58d4781f1,mobil,tulpar_munai,own,1997-12-31,1997-12-31,,,,25.0,S124O_MOB97,A,fact,высокая,A,1,H6090,
 G1c602139c7,mobil,vaeko_europe,joint,1997-06,1997-06,,,,,S102R2_PAN9706,C,reported,средняя,B,1,H3743,H-OIL
 Ga02f6bb7ed,mobil,vaeko_europe,loan,1995-09,1997-01,1995-09,78000000.0,USD,,DOJG04,B,party,низкая,C,1,H3742,H-OIL
 G1524634e89,mobil,vaeko_europe,own,1997,1997,,,,,DOJG04,B,reported,низкая,C,1,H3742,H-OIL
@@ -4177,6 +4356,7 @@ G88c162a3d1,mukhanov_m_s,unit_telecom,sale,2021-07,2021-08-07,2021-07,,,75.0,S11
 G10d76da1b1,munai_impeks,pnhz,manage,2000-11-15,,,,,49.0,P1723,B,fact,средняя,B,1,H2666,H-OIL
 Gab442b62c1,munai_impex_holding_sa,naftex,own,2001-03-13,2003-03-15,,,,,ICIJNAFTEX,D,reported,низкая,C,1,H2649,H-OIL;H-OIL-TRADERS-2001
 G2560139acf,munai_jv_1991,birzha_tengiz,found,1991-11-21,1991-11-21,1991-11-21,,,,FBIS_911121,C,reported,средняя,B,1,H4348,
+G976a662f60,munai_kapital_aktau,neftebank,own,2002-01-01,2002-01-01,,,,7.34,S124F_KASE100283,B,fact,средняя,B,1,H6004,
 G40ef764c0d,munai_onimderi,kondensat,found,1993-09-29,1993-09-29,1993-09-29,,,,S123GV_P930962,A,fact,высокая,A,1,H5904,
 Gd2ef20fd56,munaigaz,karakudukmunai,found,1995-06-28,1995-06-28,1995-06-28,,,,KRL3_SEC97,A,fact,высокая,A,1,H4314,
 G66a6af4c02,munaigaz,karakudukmunai,own,1995-08-30,1995-08-30,,,,20.0,KRL3_SEC97,A,fact,высокая,A,1,H4191,
@@ -4189,6 +4369,7 @@ G6a15d596e8,munaigaz_1997,shakharmunaigaz,own,2001-01-25,2001-01-25,,,,100.0,S11
 G98252415ff,munaigazinvest,alpha_international_ie,sale,1999-10-04,1999-10-04,1999-10-04,,,35.0,S122K_KSNF11,A,fact,высокая,A,1,H5483,
 G2ff785c3c3,munaigazinvest,kaspiy_neft,found,1997-01-22,1997-01-22,1997-01-22,35000000.0,KZT,35.0,S122K_KSNF11,A,fact,высокая,A,1,H5482,
 G2496cca8b4,munaisystem_inc,aidan_munai,own,2004-05-25,2004-11-09,,,,100.0,S120C_K166836,B,fact,средняя,B,1,H5041,
+G69a558eee6,munaitekhnoservis_too,neftebank,own,2002-01-01,2002-01-01,,,,8.16,S124F_KASE100283,B,fact,средняя,B,1,H6004,
 G40f09ea35d,munivac,central_asia_mining_corp,loan,2008-12-31,2008-12-31,2008-12-31,9320000.0,USD,,S114B_CHAC09,A,fact,высокая,A,1,H3967,
 G096f16331c,munivac,central_asia_mining_corp,loan,2009-12-31,2011-12-31,2009-12-31,8320000.0,USD,,S114B_CHAC09,A,fact,высокая,A,1,H3967,
 G767cdd51e1,munivac,central_asia_mining_corp,own,2004-04-14,2006-04-08,,,,50.0,S114B_CH0404,A,fact,высокая,A,1,H3963,
@@ -4371,6 +4552,9 @@ G005f9cdf2b,nations_energy,karazhanbas,own,2006-12-29,2006-12-29,,,,94.6,CITICRE
 G48190fffb8,nations_energy,karazhanbas,sale,2001-09-21,2001-09-21,2001-09-21,10000000.0,USD,,S114K_KASE101340,A,fact,высокая,A,1,H4184,
 G97995789bd,nations_energy,nations_petroleum_dev,own,,,,,,,S117V_ICIJ_NPD,D,reported,низкая,C,1,H4574,
 G3cc94ef1d9,nations_energy,state_kz,payment,1997-04-10,2000-03-12,1997-04-10,45000000.0,USD,,S114K_KASE127478,A,fact,высокая,A,1,H4179,
+G9bda7a4755,natsionalnaya_komissiya_po_tsennym_bumagam,vzaimny_fond_khalyk_kapital,permit,1999-11-15,1999-11-15,1999-11-15,,,,S124F_KASE85415,B,fact,средняя,B,1,H6009,
+G50554e9f5a,natsionalnyi_innovatsionnyi_fond,karaganda_pharm_buyer_2011,sale,2011,2011,2011,585000000.0,KZT,33.3,S124P_FORB1201,C,reported,средняя,B,1,H6114,
+Gc154876dda,natsionalnyi_innovatsionnyi_fond,karaganda_pharm_complex,invest,,2011,,338400000.0,KZT,33.3,S124P_FORB1201,C,reported,средняя,B,1,H6114,
 Gedb11499b1,nauryz_sk,kaspi_bank,own,2003-12-30,2003-12-30,,,,6.01,CSBN03DEC,A,fact,высокая,A,1,H1343,H-CASPIAN-FLOODGATE;H-HALYK-CASPIAN-REGISTER;H-TSKHAI-CASPIAN
 Gd36e9382af,nauryz_sk,kaspi_bank,own,2004-10-01,2004-10-01,,,,5.63,KASE162400,A,fact,высокая,A,1,H2135,H-CASPIAN-SELFHELD;H-KUAT-CASPIAN-RE
 G3160f5870d,nauryzkapital,agroprombank,own,,2004-11,,,,100.0,S115_PAN0444,C,reported,средняя,B,1,H4220,
@@ -4390,13 +4574,16 @@ G676392b019,nbk,halyk,loan,2000-12,2000-12,2000-12,671000000.0,KZT,,S115_PAN0048
 G67b9cc02e0,nbk,halyk,loan,2001-12,2001-12,2001-12,2578000000.0,KZT,,KN99164;S115_PAN0148,C,reported,средняя,B,2,H1394;H4224,H-AI
 G9029ef3eb8,nbk,halyk,permit,2003-09-19,2003-09-19,2003-09-19,,,,KASE112979,A,fact,высокая,A,1,H1396,H-KZIS;H-KZIS-2001-PRICE;H-NPF-BIRLIK
 G2d0607ef67,nbk,halyk,sale,2005,2005,2005,,,13.745,NBKNPC05RR,A,calc,низкая,C,1,H1247,H-NPC-STAKE
+G0ce18a58cf,nbk,kazakhstanskaya_fondovaya_birzha,found,1993-11-17,1993-11-17,1993-11-17,,,,S124B_KASEBOOK,B,reported,средняя,B,1,H5976,
 G979e2b58c5,nbk,kazkommerts_ziraat_interneshnl_bank,found,1993-01,1993-01,1993-01,,,,R6_DAZ930116,C,reported,средняя,B,1,H3696,H-TRADE-FUND
 G72774a42d5,nbk,kmg,loan,2009-07,2010-11-01,2009-07,180500000000.0,KZT,,S119GE_KMG10,A,fact,высокая,A,1,H5434,
 Gca5e86a3d8,nbk,komirbank,permit,2001-12-12,2001-12-12,2001-12-12,,,,KN99164,C,reported,средняя,B,1,H1394,H-AI
+Gdbfbfe3c53,nbk,minfin,sale,2005-03-09,2005-03-09,2005-03-09,,,100.0,S124H_KIK05,A,fact,высокая,A,1,H6020,
 G32dd87f55b,nbk,natsionalnyi_protsessingovyi_tsentr,own,2004,2004,,,,80.6,NBKNPC05RR,A,fact,высокая,A,1,H1247,H-NPC-STAKE
 G511901ef5e,nbk,natsionalnyi_protsessingovyi_tsentr,own,2005,2005,,,,66.9,NBKNPC05RR,A,fact,высокая,A,1,H1247,H-NPC-STAKE
 G48de50337e,nbk,neftekhimbank_shymkent,permit,2000-04-19,2000-04-19,2000-04-19,,,,S116O_KASE93973,A,fact,высокая,A,1,H4359,
 G8eb386a722,nbk,nurbank,aid,2020,2020,,,,,elite:NTGB,B,fact,средняя,B,1,,
+G729b932b72,nbk,problem_loans_fund,own,2017-04-04,2017-04-04,,,,,S124H_P167,A,fact,высокая,A,1,H6031,
 Gc26d42914b,nbk,respublikanskii_torgovyi_dom_yntymak,loan,1992,1992,1992,500000000.0,RUB,,FBIS_920609,C,reported,средняя,B,1,H2824,H-1990;H-GUARANTEED-CREDIT-1990S
 G0447b21a55,nbk,state_kz,loan,1995-03-15,1995-03-15,1995-03-15,5477600000.0,KZT,,FBIS_950331,B,fact,средняя,B,1,H2837,H-GUARANTEED-CREDIT-1990S
 G888e41abe2,nbk,tekhnopolisbank,loan,1993-03-19,1993-03-19,1993-03-19,10000000000.0,RUB,,ELIMCOURT98,B,reported,средняя,B,1,H2867,H-1990
@@ -4414,11 +4601,14 @@ G7b695d199d,neftekhimbank_moscow,neftekhimbank_shymkent,found,1990,1990,1990,,,,
 Gecbfcd4673,neftekhimbank_moscow,neftekhimbank_shymkent,own,1997-11-05,1998-05-29,,,,51.0,PANOR97_43,C,reported,средняя,B,1,H4357,
 G4e6f647e1d,neftekhimbank_shymkent,maktashi,loan,1998-02,1998-02,1998-02,1500000.0,USD,,S119A_PAN02_17,C,reported,средняя,B,1,H5471,
 G8d4ea30a08,nelson,arman,acquire,2004-11,2004-11-30,2004-11,1400000000.0,KZT,50.0,KASE165246,B,reported,средняя,B,1,H3478,H-OIL-NOTES
+G0d19240828,nelson,arman,own,2013-03-22,2013-03-22,,,,100.0,S124O_SINO6K13,A,fact,высокая,A,1,H6082,
 G2316c7d058,nelson,caih,suspected,2000-10-10,2000-10-10,,,,31.0,WSJ001010,C,reported,низкая,C,1,H3523,H-CAIH-KKB-FUNDS;H-NELSON-ADVANCE
 G52254329e3,nelson,kazakhoil_aktobe,own,2001-12-05,2001-12-05,,,,50.0,KASE99047,C,reported,средняя,B,1,H1158,H-NELSON-HSBK
 G9146af28aa,nelson,tenge_sp,suspected,2000-10-10,2004,,,,31.0,Q3_KNOC04;WSJ001010,C,reported,низкая,C,2,H3523;H3577,H-CAIH-KKB-FUNDS;H-NELSON-ADVANCE;H-NELSON-CAII-STAGE
 Gf059e259ac,nelson_gold,kazakhoil_aktobe,acquire,2000-06-15,2000-06-15,2000-06-15,,,50.0,KASE89097,C,reported,средняя,B,1,H1427,H-KORINTH-2000;H-NELSON-CAII-STAGE
 G2b65486644,nelson_gold,kazakhoil_aktobe,suspected,2000-06-15,2000-06-15,,,,50.0,S98_PAN00_24,C,reported,низкая,C,1,H3528,H-NELSON-HSBK
+G46694a1339,neotekfarm,karaganda_pharm_complex,own,2017-10,2017-10,,,,,S124P_FORB1711,C,reported,средняя,B,1,H6118,
+Geea985ef3f,neotekfarm,nur_mai_farmatsiya,own,2017-10,2017-10,,,,,S124P_FORB1711,C,reported,средняя,B,1,H6119,
 G21c1a281b5,neowice_llp,halyk,own,2005-02-01,2005-02-01,,,,,HAL05P,A,fact,высокая,A,1,H2392,H-ALMEX-2004-RESALE-FUNDING
 Gcb80e122a1,new_asia_investment_group,uktmp,own,2012-04-01,2020-12-31,,,,9.99,S114I_K1165147,B,fact,средняя,B,1,H4136,
 Gb72e646edf,new_century_holding,capital_real_estate,found,1995,1995,1995,,,51.0,S123L_FORBCAP,C,party,низкая,C,1,H5764,
@@ -4432,6 +4622,7 @@ Gda04415c2f,new_power_systems_ltd,rosdale_pte_ltd,sale,2012,2012,2012,,,100.0,S1
 G995710843c,new_power_systems_ltd,sghk,own,2005,2012,,,,100.0,S117S_KURS17,C,reported,средняя,B,1,H4475,
 Gb471961cd6,new_tech,astel,succession,2001-11-05,2001-11-05,2001-11-05,,,,ASTLPROS04,A,fact,высокая,A,1,H2317,
 G5854cd16a2,new_wave_ventures,astel,loan,1999,2005,1999,,,,ASTLMEM06,A,fact,высокая,A,1,H2343,
+G78be565749,news_america,pld_telekom,own,1999-09-30,1999-09-30,,,,38.0,S124T_MMG10K99,A,fact,высокая,A,1,H6138,
 Gc72b0b2f60,nimir_petroleum,cnpc,sale,2003-08,2003-08,2003-08,,,35.0,S120C_K115755,C,reported,средняя,B,1,H5056,
 G7327593a6a,nimir_petroleum,texaco,sale,1998-09-23,1998-09-23,1998-09-23,,,65.0,S120C_MEES98,C,reported,средняя,B,1,H5055,
 G2260578637,nippon_avto,altyn_tan,suspected,1999-07-02,2000-10-01,,,,,BCC00,A,calc,низкая,C,1,H4337,
@@ -4440,6 +4631,8 @@ G6706f02549,nippon_paint,alina_mat,acquire,2024-01,2024-01,2024-01,,,75.0,elite:
 Ga957444c86,nova_resources_ag,zhezkent,own,2001-03-07,2001-03-07,,,,65.0,S120S_KASE93991,C,reported,средняя,B,1,H5191,
 Ge4a36c63d7,novachuk,apro_limited,manage,2004-03-28,2004-03-28,,,,,S121Q_APROAR,A,fact,высокая,A,1,H5446,
 G1f5df9d76f,novachuk,harper_finance,acquire,2005-05,2005-05,2005-05,135000000.0,USD,41.0,S114H_GW10,D,reported,низкая,C,1,H4102,
+Gddbf84741a,novachuk,harper_finance,beneficial,2006-12-14,2006-12-14,,,,44.94,KZM06,A,fact,высокая,A,1,H6049,
+Gfd11555d81,novachuk,harper_finance,beneficial,2009-03-30,2010-03-29,,,,100.0,S124K_KZM08,A,fact,высокая,A,1,H6051,
 G8d3538b6b2,novachuk,harper_finance,own,2005-11-17,2005-11-17,,,,44.94,KZMACC04,A,fact,высокая,A,1,H2007,H-HALYK-FUTURECAPITAL-KZMS
 G7d79672fbe,novachuk,kazakhmys_corp,acquire,,,,,,,KZMH,D,fact,низкая,C,1,H008,
 Ga5fdda5fdd,novachuk,kazakhmys_plc,own,2005,2014,,,,,elite:HK11;elite:KKZ06;elite:WKAZ,A,fact,высокая,A,3,,
@@ -4454,12 +4647,14 @@ G959c8becd9,novyi_mir_limited,nurbank,own,2006-10-01,2006-10-01,,,,8.17,S114A_KA
 G0c0d319d32,npc_munai,mortuk_munai,succession,2001-11-07,2001-11-07,2001-11-07,,,,S117T_P1415,A,fact,высокая,A,1,H4497,
 Gd4b41c1f9c,npf_bta_kazakhstan,astana_finance,own,2006-01-01,2006-01-01,,,,9.37,S119EB_KASE188657,A,fact,высокая,A,1,H4993,
 G1a4e91c09b,npf_bta_kazakhstan,astana_finance,own,2009-04-01,2009-04-01,,,,6.88,S119GD_KASE1072563,B,fact,средняя,B,1,H4789,
+G347e5ca656,npf_philip_morris_kz,npf_abn_kmg,succession,2004-12,2004-12,2004-12,,,,S124GT_KASE168012,B,reported,средняя,B,1,H6149,
 G566738ea06,npf_ularumit,astana_finance,own,2009-04-01,2009-04-01,,,,19.39,S119GD_KASE1072563,B,fact,средняя,B,1,H4789,
 Ga5a481af33,ns_too,agroprombank,invest,2001-03,2001-03,2001-03,,,25.0,S115_PAN0112,C,reported,средняя,B,1,H4219,
 G185bc658a3,nsbk_grupp,halyk,manage,1999-01-15,1999-01-15,,,,,U980004003,A,reported,средняя,B,1,H2951,H-HALYK-MANAGEMENT-CONTROL-1999;H-HALYK-STRATEGIC-TARGET
 G5ef06d5d4a,nsbk_grupp,halyk,suspected,1998-09-29,1998-09-29,,,,,S106R1_NSBK965,A,fact,низкая,C,1,H3827,H-DELTA;H-HALYK-STRATEGIC-TARGET
 G09ba82fe72,nuker,alvz,acquire,2000,2000,2000,,,,ALVZ06,A,fact,низкая,C,1,H532,
 G43182c3d18,nurbank,extraplast_td,loan,2003,2003,2003,,,,S119C_PAN04_27,C,reported,средняя,B,1,H4751,
+G18e0de5ce4,nurbank,khimfarm,own,2006-01-01,2006-01-01,,,,30.19,S124P_K188766,B,fact,средняя,B,1,H6104,
 G5e8d6a2d0e,nurbank,kominvest,own,2002-03-07,2002-03-07,,,,,RFN_020308,C,reported,средняя,B,1,H2865,H-ALIYEV-KULIBAYEV-EARLY-ALLIANCE
 G4996cbecff,nurbank,mmg,loan,,2009-11-25,,,,,S121Q_MMGFS09,A,fact,высокая,A,1,H5436,
 G353c15b8cb,nurbank,mmg,loan,2003,2003,2003,678000000.0,KZT,,MMGQ403,A,fact,высокая,A,1,H3707,H-CAP-CONTROL;H-MMG-CASH
@@ -4482,6 +4677,7 @@ G2024b5f869,nurkadilov,alma_atinskii_gorispolkom,manage,1989-08,1989-08,,,,,N4_P
 G1b770a691b,nurkadilov,orgkomitet_festivalya_altyn_alma_1989_goda,manage,1989-08,1989-08,,,,,N4_PRAVDA89;R1_DAZ890829,C,reported,средняя,B,2,H3496;H3628,H-1990;H-FUND-PEOPLE-CAPITAL
 G8c927cc37b,nurzhanov,galaz,acquire,2022-03,2022-03,2022-03,,,99.9,elite:D23,C,fact,средняя,B,1,,
 G4d22d67039,nurzhanov,kusto,own,2020,2026,,,,,elite:F20;elite:F26,B,fact,средняя,B,2,,
+Gdb1848ace2,nwe_capital_cyprus,wtc,own,1998-12-31,1998-12-31,,,,100.0,S124T_WTC20F98,A,fact,высокая,A,1,H6137,
 G3d9fd91ac8,o_erzhanov,halyk,manage,2000,,,,,,KASE87140,C,reported,средняя,B,1,H3042,H-MANAGERIAL-NETWORK
 G66b9deacc4,o_erzhanov,kazpochta,manage,2000-02-28,2000-02-28,,,,,KASE87140,C,reported,средняя,B,1,H3042,H-MANAGERIAL-NETWORK
 G16d0ec450a,o_erzhanov,minfin,manage,1998-06-18,1998-06-18,,,,,P559,B,fact,средняя,B,1,H3109,H-EARLY-NETWORK
@@ -4500,10 +4696,17 @@ G75fd75e538,ogay,altynalmas,sale,2020-11,2020-11,2020-11,,,,S123G_FORBES210602,C
 Gfb81d04a64,ogay,artykbaev,sale,2025-12-05,2025-12-05,2025-12-05,,,99.9,elite:KAPKC;elite:P26;elite:ULKZ,C,fact,средняя,B,3,,
 G59cd9d0a9c,ogay,cuprum_netherlands_holding,own,2014-07-23,2014-10-31,,,,,S120GA_KMZ14,A,fact,высокая,A,1,H5198,
 Gcadeb88f0b,ogay,financial_services_bv,own,2020-11,2020-11,,,,30.0,S123G_FORBES210602,C,reported,средняя,B,1,H5730,
+Ge528691172,ogay,harper_finance,beneficial,2006-12-14,2006-12-14,,,,5.06,KZM06,A,fact,высокая,A,1,H6049,
+G7c7921dc1e,ogay,karazhyra,acquire,2017-03,2017-03,2017-03,,,10.1,S124A_KZHR16,A,fact,высокая,A,1,H5946,
+G8f913866b7,ogay,karazhyra,own,2016-12-31,2016-12-31,,,,10.0,S124A_KZHR16,A,fact,высокая,A,1,H5945,
+G2847d375c4,ogay,karazhyra,own,2019-12-31,2025-12-31,,,,20.1,S124A_KZHR20,A,fact,высокая,A,1,H5948,
 G01d0f48c75,ogay,karazhyra,own,2020,2026,,,,,beyond:K300;elite:F20;elite:F26,B,fact,средняя,B,3,,
 Gf093276b95,ogay,kazakhaltyn,own,2020,2020,,,,,beyond:K300,C,fact,средняя,B,1,,
 G9778430051,ogay,kazakhmys_corp,manage,1999-06-27,1999-06-27,,,,,S116P_K83718,B,fact,средняя,B,1,H4369,
+G2bb7b9f728,ogay,kazakhmys_corp,manage,2009,2009,,,,,S124K_KZM09,A,fact,высокая,A,1,H6063,
 Ge4277074ff,ogay,kazakhmys_corp,own,2020,2025,,,,,elite:F20;elite:KAPKZ,B,fact,средняя,B,2,,
+G2cbb5fb340,ogay,kazakhmys_corp,payment,2009,2009,2009,5000000.0,USD,,S124K_KZM09,A,fact,высокая,A,1,H6063,
+Ga5e478ede1,ogay,kazakhmys_corp,payment,2010-03-29,2010-03-29,2010-03-29,20000000.0,USD,,S124K_KZM09,A,fact,высокая,A,1,H6063,
 G1d9abd595c,ogay,kazakhmys_plc,own,2011,2014,,,,,elite:HK11;elite:KKZ13;elite:WKAZ,A,fact,высокая,A,3,,
 Gcd6f63c275,ogay,ulytau_nan,acquire,2019-05,2019-05,2019-05,,,,elite:D22,C,fact,средняя,B,1,,
 Gb170eccfd7,ogay,virazh,acquire,2021-07,2021-07,2021-07,,,100.0,elite:D22,C,fact,средняя,B,1,,
@@ -4533,8 +4736,10 @@ G3be58efee6,oman_oil_company,mestorozhdenie_dunga,invest,2000-02,2000-02,2000-02
 G3ba202a9b3,oman_oil_company,state_kz,professional,1992,1992,,,,,S123V_WSJ95,C,reported,средняя,B,1,H5901,
 G37eaeb0279,oman_state,caspian_pipeline_consortium,own,1995-01-16,1995-01-16,,,,33.0,S121E_FBIS950117,C,reported,средняя,B,1,H5908,
 G48b9e78a04,omarov_bi,bi_group,own,2003,2026,,,,,elite:F26;elite:FBI,B,fact,средняя,B,2,,
+Gb214edcf19,omarov_bi,bi_group,own,2023-09-15,2023-09-15,,,,7.7,S124H_BITEASER,B,reported,средняя,B,1,H6041,
 G2f74265747,omarov_bi,rakhimbaev,joint,1991,2017,,,,,elite:FBI,B,party,низкая,C,1,,
 Gb23fafe7e2,ontustik_ao,sastyubcement,own,1998-12-18,1998-12-18,,,,31.6,S102R2_PAN9849,C,reported,средняя,B,1,H4694,
+G19d59793a9,ontustik_gaz_ipf_holders,ontustik_gaz,own,1999-05-07,1999-05-07,,,,,S103A1_PAN9918,C,reported,средняя,B,1,H6011,
 G6db9dc8c4f,ordabasy,altyn_alma_susyn,own,2002,2002,,,,78.0,PANOR02_30,C,reported,средняя,B,1,H2777,H-1990;H-ALTYN-ALMA-SURVIVAL
 Gfc788805cf,ordabasy_corp,agroprombank,pledge,2002,2002,2002,,,51.04,S123M_KASE105675,A,fact,высокая,A,1,H5797,
 Ge30589d93f,ordabasy_corp,buyer_ukaz_2004,sale,2004-01,2004-01,2004-01,,,49.42,S123M_KASE189932,A,fact,высокая,A,1,H5798,
@@ -4552,6 +4757,7 @@ G72ed06f4fa,orsu_metals,polymetal_ru,sale,2009-06,2009-11-02,2009-06,20000000.0,
 G48d1f6becd,oryx_energy,arman,found,1994,1994,1994,,,,S116N_OGJARMAN07,C,reported,средняя,B,1,H4304,
 G6cd33ffa71,oryx_energy,arman,own,1994,1999-02-26,,,,50.0,PANOR04_47,C,reported,средняя,B,1,H4303,
 G00ea44b600,oryx_energy,arman,own,1995-03-22,1995-03-22,,,,50.0,S116N_ORYX10K94,A,fact,высокая,A,1,H4305,
+Gcbb8f21c59,oryx_energy,caspian_pipeline_consortium,own,1997-12-31,1997-12-31,,,,1.75,S116N_ORYX10K97,A,fact,высокая,A,1,H6092,
 G066e66198d,oryx_energy,exxon,sale,1995-09,1995-09,1995-09,,,50.0,S116N_ORYX10K97,A,fact,высокая,A,1,H4306,
 G1aaf92c3c6,osalia_invest_trade_sa,kaspi_bank,own,2006-01-01,2006-01-01,,,,7.98,KASE188486,A,fact,высокая,A,1,H1753,H-TSKHAI-CASPIAN
 G84bdb233a8,oskolskii_elektrometallurgicheskii_kombinat,lebedinskii_gok,own,1998-08-06,1998-08-06,,,,,KOMM98LEB,B,reported,средняя,B,1,H573,
@@ -4596,10 +4802,10 @@ G67b8115d8e,perfetto_investments_b_v,kazchrome,own,2004-10-01,2004-10-01,,,,,KZC
 Gdc748a009a,perfetto_investments_b_v,kazchrome,own,2005-10-01,2005-10-01,,,,26.37,S121E_KASE183909,B,fact,средняя,B,1,H5330,
 G7aa450bd62,perfetto_investments_b_v,zhairem,own,2004-08-12,2005-08-26,,,,99.8,S114I_K164497,B,fact,средняя,B,1,H4128,
 Gbb6bf9e5d2,perry,kazakhmys_corp,acquire,2004-08-16,2004-08-16,2004-08-16,100000000.0,USD,,P66SCT2004,A,fact,высокая,A,1,H1961,
-Gd3aa11089e,perry,kazakhmys_plc,acquire,2006-12,2006-12,2006-12,,,,KZM06,A,fact,низкая,C,1,H310,
+G3aed3436b3,perry,kazakhmys_plc,acquire,2006-12-14,2006-12-14,2006-12-14,,,,KZM06,A,fact,высокая,A,1,H310,
 G4055de17d1,perry,kazakhmys_plc,own,2004-12-31,2004-12-31,,,,38.0,S114H_GW10,D,reported,низкая,C,1,H4101,
 Gcb9112aa98,perry,kazakhmys_plc,own,2005-11-17,2005-11-17,,,,15.6,KZMACC04,A,fact,высокая,A,1,H2007,H-HALYK-FUTURECAPITAL-KZMS
-Gc7b1ea0f2e,perry,kazakhmys_plc,own,2006-12,2006-12,,,,4.6,KZM06,A,fact,низкая,C,1,H310,
+G6e00fbe7da,perry,kazakhmys_plc,own,2006-12-14,2006-12-14,,,,4.6,KZM06,A,fact,высокая,A,1,H310,
 Ga58321ff72,perry,kazakhmys_plc,own,2011-06,2011-06,,,,,KZM11,A,fact,высокая,A,1,,
 G7557d4bc77,petrochina,cnpc_exploration_development,invest,2005-12,2005-12,2005-12,20741250000.0,CNY,50.0,S119E_PTR6K05,A,fact,высокая,A,1,H4828,
 G35a388baa2,petrokaz_ltd,shymkent_tyre,acquire,2000,2000,2000,,,,S119D_PAN08_15,C,reported,средняя,B,1,H4800,
@@ -4615,15 +4821,19 @@ G8145dfab81,philip_morris,philip_morris_holland,own,1995-11-06,1995-11-06,,,,100
 G868d764c15,philip_morris,state_kz,payment,1993-10-28,1993-10-28,1993-10-28,45069000.0,USD,,S120GM_PMBOARD,A,fact,высокая,A,1,H5166,
 G259ca3ca60,philip_morris_holland,almaty_tobacco,own,1993-12-31,1993-12-31,,,,97.86,S120U_CL95,A,fact,высокая,A,1,H5257,
 G0a1371c646,philip_morris_holland,almaty_tobacco,own,1995-11-06,1995-11-06,,,,99.0,S120U_CL95,A,fact,высокая,A,1,H5257,
+G9cced5490b,philip_morris_holland,almaty_tobacco,own,1999-05-13,1999-05-13,,,,99.31,S124T_PMLIST99,A,fact,высокая,A,1,H6144,
+Gae95ac3f65,philip_morris_kazakhstan,abn_kz,sale,2004-10-04,2004-10-04,2004-10-04,,,100.0,S124T_KASE162120,B,fact,средняя,B,1,H6145,
 G94b2391a05,phillips_petroleum,north_caspian_project,acquire,1998-09-14,1998-09-14,1998-09,,,7.1,PANOR98_36;S122P_PHIL10K98,A,fact,высокая,A,2,H5510;H5513,
 G744822b684,pirmatov,nbk,manage,2022,2023,,,,,elite:WNB,B,fact,средняя,B,1,,
 Gb7fc14d171,pkl,altyn_alma_juice,found,1993-11-17,1993-11-17,1993-11-17,,,,R1_DAZ931120,C,reported,средняя,B,1,H3634,H-1990;H-ALTYN-ALMA-SURVIVAL
 G4fe2bafb02,placer_dome,placer_kazakhstan,own,1995-08-09,1995-08-09,,,,55.0,S117S_FT9508,C,reported,средняя,B,1,H4466,
 Gb91ae846cf,pld_telekom,monogram_finance_group,loan,1995,1995,1995,3000000.0,USD,,S122T_PLD10K96,A,fact,высокая,A,1,H5601,
+Gc1c984f73e,pld_telekom,nwe_capital_cyprus,own,1998-12-31,1998-12-31,,,,100.0,S124T_WTC20F98,A,fact,высокая,A,1,H6137,
 G9056025a36,pld_telekom,wtc,acquire,1994-03-18,1994-03-18,1994-03-18,30000000.0,USD,100.0,S122T_PLD10K96,A,fact,высокая,A,1,H5599,
 G1fb9a3c5ad,pls_tm,almatinskii_zavod_tyazhelogo_mashinostroeniya,own,2023,2023,,,,54.67,S123M_CMN_AZTM,C,reported,средняя,B,1,H5801,
 Gf22ca32b45,pnhz,kazakhstan_kommertsiya,found,1989,1989,1989,,,,PANOR01_40,C,party,низкая,C,1,H5913,
 G6040d4d817,pole_co,gruppa_aton,sale,2002-04,2002-04,2002-04,,,76.31,KRL4_KASE101674,A,fact,высокая,A,1,H3399,H-KRAMDS-CAPITAL-REDISTRIBUTION
+G4d507518a1,polpharma,khimfarm_owner_2011,acquire,2011-09-20,2011-09-20,2011-09-20,,,,S124P_K1147069,B,reported,средняя,B,1,H6115,
 Gf209cb3ca6,polymetal_international,mptl_mining,own,2014-09-04,2014-09-04,,,,,S121Q_POLYCOMP14,A,fact,высокая,A,1,H5439,
 Gc45c884592,polymetal_international,orion_minerals,acquire,2016-08-01,2016-08-01,2016-08-01,,,100.0,S123GG_POLY160802,A,party,низкая,C,1,H5741,
 G8f3e3b785f,polymetal_international,sumeru_gold_bv,issue,2014-09-04,2014-09-04,2014-09-04,300000000.0,USD,7.45,S121Q_POLYCOMP14,A,fact,высокая,A,1,H5439,
@@ -4644,6 +4854,7 @@ Gf1ae9dc415,president_rk,mvs,permit,1992-05-12,1992-05-12,1992-05-12,,,,S105R1_N
 Ge0e0df4db1,president_rk,tco,permit,1993-04-06,1993-04-06,1993-04-06,,,,S109A1_U931168,A,fact,высокая,A,1,H3899,H-1990;H-OIL
 G525cdc1f5e,prg_bottlers,npf_korgau,acquire,2004-03-26,2004-03-26,2004-03-26,,,25.0,S123L_KASE152212,A,reported,средняя,B,1,H5755,
 G518a27f6c4,prikaspiiskoe_proizvodstvenno_tekhnicheskoe_upravlenie_svyazi,kaztranscom,succession,1993,1993,1993,,,,KTCMEM04R,A,fact,высокая,A,1,H2349,
+Gf0b5785475,primet_llc,forum_muider,sale,2026-11-09,2026-11-09,2026-11-09,,,30.0,S124A_SK3Q26,A,fact,высокая,A,1,H5955,
 Gc307ad14f0,princess_resources,consolidated_mines_kazakhstan,acquire,1995-08-09,1995-08-09,1995-08-09,,,,S117S_FT9508,C,reported,средняя,B,1,H4466,
 Gfd137466fa,prodcorp,ak_biday_terminal,acquire,2005-05-20,2005-05-20,2005-05-20,,,49.0,S119C_PAN05_25,C,party,низкая,C,1,H4752,
 G443f27bf9f,prodcorp,ak_biday_terminal,own,2004-12-31,2004-12-31,,,,51.0,S119C_PAN05_25,C,reported,средняя,B,1,H4752,
@@ -4652,6 +4863,7 @@ Gb475ef72a2,prodcorp,akkol_elevator,acquire,1999-07-14,1999-09-22,1999-07-14,227
 G30a97d5807,prodcorp,asyl_biday,control,2005-07-01,2005-07-01,,,,,S119C_PAN05_25,C,reported,средняя,B,1,H4752,
 G2d49267e73,prodcorp,societe_generale,professional,2003-12,2003-12,,,,,S117R_K114659,C,reported,средняя,B,1,H4437,
 Gce9f3e318a,prominvest_vko,opytny_svinets_zavod,own,,,,,,,S119C_PAN04_14,C,reported,средняя,B,1,H4760,
+Gcaf4e2ce5e,promstroibank_kazssr,turan_bank,succession,1991-07-24,1991-07-24,1991-07-24,,,,S124B_P910444,A,fact,высокая,A,1,H5963,
 G5896cc4292,promyshlennaya_strakhovaya_gruppa,kazakhinstrakh,succession,2002-06-06,2002-06-06,2002-06-06,,,,KZISP20,A,fact,низкая,C,1,H534,
 Gcb07d753cf,promyshlennye_investory,agromashkholding,own,2005,,,,,91.86,KSON08AGRO,C,reported,средняя,B,1,H2143,H-AGROMASH-BANK-FUNDED
 G583e8c18e7,promyshlennye_investory,sibmashkholding,joint,2003-10-22,2003-10-22,,,,,RG03AGRO,C,party,низкая,C,1,H2142,H-AGROMASH-BANK-FUNDED
@@ -4772,6 +4984,7 @@ Gdad1d8ed69,rakhat,rakhat_shymkent,own,2004-01-29,2004-01-29,,,,100.0,S117U_KASE
 Gfd868c4d3d,rakhat_shymkent,alliance_bank,own,2003-02-17,2003-02-17,,,,9.0,KASE107638,A,fact,высокая,A,1,H191,
 Gcca3183828,rakhat_shymkent,alliance_bank,own,2004-01-29,2004-01-29,,,,5.0,S117U_KASERAHT04,B,fact,средняя,B,1,H4534,
 G354a05525d,rakhimbaev,bi_group,own,1995,2026,,,,,elite:F26;elite:FBI,B,fact,средняя,B,2,,
+G7461fbebba,rakhimbaev,bi_group,own,2023-09-15,2023-09-15,,,,70.7,S124H_BITEASER,B,reported,средняя,B,1,H6041,
 Gc98f0cbfa2,rakhimbaev,chocofamily,own,2020,2020,,,,,elite:F20,B,fact,средняя,B,1,,
 Gcf8bcdd2d0,rakhimbaev,quantum_stem,own,2025,2025,,,,,elite:FBI2,B,fact,средняя,B,1,,
 Ga33a33a490,rakhimov_r_g,tengri_bank,own,2020,2020,,,,,beyond:K300,C,fact,средняя,B,1,,
@@ -4779,11 +4992,11 @@ Ga309c14e19,rakhimzhan,halyk,acquire,2001-11-20,2001-11-20,2001-11,,,,HAL06;KASE
 G9c6f825a8e,rakhimzhan,state_kz,payment,2001-11,2001-11,,,,,HAL06,A,fact,высокая,A,1,,
 G7992a8f08d,rakishev,alnair,acquire,2015-12-29,2015-12-29,2015-12-29,,,,S114E_FORBRAK15D,C,reported,средняя,B,1,H4060,
 G846df64cef,rakishev,asambaev_r,sale,2025-04,2025-04,2025-04,,,,elite:P25;elite:P26,C,fact,средняя,B,2,,
+G3be8b18e76,rakishev,astra_capital_aifc,sale,2025-11-28,2025-11-28,2025-11-28,,,50.0,elite:FAM26;elite:FSHP;elite:K1560121;elite:P26,C,fact,средняя,B,4,,
 G4ea6c25765,rakishev,dostar_oil_service,sale,2012,2012,2012,,,,S114C_FORB56,C,reported,средняя,B,1,H4002,
 Gd89f932508,rakishev,fincraft_seven,sale,2022-11,2023-04,,,,50.0,elite:D23,C,fact,средняя,B,1,,
 Gcf5cb8611e,rakishev,golubev,sale,2022-01,2022-01,2022-01,,,90.0,elite:D22,C,fact,средняя,B,1,,
 Ga8a8db2379,rakishev,halyk,sale,2017-07,2017-07,2017-07,,,96.81,elite:AIRK;elite:AZKKB;elite:INKKB,C,fact,средняя,B,3,,
-Gc6e9dcd836,rakishev,ibragimov_family,sale,2025-11,2025-11,2025-11,,,50.0,elite:FAM26;elite:P26,C,fact,средняя,B,2,,
 G781f3caa9d,rakishev,kkb,acquire,2015,2015,2015,,,7.22,elite:FKKB;elite:FNUP,C,fact,средняя,B,2,,
 G2b9e643f33,rakishev,kkb,control,2015-12-29,2015-12-29,,,,56.75,S114E_FORBRAK15D,C,reported,средняя,B,1,H4060,
 G67a363eeb8,rakishev,kkb,control,2016-04-20,2016-04-20,,,,71.23,S114E_FORBRAK16,C,reported,средняя,B,1,H4061,
@@ -4791,7 +5004,7 @@ G4927cec2ed,rakishev,kkb,own,2015-12-29,2017,,,,28.67,S114E_FORBRAK15D;elite:AIR
 G66af4b87c8,rakishev,kkb,sale,2015-03-03,2015-03-03,2015-03-03,,,47.4,S114E_FORBRAK15M,C,reported,средняя,B,1,H4059,
 Gf64ca3a580,rakishev,kozhakhmetov_s,sale,2025-04,2025-04,2025-04,,,,elite:P25;elite:P26,C,fact,средняя,B,2,,
 G396973a1ac,rakishev,magnum,own,2017-05,2017,,,,,elite:FVK,B,fact,средняя,B,1,,
-Gf565179ab9,rakishev,shubarkol_premium,acquire,2024-09-17,2024-09-17,2024-09-17,,,100.0,elite:P25;elite:SHPR,C,fact,средняя,B,2,,
+G7a694d8faa,rakishev,shubarkol_premium,acquire,2024-09-13,2024-09-13,2024-09-13,,,50.0,S124A_SHUP925;elite:P25;elite:SHPR;elite:SHUP925,A,fact,высокая,A,4,H5950,
 Gfd52b4090e,rakishev,shubarkol_premium,own,2024,2025,,,,,elite:F26,B,fact,средняя,B,1,,
 G02b89def07,rakishev,tasmagambetov,kin,2015,2015,,,,,elite:IFRAK,B,fact,средняя,B,1,,
 Gf0913ad4b6,rakishev,turanalem,acquire,2014-07-04,2014-07-04,2014-07-04,,,93,elite:FBTA14;elite:FSUB;elite:KAPBTA;elite:KKBAR14,A,fact,высокая,A,4,,
@@ -4810,8 +5023,6 @@ Gc70c379add,rao_ees,too_razrez_severny,professional,1998,,,,,,PANOR98_47,C,party
 G6a0d7356f9,raushan_sagdieva,alem_bank,manage,,1996,,,,,HSBK04C,A,fact,высокая,A,1,H3112,H-EARLY-NETWORK
 G35d1c1fd3e,raushan_sagdieva,atf,manage,1996,1998-02,,,,,HAL04E,A,fact,высокая,A,1,H2996,H-HALYK-MANAGEMENT-CONTROL-1999;H-HALYK-STRATEGIC-TARGET
 Gc4eeea3195,raushan_sagdieva,halyk,manage,1998-02,,,,,,HAL04E,A,fact,высокая,A,1,H2996,H-HALYK-MANAGEMENT-CONTROL-1999;H-HALYK-STRATEGIC-TARGET
-Gcb6b352eac,raushan_sagdieva,ibragimov_family,sale,2024-09-17,2024-09-17,2024-09-17,,,100.0,elite:P25;elite:SHPR,C,fact,средняя,B,2,,
-G49ba9a6e46,raushan_sagdieva,rakishev,sale,2024-09-17,2024-09-17,2024-09-17,,,100.0,elite:P25;elite:SHPR,C,fact,средняя,B,2,,
 G8f047df5e8,raushan_sagdieva,temirbank,manage,,1996,,,,,HSBK04C,A,fact,высокая,A,1,H3112,H-EARLY-NETWORK
 Gae3bb94f4d,rbnt_securities,halyk,sale,2004-11-24,2004-11-24,2004-11-24,,,,KASE166369,A,fact,высокая,A,1,H2713,H-ALMEX-2004-BUYERS-FLEMING-NEOWICE;H-ALMEX-2004-JUNE-BLOCK;H-ALMEX-2004-RESALE-FUNDING
 G059a8ccf1c,rbs_kazzinc_syndicate,kazzinc,loan,2008-10,2008-10,2008-10,340000000.0,USD,,S116M_GTR08,D,reported,низкая,C,1,H4297,
@@ -4862,6 +5073,8 @@ G9b2b6cc2cb,reson,atf,own,2000-08-04,2000-08-04,,,,20.5,KASE90976;KASEATF00;KASE
 G0b334bc675,reson,atf,own,2001,2001,,,,15.4,CAMEDIA13,C,reported,низкая,C,1,H524,
 Gcbee743c4c,reson,atf,own,2002-01-01,2002-01-01,,,,19.49,KASE100007,A,fact,высокая,A,1,H1307;H1421;H1593,H-ATF;H-ATF-EXIT-2002;H-CONSORTIUM-NET
 G6b066d2091,reson,atf,suspected,2000-08-04,2000-08-04,,,,20.5,KASEATF00,B,fact,низкая,C,1,,
+G56e6d541de,returned_assets_company,central_trade_management,sale,2026-08-07,2026-08-07,2026-08-07,24772753285.0,KZT,,S124H_BAISAT,C,reported,средняя,B,1,H6044,
+G762fb4098b,returned_assets_company,otbasy_bank,sale,2025-07-18,2025-07-18,2025-07-18,15684677000.0,KZT,,S124H_KUVAFB,C,reported,средняя,B,1,H6043,
 Gebaa44c8c2,rfmsh,sagadiev,coincidence,1991,2026,,,,,elite:FSCH,B,fact,не свидетельство отношения,D,1,,
 Gfef95e2a89,rfmsh,segalovich,coincidence,1991,2026,,,,,elite:MATR;elite:YV15,B,fact,не свидетельство отношения,D,2,,
 Gf87c5798c6,rfmsh,solodchenko,coincidence,1991,2026,,,,,elite:AZT11,B,fact,не свидетельство отношения,D,1,,
@@ -4934,6 +5147,8 @@ G6c8f3edc7e,rsb_kazakhstan,kkb,found,1990,1990,1990,,,,NOMADKR02,C,reported,ср
 Gd1c13d68eb,rumeli,kartel,found,1998-05-16,1998-05-16,1998-05-16,,,70.0,ICSID08R,A,fact,высокая,A,1,H2290,H-KARTEL
 G9bafb1c870,rumeli,kartel,invest,1998,1998,1998,1650000.0,USD,,ICSID08R,A,fact,высокая,A,1,H2291,H-KARTEL
 G97eabab4c2,russia_state,caspian_pipeline_consortium,own,1995-01-16,1995-01-16,,,,34.0,S121E_FBIS950117,C,reported,средняя,B,1,H5908,
+G51a3a36baa,russian_commercial_bank_cyprus,enrc,loan,2011-09-30,2011-09-30,2011-09-30,1000000000.0,USD,,S123Q_ENRC12,A,fact,высокая,A,1,H6060,
+G644202f2ed,russian_commercial_bank_cyprus,enrc,loan,2012-04-25,2012-04-25,2012-04-25,1000000000.0,USD,,S123Q_ENRC12,A,fact,высокая,A,1,H6060,
 G3a71751a2b,russkaya_mednaya_kompaniya,copper_technology,own,2011-10-13,2011-10-13,,,,,S117S_KURS11,C,reported,средняя,B,1,H4490,
 Gc9281e37c0,ruza,temirbank,own,2001-07-01,2001-07-01,,,,7.74,TEB01CAPR,A,fact,высокая,A,1,H1339,H-TEMIR-ASTANA-BLOCK;H-TEMIR-DOSTAR-NOMINEE
 Gd824a30307,ruza,temirbank,own,2002-01-01,2002-01-01,,,,7.74,TEB02JAN,A,fact,высокая,A,1,H1340,H-TEMIR-ASTANA-BLOCK
@@ -5028,6 +5243,7 @@ Gbf07fde2a5,samruk,almex,sale,2011-03-30,2011-03-30,2011-03,,,,HAL11F;RNS110407,
 G1dd716a124,samruk,almex,sale,2011-04-08,2011-04-08,2011-04-08,,,,HAL11N,A,fact,низкая,C,1,H219,
 G2cdb2e2bf2,samruk,astana_finance,own,2008-10-01,2009-04-01,,,,3.92,S119GD_KASE1072563,B,fact,средняя,B,1,H4789,
 G7b51a06165,samruk,b_utemuratov,sale,2014,2014,2014,196.1,USD млн,79.88,TENG14,C,reported,низкая,C,1,H240,
+Gc1287d25e3,samruk,enrc,loan,2010-11-30,2010-11-30,2010-11-30,500000000.0,USD,,S123Q_ENRC12,A,fact,высокая,A,1,H6059,
 G72ec3cf284,samruk,gres1,own,2010-02-26,2010-02-26,,,,50.0,S119E_KZMHKFIN,A,fact,высокая,A,1,H4819,
 Gbd9ecb683f,samruk,halyk,aid,2009,2009,,,,,elite:PRG09,B,fact,средняя,B,1,,
 G748bc104a5,samruk,halyk,deposit,2009-01-30,2009-01-30,,60000,KZT млн,,RNS100622,A,fact,высокая,A,1,,
@@ -5041,6 +5257,7 @@ G659059aef3,samruk,halyk,sale,2011-03-30,2011-03-30,2011-03,27008000000.0,KZT,,H
 G5c7479286e,samruk,halyk,sale,2012-07-05,2012-07-05,2012-07,,,,HAL12B;RNS120705,A,fact,высокая,A,2,H215;H260,
 G802f4fa49d,samruk,halyk,sale,2014-04-28,2014-04-28,2014-04-28,,,,HAL14H,A,fact,высокая,A,1,H270,
 Ga447cb3037,samruk,kazakhmys_plc,acquire,2010-10-04,2010-10-04,2010-10-04,1300,USD млн,11,KZM11;MIN10,A,fact,высокая,A,2,H009;H228,
+Gb3d1954c50,samruk,kazakhmys_plc,loan,2011-12-31,2011-12-31,2011-12-31,1300000000.0,USD,,S124K_KZM11,A,fact,высокая,A,1,H6074,
 G4bb6cfeb33,samruk,kazakhmys_plc,payment,2009-12,2009-12,2009-12,681000000.0,USD,,S119E_KZMHKFIN,A,fact,высокая,A,1,H4819,
 G72edd84359,samruk,kazakhtelecom,acquire,2026-04,2026-04,2026-04,87.76,USD млн,9.2,elite:FKT26;elite:FKTS;elite:NBKT;elite:NBSK,C,fact,средняя,B,4,,
 Ge9b631346b,samruk,kazatomprom,own,2018-12-31,2018-12-31,,,,85.08,S123U_AR18,A,fact,высокая,A,1,H5884,
@@ -5076,6 +5293,8 @@ G55708dca7b,samruk_energo,balkhash_tes,acquire,2019-10-29,2019-10-29,2019-10-29,
 Gd114238edd,samruk_energo,bogatyr_akses_komir,own,2008-12,2008-12,,,,50.0,S114I_PAN08_50,C,reported,средняя,B,1,H4123,
 G5fed80bfdb,samruk_energo,bukhtarma_hpp,own,2023-03,2023-03,,,,100.0,S120A_BUKH23,C,reported,средняя,B,1,H5028,
 G47b0eb3a42,samruk_energo,forum_muider,own,2008-12-23,2023-12-31,,,,50.0,S116L_SEFS23,A,fact,высокая,A,1,H4266,
+Gaef1b1f382,samruk_energo,forum_muider,own,2025-09-24,2025-09-24,,,,35.0,S124A_SE2Q26,A,fact,высокая,A,1,H5953,
+G5b796634ff,samruk_energo,forum_muider,own,2026-11-09,2026-11-09,,,,50.0,S124A_SK3Q26,A,fact,высокая,A,1,H5955,
 G685b104d9a,samruk_energo,gres1,own,2014-04-01,2014-04-01,,,,100.0,S120GA_KMZ14,A,fact,высокая,A,1,H5022,
 Gdb5852025c,samruk_energo,samsung_ct,payment,2019-10-29,2019-10-29,2019-10-29,70196400000.0,KZT,,S120S_SAMRUK19,A,fact,высокая,A,1,H5199,
 G2024e045ff,samruk_energo,tarazenergo_2005,sale,2015-03-31,2015-05-18,2015-03-31,2350000000.0,KZT,50.0,S120A_SE15,A,reported,средняя,B,1,H5027,
@@ -5154,6 +5373,7 @@ G24d144b629,sat_infosystems,venus_airport_investments,sale,2011-04,2011-04,2011-
 Gcec999f99e,satbaev,halyk,manage,2000-08-16,,,,,,KASE90271,A,fact,высокая,A,1,H3032,H-MANAGERIAL-NETWORK
 Ge41318f3f0,satkaliev,samruk,manage,2021,2023,,,,,elite:ULSK;elite:WSK,B,fact,средняя,B,2,,
 G857adaec79,satori,kkb,found,1990,1990,1990,,,,NOMADKR02,C,reported,средняя,B,1,H2278,H-1990
+G517e28256a,satti_meken,sazankurak,control,2022-04,2022-04,,,,,S124O_FORBES24,C,reported,средняя,B,1,H6088,
 Ged8432006a,savola,teoi_aktobe,acquire,2004-11,2004-11,2004-11,,,,S119C_PAN05_37,C,reported,средняя,B,1,H4753,
 G38feb69709,savola,teoi_aktobe,invest,2004-11,2005-09,2004-11,20000000.0,USD,,S119C_PAN05_37,C,reported,средняя,B,1,H4753,
 Ge30f99f0c7,saya_astana,astana_finance,own,2000-03-30,2000-04-04,,,,33.26,S119G_KASE88573,C,reported,средняя,B,1,H4741,
@@ -5161,6 +5381,8 @@ G73d18a94a2,saya_astana,astana_finance,own,2001-01-01,2001-01-01,,,,28.14,S119B_
 G124e3c82ed,saya_astana,astana_finance,own,2002-01-01,2002-01-01,,,,28.29,S119EB_KASE99940,A,fact,высокая,A,1,H4901;H4992,
 Gf0f118b1c8,saya_invest,astana_finance,own,2006-01-01,2006-01-01,,,,15.72,S119EB_KASE188657,A,fact,высокая,A,1,H4993,
 Gcad9e6bcdc,saya_invest,astana_finance,own,2009-04-01,2009-04-01,,,,8.01,S119GD_KASE1072563,B,fact,средняя,B,1,H4789,
+Gae9aa382bf,sberbank_russia,enrc,loan,2012-02-01,2012-02-01,2012-02-01,2000000000.0,USD,,S123Q_ENRC12,A,fact,высокая,A,1,H6060,
+G6b30a57c0b,sberbank_russia,eurasian_resources_group_bv,loan,2013-12-31,2013-12-31,2013-12-31,,,,S124K_ENRC13,A,fact,высокая,A,1,H6058,
 G458db3ff0c,sberbank_russia,matin,loan,2014,2014,2014,200000000.0,USD,,S117T_PANMAT,C,reported,средняя,B,1,H4511,
 G2ae3a99d16,sberbank_russia,texakabank,own,2006-12-26,2006-12-26,,,,99.998,S119GD_KASE1014384,B,fact,средняя,B,1,H4806,
 G1a0798f3d5,sbpetrochemical_too,kazazot,acquire,2014-09-12,2014-09-12,2014-09-12,,,50.0,S123C_KZAZ2019,A,fact,высокая,A,1,H5663,
@@ -5207,13 +5429,17 @@ G29a56f0121,sembaev,state_kz,manage,1996,1997,,,,,WSEM,D,fact,низкая,C,1,,
 G47e740a46a,sembaev,tereshchenko,coincidence,1991,1993,,,,,elite:WPM;elite:WSEM,B,calc,не свидетельство отношения,D,2,,
 G1c605a99df,sembaev,zhusupova,coincidence,2005,2005,,,,,elite:IFRAK;elite:KCAIC11;elite:KKKB06,A,calc,не свидетельство отношения,D,3,,
 G3e4a90f222,sembekov_a_k,asko,own,2026,2026,,,,,beyond:ARI,C,fact,средняя,B,1,,
+G940e7f85b7,semei_komir,karazhyra,succession,2002,2002,2002,,,,S124A_KZHR17,A,party,низкая,C,1,H5942,
 G2276c0eee3,semei_teri,semipalatinsk_kozhmeh,manage,2000-05,2000-05,,,,,S114B_PAN0036,C,reported,средняя,B,1,H5807,
 G9fa307efca,semey_fpg,alliance_bank,own,1999-11-22,1999-11-22,,,,,S116O_KASE85477,A,fact,высокая,A,1,H4353,
 G904da212fc,semey_fpg,alliance_bank,own,2002-10-01,2002-10-01,,,,9.6,ASB02M,A,fact,высокая,A,1,,
 Gecacbfbcdb,semey_fpg,alliance_bank,own,2003-02-17,2003-02-17,,,,6.48,KASE107638,A,fact,высокая,A,1,,
+G441032310b,semey_fpg,semei_komir,succession,2000,2000,2000,,,,S124A_KZHR17,A,party,низкая,C,1,H5942,
+G0164f46f85,semey_komirleri,semey_fpg,succession,1999,1999,1999,,,,S124A_KZHR17,A,party,низкая,C,1,H5942,
 Ge64836d2ce,semipal_city_bank,alliance_bank,succession,1999-07-13,1999-07-13,1999-07-13,,,,ASB02M,A,fact,высокая,A,1,H4352,
 Gccd777c4ae,semipal_melkombinat,turanalem,own,2001-01-01,2001-01-01,,,,12,BTAK;KASE131506,A,fact,высокая,A,2,H317,
 G97f4f990c0,semipal_mukomol,turanalem,own,2002-01-01,2002-01-01,,,,5.89,BTA02L,C,fact,средняя,B,1,,
+G05f79bd7e1,semipalatinsk_farmatsiya,bogas_corp,payment,1993-05,1993-05,1993-05,200000000.0,RUR,,S124P_P428,A,fact,высокая,A,1,H6099,
 G8fa4430eb2,senim,bcc,own,2000-10,2000-10,,,,10.2,BCC00,A,fact,высокая,A,1,,
 G1efff2e996,senim,bcc,own,2002-01-01,2002-01-01,,,,7.4,KASE99946,A,fact,высокая,A,1,H4360,
 G3112ff6e67,serene,kss_plc,beneficial,2007-12-31,2007-12-31,,,,45.75,CHKSS_AA07,A,party,низкая,C,1,H1665,
@@ -5229,6 +5455,8 @@ G7fa61c06ec,sghk,budenovskoye_jv,own,2016,2016,,,,49.0,S123U_PROSP18,A,fact,вы
 Gecb0a89911,sh_bekbulatov,kaspi_bank,manage,2002-02-14,,,,,,CSBN02SD,A,fact,высокая,A,1,H1331,H-TSKHAI-CASPIAN
 Gdd02f5b981,shayakhmetov,kazatomprom,manage,1996,1998,,,,,elite:WKAP,B,fact,средняя,B,1,,
 Gdecb2e3fb2,shell,arman,acquire,2003-03-31,2003-03-31,2003-03-31,,,50.0,S116N_PAN0313,C,reported,средняя,B,1,H4308,
+G7bed0945cd,shell,arman,own,2008-12-31,2008-12-31,,,,50.0,S124O_SHELL08,A,fact,высокая,A,1,H6083,
+G1a6b05843d,shell,tulpar_munai,own,1997-12-31,1997-12-31,,,,12.5,S124O_MOB97,A,fact,высокая,A,1,H6090,
 Gc3c95401f8,shell_capital,karakudukmunai,loan,,2002-05,,28000000.0,USD,,CHAP10K02,A,fact,высокая,A,1,H1136,H-NELSON-HSBK;H-TRADE-FUND
 Gb5ffd9aaff,shell_capital,karakudukmunai,loan,2000,2000,2000,,,,CHAP10K00,A,fact,высокая,A,1,H2648,H-OIL;H-OIL-TRADERS-2001
 G85069ccb09,shevlin_holdings,apro_limited,own,2004-03-28,2004-03-28,,,,70.0,S121Q_APROAR,A,fact,высокая,A,1,H5430,
@@ -5237,6 +5465,7 @@ G578cf8a2d8,shmeits,b_utemuratov,sale,2025-12,2025-12,2025-12,,,,elite:BNK25,C,f
 G139cda63f0,shmeits,home_credit,own,2008-11,2008-11,,,,90.01,S119D_PAN08_44,C,reported,средняя,B,1,H4798,
 G099defe7eb,shnos,energoproekt_almaty,loan,2000-10-01,2000-10-01,2000-10-01,1664000000.0,KZT,,S117Q_K93957,C,reported,средняя,B,1,H4395,
 G704bd79ebe,shnos,verteks_dostar,payment,2000,2000,2000,,,,S114C_PAN00_42,C,party,низкая,C,1,H3997,
+Gec8a8fb888,shnos_ipf_holders,shnos,own,2000-03,2000-03,,,,5.0,S119A_PAN00_22,C,reported,средняя,B,1,H6005,
 G4e385495af,shodiev,efpk,own,2004,2004,,,,33.33,EUB04,A,fact,высокая,A,1,H244,
 G0364a1379d,shodiev,enrc,own,2007-06,2007-06,,,,,WL07AS1642,C,reported,средняя,B,1,H2524,
 G0dfa0a4bfb,shodiev,erg,own,1994,2026,,,,,elite:KAPERG;elite:WENRC,B,fact,средняя,B,2,,
@@ -5247,6 +5476,7 @@ Ged70355789,shodiev,eurasian_bank,own,2015-03-01,2015,,,,,elite:KEUB15,A,fact,в
 Gd684551b37,shodiev,eurasian_bank,own,2026,2026,,,,,beyond:ARB;beyond:ARI,C,fact,средняя,B,2,,
 G820a921e7b,shodiev,mutalip,sale,2026-05-23,2026-05-23,2026-05-23,,,,elite:EXP2,C,fact,средняя,B,1,,
 G47ebd1bdc3,shodiev_group_ebg,paz,own,1998-07,1998-07,,,,,PECK04,D,fact,низкая,C,1,,
+G386d5ffeba,shubarkol_premium,rakishev,loan,2024-09-20,2024-09-20,2024-09-20,2701000000.0,KZT,,S124A_SHUP925,A,fact,высокая,A,1,H5952,
 G3c4b781a25,shugar_prodakshn,almatinskii_sakhar,own,2004-04-01,2006-10-01,,,,100.0,S114A_KASEALS05,A,fact,высокая,A,1,H3936,
 Gde008f186d,shukeev,pm_office,manage,2007,2011,,,,,elite:WSHU,B,fact,средняя,B,1,,
 G9e25040776,shukeev,samruk,manage,2011,2017,,,,,elite:ULSK;elite:WSK,B,fact,средняя,B,2,,
@@ -5264,6 +5494,9 @@ G46b06a6562,siemens,kazakhtelecom,loan,1999-03-29,1999-03-29,1999-03-29,58000000
 Gedd4110a4b,silverstand_bay_ltd,handoxx,manage,2006-01-27,2006-01-27,,,,,N5_ICIJ_HAN,B,fact,средняя,B,1,H3516,H-HALYK-2004-BLOCK-RETURN;H-MERIX-HANDOXX-LOAN
 Gb3c3e5b14e,sino_science_nl,matin,own,2014-06-25,2015-07-15,,,,95.0,S117T_PANMAT,C,reported,средняя,B,1,H4511,
 G568bf1b505,sinopec,first_international_oil,acquire,2004-08,2004-08,2004-08,160.0,USD млн,100.0,S120C_K163194,C,reported,средняя,B,1,H5060,
+Gac9813af82,sinopec,first_international_oil,own,2008-11-21,2008-11-21,,,,100.0,S119D_PAN08_45,C,reported,средняя,B,1,H6098,
+G8ba64ade7a,sinopec,nelson,acquire,2010-08,2010-08,2010-08,1408000000.0,USD,50.0,S124O_SINO6K13,A,fact,высокая,A,1,H6080,
+G1dfcaa1140,sinopec,nelson,own,2013-03-22,2013-03-22,,,,50.0,S124O_SINO6K13,A,fact,высокая,A,1,H6082,
 G99510a0187,sinopec,nelson,own,2015-08-20,2015-08-20,,,,100.0,S120L_LUK15,A,calc,низкая,C,1,H5134,
 Gb157543d48,sitibank,kazakhoil,loan,1999-05-21,1999-05-21,1999-05-21,,,,PANOR99_21,C,reported,средняя,B,1,H2948,H-ATF;H-HALYK-STRATEGIC-TARGET
 G5a9a86d8cd,sitibank_kazakhstan,apro_limited,loan,2002-01-23,2003-07-31,2002-01-23,,,,S121Q_APRO02,A,fact,высокая,A,1,H5447,
@@ -5369,6 +5602,7 @@ G10a1477f4d,state_kz,alel,permit,1995,1995,1995,,,,PANOR99_21,C,reported,сре�
 G93058693a5,state_kz,alem_bank,control,1994,,,,,,IMF97,B,fact,средняя,B,1,H2154,H-HALYK-1994-NONSTATE
 G0b75157532,state_kz,alem_bank,guarantee,,1994-11-16,,80000000.0,USD,,P941300,A,fact,высокая,A,1,H2887,H-GUARANTEED-CREDIT-1990S
 G244875a6d9,state_kz,alem_bank,guarantee,1992-01,1994-05-06,1992-01,500000000.0,USD,,R940186,A,fact,высокая,A,1,H2885,H-GUARANTEED-CREDIT-1990S
+G30058c6184,state_kz,alem_bank,invest,,,,10000000.0,USD,,PANOR01_34,C,party,низкая,C,1,H5983,
 G3ae046c2ee,state_kz,alem_bank,own,1994-05,1994-05,,,,70.0,R6_DAZ940514S,C,reported,средняя,B,1,H3693,H-1990;H-TRADE-FUND
 Gbfff3a8089,state_kz,alem_bank,own,1995-07,1995-07,,,,74.0,R6_DAZ940514S,C,reported,средняя,B,1,H3693,H-1990;H-TRADE-FUND
 G8732298070,state_kz,alem_bank,own,1996,1996,,,,53.0,R6_DAZ940514S,C,reported,средняя,B,1,H3693,H-1990;H-TRADE-FUND
@@ -5381,6 +5615,7 @@ G74ccbb1d65,state_kz,altynalmas,permit,1997-10-09,1997-10-09,1997-10-09,,,,S117W
 Gdb8ddce961,state_kz,altynalmas,privatization,2006,2006,2006,,,,S117S_AIF07,A,party,низкая,C,1,H4464,
 Gd5424a3c55,state_kz,altynalmas_too,privatization,,,,,,,ALMS24,A,fact,низкая,C,1,,
 G4a581bf8ee,state_kz,altynalmas_too,privatization,1997-07,1997-07,1997-07,,,100.0,ALMS24,A,fact,низкая,C,1,H481,
+G0013ac7a95,state_kz,altyndenbank,invest,1993-04-14,1993-04-14,1993-04-14,,,,S124B_P930303,A,fact,высокая,A,1,H5965,
 G424f5c5a9f,state_kz,aluminium_kz,own,1997-06-06,1997-06-06,,,,,P97936,A,fact,высокая,A,1,H358,
 G64812ff65f,state_kz,aluminium_kz,own,2000-01-01,2000-01-01,,,,31.7,S114H_KASE92340,B,reported,средняя,B,1,H4093,
 G810189d23b,state_kz,aluminium_kz,permit,1997-01-24,2001-02-01,1997-01-24,,,,S119E_PAN00_46,C,reported,средняя,B,1,H4965,
@@ -5459,7 +5694,9 @@ G28c0e5520a,state_kz,elrovo,permit,1998-09-17,2000-05-18,1998-09-17,,,,S119B_PAN
 Gcd362a8641,state_kz,energougol,privatization,1997-04,1997-04,1997-04,,,,S116L_PAN00_07,C,reported,средняя,B,1,H4251,
 Ge8309f15fc,state_kz,enrc,acquire,2006-12-19,2006-12-19,2006-12-19,,,24.9,ENRC07,A,fact,высокая,A,1,H5332,
 G76f68c791c,state_kz,enrc,own,2007-06,2007-06,,,,24.8,WL07AS1642,C,reported,средняя,B,1,H2524,
+G80fee246a5,state_kz,enrc,own,2011-04-18,2012-04-16,,,,11.65,S123Q_ENRC12,A,fact,высокая,A,1,H6059,
 G521cc9de95,state_kz,esil_lisakovsk,privatization,1996-11-04,1996-11-04,1996-11-04,,,51.0,PANOR99_32,C,reported,средняя,B,1,H5099,
+G32117debc6,state_kz,eurasian_resources_group_bv,invest,2013-06-19,2013-06-19,2013-06-19,,,,S124K_KZM13,A,calc,низкая,C,1,H6056,
 Ged5a29884d,state_kz,exim_consortium,privatization,2004-02,2004-02,2004-02,,,100,KUR23,D,reported,низкая,C,1,H163,
 G8677a1d517,state_kz,fintraco,permit,1996-10-04,1996-10-04,1996-10-04,,,,S123D_R960469,A,fact,высокая,A,1,H5685,
 G9c9e1cbee1,state_kz,floodgate_holding_b_v,privatization,2005-08-16,2005-08-16,2005-08-16,852000000.0,KZT,15.0,KASE178655,C,reported,средняя,B,1,H1324,H-CASPIAN-FLOODGATE
@@ -5472,6 +5709,8 @@ Ga5121f6bc5,state_kz,fyucher_kepital,privatization,2001-11,2001-11,2001-11,64500
 G374d5d8301,state_kz,gamma,guarantee,1993-03,1994-08-10,1993-03,15000000.0,USD,,R940315,A,fact,высокая,A,1,H2886,H-GUARANTEED-CREDIT-1990S
 Ga3df10ea94,state_kz,gkh_kazakhmys_1993,found,1993-09-17,1995-12-14,1993-09-17,,,,S120S_P930907,A,fact,высокая,A,1,H5179,
 G328e3952c0,state_kz,glencore,privatization,1997-01,1997-01,1997-01,,,,LUND;USGS97,B,fact,средняя,B,1,H036;H037,
+G2d320b18fc,state_kz,global_mineral_reserves,permit,1996-01-22,1996-01-22,1996-01-22,,,,S117R_PAN9811,C,reported,средняя,B,1,H5938,
+G98251dec11,state_kz,global_mineral_reserves,permit,1998-02-16,1998-02-16,1998-02-16,,,,PANOR98_08,C,reported,средняя,B,1,H5939,
 G34bd83a788,state_kz,halyk,control,1994,,,,,,IMF97,B,fact,средняя,B,1,H2154,H-HALYK-1994-NONSTATE
 G109fcf7fb7,state_kz,halyk,deposit,1998-12-31,1998-12-31,1998-12-31,6122099000.0,KZT,,CHHAL00R,A,fact,высокая,A,1,H3862,H-DELTA
 Geea768b8f6,state_kz,halyk,deposit,1999-12-31,1999-12-31,1999-12-31,6354321000.0,KZT,,CHHAL00R,A,fact,высокая,A,1,H3862,H-DELTA
@@ -5507,6 +5746,7 @@ G83e970630a,state_kz,hotel_duman,acquire,2024,2024,2024,,,100.0,elite:FDN;elite:
 G8b658fce47,state_kz,hurricane,privatization,1996-08-26,1996,1996-08-26,120,USD млн,,FBIS_960528;PKZ04,A,fact,высокая,A,2,H053;H2853,H-LATE-GROWTH
 Gf2909011d5,state_kz,hurricane,privatization,1996-11,1996-11,1996-11,120,USD млн,,CCG99,B,fact,средняя,B,1,H054,
 G5860c18efe,state_kz,igilik,aid,1997-12-30,1997-12-30,1997-12-30,930000.0,USD,,P971860,A,fact,высокая,A,1,H2894,H-GUARANTEED-CREDIT-1990S
+G819aadfa53,state_kz,inderbor_oao,own,1998-11-20,1998-11-20,,,,80.0,S124F_KASE82230,C,reported,средняя,B,1,H6006,
 Ge539ed10ce,state_kz,inekon_group,permit,1996-04-11,1996-04-11,1996-04-11,,,51.0,S123GC_P960424,B,fact,средняя,B,1,H5681,
 Gc4498582df,state_kz,intel_kaznpisvyaz,guarantee,1992,1993,1992,347400000.0,DEM,,S105R1_PAN9710,C,reported,средняя,B,1,H5905,
 Ged47a8a683,state_kz,investfond_kz,permit,2023-10-11,2023-10-11,2023-10-11,,,,S123M_ORDA_IFK,C,reported,средняя,B,1,H5804,
@@ -5553,6 +5793,8 @@ Gf8aae04175,state_kz,kazakhmys_corp,payment,2000-10-24,2000-10-24,2000-10-24,100
 G2039b78593,state_kz,kazakhmys_corp,permit,1993-12-29,1993-12-29,1993-12-29,,,,S123V_P931309,A,fact,высокая,A,1,H5896,
 Gef37363fce,state_kz,kazakhmys_corp,privatization,2001-11,2001-11,2001-11,,,10.35,KZM11,A,fact,высокая,A,1,H006,
 G6caf5da4ab,state_kz,kazakhmys_corp,privatization,2002-12,2002-12,2002-12,,,24.65,KZM11,A,fact,высокая,A,1,H007,
+G956f701fd1,state_kz,kazakhmys_plc,own,2009-03-30,2010-03-29,,,,15.0,S124K_KZM08,A,fact,высокая,A,1,H6051,
+Gb7d3d8c73d,state_kz,kazakhmys_plc,sale,2008-07-28,2008-07-28,2008-07-28,,,,S124K_KZM08,A,fact,высокая,A,1,H6054,
 G7770f064bc,state_kz,kazakhoil,permit,1997-06-17,1997-06-17,1997-06-17,,,85.0,S117W_P970000979,A,fact,высокая,A,1,H4585,
 G71aff80634,state_kz,kazakhoil,permit,1998-05-19,1998-05-19,1998-05-19,,,,S122P_P452,B,fact,средняя,B,1,H5516,
 G5806d7ce93,state_kz,kazakhoil,permit,2001-06-26,2001-06-26,2001-06-26,,,,S123M_P010865,B,fact,средняя,B,1,H5791,
@@ -5562,6 +5804,7 @@ Gf41fd8250a,state_kz,kazakhskii_torgovyi_dom_v_germanii,guarantee,1993-11-29,199
 G9413d96299,state_kz,kazakhstan_engineering,found,2003-03-13,2003-03-13,2003-03-13,,,100.0,S123M_P030244,B,fact,средняя,B,1,H5792,
 G01370620b0,state_kz,kazakhstan_kommertsiya,permit,1991-10-31,1991-10-31,1991-10-31,,,,S123V_R910183,A,fact,высокая,A,1,H5889,
 G1cc7c6aaaa,state_kz,kazakhstan_kommertsiya,permit,1995,1995,1995,,,,PANOR01_40,C,party,низкая,C,1,H5913,
+Gcf3f7a0819,state_kz,kazakhstan_mortgage_company,own,2009-04-01,2009-04-01,,,,94.63,S124H_KIK09,A,fact,высокая,A,1,H6021,
 G8f9b56ec1b,state_kz,kazakhstan_sauda,guarantee,1995-11-14,1995-11-14,1995-11-14,,,,KR1_CRED09,D,party,низкая,C,1,H3804,H-1990;H-GUARANTEED-CREDIT-1990S
 G37fee4e0ac,state_kz,kazakhstan_sauda,own,1995-06,1995-06,,,,,FBIS_950720,C,reported,средняя,B,1,H3736,H-1990;H-TRADE-FUND
 G6ad52b02ad,state_kz,kazakhstanmunaigaz,permit,1993,1994-08-15,1993,,,,P56WBV2;S102R1_P940904,A,fact,высокая,A,2,H3714;H3729,H-1990;H-OIL;H-TRADE-FUND
@@ -5581,6 +5824,7 @@ G963b23ad04,state_kz,kazfosfor,permit,1997-11-12,1997-11-12,1997-11-12,,,,S123C_
 G90c206a092,state_kz,kazfosfor,permit,1998-01-21,1998-01-21,1998-01-21,,,,S114D_PP29,B,fact,средняя,B,1,H4024,
 G5f585181ec,state_kz,kazgermunai,loan,2001-12-31,2003-12-31,2001-12-31,25400000.0,USD,,PKZ04,A,fact,высокая,A,1,H5407,
 G1eba03521f,state_kz,kazinteretnos,guarantee,1992-01,1994-05-06,1992-01,,,,R940186,A,fact,высокая,A,1,H2885,H-GUARANTEED-CREDIT-1990S
+G0339512b34,state_kz,kazinvestbank,found,1993-10-29,1993-10-29,1993-10-29,,,50.0,S124B_P931083,A,fact,высокая,A,1,H5968,
 G7e3a15d74f,state_kz,kazkontrakt,aid,1998-10-08,1998-10-08,1998-10-08,136300000.0,USD,,U984184,A,fact,высокая,A,1,H2902,H-1990
 G59206ad051,state_kz,kazkontrakt,found,1992,1992,1992,,,,U984184,A,fact,высокая,A,1,H2902,H-1990
 G27c5c32336,state_kz,kazkontrakt,guarantee,1993-03,1994-08-10,1993-03,50000000.0,USD,,R940315,A,fact,высокая,A,1,H2886,H-GUARANTEED-CREDIT-1990S
@@ -5641,6 +5885,7 @@ Gf14289d390,state_kz,kramds_holding,guarantee,,1994-08-10,,3440000.0,GBP,,R94031
 G6b54d42f7e,state_kz,kramds_holding,guarantee,1993-03,1994-08-10,1993-03,3440000.0,GBP,,R940315,A,fact,высокая,A,1,H2886,H-GUARANTEED-CREDIT-1990S
 G780bcde173,state_kz,kramds_nak,found,1993-06-21,1993-06-21,1993-06-21,,,,U931257,B,fact,средняя,B,1,H503;H3171,H-KRAMDS-CAPITAL-REDISTRIBUTION;H-KRAMDS-PUBLIC-LOSS
 G46e699b4ad,state_kz,kramds_snabsbyt,permit,1994-01-31,1994-01-31,1994-01-31,,,,S123V_P931257,A,fact,высокая,A,1,H5895,
+Gcc1ae7b5b1,state_kz,kredsotsbank,invest,1993-04-14,1993-04-14,1993-04-14,,,,S124B_P930303,A,fact,высокая,A,1,H5965,
 Ge3bf6b5f18,state_kz,ksp_steel,aid,2009-08,2009-08,2009-08,,,,S120GI_PAN09_32,C,reported,средняя,B,1,H5113,
 G499c29a670,state_kz,kuat,aid,2007-12-17,2007-12-17,2007-12-17,,,,B2_PRG_KUAT,C,reported,средняя,B,1,H1171,H-KUAT-CREDIT
 G7e8b66a122,state_kz,lavrentev,privatization,2014,2016,2014,,,,S114C_FORB16PRIV,C,reported,средняя,B,1,H4010,
@@ -5657,8 +5902,10 @@ G71b3d99fe1,state_kz,maksat,guarantee,1998,1998,1998,,,,P980419,A,fact,высо�
 G66591106b5,state_kz,medeu_emsash_alatau,aid,1997-12-30,1997-12-30,1997-12-30,2360000.0,USD,,P971860,A,fact,высокая,A,1,H2894,H-GUARANTEED-CREDIT-1990S
 G2119616203,state_kz,mercury,privatization,2001-11-20,2001-11-20,2001-11,,,,HAL06;KASE133856,A,fact,высокая,A,2,H129;H284,
 G8720a7747b,state_kz,merkhav,guarantee,1993-06-14,1993-06-14,1993-06-14,110000000.0,USD,,P930503,A,fact,высокая,A,1,H2892,H-GUARANTEED-CREDIT-1990S
+Gc48fbc12fa,state_kz,mezhdunarodnaya_kazakhstanskaya_agropromyshlennaya_birzha,permit,1993-09-30,1993-09-30,1993-09-30,,,,S124B_P930974,A,fact,высокая,A,1,H5977,
 Gd76875bfec,state_kz,mezhdunarodnaya_kazakhstanskaya_agropromyshlennaya_birzha,permit,1994-12-08,1994-12-08,1994-12-08,,,,S101X_P941397,A,fact,высокая,A,1,H3726,H-1990;H-TRADE-FUND
 Gb3f3cf74be,state_kz,mezhdunarodnyi_fond_razvitiya_kazakhstana,control,,,,,,,Q4b_KAZH22,C,party,низкая,C,1,H3608,H-1990;H-KAZFUND-GENEVA-1995
+G5c51351a4a,state_kz,minfin,permit,2017-04-04,2017-04-04,2017-04-04,,,,S124H_P167,A,fact,высокая,A,1,H6031,
 G1e760f9cca,state_kz,mintransstroi,guarantee,1993-03,1994-08-10,1993-03,48500000.0,DEM,,R940315,A,fact,высокая,A,1,H2886,H-GUARANTEED-CREDIT-1990S
 G2b93302ebd,state_kz,mmg,own,2001-01-01,2001-01-01,,,,30.0,KWR020807,A,fact,высокая,A,1,H1300,H-CONSORTIUM-NET;H-MMG-CASH
 Ge4c1b2aab2,state_kz,mmg,permit,1993-09-21,1993-09-21,1993-09-21,,,,S109R1_P930914,A,fact,высокая,A,1,H3889,H-1990;H-OIL
@@ -5673,6 +5920,7 @@ G646d03ae3d,state_kz,nakosta,privatization,1996-03-11,1996-03-11,1996-03-11,,,39
 G5fb7465005,state_kz,nakosta,privatization,1997,1997,1997,,,90.0,S116M_ALTYN14,C,reported,средняя,B,1,H4294,
 G81a39bd5e3,state_kz,nations_energy,privatization,1997,1997,1997,45000000.0,USD,94.64,WL06,C,reported,средняя,B,1,H2484,
 G0213f5a7ec,state_kz,natsionalnyi_fond,payment,2002,2002-04-15,2002,212600000.0,USD,,RFN_020418,C,party,низкая,C,1,H2863,H-KAZFUND-GENEVA-1995
+Gf5de5aa4c0,state_kz,nbk,permit,1992-02-03,1992-02-03,1992-02-03,,,,S124B_P920091,A,fact,высокая,A,1,H5964,
 G2ccab87ff8,state_kz,nevada_semei,permit,1992-09-17,1992-09-17,1992-09-17,,,,S123V_P920773,A,fact,высокая,A,1,H5891,
 G9419c8a426,state_kz,nimir_petroleum,permit,1997-05-29,1997-05-29,1997-05-29,,,100.0,S120C_MEES98,C,reported,средняя,B,1,H5055,
 Gf0d9a9442b,state_kz,nordex,permit,1993-04-14,1993-04-14,1993-04-14,,,,S104R2_NEUFAM16,C,party,низкая,C,1,H3798,H-1990
@@ -5681,6 +5929,7 @@ G10cd787557,state_kz,nsbk_grupp,own,1998-07-02,1998-07-02,,,,100.0,U980004003,A,
 G80994ddd6d,state_kz,nursat,own,1999-10-27,2004-09-07,,,,20.0,S119B_PAN99_42,C,reported,средняя,B,1,H4721,
 G9d17ebeceb,state_kz,okan_holding_isot,aid,1996-11-13,1996-11-13,1996-11-13,,,,S117U_P961381,A,fact,высокая,A,1,H4548,
 Gbfed77f962,state_kz,okan_holding_isot,permit,1995-10-10,1995-10-10,1995-10-10,66500000.0,USD,,S117U_P951312,A,fact,высокая,A,1,H4547,
+G2f9f6ac0fb,state_kz,ontustik_gaz,own,1999-05-07,1999-05-07,,,,64.0,S103A1_PAN9918,C,reported,средняя,B,1,H6011,
 G68d11dd771,state_kz,or_power_1,privatization,1997-09-02,1997-09-02,1997-09-02,500000.0,USD,70.0,PANOR97_34,C,reported,средняя,B,1,H4399,
 G1568d698ae,state_kz,otyrar,aid,1994-07-29,1994-07-29,1994-07-29,4000000.0,USD,,P940855,A,fact,высокая,A,1,H2888,H-GUARANTEED-CREDIT-1990S
 Gb2cd7c25d1,state_kz,otyrar,guarantee,1995-11-14,1995-11-14,1995-11-14,,,,KR1_CRED09,D,party,низкая,C,1,H3804,H-1990;H-GUARANTEED-CREDIT-1990S
@@ -5720,6 +5969,7 @@ Gbb3d652d42,state_kz,river_international,permit,1995-09-12,1995-09-12,1995-09-12
 G62d8bde9ed,state_kz,river_international,permit,1996-07-09,1996-07-09,1996-07-09,,,,S116M_P858,A,fact,высокая,A,1,H4275,
 G25d653492b,state_kz,rj_reynolds_int,privatization,1994-07,1994-07,1994-07,,,,S117V_MT_RJR1,C,reported,средняя,B,1,H4559,
 Gdeea521724,state_kz,sabton,privatization,1999-04-16,1999-04-16,1999,36000000.0,KZT,,NTIKAZSAB;USGS98,B,fact,средняя,B,2,H111;H2544,
+G0475275292,state_kz,samruk,permit,2008-11-01,2008-11-01,2008-11-01,,,,S124H_P996,A,fact,высокая,A,1,H6028,
 G20e045a8f9,state_kz,samsung,privatization,1996-05,1996-05,1996-05,49,USD млн,40,CCG99;KZM11,A,fact,высокая,A,2,H003;H004,
 Gfd6329f10a,state_kz,samsung,privatization,1997-04,1997-04,1997-04,,,,USGS97,B,fact,средняя,B,1,H014,
 G962fadd2cc,state_kz,samsung_de,permit,1996-04-23,1996-05-22,1996-04-23,,,,S120S_P960500,A,fact,высокая,A,1,H5183,
@@ -5732,6 +5982,7 @@ G07498c7a55,state_kz,seimar_concern,privatization,1997-11,1997-11,1997-11,,,72.1
 G926caa1db7,state_kz,seimar_concern,privatization,1997-11,1997-11,1997-11,,,48.0,S116M_KASE87841,B,reported,средняя,B,1,H4286,
 G55a6928653,state_kz,seitzhanov_family,sale,2020-12,2020-12,2020-12,1.31,USD млн,,elite:D22,C,fact,средняя,B,1,,
 G892a47f8f7,state_kz,selkhozmash,guarantee,1998,1998,1998,,,,P980419,A,fact,высокая,A,1,H2895,H-GUARANTEED-CREDIT-1990S
+Gb924376f67,state_kz,semey_komirleri,permit,1996,1996,1996,,,,S124A_KZHR17,A,fact,высокая,A,1,H5942,
 G36a222cade,state_kz,shnos,own,1997-09-16,1997-09-16,,,,63.0,S114E_PAN9736,C,reported,средняя,B,1,H4050,
 G4562b9898f,state_kz,shymkent_lead,aid,1996-10-04,1996-10-04,1996-10-04,,,,P1233,A,fact,высокая,A,1,H2561,H-ALIYEV-KULIBAYEV-EARLY-ALLIANCE
 Gf1b1198813,state_kz,sobrio_limited,permit,2016-06-15,2016-06-15,2016-06-15,,,24.47,S122T_TREND16,C,reported,средняя,B,1,H5621,
@@ -5744,6 +5995,7 @@ G6ef1411025,state_kz,specialty_metals,permit,1997-07-04,1997-07-04,1997-07-04,,,
 Gcd14ba28aa,state_kz,ssgpo,own,2002,2002,,,,39.5,WB02,B,fact,средняя,B,1,,
 G92232dc790,state_kz,ssgpo,permit,1995-12-19,1995-12-19,1995-12-19,,,,S114H_NOMAD02,C,party,низкая,C,1,H4113,
 G684b751ce5,state_kz,ssgpo,permit,1997-01-24,2001-02-01,1997-01-24,,,,S119E_PAN00_46,C,reported,средняя,B,1,H4965,
+G33b3ec921a,state_kz,stressed_assets_fund,found,2008-11-01,2008-11-01,2008-11-01,,,100.0,S124H_P996,A,fact,высокая,A,1,H6028,
 G31a52ee611,state_kz,stroifarfor,guarantee,1994-07-29,1994-07-29,1994-07-29,,,,P940855,A,fact,высокая,A,1,H2888,H-GUARANTEED-CREDIT-1990S
 G7c1154224b,state_kz,stroifarfor,guarantee,1998,1998,1998,,,,P980419,A,fact,высокая,A,1,H2895,H-GUARANTEED-CREDIT-1990S
 Gb52a566d70,state_kz,stroifarfor,guarantee,1999-08-27,1999-09,1999-08-27,750000.0,EUR,,P991267,A,fact,высокая,A,1,H2896,H-GUARANTEED-CREDIT-1990S
@@ -5770,6 +6022,7 @@ G1b71bdd37c,state_kz,transtelecom,own,1999-11-09,,,,,100.0,KTZ1101,A,fact,выс
 Gff5ec9d196,state_kz,triton_vuko,privatization,1997-04-10,1997-04-10,1997-04-10,45.0,USD млн,94.622,CCG99,B,fact,средняя,B,1,H070,
 G9a6e6080ea,state_kz,turan_agro,guarantee,1994-07-29,1994-07-29,1994-07-29,,,,P940855,A,fact,высокая,A,1,H2888,H-GUARANTEED-CREDIT-1990S
 G1ced7cdd7e,state_kz,turan_agro,guarantee,1998,1998,1998,,,,P980419,A,fact,высокая,A,1,H2895,H-GUARANTEED-CREDIT-1990S
+G61c2db5a3f,state_kz,turan_bank,found,1991-07-24,1991-07-24,1991-07-24,23800000.0,RUB,,S124B_P910444,A,fact,высокая,A,1,H5963,
 Gd9981d2858,state_kz,turan_bank,guarantee,,1994-11-16,,25000000.0,USD,,P941300,A,fact,высокая,A,1,H2887,H-GUARANTEED-CREDIT-1990S
 Ge6e10f8289,state_kz,turan_bank,own,1994-11,1994-11,,,,60.0,FBIS_941122,C,reported,средняя,B,1,H2831,H-AVISO
 G09e6cf7373,state_kz,turan_bank,own,1997-01-15,1997-01-15,,,,100.0,S114J_P970073,B,fact,средняя,B,1,H4161,
@@ -5826,6 +6079,7 @@ G109b1226ef,steppe_cement,steppe_placing_2006,issue,2006-01-30,2006-01-30,2006-0
 G22f2a371c3,steppe_resources,mizek,own,1997-06-13,1997-06-13,,,,59.0,S117S_PAN9705,C,reported,средняя,B,1,H4478,
 G724a8f3c0b,steppe_unity_cooperatief,sumeru_gold_holdings_bv,own,2014-09-04,2015-09-24,,,,100.0,S121Q_TR1_14,A,fact,высокая,A,1,H5438,
 G6aed1830f3,stetlan_jv,birzha_tengiz,found,1991-11-21,1991-11-21,1991-11-21,,,,FBIS_911121,C,reported,средняя,B,1,H4348,
+Gc8c8440b4a,stressed_assets_fund,kkb,deposit,2009-12-09,2009-12-09,2009-12-09,20000000000.0,KZT,,S124H_KKB09,A,party,низкая,C,1,H6030,
 Ge48b620d2a,strident,turanalem,nominee,2009-01,2009-01,,,,,EWHC13,B,fact,средняя,B,1,,
 G0c7b9d1071,stroy_kontrakt,atf,own,2003-02-01,2003-02-01,,,,8.13,KASE107415,A,fact,высокая,A,1,H1308;H1594,H-ATF;H-ATF-EXIT-2002
 Ga98813062d,successful_investment_trust,gk_resmi,own,2012-10-03,2012-10-03,,,,28.49,S123L_KASE1176655,A,fact,высокая,A,1,H5761,
@@ -5962,7 +6216,6 @@ G7168c5659a,t_kulibayev,halyk,suspected,2005-10-31,2005-10-31,,,,,WL3912,C,repor
 Gf80943250b,t_kulibayev,halyk,suspected,2006,2006,,110000000.0,USD,,GIF5529087,C,party,низкая,C,1,H2457,H-HALYK-2004-BLOCK-RETURN;H-NELSON-EII-TRACE
 Gbcdccf56c3,t_kulibayev,halyk,suspected,2011-03,2011-03,,,,,GIF5218867,C,reported,низкая,C,1,H2514,H-TSKHAI-CASPIAN
 Ga1e76b6055,t_kulibayev,halyk_insurance,own,2026,2026,,,,,beyond:ARB;beyond:ARI,C,fact,средняя,B,2,,
-Gab1768f75c,t_kulibayev,ibragimov_family,sale,2024-09-17,2024-09-17,2024-09-17,,,100.0,elite:P25;elite:SHPR,C,fact,средняя,B,2,,
 Gea432fa350,t_kulibayev,institut_ekonomiki,manage,,,,,,,PANOR01_34,C,reported,средняя,B,1,H2778,H-1990;H-FUND-PEOPLE-CAPITAL
 G681ae2bfee,t_kulibayev,investel,manage,1998,2002,,,,,ICSID08R,A,party,низкая,C,1,H3434,H-ACCESS-FOR-EQUITY;H-KARTEL
 G74f88f2374,t_kulibayev,investitsionnyi_komitet,manage,,,,,,,ICSID08R,A,fact,высокая,A,1,H2297,
@@ -6018,7 +6271,6 @@ G69aa630ccf,t_kulibayev,nelson,control,2005-10,2005-10,,,,,KOMM051003,C,reported
 Gd0dd7c3e43,t_kulibayev,nelson,suspected,,2005-10,,,,,WL3912,C,party,низкая,C,1,H2475,H-NELSON-EII-TRACE
 G25f07f0aea,t_kulibayev,precious_oil_investments,beneficial,2012-12-31,2014-12-31,,,,,S122K_KSNF13,A,fact,высокая,A,1,H5487,
 G7e8b83c7be,t_kulibayev,precious_oil_products,beneficial,2017-07-26,2017-07-26,,,,,S122K_KSNF17,A,fact,высокая,A,1,H5489,
-Gb10d2852d6,t_kulibayev,rakishev,sale,2024-09-17,2024-09-17,2024-09-17,,,100.0,elite:P25;elite:SHPR,C,fact,средняя,B,2,,
 Gbe337e9d4a,t_kulibayev,samruk,manage,2008-10,2011,,,,,N1_STATI13;elite:FATF,A,fact,высокая,A,2,H3439,H-CAREER-NET
 G74c763f285,t_kulibayev,samruk,manage,2009-04,2009-04,,,,,WL09A662,C,reported,средняя,B,1,H548,
 G2516e44b0b,t_kulibayev,samruk_holding,manage,2006-01,2007-08,,,,,HALPROSP08,A,fact,высокая,A,1,H1862,H-KSS-HALYK
@@ -6113,6 +6365,7 @@ G65217f1bcb,temirbank,fortebank,succession,2015,2015,2015,,,,,D,reported,низ�
 Gb804938e24,temirbank,halyk,suspected,2001-11-20,2001-11-20,,,,,MOF01,B,fact,низкая,C,1,H145,
 Gc0f63abd13,temirbank,ineximbank_kg,acquire,2003-06-05,2003-06-05,2003-06-05,3100000.0,USD,46.0,S119C_PAN03_44,C,reported,средняя,B,1,H4775,
 G83764f1ee8,temirbank,ineximbank_kg,loan,2004,2004,,5,USD млн,,TEB05,A,fact,высокая,A,1,,
+G85661b0153,temirbank,romat,loan,1999,1999,1999,,,,KASE88808,A,party,низкая,C,1,H6126,
 G04f2444d7b,temirbank,state_kz,payment,1998-03,1998-03-30,1998-03,430000000.0,KZT,,KRL4_NOM1214,C,party,низкая,C,1,H3394,H-KRAMDS-CAPITAL-REDISTRIBUTION;H-KRAMDS-PRIVATIZATION-FINANCING
 G2fbbc20fd0,temirbank,turanalem,joint,1998-05,1998-08-14,,,,,PANOR98_31,C,reported,средняя,B,1,H3099,H-EARLY-NETWORK
 Ge4e1abc396,temirbank_founders_1992,temirbank,found,1992-03-26,1992-03-26,1992-03-26,,,,N4_PAN98_40,C,reported,средняя,B,1,H4343,
@@ -6134,6 +6387,7 @@ Ge850d71218,tethys_petroleum,bn_munai,acquire,2004-05-06,2004-05-06,2004-05-06,,
 Gf7d8206b59,tethys_petroleum,bn_munai,acquire,2007-05-09,2007-05-09,2007-05-09,,,30.0,S122K_TPL07,A,fact,высокая,A,1,H5496,
 G7bc500ebaa,texaco,cnpc,sale,2003-10,2003-10,2003-10,,,65.0,S120C_K115755,C,reported,средняя,B,1,H5056,
 G7101048b20,texakabank,kks_too,loan,2017-03,2024-03,2017-03,6600000000.0,KZT,,S120GA_KUS17,A,party,низкая,C,1,H5023,
+G932495ff13,texakabank_founders_1993,texakabank,found,1993-03-19,1993-03-19,1993-03-19,,,,S124B_TXBN04,B,party,низкая,C,1,H5972,
 G0d5bcf2ee8,texakabank_owners,metrokombank,found,2007,2007,2007,,,,S119GD_KASE1014384,B,reported,средняя,B,1,H4806,
 Gbd1597afaf,texakabank_owners,sberbank_russia,sale,2006,2006,2006,50000000.0,USD,99.99,S119GD_KASE1014384,B,reported,средняя,B,1,H4806,
 G62f6142c9e,texuna_chemicals,gok_zhanatas,found,1998-12-31,1998-12-31,1998-12-31,,,,S114D_PP1372,B,reported,средняя,B,1,H4026,
@@ -6178,12 +6432,17 @@ G823d6ee201,toreks,alvz,acquire,,2002-02,,,,,ALVZ06,A,fact,низкая,C,1,H226
 Gde79503f46,toreks,reno_holding,sale,2002-04,2002-04,2002-04,,,,ALVZ06,A,fact,низкая,C,1,H2266,H-ACC
 G53ce199f95,toshiba,energy_asia_bvi,own,2010-05-17,2010-05-17,,,,,KZAPBIO10,A,reported,средняя,B,1,H5878,
 Gd894bf6cc2,toshiba,kazatomprom,payment,2017-12-25,2017-12-25,2017-12-25,522180000.0,USD,,S123U_PROSP18,A,fact,высокая,A,1,H5876,
+G41e22ad788,total_commerce_solutions,kazakhmys_plc,sale,2007-04,2007-04,2007-04,,,100.0,S124K_KZM07,A,fact,высокая,A,1,H6069,
 Ga28957c5a3,towerplas_holdings,copper_technology,found,2004-11-05,2004-11-05,2004-11-05,,,,S117S_PAN0443,C,reported,средняя,B,1,H4479,
 G0398ea55df,tracer_petroleum,alpha_corporation_ltd,payment,2000-04-19,2000-04-19,2000-04-19,614158.0,USD,,S117T_TMESB2,A,fact,высокая,A,1,H4493,
 Ge8650488e3,traktebel,emery_bahamas,payment,1997,1997,1997,,,,S121O_LIBRE02,D,reported,низкая,C,1,H5417,
 G41e1f1052a,traktebel,intergaz_tsentralnaya_aziya,control,1997-11,2000-05,,,,,S102R2_PAN9724,C,reported,средняя,B,1,H5416,
 G29a6fb6707,traktebel,kaztransgas,sale,,,,,,,KLEPTO01,C,reported,средняя,B,1,H2560,H-ALIYEV-KULIBAYEV-EARLY-ALLIANCE
 Gbd880e4b92,traktebel,kaztransgas,sale,2000-05,2000-05,2000-05,100000000.0,USD,,KRL6_PAN0018,C,reported,средняя,B,1,H4410,
+Gc465a9d418,trans_coal_investment_group,ibragimov_shukhrat,sale,2024-09-13,2024-09-13,2024-09-13,,,,elite:P25;elite:SHPR;elite:SHUP925,C,fact,средняя,B,3,,
+Gb426df8533,trans_coal_investment_group,rakishev,sale,2024-09-13,2024-09-13,2024-09-13,,,,elite:P25;elite:SHPR;elite:SHUP925,C,fact,средняя,B,3,,
+G6414b878e1,trans_coal_investment_group,shubarkol_premium,own,2018-07-01,2018-07-01,,,,16.5,S124A_K1376236,B,fact,средняя,B,1,H5949,
+G27059a8a3d,trans_coal_investment_group,shubarkol_premium,own,2024-06-30,2024-06-30,,,,16.5,S124A_SHUP925,A,fact,высокая,A,1,H5950,
 Gbadfe6b6e9,trans_world,ermakovskii_zavod,manage,1997-09,1997-10,,,,,S116O_PAN9737,C,reported,средняя,B,1,H5320,
 Gfe6ea2de5a,trans_world,ivedon,beneficial,1994-08,1994-08,,,,50.0,BVI99,B,fact,средняя,B,1,H3255,H-KRAMDS-CAPITAL-REDISTRIBUTION;H-KRAMDS-PRIVATIZATION-FINANCING
 Ga9129c1f03,trans_world,ivedon,loan,1994,1997,,,,,BVI99,B,fact,средняя,B,1,,
@@ -6219,6 +6478,7 @@ Gba5bbebae8,tsesna_corp,ak_nar_brewery,own,2003-11,2003-11,,,,6.0,S117U_PAN0346,
 G0caf9de497,tsesna_corp,tsesnabank,own,2003-10-01,2003-10-01,,,,9.79,S117R_K113455,A,fact,высокая,A,1,H4445,
 G839cd770c7,tsesna_corporation,kazuran,own,1996-11,1996-11,,,,2.5,S117S_PAN9733,C,reported,средняя,B,1,H4472,
 G3f8e3ea5fc,tsesnabank,jusan,succession,2019,2019,2019,,,,,D,reported,низкая,C,1,,
+Gd8bade0bf2,tsesnabank,problem_loans_fund,sale,2018-09-25,2018-09-25,2018-09-25,450000000000.0,KZT,,S124H_FPK19,C,reported,средняя,B,1,H6033,
 G7557dac665,ttg_group,meridian,payment,2008,2015,2008,176.0,USD,,S117V_OC_TTG,C,reported,средняя,B,1,H4576,
 G5c92fef604,tulebaev_r,balkhashmed,manage,1995-08-11,1995-08-11,,,,,S120S_P951118,A,fact,высокая,A,1,H5181,
 Gedfa80325c,tulpar_investments,kazfoodproducts,own,2010,2010,,,,8.0,S122F_BSUL_MEMO10,A,fact,высокая,A,1,H5458,
@@ -6230,6 +6490,8 @@ Ge8e62418d2,turanalem,ablyazov_bvi5,payment,2008-06,2009-01,2008-06,300,USD мл
 G79d5cb37ac,turanalem,ablyazov_cos,loan,2008,2008,,300,USD млн,,EWHC13,B,fact,средняя,B,1,,
 G3060932619,turanalem,bcc,loan,1998-03,1998-03-30,1998-03,765000000.0,KZT,,KRL4_NOM1214,C,party,низкая,C,1,H3394,H-KRAMDS-CAPITAL-REDISTRIBUTION;H-KRAMDS-PRIVATIZATION-FINANCING
 G3648a96ea2,turanalem,bipek_avto,loan,2002-12-06,2002-12-06,2002-12-06,,,,S122S_K105961,C,reported,средняя,B,1,H5583,
+G0d995691a7,turanalem,bta_ipoteka,own,2004-07-20,2004-07-20,,,,96.38,S124H_BTAI04B,A,calc,низкая,C,1,H6022,
+Gfde1782095,turanalem,bta_ipoteka,own,2015-04-01,2015-04-01,,,,100.0,S124H_BTAI16,A,fact,высокая,A,1,H6024,
 G6ff72e00dc,turanalem,bta_leasing,found,2000-08-04,2000-08-04,2000-08-04,,,,S118Z_FIN03,B,reported,средняя,B,1,H4662,
 G062b3f85bd,turanalem,bta_leasing,own,2005-03-31,2006-02-21,,,,45.0,S119C_PAN05_14,C,reported,средняя,B,1,H4765,
 G5137048f1a,turanalem,caspi_neft_tme,loan,2002-02-04,2002-02-04,2002-02-04,20000000.0,USD,,S117T_TMESB2,A,fact,высокая,A,1,H4494,
@@ -6240,10 +6502,12 @@ Gdaf23e9f1e,turanalem,kaspiy_neft,loan,2010-12-31,2010-12-31,2010-12-31,63650000
 G3bd836954f,turanalem,kazakhmunaiservis,sale,2004,2004-12,2004,,,51.0,PANOR04_47,C,reported,средняя,B,1,H4878,
 Gc1b006c8b4,turanalem,kazco_construction,control,1999-07-13,2001-07,,,,,S119B_PAN99_28,C,party,низкая,C,1,H4729,
 Gea52dd6c3d,turanalem,kazfosfor,manage,1997-12-26,1997-12-26,,,,,PANOR97_50,C,reported,средняя,B,1,H3100,H-EARLY-NETWORK
+Gcddfc952bc,turanalem,kkb,payment,2017-07,2017-07,2017-07,,,,S124H_FPK18,C,reported,средняя,B,1,H6032,
 G18b8f7ebf7,turanalem,npf_kurmet,own,2004-12-31,2004-12-31,,,,66.0,S119C_PAN04_30,C,party,низкая,C,1,H4756,
 G8807a36fc5,turanalem,offshore17,loan,2007-11,2008-08,,1428.84,USD млн,,EWHC11,B,fact,средняя,B,1,,
 G50ef373bb1,turanalem,prg_bottlers,guarantee,2000-10-16,2000-10-16,2000-10-16,,,,S117U_PAN0041,C,reported,средняя,B,1,H4543,
 G5635057a80,turanalem,prg_bottlers,loan,2000-10-16,2000-10-16,2000-10-16,,,,S117U_PAN0041,C,reported,средняя,B,1,H4543,
+Gf9f583fd1a,turanalem,problem_loans_fund,sale,2017-07,2017-07,2017-07,2600000000000.0,KZT,,S124H_FPK18,C,reported,средняя,B,1,H6032,
 G16a8c6e784,turanalem,samal_properties,control,1999,2001-07,,,,,PANOR01_28,C,party,низкая,C,1,H4744,
 G8178421056,turanalem,samal_properties,sale,1999,1999,1999,,,,PANOR01_28,C,party,низкая,C,1,H4744,
 Gdf1777fccc,turanalem,state_kz,issue,1997,1997-03,1997,4700000000.0,KZT,,PANOR97_12,C,party,низкая,C,1,H4162,
@@ -6253,6 +6517,8 @@ Gdabd7f4f26,turanalem,temirbank,suspected,2003-12-31,2003-12-31,,,,,BTAP03,A,fac
 G8a4313db5c,turanalem_consortium,state_kz,payment,1998-03,1998-03,,72,USD млн,,BTAK,A,fact,высокая,A,1,,
 G6c4504b319,turanalem_consortium,turanalem,acquire,1998-03,1998-03,1998-03,72,USD млн,100,BTAK;ICSBTA;Q3_ALM1756;TAF05;USC,A,fact,высокая,A,5,H096;H097;H098;H122;H3585,H-CONSORTIUM-NET;H-HALYK-STRATEGIC-TARGET
 Ga9639f01ff,turanalem_consortium,turanalem,own,1998-03,1998-03,,,,100,BTAK,A,fact,высокая,A,1,,
+G014fedd0fb,turanalem_securities,bta_ipoteka,own,2004-01-01,2004-01-01,,,,100.0,S124H_BTAI04B,A,fact,высокая,A,1,H6022,
+G8e049df81b,turanalem_securities,bta_ipoteka,own,2004-07-20,2004-07-20,,,,3.62,S124H_BTAI04B,A,calc,низкая,C,1,H6022,
 G526f9cfdf8,turanbank_insiders,turan_bank,acquire,1995-08,1995-08,1995-08,,,,WB18013T,B,fact,средняя,B,1,H345,
 Gafb5f5ed1c,turkcell,gsm_kazakhstan,acquire,1998-09-29,1998-09-29,1998-09-29,,,51.0,S118Z_TEL07,B,reported,средняя,B,1,H4672,
 Gf46fcf46c3,turkish_petroleum,karakudukmunai,acquire,2004-11,2004-11-30,2004-11,4500000000.0,KZT,40.0,KASE165246,B,reported,средняя,B,1,H3478,H-OIL-NOTES
@@ -6362,11 +6628,15 @@ G36dca306bd,v_dzhumanbaev,amros,sale,2021-06,2021-06,2021-06,14.97,USD млн,43
 G64d5af8dbf,v_dzhumanbaev,amros,sale,2021-10,2021-10,2021-10,9.46,USD млн,26.73,elite:D22,C,fact,средняя,B,1,,
 Gf0280174aa,v_dzhumanbaev,central_asia_resources_holding,sale,2026-11-25,2026-11-25,2026-11-25,,,,S123G_FORBES2612,C,reported,средняя,B,1,H5731,
 G76757fa3fc,v_dzhumanbaev,kanashev,sale,2021-02,2021-02,2021-02,,,,elite:D22,C,fact,средняя,B,1,,
+Ge34d097b7b,v_dzhumanbaev,karazhyra,acquire,2017-03,2017-03,2017-03,,,10.0,S124A_KZHR16,A,fact,высокая,A,1,H5946,
+G6a21784068,v_dzhumanbaev,karazhyra,own,2016-12-31,2016-12-31,,,,10.0,S124A_KZHR16,A,fact,высокая,A,1,H5945,
+G6b6999e2fe,v_dzhumanbaev,karazhyra,own,2019-12-31,2025-12-31,,,,20.0,S124A_KZHR20,A,fact,высокая,A,1,H5948,
 G3302ef39b1,v_dzhumanbaev,karazhyra,own,2020,2026,,,,,beyond:K300;elite:F20;elite:F26,B,fact,средняя,B,3,,
 G864d0cb949,v_dzhumanbaev,maikainzoloto,acquire,2025-04,2025-04,2025-04,,,100.0,elite:P25,C,fact,средняя,B,1,,
 G9909f44203,v_dzhumanbaev,vertex_almaty,own,2014-02-19,2014-02-19,,,,,S119A_ALJ14,C,reported,средняя,B,1,H4705,
 G3ee9562860,v_dzhumanbaev,vetiul,sale,2021-02,2021-02,2021-02,,,,elite:D22,C,fact,средняя,B,1,,
 G543dd96775,v_dzhumanbaev,vl_kim,sale,2022-04,2022-04,2022-04,5.17,USD млн,60.0,elite:D23,C,fact,средняя,B,1,,
+G24b65cf18f,v_kharitonin,neotekfarm,own,2017-11-28,2017-11-28,,,,,S124P_FORB1711,C,reported,средняя,B,1,H6118,
 G39aa2b5082,v_kramarev,kramds_kokchetav,manage,1992,,,,,,KR6_W_KRAM,D,reported,низкая,C,1,H3278,H-KRAMDS-MANAGERIAL-CONTINUITY
 G07523b5ca7,v_lee,bcc,acquire,2018,2018,2018,,,41.38,elite:CZTS;elite:F17C,C,fact,средняя,B,2,,
 Gcc6b3d49b2,v_lee,bcc,own,2020,2020,,,,,beyond:K300,C,fact,средняя,B,1,,
@@ -6431,6 +6701,7 @@ G40da8873a6,visor_is,aktobemunaigas,nominee,2005-06-29,2005-10-01,,,,25.12,S120C
 Ge77e282035,visor_is,halyk,nominee,2005-02-01,2005-02-01,,,,10.08,HAL05P,A,fact,высокая,A,1,H2392,H-ALMEX-2004-RESALE-FUNDING
 G35f2cc0a14,visor_is,halyk,nominee,2006-01-01,2006-01-01,,,,,HALNPC05R,A,calc,низкая,C,1,H2404,H-TSKHAI-FUNDED-ALMEX
 G565006ec87,visor_is,halyk,own,2004-12-31,2004-12-31,,,,12.94,HAL04F,A,fact,высокая,A,1,,
+Ge35cbaae4d,visor_is,khimfarm,own,2005-01-01,2005-01-01,,,,22.06,S124P_K168992,B,fact,средняя,B,1,H6103,
 G7db946c1e5,visor_is,temirbank,own,2003-01-01,2003-01-01,,,,,TEB02,A,fact,высокая,A,1,,
 G10cef1d3e4,visor_ng,temirbank,acquire,2002-06,2002-06,2002-06,,,33.31,NOMAD02TEB,C,reported,средняя,B,1,H1322,H-TEMIR-ASTANA-BLOCK;H-TEMIR-DOSTAR-NOMINEE
 G4054d8f818,visor_ng,temirbank,own,2002-07-01,2002-07-01,,,,33.31,TEB02JULR,A,fact,высокая,A,1,H1349,H-TEMIR-ASTANA-BLOCK
@@ -6457,6 +6728,7 @@ Gb3a0f5baa9,vl_kim,enrc,own,2007-06,2007-06,,,,18.8,WL07AS1642,C,reported,сре
 G573201ccb8,vl_kim,enrc_kz_holding,acquire,2006,2006,2006,751000000.0,USD,25.0,ENRCP,A,fact,высокая,A,1,H269,
 Ga88d04860c,vl_kim,financial_services_bv,own,2020-11,2020-11,,,,70.0,S123G_FORBES210602,C,reported,средняя,B,1,H5730,
 G4f464ebff4,vl_kim,fond_kulturnyi,manage,1989,1992,,,,,KIMVPRG,D,reported,низкая,C,1,H2283,H-1990
+G389a95f550,vl_kim,harper_finance,beneficial,2006-12-14,2006-12-14,,,,50.0,KZM06,A,fact,высокая,A,1,H6049,
 Gfd0adc5ce8,vl_kim,harper_finance,own,2005-11-17,2005-11-17,,,,50.0,KZMACC04,A,fact,высокая,A,1,H2007,H-HALYK-FUTURECAPITAL-KZMS
 G17b7d7d7ed,vl_kim,kaz_samsung,manage,1992,1995,,,,,KIMVPRG,D,reported,низкая,C,1,H2283,H-1990
 G388eb5bdf6,vl_kim,kazakhmys_corp,acquire,,,,,,,KZMH,D,fact,низкая,C,1,H008,
@@ -6465,16 +6737,16 @@ Gcffe3be0cc,vl_kim,kazakhmys_corp,manage,2000-06-08,2001-10-11,,,,35.0,S120S_P99
 G47009ed150,vl_kim,kazakhmys_corp,manage,2001-11-29,2001-11-29,,,,24.65,S120S_P011543,B,fact,средняя,B,1,H5200,
 G5a243b5147,vl_kim,kazakhmys_corp,manage,2007-06,2007-06,,,,,WL07AS1642,C,reported,средняя,B,1,H2524,
 Gf9b1422ca3,vl_kim,kazakhmys_corp,own,2014-10,2025,,,,,elite:KAPKZ;elite:WKAZ,B,fact,средняя,B,2,,
-G50db6e1a72,vl_kim,kazakhmys_plc,acquire,2006-12,2006-12,2006-12,,,,KZM06,A,fact,низкая,C,1,H310,
+G5d33eb86f4,vl_kim,kazakhmys_plc,acquire,2006-12-14,2006-12-14,2006-12-14,,,,KZM06,A,fact,высокая,A,1,H310,
 G26d6571454,vl_kim,kazakhmys_plc,manage,1995,2014,,,,,elite:KKZ06;elite:KZMH;elite:WKAZ,A,fact,высокая,A,3,,
 Gd1115c3a38,vl_kim,kazakhmys_plc,own,2005,2014,,,,,elite:HK11;elite:KKZ06;elite:KKZ13;elite:WKAZ,A,fact,высокая,A,4,,
 Gdc1ec13392,vl_kim,kazakhmys_plc,own,2014-10,2026,,,,,elite:FNOV;elite:KZMH;elite:WKAZ,B,fact,средняя,B,3,,
-G89cb06c905,vl_kim,kazakhmys_plc,sale,2007-11,2007-11,2007-11,,,18.8,ENRCP,A,fact,высокая,A,1,H269,
+G1f6a3e5743,vl_kim,kazakhmys_plc,sale,2007-10-26,2007-10-26,2007-10-26,806300000.0,USD,18.8,ENRCP;S124K_KZM07,A,fact,высокая,A,2,H269;H6053,
 G8966ecb0ac,vl_kim,kazphosphate,acquire,2021-05-25,2021-05-25,2021-05-25,,,,elite:FESI,C,fact,средняя,B,1,,
 G95ac625b69,vl_kim,kazphosphate,own,2021-05-25,2021,,,,,elite:FESI,B,fact,средняя,B,1,,
 G22a7a4744a,vl_kim,lux_service,acquire,2022-06,2022-06,2022-06,2.95,USD млн,50.0,elite:D23,C,fact,средняя,B,1,,
-Gbb7709affa,vl_kim,perry,acquire,2006-12,2006-12,2006-12,,,100.0,KZM06,A,fact,низкая,C,1,H310,
-Ge43bc81c34,vl_kim,samruk,sale,2010-10-04,2010-10-04,2010-10-04,1300,USD млн,11,KZM11;MIN10,A,fact,высокая,A,2,H009;H228,
+Gcd338c2cf0,vl_kim,perry,acquire,2006-12-14,2006-12-14,2006-12-14,,,100.0,KZM06,A,fact,высокая,A,1,H310,
+Ge43bc81c34,vl_kim,samruk,sale,2010-10-04,2010-10-04,2010-10-04,1300,USD млн,11,KZM11;MIN10;S124K_K1117719,A,fact,высокая,A,3,H009;H228;H6052,
 G31b359e73d,vl_kim,zhetymshoky,acquire,2022-04,2022-04,2022-04,5.17,USD млн,60.0,elite:D23,C,fact,средняя,B,1,,
 G64307a4293,vladislav_kim,kazakhmys_plc,own,2020,2020,,,,,elite:F20,B,fact,средняя,B,1,,
 G8ca6ede8db,vneshekonombank_kz,alem_bank,succession,1991,1991,1991,,,,R6_DAZ940514S,C,reported,средняя,B,1,H3693,H-1990;H-TRADE-FUND
@@ -6487,6 +6759,7 @@ Gdd1096791a,voest_alpine_intertrading,fest_alpine_kazakhstan,found,1995-05-19,19
 G3af1ad99ba,vostochny,ermakovskaya_gres,control,1997-08,1997-08,,,,,S117R_PAN9732,C,reported,средняя,B,1,H5029,
 G26dc37b0c5,vostochny_express_kz,doszhan_temir_zholy,own,2007-10-31,2007-10-31,,,,6.83,S123GD_DTJL1007,A,fact,высокая,A,1,H5709,
 G79b3d82838,vtb_bank_europe,altynalmas,loan,2020-09,2020-09,2020-09,640000000.0,EUR,,S123G_FORBES210602,C,reported,средняя,B,1,H5730,
+G0103d2e288,vtb_capital_plc,eurasian_resources_group_bv,loan,2013-12-31,2013-12-31,2013-12-31,,,,S124K_ENRC13,A,fact,высокая,A,1,H6058,
 G6805f39914,vtb_pension_funds,valut_tranzit_bank,deposit,,2007-01-01,,3248700000.0,KZT,,S115_PAN0707,C,reported,средняя,B,1,H4226,
 Gcd3dc0659e,vtb_pension_funds,valut_tranzit_bank,invest,,2007-01-01,,2833100000.0,KZT,,S115_PAN0707,C,reported,средняя,B,1,H4226,
 G9caf7d046d,vtb_pension_funds,valut_tranzit_bank,loan,,2007-01-01,,2553000000.0,KZT,,S115_PAN0707,C,reported,средняя,B,1,H4226,
@@ -6508,6 +6781,8 @@ Gc8fd0f12fe,vyach_kim,magnum,own,2017-05,2019,,,,,elite:FVK,B,fact,средня�
 G29ff35c89a,waterford,tenizservice,own,2022,2022,,,,51.0,SKTENIZ22,A,fact,высокая,A,1,H2480,
 G19cdf15ba7,west_asia_fin,kaspi_bank,own,2002-12-28,2002-12-28,,,,5.29,CSBN02DECR,A,fact,высокая,A,1,H1335,H-CASPIAN-FLOODGATE;H-HALYK-CASPIAN-REGISTER;H-TSKHAI-CASPIAN
 G0ac0b55801,west_asia_fin,kaspi_bank,own,2003-03-01,2003-03-01,,,,5.21,CSBN02DECR;KASE108224,A,fact,высокая,A,2,H1335;H1746,H-CASPIAN-FLOODGATE;H-HALYK-CASPIAN-REGISTER;H-TSKHAI-CASPIAN
+Gbf188c527d,westgain_limited,khimfarm,own,2005-01-01,2005-01-01,,,,58.2,S124P_K168992,B,fact,средняя,B,1,H6103,
+Gdca262d470,westgain_limited,khimfarm,own,2006-01-01,2006-01-01,,,,58.14,S124P_K188766,B,fact,средняя,B,1,H6104,
 G1c768c1756,white_hill,central_asian_metals,own,2010-03-04,2010-03-04,,,,100.0,BEKEM10K09,A,fact,высокая,A,1,H3141,H-AI-ABUOV-1999;H-ASIA-INVEST-UBO;H-DELTA
 Ge8212984d0,whiteswan_ltd,paz,nominee,1994,1997,,,,,BVI99,B,fact,средняя,B,1,,
 G5474eaedb6,whiteswan_ww,aluminium_kz,manage,1994-12,1997-11,,,,,S114H_KASE81017,B,reported,средняя,B,1,H4105,
@@ -6526,9 +6801,14 @@ Ge9fbbceacd,world_bank,state_kz,loan,1996-07-18,1999-07-16,1996-07-18,109.0,USD 
 Gf0f7bbaa96,world_wide_minerals,kazuran,own,1996-11,1996-11,,,,95.0,S117S_PAN9733,C,reported,средняя,B,1,H4472,
 G45b0df92fa,world_wide_minerals,tgk,loan,1996,1997,1996,12700000.0,USD,,EWHC25;S117S_EWHC452,A,fact,высокая,A,2,H4470,
 Ge81506c21a,world_wide_minerals,tgk,manage,1996-09,1997-08,,,,,S117S_EWHC452,A,fact,высокая,A,1,H4470,
+Ge6179c3b43,wtc,altel,found,1994-01-14,1994-01-14,1994-01-14,,,50.0,S124T_WTC20F98,A,fact,высокая,A,1,H6146,
 Gc5482f612f,wtc,altel,invest,1995-02,1995-02,1995-02,20000000.0,USD,50.0,S122T_PLD10K96,A,fact,высокая,A,1,H5600,
 G8aa01c7f81,wtc,altel,own,1994-03,1994-03,,,,50.0,S122T_PLD10K96,A,fact,высокая,A,1,H5599,
+Ge4dc11373e,wtc,altel,own,2003-12-10,2003-12-10,,,,,S124T_TPALTEL03,C,reported,средняя,B,1,H6141,
 Gea9e10221d,wtc,altel,own,2006-04,2006-04,,,,50.0,WL06A1444,C,reported,средняя,B,1,H2510,H-TELECOM
+G98f4e7b9d9,wtc,nwe_capital_cyprus,payment,1998-12-31,1998-12-31,1998-12-31,3000000.0,USD,,S124T_WTC20F98,A,fact,высокая,A,1,H6137,
+G90f252e9e8,wtc,pld_telekom,guarantee,1996-06,1996-06,1996-06,,,,S124T_WTC20F98,A,fact,высокая,A,1,H6148,
+Gfc4316f6b9,ya_dribinskii,becet_partnership,manage,1993-12-13,1993-12-13,,,,,S124T_WTC20F98,A,calc,низкая,C,1,H6133,
 G59e5fb586d,ya_klebanov,circle_maritime,own,2020,2020,,,,,elite:F20,B,fact,средняя,B,1,,
 Gd9638b3519,ya_tskhai,dostar_invest,own,2025-08,2025-08,,,,,B2_ORDA_BAZAAR,C,reported,средняя,B,1,H1182,H-DOSTAR-MARKETS
 G2861f57548,ya_tskhai,dostar_oil_service,own,2012-04-24,,,,,100.0,KZPD14AF,A,fact,высокая,A,1,H940,
@@ -6564,6 +6844,8 @@ G01044fce13,ye_dosaev,pm_office,manage,1998-03,1998,,,,,elite:INDO,B,fact,сре
 G917aa0be27,ye_dosaev,president_admin,manage,2025,2026,,,,,elite:KAPDO,B,fact,средняя,B,1,,
 Ga4a97c8d39,ye_nigmatulin,ogay,sale,2019-05,2019-05,2019-05,,,,elite:D22,C,fact,средняя,B,1,,
 Ga0e462163b,ye_nigmatulin,ogay,sale,2021-07,2021-07,2021-07,,,100.0,elite:D22,C,fact,средняя,B,1,,
+Gfde5aca13a,ye_nigmatullin_z,karazhyra,acquire,2017-03,2017-03,2017-03,,,10.0,S124A_KZHR16,A,fact,высокая,A,1,H5946,
+G5e2bdb0394,ye_nigmatullin_z,karazhyra,own,2019-12-31,2025-12-31,,,,10.0,S124A_KZHR20,A,fact,высокая,A,1,H5948,
 G351718ed0f,ye_nigmatullin_z,karazhyra,own,2020,2020,,,,,beyond:K300,C,fact,средняя,B,1,,
 Gb92a569f39,ye_ospanov,altyn_alma,manage,1992,1995,,,,,NOMADMYR02,C,reported,средняя,B,1,H2279,H-1990;H-ALTYN-ALMA-SURVIVAL
 Gc78f8d1465,ye_ospanov,asia_invest,suspected,2000-02-11,2000-10-31,,,,,KN87432;PANOR00_07,C,hypothesis,низкая,C,2,H3005;H3006,H-ASIA-INVEST-UBO
@@ -6649,6 +6931,7 @@ G9d7af00a10,z_kakimzhanov,delta,suspected,1998,1998,,,,,NOMADKR02,C,reported,н�
 G07adb59023,z_kakimzhanov,halyk,manage,,1998,,,,,NOMADKR02;P971757;U980004003,A,fact,высокая,A,3,H2880;H2951;H3107,H-DELTA;H-EARLY-NETWORK;H-HALYK-MANAGEMENT-CONTROL-1999;H-HALYK-STRATEGIC-TARGET
 Gf211327034,z_kakimzhanov,halyk,manage,1998-07-06,,,,,,P980644,A,fact,высокая,A,1,H3108,H-EARLY-NETWORK
 Gb8f3cdf909,z_kakimzhanov,institut_ekonomiki,manage,,,,,,,PANOR01_34,C,reported,средняя,B,1,H2778,H-1990;H-FUND-PEOPLE-CAPITAL
+Gc5b50827dd,z_kakimzhanov,ipf_novoe_pokolenie,manage,1994,1994,,,,,S124F_PRGKAK,D,reported,низкая,C,1,H6010,
 Ga1697c008e,z_kakimzhanov,nsbk_grupp,manage,1998-07-06,1998-07-06,,,,,P980644,A,fact,высокая,A,1,H3108,H-EARLY-NETWORK
 Gb80d6a2095,z_kakimzhanov,nsbk_grupp,manage,1999-01-15,1999-01-15,,,,,U980004003,A,reported,средняя,B,1,H2951,H-HALYK-MANAGEMENT-CONTROL-1999;H-HALYK-STRATEGIC-TARGET
 G8a41f2866c,zairov,halyk,manage,2000-08-16,,,,,,KASE90271,A,fact,высокая,A,1,H3032,H-MANAGERIAL-NETWORK

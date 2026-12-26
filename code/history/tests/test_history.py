@@ -1818,3 +1818,13 @@ def test_step123_thin_sectors_and_hidden_owners():
     for e in r["source_edits"]: assert any(x["old"] == e["old"] and x["new"] == e["new"] and x["why"] for x in S[e["id"]]["corrections"]), e
     assert set(r["sources"]) <= {c[3] for c in r["claims"]} | {f["new"] for f in fx if f["field"] == "source"} and all("Ограничение:" in c[4] for c in r["claims"])
     X = json.loads((R/"code/graph/input/expansion.json").read_text(encoding="utf-8")); assert not re.search(r"S123[A-Z]+_|\bG_[A-Z]\b", json.dumps(X, ensure_ascii=False)) and len(X["timelines"]) == len({t["subject"] for t in X["timelines"]})
+
+
+def test_step124_little_studied_buyers():
+    """Девятый круг: правки с причиной, обещанное не выдано за уплаченное, новые истории без рабочих кодов."""
+    C = {c["id"]: c for c in L("historical_claims")}; S = {s["id"]: s for s in L("source_dependency")["sources"]}
+    r = json.loads((R/"code/history/state/round124.json").read_text(encoding="utf-8")); fx = json.loads((R/"code/history/state/fixes124.json").read_text(encoding="utf-8"))
+    for f in fx: assert any(x["why"] == f["why"] for x in C[f["claim_id"]]["corrections"]), f["claim_id"]
+    for e in r["source_edits"]: assert any(x["old"] == e["old"] and x["new"] == e["new"] and x["why"] for x in S[e["id"]]["corrections"]), e
+    assert set(r["sources"]) <= {c[3] for c in r["claims"]} | {f["new"] for f in fx if f["field"] == "source"} and all("Ограничение:" in c[4] for c in r["claims"])
+    X = json.loads((R/"code/graph/input/expansion.json").read_text(encoding="utf-8")); assert not re.search(r"S124[A-Z]+_|\bG_[A-Z]\b", json.dumps(X, ensure_ascii=False)) and len(X["timelines"]) == len({t["subject"] for t in X["timelines"]})

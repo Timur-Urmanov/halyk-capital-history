@@ -1,32 +1,32 @@
 {
- "step": 123,
- "raw": 7771,
- "edges": 6717,
- "nodes": 2786,
+ "step": 124,
+ "raw": 8058,
+ "edges": 7000,
+ "nodes": 2913,
  "tiers": {
-  "A": 2631,
-  "B": 2725,
-  "C": 1203,
+  "A": 2789,
+  "B": 2823,
+  "C": 1230,
   "D": 158
  },
- "clusters": 34,
- "stable_clusters": 11,
+ "clusters": 36,
+ "stable_clusters": 15,
  "patterns": {
   "all": {
-   "sales": 461,
-   "sales_price_known": 168,
-   "sales_money_shown": 85,
-   "local_sales": 164,
-   "local_sales_owner_shown": 66,
+   "sales": 478,
+   "sales_price_known": 173,
+   "sales_money_shown": 92,
+   "local_sales": 173,
+   "local_sales_owner_shown": 76,
    "local_sales_list": [],
-   "deals": 515,
-   "price_known": 170,
-   "money_shown": 85,
-   "legal_buyers": 369,
-   "owner_shown": 117,
-   "person_or_state_shown": 68,
-   "local_buyers": 190,
-   "local_owner_shown": 68
+   "deals": 534,
+   "price_known": 175,
+   "money_shown": 92,
+   "legal_buyers": 388,
+   "owner_shown": 133,
+   "person_or_state_shown": 79,
+   "local_buyers": 199,
+   "local_owner_shown": 78
   },
   "state": {
    "sales": 39,
@@ -401,54 +401,54 @@
     "local_owner_shown": 5
    },
    "1999–2011": {
-    "sales": 232,
-    "sales_price_known": 89,
-    "sales_money_shown": 45,
-    "local_sales": 100,
-    "local_sales_owner_shown": 48,
+    "sales": 244,
+    "sales_price_known": 94,
+    "sales_money_shown": 49,
+    "local_sales": 106,
+    "local_sales_owner_shown": 54,
     "local_sales_list": [],
-    "deals": 268,
-    "price_known": 92,
-    "money_shown": 45,
-    "legal_buyers": 221,
-    "owner_shown": 88,
-    "person_or_state_shown": 49,
-    "local_buyers": 124,
-    "local_owner_shown": 50
+    "deals": 280,
+    "price_known": 97,
+    "money_shown": 49,
+    "legal_buyers": 233,
+    "owner_shown": 98,
+    "person_or_state_shown": 56,
+    "local_buyers": 130,
+    "local_owner_shown": 56
    },
    "2012–2025": {
-    "sales": 123,
+    "sales": 128,
     "sales_price_known": 44,
-    "sales_money_shown": 23,
-    "local_sales": 31,
-    "local_sales_owner_shown": 11,
+    "sales_money_shown": 26,
+    "local_sales": 34,
+    "local_sales_owner_shown": 15,
     "local_sales_list": [],
-    "deals": 135,
+    "deals": 142,
     "price_known": 43,
-    "money_shown": 23,
-    "legal_buyers": 52,
-    "owner_shown": 14,
-    "person_or_state_shown": 13,
-    "local_buyers": 31,
-    "local_owner_shown": 11
+    "money_shown": 26,
+    "legal_buyers": 59,
+    "owner_shown": 20,
+    "person_or_state_shown": 17,
+    "local_buyers": 34,
+    "local_owner_shown": 15
    }
   },
   "foreign_buyers": {
    "1991–1995": 12,
    "1996–1998": 47,
-   "1999–2011": 100,
-   "2012–2025": 21
+   "1999–2011": 106,
+   "2012–2025": 25
   },
   "foreign_exits": {
    "1991–1995": 0,
    "1996–1998": 3,
    "1999–2011": 1,
-   "2012–2025": 7
+   "2012–2025": 6
   }
  },
  "holding": {
-  "cases": 37,
-  "median_years": 4,
+  "cases": 38,
+  "median_years": 4.0,
   "up_to_2": 15
  },
  "stable_subjects": [
@@ -457,39 +457,41 @@
   "halyk",
   "turanalem",
   "kmg",
+  "samruk",
   "t_kulibayev",
   "kazakhmys_corp",
-  "atf",
   "alliance_bank",
+  "atf",
   "kaspi_bank",
-  "mmg"
+  "mmg",
+  "kazakhtelecom"
  ],
  "anomalies": {
   "broker": 1,
   "short_lived": 13,
   "cycle": 6,
   "sync_change": 1,
-  "funding_gap": 151,
-  "history_gap": 200,
+  "funding_gap": 159,
+  "history_gap": 213,
   "shared_head": 45,
   "repeat_intermediary": 1,
   "address": 21
  },
  "time_order": {
-  "observed": 318,
-  "same_month": 55,
-  "forward": 263,
-  "reverse": 293,
-  "expected": 185.7,
+  "observed": 362,
+  "same_month": 62,
+  "forward": 300,
+  "reverse": 339,
+  "expected": 199.1,
   "p_value": 0.002,
-  "subjects": 62
+  "subjects": 65
  },
  "structure_economic_C": {
-  "nodes": 2278,
-  "edges": 3238,
-  "weak_components": 117,
-  "largest_share": 0.8565,
-  "articulation_points": 538,
-  "bridges": 1373
+  "nodes": 2395,
+  "edges": 3417,
+  "weak_components": 127,
+  "largest_share": 0.8501,
+  "articulation_points": 568,
+  "bridges": 1444
  }
 }

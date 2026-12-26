@@ -47,6 +47,13 @@ def order(runs, a="kkb", b="halyk", gap=0.01):
     if abs(m) < gap or any(x * m <= 0 for x in d.values()): return None
     return a if m > 0 else b
 
+def margin(runs, o, name, a="kkb", b="halyk"):
+    """Насколько прочен вывод о порядке: запас над порогом и порядок в расчёте без государства."""
+    s = lambda r, v: 100 * (runs[r]["economic"]["focus"][v] or [0, 0.0])[1]; n = lambda x, k=1: f"{x:.{k}f}".replace(".", ","); m = "всё вместе"; w = "без государства"
+    g = abs(s(m, a) - s(m, b)); f = a if s(w, a) > s(w, b) else b
+    t = f" Разрыв сейчас — {n(g, 2)} пункта при пороге в один пункт. Если убрать государство, впереди {name[f]}: {n(max(s(w, a), s(w, b)))}% против {n(min(s(w, a), s(w, b)))}%."
+    return t + (" Поэтому вывод о порядке непрочный: один новый документ может его изменить." if o and (g < 1.25 or f != o) else "")
+
 _JOB = []
 def _one(i):
     es, p = _JOB[i]; t = table(es, p); return dict(focus=focus(t), top=top(t), subjects=len(t))
@@ -84,7 +91,7 @@ def text(d, name, pre, later=()):
     for step, x, pr in later:   # следующий круг: другие отрасли, то же правило
         b = pr["baseline"]; out += [f"## Круг шага {step}: другие отрасли", f"Правило прежнее, записано до сбора. **Вывод: {x['verdict']}.**"]
         if step != later[-1][0]: out += ["Места пересчитаны на нынешнем графе, поэтому в них вошли и записи следующих кругов."]
-        if "order_rule" in pr: o = order(x["runs"]); out += [f"Кто второй после государства: {'впереди ' + name[o] if o else 'порядок двух банков не различается'}. Правило: {pr['order_rule']}"]
+        if "order_rule" in pr: o = order(x["runs"]); out += [f"Кто второй после государства: {'впереди ' + name[o] if o else 'порядок двух банков не различается'}. Правило: {pr['order_rule']}" + margin(x["runs"], o, name)]
         for q in PROJ:
             out += [f"### {title[q]}", tab(["Расчёт", *who[1:]], [[f"До круга, шаг {b['step']}", *(p(b[q].get(v)) for v in FOCUS[1:])]] + [[k, *(p(r[q]["focus"][v]) for v in FOCUS[1:])] for k, r in x["runs"].items() if not k.startswith("только связи")])]
         s = x["separate"]; out += [f"Новых субъектов, известных только по этому кругу: {s['new_subjects']}. Не соединены с самой большой частью сети: {s['new_outside_core']}. Полностью новых отдельных частей: {s['new_independent_parts']}.", f"Условия: [center_prereg_{step}.json](../../code/graph/input/center_prereg_{step}.json)."]

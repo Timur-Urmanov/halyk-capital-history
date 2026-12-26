@@ -2,7 +2,7 @@
  {
   "rule": "broker",
   "key": "broker:alliance_bank",
-  "what": "Альянс Банк, прежде Иртышбизнесбанк: место 10 по посредничеству при 38 записях (медиана первых 50 — 45)",
+  "what": "Альянс Банк, прежде Иртышбизнесбанк: место 9 по посредничеству при 39 записях (медиана первых 50 — 51.5)",
   "edges": [
    "G0da9d7554b",
    "G10f0f3d9ff",
@@ -517,6 +517,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:sinopec:2010-08:1408",
+  "what": "Sinopec: покупка 1408 млн долларов, 2010-08; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G8ba64ade7a"
+  ],
+  "subjects": [
+   "sinopec"
+  ],
+  "price_usd_m": 1408.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:kazakhmys_plc:2008-05-29:1264",
   "what": "Kazakhmys PLC: покупка 1264 млн долларов, 2008-05-29; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -558,13 +571,14 @@
  },
  {
   "rule": "funding_gap",
-  "key": "funding_gap:ibragimov_family:2013-11:1194",
-  "what": "Семья Ибрагимовых: покупка 1194 млн долларов, 2013-11; в графе за три года найдено поступлений 0 млн",
+  "key": "funding_gap:eurasian_resources_group_bv:2013-11-08:1194",
+  "what": "Eurasian Resources Group B.V.: покупка 1194 млн долларов, 2013-11-08; в графе за три года найдено поступлений 0 млн",
   "edges": [
-   "G84cae10fa4"
+   "G0e913753ac",
+   "G32117debc6"
   ],
   "subjects": [
-   "ibragimov_family"
+   "eurasian_resources_group_bv"
   ],
   "price_usd_m": 1194.0,
   "found_usd_m": 0
@@ -699,6 +713,39 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:kazakhmys_plc:2007-10-26:806",
+  "what": "Kazakhmys PLC: покупка 806 млн долларов, 2007-10-26; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G1f6a3e5743",
+   "G388fff620b",
+   "G4ab5c01a31",
+   "Gb3aa312fad"
+  ],
+  "subjects": [
+   "kazakhmys_plc"
+  ],
+  "price_usd_m": 806.3,
+  "found_usd_m": 0,
+  "dismissed": "крупная компания, которой хватает своих денег и займов; в наших таблицах их просто нет"
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:kazakhmys_plc:2008-07-31:800",
+  "what": "Kazakhmys PLC: покупка 800 млн долларов, 2008-07-31; в графе за три года найдено поступлений 38 млн",
+  "edges": [
+   "G802366e9b9",
+   "G84c14d18f2",
+   "Ge9ef7e6833"
+  ],
+  "subjects": [
+   "kazakhmys_plc"
+  ],
+  "price_usd_m": 800.0,
+  "found_usd_m": 38.0,
+  "dismissed": "крупная компания, которой хватает своих денег и займов; в наших таблицах их просто нет"
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:vl_kim:2006:751",
   "what": "Вл. Ким: покупка 751 млн долларов, 2006; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -729,19 +776,6 @@
    "kaz_chemicals"
   ],
   "price_usd_m": 612.874,
-  "found_usd_m": 0
- },
- {
-  "rule": "funding_gap",
-  "key": "funding_gap:enrc:2012-04-16:600",
-  "what": "ENRC: покупка 600 млн долларов, 2012-04-16; в графе за три года найдено поступлений 0 млн",
-  "edges": [
-   "G8d7f180066"
-  ],
-  "subjects": [
-   "enrc"
-  ],
-  "price_usd_m": 600.0,
   "found_usd_m": 0
  },
  {
@@ -813,6 +847,23 @@
   "check": "Отчёт UniCredit за 2013 год: условия продажи и отсрочка. Отчёт АТФБанка за 2013 год: сведения об акционере. Оба открыты.",
   "priority": 2,
   "claims": []
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:kazakhmys_plc:2007-04:450",
+  "what": "Kazakhmys PLC: покупка 450 млн долларов, 2007-04; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G388fff620b",
+   "G4ab5c01a31",
+   "G70fe3d5947",
+   "Gb3aa312fad"
+  ],
+  "subjects": [
+   "kazakhmys_plc"
+  ],
+  "price_usd_m": 450.0,
+  "found_usd_m": 0,
+  "dismissed": "крупная компания, которой хватает своих денег и займов; в наших таблицах их просто нет"
  },
  {
   "rule": "funding_gap",
@@ -999,6 +1050,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:metromedia_international:1999-09-30:306",
+  "what": "Metromedia International Group: покупка 306 млн долларов, 1999-09-30; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "G8289bdc9d0"
+  ],
+  "subjects": [
+   "metromedia_international"
+  ],
+  "price_usd_m": 305.8,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:turlov_private_holding:2026-11:300",
   "what": "Turlov Private Holding: покупка 300 млн долларов, 2026-11; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -1175,6 +1239,20 @@
   ],
   "price_usd_m": 200.0,
   "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:lukoil:2023-09-11:200",
+  "what": "ЛУКОЙЛ: покупка 200 млн долларов, 2023-09-11; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Ge97c3078bd"
+  ],
+  "subjects": [
+   "lukoil"
+  ],
+  "price_usd_m": 200.0,
+  "found_usd_m": 0,
+  "dismissed": "крупная компания, которой хватает своих денег и займов; в наших таблицах их просто нет"
  },
  {
   "rule": "funding_gap",
@@ -1416,6 +1494,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:kazakhmys_petroleum_buyer:2011-12-23:119",
+  "what": "Покупатель Kazakhmys Petroleum (не назван): покупка 119 млн долларов, 2011-12-23; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Gaaa2cdfa83"
+  ],
+  "subjects": [
+   "kazakhmys_petroleum_buyer"
+  ],
+  "price_usd_m": 119.0,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:hurricane:2000-03-31:118",
   "what": "Hurricane Hydrocarbons: покупка 118 млн долларов, 2000-03-31; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -1477,6 +1568,22 @@
   ],
   "price_usd_m": 110,
   "found_usd_m": 0,
+  "dismissed": "крупная компания, которой хватает своих денег и займов; в наших таблицах их просто нет"
+ },
+ {
+  "rule": "funding_gap",
+  "key": "funding_gap:kazakhmys_plc:2008-10-02:108",
+  "what": "Kazakhmys PLC: покупка 108 млн долларов, 2008-10-02; в графе за три года найдено поступлений 38 млн",
+  "edges": [
+   "G4ac95dd676",
+   "G84c14d18f2",
+   "Ge9ef7e6833"
+  ],
+  "subjects": [
+   "kazakhmys_plc"
+  ],
+  "price_usd_m": 108.0,
+  "found_usd_m": 38.0,
   "dismissed": "крупная компания, которой хватает своих денег и займов; в наших таблицах их просто нет"
  },
  {
@@ -2299,6 +2406,19 @@
  },
  {
   "rule": "funding_gap",
+  "key": "funding_gap:armania_llp:2014:24",
+  "what": "Армания: покупка 24 млн долларов, 2014; в графе за три года найдено поступлений 0 млн",
+  "edges": [
+   "Gd076a54271"
+  ],
+  "subjects": [
+   "armania_llp"
+  ],
+  "price_usd_m": 23.996,
+  "found_usd_m": 0
+ },
+ {
+  "rule": "funding_gap",
   "key": "funding_gap:too_meridian_zangar:2002-02-13:24",
   "what": "ТОО «Меридиан»: покупка 24 млн долларов, 2002-02-13; в графе за три года найдено поступлений 0 млн",
   "edges": [
@@ -2745,6 +2865,18 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:almaty_tobacco:1995-1999",
+  "what": "Алматинский табачный комбинат: между 1995 и 1999 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G0a1371c646",
+   "G9cced5490b"
+  ],
+  "subjects": [
+   "almaty_tobacco"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:almex:2000-2003",
   "what": "Алмэкс: между 2000 и 2003 годом владельцы не показаны ни одной записью",
   "edges": [
@@ -2773,11 +2905,11 @@
  },
  {
   "rule": "history_gap",
-  "key": "history_gap:altel:2001-2006",
-  "what": "Алтел: между 2001 и 2006 годом владельцы не показаны ни одной записью",
+  "key": "history_gap:altel:2003-2006",
+  "what": "Алтел: между 2003 и 2006 годом владельцы не показаны ни одной записью",
   "edges": [
    "G2b4d4d1f2e",
-   "G395177bcde",
+   "Ge4dc11373e",
    "Gea9e10221d"
   ],
   "subjects": [
@@ -2908,6 +3040,30 @@
   "edges": [
    "G6cd33ffa71",
    "Gdecb2e3fb2"
+  ],
+  "subjects": [
+   "arman"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:arman:2004-2008",
+  "what": "Арман: между 2004 и 2008 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G7bed0945cd",
+   "G8d4ea30a08"
+  ],
+  "subjects": [
+   "arman"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:arman:2008-2013",
+  "what": "Арман: между 2008 и 2013 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G0d19240828",
+   "G7bed0945cd"
   ],
   "subjects": [
    "arman"
@@ -3356,12 +3512,29 @@
  },
  {
   "rule": "history_gap",
-  "key": "history_gap:bi_group:2003-2026",
-  "what": "BI Group: между 2003 и 2026 годом владельцы не показаны ни одной записью",
+  "key": "history_gap:bi_group:2003-2023",
+  "what": "BI Group: между 2003 и 2023 годом владельцы не показаны ни одной записью",
   "edges": [
+   "G0b9c5d3998",
+   "G48b9e78a04",
+   "G7461fbebba",
+   "Gb214edcf19"
+  ],
+  "subjects": [
+   "bi_group"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:bi_group:2023-2026",
+  "what": "BI Group: между 2023 и 2026 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G0b9c5d3998",
    "G1270875da4",
    "G354a05525d",
-   "G48b9e78a04"
+   "G48b9e78a04",
+   "G7461fbebba",
+   "Gb214edcf19"
   ],
   "subjects": [
    "bi_group"
@@ -3408,6 +3581,20 @@
   ],
   "subjects": [
    "bogatyr_akses_komir"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:bta_ipoteka:2004-2015",
+  "what": "БТА Ипотека: между 2004 и 2015 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G014fedd0fb",
+   "G0d995691a7",
+   "G8e049df81b",
+   "Gfde1782095"
+  ],
+  "subjects": [
+   "bta_ipoteka"
   ]
  },
  {
@@ -3633,8 +3820,7 @@
   "key": "history_gap:erg:2008-2013",
   "what": "ERG (Евразийская Группа): между 2008 и 2013 годом владельцы не показаны ни одной записью",
   "edges": [
-   "G68a9341ca6",
-   "G84cae10fa4"
+   "G68a9341ca6"
   ],
   "subjects": [
    "erg"
@@ -3649,7 +3835,6 @@
    "G58fdbf615b",
    "G5b8186ba46",
    "G68a9341ca6",
-   "G84cae10fa4",
    "Ga742ac1c27",
    "Gcac9de6c39"
   ],
@@ -3896,6 +4081,20 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:harper_finance:2006-2009",
+  "what": "Harper Finance: между 2006 и 2009 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G389a95f550",
+   "Gddbf84741a",
+   "Ge528691172",
+   "Gfd11555d81"
+  ],
+  "subjects": [
+   "harper_finance"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:home_credit:2008-2025",
   "what": "Home Credit Bank: между 2008 и 2025 годом владельцы не показаны ни одной записью",
   "edges": [
@@ -4003,21 +4202,6 @@
    "karazhanbas"
   ],
   "dismissed": "данные известны из других записей или легко находятся; в таблицы не внесены"
- },
- {
-  "rule": "history_gap",
-  "key": "history_gap:karazhyra:2020-2026",
-  "what": "Каражыра: между 2020 и 2026 годом владельцы не показаны ни одной записью",
-  "edges": [
-   "G01d0f48c75",
-   "G3302ef39b1",
-   "G351718ed0f",
-   "Gc1c4920eb1",
-   "Gdbdd34b048"
-  ],
-  "subjects": [
-   "karazhyra"
-  ]
  },
  {
   "rule": "history_gap",
@@ -4234,13 +4418,17 @@
  },
  {
   "rule": "history_gap",
-  "key": "history_gap:kazakhmys_plc:2006-2010",
-  "what": "Kazakhmys PLC: между 2006 и 2010 годом владельцы не показаны ни одной записью",
+  "key": "history_gap:kazakhmys_plc:2006-2009",
+  "what": "Kazakhmys PLC: между 2006 и 2009 годом владельцы не показаны ни одной записью",
   "edges": [
-   "G50db6e1a72",
-   "Ga447cb3037",
-   "Gc7b1ea0f2e",
-   "Gd3aa11089e"
+   "G3aed3436b3",
+   "G5d33eb86f4",
+   "G6e00fbe7da",
+   "G708707cd4e",
+   "G956f701fd1",
+   "G9a5ee4aa85",
+   "Gc6b28de830",
+   "Gc9de67c495"
   ],
   "subjects": [
    "kazakhmys_plc"
@@ -4273,6 +4461,19 @@
   ],
   "subjects": [
    "kazakhmys_plc"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:kazakhstan_mortgage_company:2005-2009",
+  "what": "Казахстанская ипотечная компания: между 2005 и 2009 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G23245acb0d",
+   "G94894c6753",
+   "Gcf3f7a0819"
+  ],
+  "subjects": [
+   "kazakhstan_mortgage_company"
   ]
  },
  {
@@ -4406,6 +4607,19 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:kazinvestbank:2003-2007",
+  "what": "Казинвестбанк: между 2003 и 2007 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G00aa9bea83",
+   "G354aa2f445",
+   "Gbd64c9b2b7"
+  ],
+  "subjects": [
+   "kazinvestbank"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:kazstroyservice:2008-2024",
   "what": "КазСтройСервис: между 2008 и 2024 годом владельцы не показаны ни одной записью",
   "edges": [
@@ -4513,6 +4727,31 @@
   ],
   "subjects": [
    "kcell"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:khimfarm:2006-2011",
+  "what": "Химфарм: между 2006 и 2011 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G18e0de5ce4",
+   "Gdca262d470",
+   "Geab3851b39"
+  ],
+  "subjects": [
+   "khimfarm"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:khimfarm:2011-2017",
+  "what": "Химфарм: между 2011 и 2017 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "Ge658d5d74f",
+   "Geab3851b39"
+  ],
+  "subjects": [
+   "khimfarm"
   ]
  },
  {
@@ -4811,15 +5050,28 @@
  },
  {
   "rule": "history_gap",
-  "key": "history_gap:nelson:2005-2015",
-  "what": "Nelson Resources: между 2005 и 2015 годом владельцы не показаны ни одной записью",
+  "key": "history_gap:nelson:2005-2010",
+  "what": "Nelson Resources: между 2005 и 2010 годом владельцы не показаны ни одной записью",
   "edges": [
    "G060b1caef7",
    "G3f51c61cb0",
    "G4303b82d50",
-   "G99510a0187",
+   "G8ba64ade7a",
    "Ge79d27b31c",
    "Gfebdf08222"
+  ],
+  "subjects": [
+   "nelson"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:nelson:2010-2013",
+  "what": "Nelson Resources: между 2010 и 2013 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G0688f6b87f",
+   "G1dfcaa1140",
+   "G8ba64ade7a"
   ],
   "subjects": [
    "nelson"
@@ -4918,6 +5170,19 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:pld_telekom:1994-1999",
+  "what": "PLD Telekom: между 1994 и 1999 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G78be565749",
+   "G8289bdc9d0",
+   "Gc064cbbd1a"
+  ],
+  "subjects": [
+   "pld_telekom"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:pnhz:2000-2009",
   "what": "Павлодарский НПЗ: между 2000 и 2009 годом владельцы не показаны ни одной записью",
   "edges": [
@@ -5012,6 +5277,19 @@
  },
  {
   "rule": "history_gap",
+  "key": "history_gap:sazankurak:1997-2000",
+  "what": "Сазанкурак: между 1997 и 2000 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G7d51ed3df7",
+   "G8058ab0e40",
+   "Gdf4f7c4d83"
+  ],
+  "subjects": [
+   "sazankurak"
+  ]
+ },
+ {
+  "rule": "history_gap",
   "key": "history_gap:seven_rivers_capital:2013-2022",
   "what": "Seven Rivers Capital: между 2013 и 2022 годом владельцы не показаны ни одной записью",
   "edges": [
@@ -5021,6 +5299,20 @@
   ],
   "subjects": [
    "seven_rivers_capital"
+  ]
+ },
+ {
+  "rule": "history_gap",
+  "key": "history_gap:shubarkol_premium:2018-2023",
+  "what": "Шубарколь Премиум: между 2018 и 2023 годом владельцы не показаны ни одной записью",
+  "edges": [
+   "G35fceec740",
+   "G6414b878e1",
+   "G9b18943819",
+   "Ga62f9ea12e"
+  ],
+  "subjects": [
+   "shubarkol_premium"
   ]
  },
  {
@@ -6239,10 +6531,10 @@
   "key": "repeat_intermediary:rakishev",
   "what": "Ракишев: купил и в пределах трёх лет продал 2 объекта: Казкоммерцбанк, Шубарколь Премиум",
   "edges": [
+   "G3be8b18e76",
    "G5da5496401",
    "Ga8a8db2379",
-   "Gb10d2852d6",
-   "Gc6e9dcd836"
+   "Gb426df8533"
   ],
   "subjects": [
    "rakishev"

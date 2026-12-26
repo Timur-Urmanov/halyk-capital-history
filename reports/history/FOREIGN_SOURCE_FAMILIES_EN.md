@@ -17,14 +17,14 @@ Early capital accumulation in Kazakhstan ran through privatisation and foreign c
 ## Source families
 | Family | Sources in registry |
 |---|---|
-| International financial institutions (IMF, World Bank, EBRD, IFC, MIGA, ADB) | 117 |
-| Exchange documents: LSE GDR prospectuses, RNS, SEC filings | 158 |
-| Corporate registries (UK, Netherlands, Luxembourg, Cyprus, Delaware, Jersey, Liechtenstein) | 80 |
-| US and UK courts: criminal (incl. FCPA), civil, forfeiture, insolvency | 59 |
+| International financial institutions (IMF, World Bank, EBRD, IFC, MIGA, ADB) | 120 |
+| Exchange documents: LSE GDR prospectuses, RNS, SEC filings | 171 |
+| Corporate registries (UK, Netherlands, Luxembourg, Cyprus, Delaware, Jersey, Liechtenstein) | 88 |
+| US and UK courts: criminal (incl. FCPA), civil, forfeiture, insolvency | 60 |
 | US government documents released under FOIA; presidential libraries | 5 |
-| ICIJ leak databases and Swiss proceedings | 90 |
+| ICIJ leak databases and Swiss proceedings | 91 |
 
-Kazakh sources: 3425; foreign: 509.
+Kazakh sources: 3555; foreign: 535.
 
 ## Reading rules
 1. A leak is a pointer, not proof: it guides the search for documents but supports no conclusion about ownership.
